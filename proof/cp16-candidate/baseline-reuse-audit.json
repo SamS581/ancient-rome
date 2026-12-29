@@ -1,0 +1,42 @@
+{
+  "reuse_exact_archived_baseline_commit": "602512928f5076e28ed422ecb37dd70fb77d45dd",
+  "camera": {
+    "name": "annular-north-eye",
+    "position": [
+      -0.2697281125073768,
+      73.79967017334944,
+      1.656
+    ],
+    "look_at": [
+      -13.807213867907718,
+      73.81762467645645,
+      3.2
+    ],
+    "fov": 76
+  },
+  "render": {
+    "view": "annular-north-eye",
+    "resolution": [
+      640,
+      480
+    ],
+    "samples": 8,
+    "denoised": false,
+    "exposure": 0.65,
+    "sun_energy": 2.8,
+    "world_strength": 0.4,
+    "sun_elevation": 28.0,
+    "sun_azimuth": 65.0,
+    "light_transport": {
+      "max_bounces": 6,
+      "diffuse_bounces": 4
+    }
+  },
+  "all_CP15_ring_and_CP13_portal_audits_exact": true,
+  "raw_CP15_sha256": "e1fa2805e58d507e6b00fe6329b8a2ac41cdcabdd5c17d1030183705c08d95df",
+  "raw_CP13_sha256": "133cc39fa72b70a660b00ae780456506c68b5c12550a6abf0eb22504eecdd1bc",
+  "raw_CP16_sha256": "cf50e9983cd55f10a7a36ceee5c2ed540a9ef4b849ed7d866b09ab5ed978feaa",
+  "translated_actual_completed": false,
+  "bounded_render_exit_code": 124,
+  "cutoff_sample": "5/8"
+}

@@ -91,3 +91,29 @@ and 160/160 physical transverse band overhead hits. These new rays
 demonstrate actual geometry on the target surfaces and preservation
 of clear corridor, not archaeology-grade geometry or a runtime.
 No actual render or selection yet.
+
+## First actual comparison, translated pending
+
+The 640×480 raw candidate first actual finished in 61.97 seconds.
+It uses exactly the archived CP15 and restored CP13 camera, exposure
++0.65, sun elevation28°/azimuth65°, energy2.8, sky .4, same max6/diffuse4
+bounce settings and 8 samples. The archived raw CP15/CP13 at checkpoint
+602512928f5076e28ed422ecb37dd70fb77d45dd are reused, not falsely
+reported as newly rendered. The actual CP15 ring QA and CP13 north
+portal QA objects are exactly identical to their earlier audits.
+Camera list and all render settings except elapsed runtime match.
+See baseline-reuse-audit.json for raw SHA256 values and explicit
+reproduction check. No denoised approximation; only raw actuals.
+
+All newly predeclared tests succeeded exactly: 400/400 articulated pier
+hits, 474/474 return hits and 160/160 transverse band hits. All prior
+640/640 support, 640/640 clearance, 640/640 overhead vault and 160/160
+unobstructed daylight-path rays likewise passed (all values identical).
+Zero mesh validation corrections. The way the curved vault bands
+articulate the actual curved ceiling and the larger visible wall blocks
+now have clear joints is a meaningful localized spatial and architectural
+improvement. The raw image remains extremely noisy and the scene is
+still simplified and empty. The translated raw was interrupted at
+sample 5/8 by the 150s total cap and no translated image exists yet.
+Keep this on experimental branch until that actual independent view
+is complete and visually reviewed. No interaction or photoreal claim.
