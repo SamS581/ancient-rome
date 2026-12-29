@@ -55,3 +55,26 @@ blender -b -noaudio --factory-startup -t 1 --python-exit-code 1 \
 The changed sun is chosen to show surface relief from the fixed
 camera; it is not an exact historical sunlight timestamp.
 The bounded one-thread actual comparison is pending, not selected.
+
+## Actual output and bounded-run outcome
+
+The candidate’s original 640×480 frame completed in 66.99 seconds,
+12 raw samples, with displayed peak of 1017.50 MiB. All previously
+verified 1,099 physical checks passed, zero mesh corrections, 31 material
+batches changed, and unchanged geometry. The original CP5 materials
+were restored for the second rendering, but the 120-second total cap
+stopped that run before completion. There is **no completed matched
+baseline image** at this lighting/sample configuration. No visual
+A/B improvement or error metric is claimed.
+
+Compared informally with earlier CP5 pixels at different illumination,
+the candidate remains visibly too smooth and regular, with pronounced
+sample noise and sparse foreground. The actual photo detail does not
+yet create convincingly lifelike stone at walking distance. This
+candidate remains unselected; the CP5 main scene is unchanged.
+Next test a physically beveled ground surface and simpler,
+more efficient material with larger visible structures; retain a
+separately rendered same-light CP5 baseline before evaluating changes.
+
+- [Original candidate pixels](proof/cp7-candidate/stone-terrace-detail.png)
+- [Actual physical audit](proof/cp7-candidate/physical-audit.json)
