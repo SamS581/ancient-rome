@@ -8,7 +8,7 @@ R=g.ARCH_R*8.5/7.4
 H=g.LEVELS[0]['opening']
 SPR=H-R
 RO=R+.52
-def build():
+def build(source_annular=False):
  a=g.Scene("cp5")
  a.rng=random.Random(139601)
  z=0.;top=H+g.HAUNCH;half=g.PITCH/2
@@ -24,7 +24,16 @@ def build():
  mesh=defaultdict(g.Batch)
  for n,b in a.mesh.items():mesh["north_new_"+n].indexed(b.v,b.f)
  b=Portal(mesh)
- b.threshold_and_floor(); b.stucco();b.jambs();b.inner_finish()
+ b.threshold_and_floor(); b.stucco();b.jambs()
+ if source_annular:
+  old=defaultdict(g.Batch);orig=Portal(old);orig.inner_finish()
+  for k,v in old.items():mesh['survey_original_'+k]=v
+  import cp15_annular as survey
+  newer=defaultdict(g.Batch);replacement=Portal(newer)
+  replacement.inner_finish([(-survey.R1-survey.THICK,-survey.R1),(-survey.R2-survey.THICK,-survey.R2)])
+  for k,v in newer.items():mesh['survey_new_'+k]=v
+  b.count.update(orig.count)
+ else:b.inner_finish()
  stats={n:q.stats() for n,q in mesh.items()}
  for q in mesh.values():
   assert all(math.isfinite(x) for p in q.v for x in p)
@@ -132,11 +141,11 @@ class Portal:
     self.panel(s-side*.025,a+.06,b-.06,1.72,SPR-.16,side,'plaster_red')
     self.panel(s-side*.049,a+.105,b-.105,1.78,SPR-.22,side,'plaster_white')
     self.count['clad_jamb_modules']+=1
- def inner_finish(self):
+ def inner_finish(self,intervals=None):
   # Inside each of the first two rings, retain the selected structure;
   # lower arch tunnel jamb finishes only. No false complete imperial aisle
   # opening behind the model's seating support ring.
-  for d0,d1 in [(-7.75,-5.8),(-12.25,-10.3)]:
+  for d0,d1 in (intervals or [(-7.75,-5.8),(-12.25,-10.3)]):
    for side in (-1,1):
     s=side*g.ARCH_R
     self.panel(s,d0+.03,d1-.03,.03,1.48,side,'marble_light')

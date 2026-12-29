@@ -17,6 +17,7 @@ import cp11_gatti as gatti
 import cp11_gatti_materials as gmat
 import cp13_north as north
 import cp13_material as nmat
+import cp15_annular as survey
 
 # Fixed view from the earlier CP4 material experiment, whose raw CP3
 # baseline is independently preserved on the rejected CP4 branch.
@@ -24,7 +25,7 @@ CP5_NEAR={'name':'stone-terrace-detail','position':g.walk_point(44.70*g.PITCH,5.
           'look_at':g.map_oval(45.55*g.PITCH,0,3.4),'fov':76}
 CAMERAS=g.camera_targets()+ctx.cameras()+[CP5_NEAR,
     {'name':'cornice-upward','position':g.walk_point(45.0*g.PITCH,4.8),
-     'look_at':g.map_oval(45.50*g.PITCH,0,8.7),'fov':75}]+paving8.cameras()+gatti.cameras()+north.cameras()
+     'look_at':g.map_oval(45.50*g.PITCH,0,8.7),'fov':75}]+paving8.cameras()+gatti.cameras()+north.cameras()+survey.cameras()
 
 P=argparse.ArgumentParser()
 P.add_argument("--render",action="store_true")
@@ -41,6 +42,9 @@ P.add_argument("--gatti-second-view",action="store_true",help="Render translated
 P.add_argument("--north-portal",action="store_true",help="Independent source-constrained northern portal and cladding")
 P.add_argument("--compare-north",action="store_true",help="Actual same-pose restore of CP11 original north aperture")
 P.add_argument("--north-second-view",action="store_true",help="Render translated northern portal after matched pair")
+P.add_argument("--source-annular",action="store_true",help="Source-scaled paired annular arcade pilot")
+P.add_argument("--compare-annular",action="store_true")
+P.add_argument("--annular-second-view",action="store_true")
 P.add_argument("--out",default="out")
 P.add_argument("--samples",default=12,type=int)
 P.add_argument("--width",default=640,type=int)
@@ -98,6 +102,9 @@ assert not args.gatti_second_view or (args.gatti_context and args.render)
 assert not args.north_portal or args.gatti_context
 assert not args.compare_north or (args.north_portal and args.render)
 assert not args.north_second_view or (args.north_portal and args.render)
+assert not args.source_annular or (args.north_portal and not args.compare_north)
+assert not args.compare_annular or (args.source_annular and args.render)
+assert not args.annular_second_view or (args.source_annular and args.render)
 cp8_bundle=mat8.load() if args.cp8_paving else None
 gatti_bundle=gmat.load() if args.gatti_context else None
 material_images={}
@@ -123,6 +130,8 @@ if args.context:
         material_images[name]=im
 
 def stone_material(name):
+    if name.startswith("survey_original_"):return stone_material(name[len("survey_original_"):])
+    if name.startswith("survey_new_"):return stone_material(name[len("survey_new_"):])
     if name.startswith("north_original_travertine_") or name.startswith("north_new_travertine_"):return stone_material("travertine_"+name[-1])
     if name.startswith("north_"):return nmat.make(name,cp8_bundle,material_images["meta-marble-color.jpg"])
     if name.startswith("gatti_original_cippus_"):return stone_material("travertine_"+name[-1])
@@ -256,7 +265,7 @@ def stone_material(name):
     return mat
 
 start=time.monotonic()
-model=g.Scene(args.variant,split_east_cippi=args.gatti_context,split_north_portal=args.north_portal).build();audit=g.validate(model)
+model=g.Scene(args.variant,split_east_cippi=args.gatti_context,split_north_portal=args.north_portal,source_annular=args.source_annular).build();audit=g.validate(model)
 if args.context:
     context_audit=ctx.build(model,arch=False)
     audit["context_variant"]="cp3-candidate"
@@ -270,10 +279,15 @@ if args.gatti_context:
     audit["gatti_context"]=gaudit
     del ga
 if args.north_portal:
-    nb,na=north.build()
+    nb,na=north.build(source_annular=args.source_annular)
     for name,b in nb.items():model.mesh[name].indexed(b.v,b.f)
     audit["north_portal"]=na
     del nb
+if args.source_annular:
+    sb,sa=survey.details()
+    for name,b in sb.items():model.mesh["survey_new_"+name].indexed(b.v,b.f)
+    del sb
+    audit["survey_annular"]=sa
 if args.cp8_paving:
     cp8_batches,cp8_audit=paving8.build()
     assert set(cp8_batches)=={k for k in model.mesh if k.startswith("paving_")}
@@ -297,6 +311,8 @@ for name,batch in model.mesh.items():
             face.use_smooth=abs(face.normal.z)<.95
     obj=bpy.data.objects.new(name,m);coll.objects.link(obj)
     obj.data.materials.append(stone_material(name))
+    if args.source_annular and name.startswith("survey_original_"):
+        obj.hide_viewport=True;obj.hide_render=True
     if args.north_portal and name.startswith("north_original_"):
         obj.hide_viewport=True;obj.hide_render=True
     if args.gatti_context and name.startswith("gatti_original_cippus_"):
@@ -364,7 +380,7 @@ if args.variant in ("cp2","cp5"):
     for i in range(g.BAYS):
         s=i*g.PITCH
         if not ray(g.map_oval(s,1.4,upper_z),g.map_oval(s,-3.4,upper_z))[0]:clear_upper+=1
-        hit,location,*_=ray(g.map_oval(s,1.4,upper_z),g.map_oval(s,-16,upper_z))
+        hit,location,*_=ray(g.map_oval(s,1.4,upper_z),g.map_oval(s,-(survey.BACK+1) if args.source_annular else -16,upper_z))
         if hit and (location-Vector(g.map_oval(s,1.4,upper_z))).length>4.79:upper_backing_hits+=1
         pp=g.map_oval((i+.5)*g.PITCH,17.21,2.0)
         if ray(pp,(pp[0],pp[1],.75))[0]:cippus_hits+=1
@@ -494,6 +510,48 @@ if args.north_portal:
         assert hit and 1.56<=z-loc.z<=1.76,(cam["name"],z-loc.z)
         eyes.append({"name":cam["name"],"eye_above_ground_m":z-loc.z})
     q["actual_camera_eye_heights"]=eyes
+if args.source_annular:
+    q=audit["survey_annular"]
+    # Both corridors really connect circumferentially between arches.
+    # Walk the centerline at 1.65m over full 80 bays; source supports
+    # open arches and continuous arcaded corridors, not exact flooring.
+    support=0;segments=0;head=0
+    for d0,d1 in survey.intervals():
+        d=(d0+d1)/2
+        for i in range(320):
+            s=i*g.PERIMETER/320
+            a=g.map_oval(s,d,1.66);b=g.map_oval(s+g.PERIMETER/320,d,1.66)
+            hit,loc,*_=ray(a,g.map_oval(s,d,-.15))
+            if hit and -.03<=loc.z<=.03:support+=1
+            if not ray(a,b)[0]:segments+=1
+            hit,loc,*_=ray(a,g.map_oval(s,d,9.))
+            if hit and 6.5<loc.z<7.5:head+=1
+    assert support==640 and segments==640 and head==640,(support,segments,head)
+    outer=0;solid=0;inner=0
+    for i in range(80):
+        s=i*g.PITCH
+        if not ray(g.map_oval(s,-2.75,1.8),g.map_oval(s,-survey.R2-2.1,1.8))[0]:inner+=1
+        if not ray(g.map_oval(s,1.4,1.8),g.map_oval(s,-survey.R2-2.1,1.8))[0]:outer+=1
+        s=(i+.5)*g.PITCH
+        if ray(g.map_oval(s,-survey.R1+.6,2.),g.map_oval(s,-survey.R1-2.1,2.))[0]:solid+=1
+    assert outer==80 and inner==80 and solid==80,(outer,inner,solid)
+    # Direct sky/daylight access: from both ring centerlines facing the
+    # radial exterior aperture at eye height, no faux light sources.
+    daylight=0
+    for d0,d1 in survey.intervals():
+        for i in range(80):
+            s=i*g.PITCH;d=(d0+d1)/2
+            if not ray(g.map_oval(s,d,2.),g.map_oval(s,4.,2.))[0]:daylight+=1
+    assert daylight==160,daylight
+    eyes=[]
+    for cam in survey.cameras():
+        x,y,z=cam["position"];hit,loc,*_=ray((x,y,z),(x,y,-.6))
+        assert hit and 1.55<=z-loc.z<=1.76,(cam["name"],z-loc.z)
+        eyes.append({"name":cam["name"],"actual_eye_above_ground_m":z-loc.z})
+    q.update(actual_ring_floor_support=support,actual_ring_center_clear_segments=segments,
+             actual_ring_vault_overhead=head,actual_full_radial_openings=outer,
+             actual_internal_radial_openings=inner,actual_pier_hits=solid,
+             actual_unobstructed_radial_daylight_paths=daylight,actual_eye_heights=eyes)
 audit["camera_views"]=CAMERAS
 audit["build_seconds"]=time.monotonic()-start
 scene.render.engine='CYCLES';scene.cycles.device='CPU'
@@ -501,8 +559,8 @@ scene.render.threads_mode='FIXED';scene.render.threads=args.threads
 scene.cycles.samples=args.samples
 scene.cycles.adaptive_threshold=.13
 scene.cycles.use_denoising=False
-scene.cycles.max_bounces=4
-scene.cycles.diffuse_bounces=2
+scene.cycles.max_bounces=6 if args.source_annular else 4
+scene.cycles.diffuse_bounces=4 if args.source_annular else 2
 scene.cycles.glossy_bounces=2
 scene.render.resolution_x=args.width;scene.render.resolution_y=args.height;scene.render.resolution_percentage=100
 scene.view_settings.view_transform="AgX"
@@ -514,7 +572,7 @@ if args.save_blend:
 if args.render:
     scene.render.filepath=str((out/(args.view+'.png')).resolve())
     t=time.monotonic();bpy.ops.render.render(write_still=True)
-    audit["render"]={"view":args.view,"resolution":[args.width,args.height],"samples":args.samples,"denoised":False,"seconds":time.monotonic()-t,"exposure":args.exposure,"sun_energy":args.sun_energy,"world_strength":args.world_strength,"sun_elevation":args.sun_elevation,"sun_azimuth":args.sun_azimuth}
+    audit["render"]={"view":args.view,"resolution":[args.width,args.height],"samples":args.samples,"denoised":False,"seconds":time.monotonic()-t,"exposure":args.exposure,"sun_energy":args.sun_energy,"world_strength":args.world_strength,"sun_elevation":args.sun_elevation,"sun_azimuth":args.sun_azimuth,"light_transport":{"max_bounces":scene.cycles.max_bounces,"diffuse_bounces":scene.cycles.diffuse_bounces}}
 (out/"physical-audit.json").write_text(json.dumps(audit,indent=2))
 if args.compare_cp8:
     cp8_replacements={ob.name:ob.data for ob in coll.objects if ob.name in cp8_originals}
@@ -576,6 +634,29 @@ if args.north_second_view:
     scene.render.filepath=str((out/"north-portal-translated.png").resolve())
     t=time.monotonic();bpy.ops.render.render(write_still=True)
     audit["north_translated_render"]=dict(audit["render"],view="north-portal-translated",seconds=time.monotonic()-t)
+    (out/"physical-audit.json").write_text(json.dumps(audit,indent=2))
+    scene.camera=bpy.data.objects[args.view]
+if args.compare_annular:
+    hidden=[];restored=[]
+    for ob in coll.objects:
+        if ob.name.startswith("survey_original_"):
+            ob.hide_viewport=False;ob.hide_render=False;restored.append(ob.name)
+        elif ob.name.startswith("survey_new_"):
+            ob.hide_render=True;hidden.append(ob.name)
+    assert hidden and restored
+    bpy.context.view_layer.update()
+    scene.render.filepath=str((out/(args.view+"-cp13-baseline.png")).resolve())
+    t=time.monotonic();bpy.ops.render.render(write_still=True)
+    (out/"survey-baseline-audit.json").write_text(json.dumps({"camera":next(q for q in CAMERAS if q["name"]==args.view),"render":dict(audit["render"],seconds=time.monotonic()-t),"hidden_candidate_batches":hidden,"restored_original_batches":restored,"cp13_north_portal_retained":True},indent=2))
+    for name in hidden:bpy.data.objects[name].hide_render=False
+    for name in restored:
+        ob=bpy.data.objects[name];ob.hide_viewport=True;ob.hide_render=True
+    bpy.context.view_layer.update()
+if args.annular_second_view:
+    scene.camera=bpy.data.objects["annular-north-translated"]
+    scene.render.filepath=str((out/"annular-north-translated.png").resolve())
+    t=time.monotonic();bpy.ops.render.render(write_still=True)
+    audit["survey_translated_render"]=dict(audit["render"],view="annular-north-translated",seconds=time.monotonic()-t)
     (out/"physical-audit.json").write_text(json.dumps(audit,indent=2))
     scene.camera=bpy.data.objects[args.view]
 if args.compare_context:

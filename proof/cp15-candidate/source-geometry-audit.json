@@ -1,0 +1,200 @@
+{
+  "cp13_portal_exact_face_partition": true,
+  "original_radial_stats": {
+    "vault": {
+      "vertices": 36480,
+      "faces": 27360,
+      "triangles": 54720
+    },
+    "travertine_0": {
+      "vertices": 22292,
+      "faces": 16752,
+      "triangles": 33504
+    },
+    "travertine_3": {
+      "vertices": 31500,
+      "faces": 23680,
+      "triangles": 47360
+    },
+    "travertine_1": {
+      "vertices": 11996,
+      "faces": 9048,
+      "triangles": 18096
+    },
+    "travertine_4": {
+      "vertices": 10768,
+      "faces": 8114,
+      "triangles": 16228
+    },
+    "travertine_2": {
+      "vertices": 29644,
+      "faces": 22286,
+      "triangles": 44572
+    },
+    "travertine_5": {
+      "vertices": 20056,
+      "faces": 15086,
+      "triangles": 30172
+    },
+    "travertine_6": {
+      "vertices": 15824,
+      "faces": 11914,
+      "triangles": 23828
+    },
+    "vault_plaster": {
+      "vertices": 76800,
+      "faces": 57600,
+      "triangles": 115200
+    },
+    "mortar": {
+      "vertices": 1920,
+      "faces": 1440,
+      "triangles": 2880
+    }
+  },
+  "candidate_radial_stats": {
+    "vault": {
+      "vertices": 36480,
+      "faces": 27360,
+      "triangles": 54720
+    },
+    "travertine_0": {
+      "vertices": 22292,
+      "faces": 16752,
+      "triangles": 33504
+    },
+    "travertine_3": {
+      "vertices": 31500,
+      "faces": 23680,
+      "triangles": 47360
+    },
+    "travertine_1": {
+      "vertices": 11996,
+      "faces": 9048,
+      "triangles": 18096
+    },
+    "travertine_4": {
+      "vertices": 10768,
+      "faces": 8114,
+      "triangles": 16228
+    },
+    "travertine_2": {
+      "vertices": 29644,
+      "faces": 22286,
+      "triangles": 44572
+    },
+    "travertine_5": {
+      "vertices": 20056,
+      "faces": 15086,
+      "triangles": 30172
+    },
+    "travertine_6": {
+      "vertices": 15824,
+      "faces": 11914,
+      "triangles": 23828
+    },
+    "vault_plaster": {
+      "vertices": 76800,
+      "faces": 57600,
+      "triangles": 115200
+    },
+    "mortar": {
+      "vertices": 1920,
+      "faces": 1440,
+      "triangles": 2880
+    }
+  },
+  "same_radial_rng_after_rebuild": true,
+  "candidate_details": {
+    "floor_block_count": 240,
+    "interior_pilaster_profiles": 400,
+    "source_front_depths_m": [
+      7.73531712711808,
+      13.99750200954475
+    ],
+    "old_front_depths_m": [
+      5.8,
+      10.3
+    ],
+    "clear_radial_widths_m": [
+      5.03531712711808,
+      4.312184882426671
+    ],
+    "bounded_back_wall_m": 18.74750200954475,
+    "inferred_unverified_arch_widths": true
+  },
+  "detail_stats": {
+    "north_floor_5": {
+      "vertices": 492,
+      "faces": 410,
+      "triangles": 820
+    },
+    "north_floor_4": {
+      "vertices": 408,
+      "faces": 340,
+      "triangles": 680
+    },
+    "north_floor_0": {
+      "vertices": 360,
+      "faces": 300,
+      "triangles": 600
+    },
+    "north_floor_3": {
+      "vertices": 408,
+      "faces": 340,
+      "triangles": 680
+    },
+    "north_floor_1": {
+      "vertices": 420,
+      "faces": 350,
+      "triangles": 700
+    },
+    "north_floor_2": {
+      "vertices": 456,
+      "faces": 380,
+      "triangles": 760
+    },
+    "north_floor_6": {
+      "vertices": 336,
+      "faces": 280,
+      "triangles": 560
+    },
+    "travertine_4": {
+      "vertices": 1784,
+      "faces": 1338,
+      "triangles": 2676
+    },
+    "travertine_6": {
+      "vertices": 1904,
+      "faces": 1428,
+      "triangles": 2856
+    },
+    "travertine_1": {
+      "vertices": 1944,
+      "faces": 1458,
+      "triangles": 2916
+    },
+    "travertine_3": {
+      "vertices": 1800,
+      "faces": 1350,
+      "triangles": 2700
+    },
+    "travertine_0": {
+      "vertices": 1920,
+      "faces": 1440,
+      "triangles": 2880
+    },
+    "travertine_2": {
+      "vertices": 1672,
+      "faces": 1254,
+      "triangles": 2508
+    },
+    "travertine_5": {
+      "vertices": 1776,
+      "faces": 1332,
+      "triangles": 2664
+    }
+  },
+  "source_depths_are_relative_not_survey": true,
+  "actual_blender_render_pending": true
+}

@@ -73,9 +73,10 @@ class Batch:
         return {"vertices":len(self.v),"faces":len(self.f),"triangles":sum(len(f)-2 for f in self.f)}
 
 class Scene:
-    def __init__(self,variant="cp2",split_east_cippi=False,split_north_portal=False):
+    def __init__(self,variant="cp2",split_east_cippi=False,split_north_portal=False,source_annular=False):
         self.split_east_cippi=split_east_cippi
         self.split_north_portal=split_north_portal
+        self.source_annular=source_annular
         self.hero_batch=False
         assert variant in ("cp1","cp2","cp5")
         self.variant=variant
@@ -436,7 +437,23 @@ class Scene:
         if self.variant in ("cp2","cp5"):
             self.continuous_band(-13,-.12,ATTIC_Z-.35,ATTIC_Z-.1,"vault")
     def build(self):
-        self.terrace();self.arcades();self.attic();self.radial_vaults()
+        self.terrace();self.arcades();self.attic()
+        if not self.source_annular:
+            self.radial_vaults()
+        else:
+            # Exact original ring batches and RNG are isolated, so matching
+            # CP13 can be restored without constructing a second exterior.
+            shared=self.mesh;before=self.rng.getstate();counts=dict(self.audit)
+            self.mesh=defaultdict(Batch);self.radial_vaults();old=self.mesh
+            after=self.rng.getstate();self.audit=defaultdict(int,counts)
+            self.rng.setstate(before);self.mesh=defaultdict(Batch)
+            import cp15_annular as survey
+            survey.relocated_rings(self);new=self.mesh
+            assert self.rng.getstate()==after
+            self.mesh=shared
+            for name,b in old.items():self.mesh['survey_original_'+name]=b
+            for name,b in new.items():self.mesh['survey_new_'+name]=b
+            self.rng.setstate(after)
         return self
     def summary(self):
         return {"variant":self.variant,"outer_dimensions_m":[2*A,2*B,HEIGHT],"bay_pitch_m":PITCH,"perimeter_m":PERIMETER,
