@@ -1,0 +1,64 @@
+{
+  "count": {
+    "pier_face_blocks": 8792,
+    "pier_faces": 400,
+    "pilaster_face_blocks": 3200,
+    "pilaster_faces": 400,
+    "impost_trim_courses": 1200,
+    "jamb_return_blocks": 9164,
+    "jamb_returns": 474,
+    "vault_band_voussoirs": 2720,
+    "transverse_vault_bands": 160
+  },
+  "mesh_stats": {
+    "articulated_joint": {
+      "vertices": 10192,
+      "faces": 7644,
+      "triangles": 15288
+    },
+    "articulated_stone_4": {
+      "vertices": 42516,
+      "faces": 35148,
+      "triangles": 70296
+    },
+    "articulated_stone_5": {
+      "vertices": 41316,
+      "faces": 34176,
+      "triangles": 68352
+    },
+    "articulated_stone_3": {
+      "vertices": 41668,
+      "faces": 34482,
+      "triangles": 68964
+    },
+    "articulated_stone_1": {
+      "vertices": 40684,
+      "faces": 33654,
+      "triangles": 67308
+    },
+    "articulated_stone_2": {
+      "vertices": 40556,
+      "faces": 33550,
+      "triangles": 67100
+    },
+    "articulated_stone_0": {
+      "vertices": 41500,
+      "faces": 34320,
+      "triangles": 68640
+    },
+    "articulated_stone_6": {
+      "vertices": 41792,
+      "faces": 34550,
+      "triangles": 69100
+    }
+  },
+  "vertices": 300224,
+  "triangles": 495048,
+  "maximum_face_depth_m": 0.055,
+  "arch_band_intrusion_m": 0.107,
+  "source_verified_exact_ancient_bond": false,
+  "original_cp15_cores_retained": true,
+  "verified_CC0_texture_hashes": 8,
+  "closed_positive_volume_all_new_solids": true,
+  "actual_render_pending": true
+}

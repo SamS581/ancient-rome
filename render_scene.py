@@ -18,6 +18,7 @@ import cp11_gatti_materials as gmat
 import cp13_north as north
 import cp13_material as nmat
 import cp15_annular as survey
+import cp16_stone as articulation
 
 # Fixed view from the earlier CP4 material experiment, whose raw CP3
 # baseline is independently preserved on the rejected CP4 branch.
@@ -45,6 +46,10 @@ P.add_argument("--north-second-view",action="store_true",help="Render translated
 P.add_argument("--source-annular",action="store_true",help="Source-scaled paired annular arcade pilot")
 P.add_argument("--compare-annular",action="store_true")
 P.add_argument("--annular-second-view",action="store_true")
+P.add_argument("--articulated-arcade",action="store_true",help="CP16 physical block detail and lime stucco on CP15")
+P.add_argument("--compare-articulation",action="store_true")
+P.add_argument("--articulation-second-view",action="store_true")
+P.add_argument("--denoised-preview",action="store_true",help="Produce additional labeled compositor-denoised preview; raw remains primary")
 P.add_argument("--out",default="out")
 P.add_argument("--samples",default=12,type=int)
 P.add_argument("--width",default=640,type=int)
@@ -105,6 +110,11 @@ assert not args.north_second_view or (args.north_portal and args.render)
 assert not args.source_annular or (args.north_portal and not args.compare_north)
 assert not args.compare_annular or (args.source_annular and args.render)
 assert not args.annular_second_view or (args.source_annular and args.render)
+assert not args.articulated_arcade or (args.source_annular and not args.compare_annular)
+assert not args.compare_articulation or (args.articulated_arcade and args.render)
+assert not args.articulation_second_view or (args.articulated_arcade and args.render)
+assert not args.denoised_preview or args.articulated_arcade
+art_bundle=articulation.load_materials() if args.articulated_arcade else None
 cp8_bundle=mat8.load() if args.cp8_paving else None
 gatti_bundle=gmat.load() if args.gatti_context else None
 material_images={}
@@ -130,6 +140,7 @@ if args.context:
         material_images[name]=im
 
 def stone_material(name):
+    if name.startswith("articulated_"):return articulation.make_material(name,art_bundle)
     if name.startswith("survey_original_"):return stone_material(name[len("survey_original_"):])
     if name.startswith("survey_new_"):return stone_material(name[len("survey_new_"):])
     if name.startswith("north_original_travertine_") or name.startswith("north_new_travertine_"):return stone_material("travertine_"+name[-1])
@@ -288,6 +299,11 @@ if args.source_annular:
     for name,b in sb.items():model.mesh["survey_new_"+name].indexed(b.v,b.f)
     del sb
     audit["survey_annular"]=sa
+if args.articulated_arcade:
+    ab,aa=articulation.build()
+    for name,b in ab.items():model.mesh[name].indexed(b.v,b.f)
+    audit["articulated_arcade"]=aa
+    del ab
 if args.cp8_paving:
     cp8_batches,cp8_audit=paving8.build()
     assert set(cp8_batches)=={k for k in model.mesh if k.startswith("paving_")}
@@ -299,6 +315,7 @@ coll=bpy.data.collections.new("Colosseum — " + args.variant.upper() + " archae
 scene.collection.children.link(coll)
 changed=0
 cp8_originals={}
+art_originals={}
 for name,batch in model.mesh.items():
     m=bpy.data.meshes.new(name)
     m.from_pydata(batch.v,[],batch.f)
@@ -311,6 +328,9 @@ for name,batch in model.mesh.items():
             face.use_smooth=abs(face.normal.z)<.95
     obj=bpy.data.objects.new(name,m);coll.objects.link(obj)
     obj.data.materials.append(stone_material(name))
+    if args.articulated_arcade and name=="survey_new_vault_plaster":
+        art_originals[name]=obj.data.materials[0]
+        obj.data.materials[0]=articulation.make_material("articulated_lime",art_bundle)
     if args.source_annular and name.startswith("survey_original_"):
         obj.hide_viewport=True;obj.hide_render=True
     if args.north_portal and name.startswith("north_original_"):
@@ -552,6 +572,33 @@ if args.source_annular:
              actual_ring_vault_overhead=head,actual_full_radial_openings=outer,
              actual_internal_radial_openings=inner,actual_pier_hits=solid,
              actual_unobstructed_radial_daylight_paths=daylight,actual_eye_heights=eyes)
+if args.articulated_arcade:
+    aq=audit["articulated_arcade"];faces=0;returns=0;bands=0
+    # Actual face rays hit independently modeled stone rather than
+    # merely a shader on old smooth pier. Probe at course centers,
+    # away from intentionally recessed seams and pilaster cap edges.
+    for ir,(front,thick) in enumerate([(0.,g.THICK),(-survey.R1,survey.THICK),(-survey.R2,survey.THICK)]):
+        ff=[(front-thick,-1)] if ir==0 else [(front,1),(front-thick,-1)]
+        for d,sign in ff:
+            for i in range(80):
+                s=(i+.5)*g.PITCH+.72
+                hit,loc,normal,index,obj,matrix=ray(g.map_oval(s,d+sign*.8,2.25),g.map_oval(s,d-sign*.08,2.25))
+                if hit and obj.name.startswith("articulated_"):faces+=1
+    for ir,(front,thick) in enumerate([(0.,g.THICK),(-survey.R1,survey.THICK),(-survey.R2,survey.THICK)]):
+        for i in range(80):
+            if i==20:continue
+            for side in (-1,1):
+                d=front-thick*.5;s=i*g.PITCH+side*g.ARCH_R
+                hit,loc,normal,index,obj,matrix=ray(g.map_oval(s-side*.4,d,2.1),g.map_oval(s+side*.05,d,2.1))
+                if hit and obj.name.startswith("articulated_"):returns+=1
+    for d0,d1 in survey.intervals():
+        for i in range(80):
+            s=(i+.5)*g.PITCH;d=(d0+d1)/2
+            hit,loc,normal,index,obj,matrix=ray(g.map_oval(s,d,1.66),g.map_oval(s,d,8.5))
+            if hit and obj.name.startswith("articulated_stone"):bands+=1
+    # Near pier/vault coverage must result from actual new physical geometry.
+    assert faces>=395 and returns>=465 and bands==160,(faces,returns,bands)
+    aq.update(actual_articulated_pier_hits=faces,actual_articulated_return_hits=returns,actual_transverse_band_hits=bands)
 audit["camera_views"]=CAMERAS
 audit["build_seconds"]=time.monotonic()-start
 scene.render.engine='CYCLES';scene.cycles.device='CPU'
@@ -567,12 +614,31 @@ scene.view_settings.view_transform="AgX"
 scene.view_settings.exposure=args.exposure
 scene.render.image_settings.file_format='PNG'
 scene.render.image_settings.color_mode='RGB'
+preview_slot=None
+if args.denoised_preview:
+    scene.view_layers[0].cycles.denoising_store_passes=True
+    scene.use_nodes=True
+    tree=scene.node_tree;tree.nodes.clear()
+    raw=tree.nodes.new("CompositorNodeRLayers")
+    composite=tree.nodes.new("CompositorNodeComposite")
+    tree.links.new(raw.outputs["Image"],composite.inputs["Image"])
+    dn=tree.nodes.new("CompositorNodeDenoise")
+    tree.links.new(raw.outputs["Image"],dn.inputs["Image"])
+    for k in ("Denoising Normal","Denoising Albedo"):
+        if k in raw.outputs:tree.links.new(raw.outputs[k],dn.inputs[k.split()[-1]])
+    dest=tree.nodes.new("CompositorNodeOutputFile")
+    dest.base_path=str(out.resolve());dest.format.file_format="PNG";dest.format.color_mode="RGB"
+    preview_slot=dest.file_slots[0]
+    tree.links.new(dn.outputs["Image"],dest.inputs[0])
+def preview_name(name):
+    if preview_slot is not None:preview_slot.path=name+"-denoised-preview-"
 if args.save_blend:
     bpy.ops.wm.save_as_mainfile(filepath=str((out/'colosseum-pilot.blend').resolve()))
 if args.render:
+    preview_name(args.view)
     scene.render.filepath=str((out/(args.view+'.png')).resolve())
     t=time.monotonic();bpy.ops.render.render(write_still=True)
-    audit["render"]={"view":args.view,"resolution":[args.width,args.height],"samples":args.samples,"denoised":False,"seconds":time.monotonic()-t,"exposure":args.exposure,"sun_energy":args.sun_energy,"world_strength":args.world_strength,"sun_elevation":args.sun_elevation,"sun_azimuth":args.sun_azimuth,"light_transport":{"max_bounces":scene.cycles.max_bounces,"diffuse_bounces":scene.cycles.diffuse_bounces}}
+    audit["render"]={"view":args.view,"resolution":[args.width,args.height],"samples":args.samples,"denoised":False,"seconds":time.monotonic()-t,"exposure":args.exposure,"sun_energy":args.sun_energy,"world_strength":args.world_strength,"sun_elevation":args.sun_elevation,"sun_azimuth":args.sun_azimuth,"light_transport":{"max_bounces":scene.cycles.max_bounces,"diffuse_bounces":scene.cycles.diffuse_bounces},"supplementary_denoised_preview":bool(args.denoised_preview)}
 (out/"physical-audit.json").write_text(json.dumps(audit,indent=2))
 if args.compare_cp8:
     cp8_replacements={ob.name:ob.data for ob in coll.objects if ob.name in cp8_originals}
@@ -634,6 +700,28 @@ if args.north_second_view:
     scene.render.filepath=str((out/"north-portal-translated.png").resolve())
     t=time.monotonic();bpy.ops.render.render(write_still=True)
     audit["north_translated_render"]=dict(audit["render"],view="north-portal-translated",seconds=time.monotonic()-t)
+    (out/"physical-audit.json").write_text(json.dumps(audit,indent=2))
+    scene.camera=bpy.data.objects[args.view]
+if args.compare_articulation:
+    hidden=[]
+    for ob in coll.objects:
+        if ob.name.startswith("articulated_"):ob.hide_render=True;hidden.append(ob.name)
+    assert len(hidden)==len(audit["articulated_arcade"]["mesh_stats"])
+    for name,mat in art_originals.items():bpy.data.objects[name].data.materials[0]=mat
+    bpy.context.view_layer.update()
+    preview_name(args.view+"-cp15-baseline")
+    scene.render.filepath=str((out/(args.view+"-cp15-baseline.png")).resolve())
+    t=time.monotonic();bpy.ops.render.render(write_still=True)
+    (out/"articulation-baseline-audit.json").write_text(json.dumps({"camera":next(q for q in CAMERAS if q["name"]==args.view),"render":dict(audit["render"],seconds=time.monotonic()-t),"hidden_independent_masonry":hidden,"restored_vault_materials":sorted(art_originals),"cp15_source_rings_retained":True},indent=2))
+    for name in hidden:bpy.data.objects[name].hide_render=False
+    for name in art_originals:bpy.data.objects[name].data.materials[0]=articulation.make_material("articulated_lime",art_bundle)
+    bpy.context.view_layer.update()
+if args.articulation_second_view:
+    scene.camera=bpy.data.objects["annular-north-translated"]
+    preview_name("annular-north-translated")
+    scene.render.filepath=str((out/"annular-north-translated.png").resolve())
+    t=time.monotonic();bpy.ops.render.render(write_still=True)
+    audit["articulation_translated_render"]=dict(audit["render"],view="annular-north-translated",seconds=time.monotonic()-t)
     (out/"physical-audit.json").write_text(json.dumps(audit,indent=2))
     scene.camera=bpy.data.objects[args.view]
 if args.compare_annular:
