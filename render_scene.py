@@ -13,6 +13,8 @@ import geometry as g
 import context_scene as ctx
 import cp8_paving as paving8
 import cp8_material as mat8
+import ludus_context as ludus
+import ludus_materials as lmat
 
 # Fixed view from the earlier CP4 material experiment, whose raw CP3
 # baseline is independently preserved on the rejected CP4 branch.
@@ -20,7 +22,7 @@ CP5_NEAR={'name':'stone-terrace-detail','position':g.walk_point(44.70*g.PITCH,5.
           'look_at':g.map_oval(45.55*g.PITCH,0,3.4),'fov':76}
 CAMERAS=g.camera_targets()+ctx.cameras()+[CP5_NEAR,
     {'name':'cornice-upward','position':g.walk_point(45.0*g.PITCH,4.8),
-     'look_at':g.map_oval(45.50*g.PITCH,0,8.7),'fov':75}]+paving8.cameras()
+     'look_at':g.map_oval(45.50*g.PITCH,0,8.7),'fov':75}]+paving8.cameras()+ludus.cameras()
 
 P=argparse.ArgumentParser()
 P.add_argument("--render",action="store_true")
@@ -31,6 +33,9 @@ P.add_argument("--compare-context",action="store_true",help="Render matched base
 P.add_argument("--cp8-paving",action="store_true",help="Test alternate physically articulated travertine slab layout")
 P.add_argument("--compare-cp8",action="store_true",help="Restore previous CP5 paving geometry and material in matched view")
 P.add_argument("--cp8-second-view",action="store_true",help="Render translated CP8 eye-height view before restoring baseline")
+P.add_argument("--ludus-context",action="store_true",help="Optional inferred late-Flavian ca. 95–96 CE Ludus Magnus context")
+P.add_argument("--compare-ludus",action="store_true",help="Render matched baseline without added Ludus context only")
+P.add_argument("--ludus-second-view",action="store_true",help="Render translated actual candidate after matched baseline")
 P.add_argument("--out",default="out")
 P.add_argument("--samples",default=12,type=int)
 P.add_argument("--width",default=640,type=int)
@@ -82,7 +87,11 @@ else:
 assert not args.cp8_paving or args.variant=="cp5"
 assert not args.compare_cp8 or (args.cp8_paving and args.render)
 assert not args.cp8_second_view or (args.cp8_paving and args.render)
+assert not args.ludus_context or (args.context and args.cp8_paving and args.variant=="cp5")
+assert not args.compare_ludus or (args.ludus_context and args.render)
+assert not args.ludus_second_view or (args.ludus_context and args.render)
 cp8_bundle=mat8.load() if args.cp8_paving else None
+ludus_bundle=lmat.load() if args.ludus_context else None
 material_images={}
 if args.variant in ("cp2","cp5"):
     root=Path(__file__).resolve().parent/'assets'
@@ -106,6 +115,7 @@ if args.context:
         material_images[name]=im
 
 def stone_material(name):
+    if name.startswith("ludus_"):return lmat.make(name,cp8_bundle,ludus_bundle,(ludus.U,ludus.V))
     mat=bpy.data.materials.new(name)
     mat.use_nodes=True
     n=mat.node_tree.nodes;l=mat.node_tree.links
@@ -243,6 +253,10 @@ if args.context:
     context_audit["mesh_by_material"]={k:b.stats() for k,b in model.mesh.items() if k.startswith(("meta_","basalt_","arch_"))}
     context_audit["vertices"]=sum(q["vertices"] for q in context_audit["mesh_by_material"].values())
     context_audit["triangles"]=sum(q["triangles"] for q in context_audit["mesh_by_material"].values())
+if args.ludus_context:
+    ludus_build=ludus.build(model.mesh)
+    audit["ludus_context"]=ludus.audit(ludus_build)
+    del ludus_build
 if args.cp8_paving:
     cp8_batches,cp8_audit=paving8.build()
     assert set(cp8_batches)=={k for k in model.mesh if k.startswith("paving_")}
@@ -383,6 +397,35 @@ if args.cp8_paving:
         if not ray(a,b)[0]:clear+=1
     assert clear==81,(clear,"candidate near walk blocked")
     audit["cp8_paving"]["actual_clear_tour_segments"]=clear
+if args.ludus_context:
+    q=audit["ludus_context"];route=q["route_probes"]
+    ground=0;road=0;clear=0
+    for x,y in route:
+        hit,loc,normal,index,obj,matrix=ray((x,y,1.25),(x,y,-1.))
+        if hit and -.55<=loc.z<=-.37:
+            ground+=1
+            if obj.name.startswith("ludus_road_"):road+=1
+    for a,b in zip(route,route[1:]):
+        if not ray((*a,1.25),(*b,1.25))[0]:clear+=1
+    assert ground==len(route),(ground,len(route),"ludus approach support")
+    assert road>=int(.70*len(route)),(road,len(route),"paved underfoot support insufficient")
+    assert clear==len(route)-1,(clear,len(route)-1,"ludus approach eye clearance")
+    gate_open=0;flanks=0
+    for side in ("west","north"):
+        f,_=ludus.Build().frame(side)
+        a=ludus.xyz(*f(0,-2.4),1.2);b=ludus.xyz(*f(0,1.2),1.2)
+        if not ray(a,b)[0]:gate_open+=1
+        a=ludus.xyz(*f(3.2,-2.4),1.2);b=ludus.xyz(*f(3.2,1.2),1.2)
+        if ray(a,b)[0]:flanks+=1
+    assert gate_open==2 and flanks==2,(gate_open,flanks)
+    q["actual_ground_hits"]=ground;q["actual_new_road_hits"]=road;q["actual_clear_segments"]=clear
+    q["actual_gate_openings"]=gate_open;q["actual_gate_flank_hits"]=flanks
+    eyes=[]
+    for cam in ludus.cameras()[:2]:
+        x,y,z=cam["position"];hit,loc,*_=ray((x,y,z),(x,y,-1.))
+        assert hit and 1.55<=z-loc.z<=1.76,(cam["name"],z-loc.z)
+        eyes.append({"name":cam["name"],"actual_eye_above_ground_m":z-loc.z})
+    q["actual_camera_ground_clearance"]=eyes
 audit["camera_views"]=CAMERAS
 audit["build_seconds"]=time.monotonic()-start
 scene.render.engine='CYCLES';scene.cycles.device='CPU'
@@ -421,6 +464,23 @@ if args.cp8_second_view:
     scene.render.filepath=str((out/"terrace-ground-translated.png").resolve())
     t=time.monotonic();bpy.ops.render.render(write_still=True)
     audit["cp8_translated_render"]=dict(audit["render"],view="terrace-ground-translated",seconds=time.monotonic()-t)
+    (out/"physical-audit.json").write_text(json.dumps(audit,indent=2))
+    scene.camera=bpy.data.objects[args.view]
+if args.compare_ludus:
+    hidden=[]
+    for ob in coll.objects:
+        if ob.name.startswith("ludus_"):
+            hidden.append(ob.name);ob.hide_render=True
+    assert len(hidden)==len(audit["ludus_context"]["mesh_stats"])
+    scene.render.filepath=str((out/(args.view+"-cp8-baseline.png")).resolve())
+    t=time.monotonic();bpy.ops.render.render(write_still=True)
+    (out/"ludus-baseline-audit.json").write_text(json.dumps({"camera":next(q for q in CAMERAS if q["name"]==args.view),"render":dict(audit["render"],seconds=time.monotonic()-t),"hidden_objects":hidden,"cp8_paving_retained":True},indent=2))
+    for name in hidden:bpy.data.objects[name].hide_render=False
+if args.ludus_second_view:
+    scene.camera=bpy.data.objects["ludus-approach-translated"]
+    scene.render.filepath=str((out/"ludus-approach-translated.png").resolve())
+    t=time.monotonic();bpy.ops.render.render(write_still=True)
+    audit["ludus_translated_render"]=dict(audit["render"],view="ludus-approach-translated",seconds=time.monotonic()-t)
     (out/"physical-audit.json").write_text(json.dumps(audit,indent=2))
     scene.camera=bpy.data.objects[args.view]
 if args.compare_context:
