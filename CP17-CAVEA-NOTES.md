@@ -172,3 +172,38 @@ falsifiable; any discrepancy stops before image. Actual successful
 joint coordinates and height will be retained. No implementation
 change to stone position or seam width from the second already
 supported physical model. No imagery or selection yet.
+
+## Actual arena pilot: independent physical gate passed, not visually selected
+
+Both raw actual 640×480 8-sample Cycles renders completed exit0,
+29.78s and29.95s, peak reported scene allocation ~1503.06 MiB.
+The two cameras are 2.970m apart and eye heights ~1.649m above
+the actual arena floor. Sun 37° elevation/65° azimuth, exposure
+-.35, energy2.8, sky .4, max6/diffuse4 identical. No denoising.
+There was no supported prior CP16 arena camera pose; these
+are two actual views of the new physical pilot, not a false
+matched improvement claim over an unsupported baseline.
+
+The separately predeclared exact narrow-joint geometry gate passed:
+all 20 actual row/wedge joint hits match the 20 original analytically
+predicted seeded seam locations, each physically at ~9mm below
+seat top. All 688 support rays (668 marble,20 real narrow joints),
+1376 stair tread rays, 320 covered arena surface hits, 80 unobstructed
+cross-arena walking-eye paths, 76 podium wall hits, 2 generic major-axis
+aperture rays and three supported eye-height checks passed.
+The original extra marble-only count gate >=669 remains **false**;
+not claimed passed or silently tuned. The second prior actual
+all-supported gate and original first physical failure are both
+preserved. All prior CP16 arcade/exterior physical assertions still
+pass in this integrated actual scene. Zero mesh validation corrections.
+
+The physical arena and broad lower cavea now genuinely exist, but
+the selected low shade-facing view of the large uniform marble
+risers reads almost like a flat grey wall rather than recognizable
+rows, especially in the noisy 8-sample actuals. The blank upper
+pilot boundary and sparse context remain visibly incomplete.
+No promotion on visual quality, no false connected walking path
+or photorealism claim. Keep this on experimental branch; CP16 main
+remains the selected option. Next address actual seat cross-section,
+nosing and physically correct light/shadow contrast before seeking
+more rows or adding speculative daylight openings.

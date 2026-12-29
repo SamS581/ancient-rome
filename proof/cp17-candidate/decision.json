@@ -1,0 +1,52 @@
+{
+  "selected": false,
+  "all_physical_seat_support_passed": true,
+  "legacy_marble_count_gate_669_passed": false,
+  "predicted_joint_ids_exact_match": true,
+  "actual_joint_max_recess_m": 0.009000663641970164,
+  "translation_m": 2.970276272097912,
+  "actual_first_render": {
+    "view": "arena-eye",
+    "resolution": [
+      640,
+      480
+    ],
+    "samples": 8,
+    "denoised": false,
+    "seconds": 29.783837746000245,
+    "exposure": -0.35,
+    "sun_energy": 2.8,
+    "world_strength": 0.4,
+    "sun_elevation": 37.0,
+    "sun_azimuth": 65.0,
+    "light_transport": {
+      "max_bounces": 6,
+      "diffuse_bounces": 4
+    },
+    "supplementary_denoised_preview": false
+  },
+  "actual_translated_render": {
+    "view": "arena-eye-translated",
+    "resolution": [
+      640,
+      480
+    ],
+    "samples": 8,
+    "denoised": false,
+    "seconds": 29.94691208200038,
+    "exposure": -0.35,
+    "sun_energy": 2.8,
+    "world_strength": 0.4,
+    "sun_elevation": 37.0,
+    "sun_azimuth": 65.0,
+    "light_transport": {
+      "max_bounces": 6,
+      "diffuse_bounces": 4
+    },
+    "supplementary_denoised_preview": false
+  },
+  "raw_first_sha256": "9b73ca5f463a719211eb6e5a1d587651a0fc7114a1acf8356866fa93afeeab4a",
+  "raw_translated_sha256": "745a0c48fa66b27dca1daea70d1f850b5d0fd433b2d86a0db5742ffefb9806d5",
+  "actual_exit_code": 0,
+  "visual_decision": "Physical bowl/arena coverage now exists, but low shade-facing perspective, smooth same-tone stone and severe raw sample noise make the vast seats read as grey wall. Not selected. No valid previous supported arena camera baseline or connected route."
+}
