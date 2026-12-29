@@ -1,0 +1,42 @@
+{
+  "matched_context": true,
+  "historical_photometric_ground_truth": false,
+  "selected": false,
+  "uncertainty": "Only optional research candidate. CP6B retains broad, plain inferred structure and incomplete contextual city.",
+  "sha256": {
+    "out/cp6/baths-approach-context-cp5-baseline.png": "d24b6cfb1be7b78bd373aba225571c64fe356c610a87f4f3fd0ac2f0ac600b70",
+    "out/cp6/baths-approach-context.png": "b8c5d09608cb0c7eb69e2223652c2d01dd1bae4c1210f768b96e1bdaac19c0ce",
+    "out/cp6b/baths-approach-context.png": "4723498d5cf340a91412fcfd686329b7e3fa2883e28ed36518f291f29c357322",
+    "out/cp6b/baths-stair-foot.png": "fc2f0d6ee49d2991f7c5e3bdf1ac59a85b81abdef35f3caf50d1afdf5b69e846"
+  },
+  "render": {
+    "view": "baths-approach-context",
+    "resolution": [
+      640,
+      480
+    ],
+    "samples": 8,
+    "denoised": false,
+    "seconds": 22.119596277000255,
+    "exposure": -0.65,
+    "sun_energy": 2.8,
+    "world_strength": 0.31,
+    "sun_elevation": 32.0,
+    "sun_azimuth": -105.0
+  },
+  "second_render": {
+    "view": "baths-stair-foot",
+    "resolution": [
+      640,
+      480
+    ],
+    "samples": 8,
+    "denoised": false,
+    "seconds": 32.545988622000095,
+    "exposure": -0.65,
+    "sun_energy": 2.8,
+    "world_strength": 0.31,
+    "sun_elevation": 32.0,
+    "sun_azimuth": -105.0
+  }
+}

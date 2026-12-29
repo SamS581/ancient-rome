@@ -63,3 +63,28 @@ blender -b -noaudio --factory-startup -t 1 --python-exit-code 1 \
 The optional flag `--second-baths-view baths-stair-foot` renders the real
 stair-foot viewpoint from the same loaded physical candidate, and if feasible the terrace viewpoint rather than claiming the
 rear building/garden is visually proven from an occluded composition.
+
+## Actual physical candidate outcome (unselected)
+
+Two original Blender/Cycles walking-height views completed, 640×480,
+8 samples, one CPU thread; no denoising. Render durations 22.12 and 32.55
+seconds; displayed peak 1042.54 MiB. No mesh validation corrections.
+All previous 1,099 physical checks and all 250 route ground, 249
+eye-height route segment and 119 stair/landing/top checks passed.
+
+The new context image has the exact camera and light settings of
+the CP5 and CP6A earlier context images. The second stair-foot view is a
+different pose, not a matched baseline. It confirms the physical ascent
+and the actual new vaulted lower frontage, but blank expanses of masonry,
+geometrically regular arches, simplified parapets and considerable raw
+sample noise remain obvious. Context is more coherent than CP6A's
+unbroken artificial earth slope, but does not meet the realism target.
+The approximate Baths hypothesis remains **unselected** on this
+optional research branch; CP5 on main is unchanged. A reconstructed
+terrace roof/interior, validated comparative architectural detail and a
+substantially better foreground surface rendering are still required.
+
+- [Comparison grid](proof/cp6b-candidate/cp6b-comparison.jpg)
+- [Original context pixels](proof/cp6b-candidate/baths-approach-context.png)
+- [Original stair-foot pixels](proof/cp6b-candidate/baths-stair-foot.png)
+- [Actual physical audit](proof/cp6b-candidate/physical-audit.json)
