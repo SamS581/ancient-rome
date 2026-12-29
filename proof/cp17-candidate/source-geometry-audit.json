@@ -1,0 +1,89 @@
+{
+  "source_shoulder_clear_axes_m": [
+    87.47760000000001,
+    54.940200000000004
+  ],
+  "inferred_arena_axes_m": [
+    82.07760000000002,
+    49.540200000000006
+  ],
+  "arena_z_inferred": -0.15,
+  "podium_width_m": 5.15,
+  "podium_height_proposed_m": 3.2,
+  "podium_ramp_slope_evidence_deg": 19,
+  "podium_terraces_hypothesis": 5,
+  "modeled_cavea_rows": 43,
+  "historical_row_estimate_approx": 48,
+  "row_tread_m": 0.73660000001016,
+  "row_rise_m": 0.43179999999999996,
+  "row_slope_deg": 30.37912601102355,
+  "aisle_count_inferred": 16,
+  "model_top_radius_q_m": 36.82380000043688,
+  "model_top_seat_z_m": 23.390687208441776,
+  "no_exact_ancient_seating_map_or_connected_route": true,
+  "count": {
+    "arena_sand_triangles": 20224,
+    "wall_core": 154,
+    "podium_facing_blocks": 936,
+    "podium_cap_blocks": 166,
+    "generic_major_axis_gate_openings": 2,
+    "podium_terrace_bed": 706,
+    "podium_seat_blocks": 918,
+    "cavea_seat_bedding": 7072,
+    "seat_blocks": 12352,
+    "aisle_treads": 1376,
+    "bounded_upper_wall_segments": 320
+  },
+  "mesh_stats": {
+    "arena_sand": {
+      "vertices": 10241,
+      "faces": 10240,
+      "triangles": 20224
+    },
+    "arena_deck": {
+      "vertices": 528,
+      "faces": 270,
+      "triangles": 1044
+    },
+    "cavea_core": {
+      "vertices": 66672,
+      "faces": 50004,
+      "triangles": 100008
+    },
+    "cavea_marble_1": {
+      "vertices": 37668,
+      "faces": 31390,
+      "triangles": 62780
+    },
+    "cavea_marble_4": {
+      "vertices": 34872,
+      "faces": 29060,
+      "triangles": 58120
+    },
+    "cavea_marble_0": {
+      "vertices": 34548,
+      "faces": 28790,
+      "triangles": 57580
+    },
+    "cavea_marble_2": {
+      "vertices": 51600,
+      "faces": 43000,
+      "triangles": 86000
+    },
+    "cavea_marble_3": {
+      "vertices": 34128,
+      "faces": 28440,
+      "triangles": 56880
+    }
+  },
+  "vertices": 270257,
+  "triangles": 442636,
+  "closed_positive_volume_blocks": 24324,
+  "arena_vertex_height_max_error_m": 0,
+  "upper_ring_radii_approx_margin_m": [
+    0.6898979900183662,
+    0.45859799001836166
+  ],
+  "verified_CC0_sand_maps": 3,
+  "actual_blender_pending": true
+}

@@ -15,21 +15,21 @@ BACK=R2+THICK+2.80 # provisional closed pilot edge, not fourth corridor
 S=n.S
 def intervals():
  return [(-R1,-g.THICK),(-R2,-(R1+THICK))]
-def relocated_rings(a):
+def relocated_rings(a,cavea=False):
  """Reuse all original arch and stone functions; move bearing rings across all tiers together."""
  a.arcades(-R1,levels=3,detail=False)
  a.arcades(-R2,levels=3,detail=False)
  for L in g.LEVELS:
   top=L['z']+L['opening']+.17
-  a.continuous_band(-BACK,-g.THICK,top,top+.28,'vault')
+  a.continuous_band(-(R2+THICK) if cavea and L['z']>20. else -BACK,-g.THICK,top,top+.28,'vault')
   for d0,d1 in intervals():
    r=(d1-d0)/2
    spring=min(L['z']+L['opening']-g.ARCH_R-.22,top-.28-r)
    a.vault_soffit(d0,d1,spring)
  # Bounded inner wall is not an assertion of the third annular location.
- a.continuous_band(-BACK-.5,-BACK,-.35,g.ATTIC_Z-.45,'vault')
+ a.continuous_band(-BACK-.5,-BACK,-.35,20.8 if cavea else g.ATTIC_Z-.45,'vault')
  a.continuous_band(-BACK-.5,-.1,-.42,-.01,'mortar')
- a.continuous_band(-BACK-.5,-.12,g.ATTIC_Z-.35,g.ATTIC_Z-.1,'vault')
+ a.continuous_band(-(R2+THICK) if cavea else -BACK-.5,-.12,g.ATTIC_Z-.35,g.ATTIC_Z-.1,'vault')
 def details():
  a=g.Scene('cp5');a.rng=random.Random(159601)
  # Thick physical slab flooring added only beyond the previous CP13
