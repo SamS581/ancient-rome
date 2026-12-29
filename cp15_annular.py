@@ -15,7 +15,7 @@ BACK=R2+THICK+2.80 # provisional closed pilot edge, not fourth corridor
 S=n.S
 def intervals():
  return [(-R1,-g.THICK),(-R2,-(R1+THICK))]
-def relocated_rings(a,cavea=False):
+def relocated_rings(a,cavea=False,spectator_access=False):
  """Reuse all original arch and stone functions; move bearing rings across all tiers together."""
  a.arcades(-R1,levels=3,detail=False)
  a.arcades(-R2,levels=3,detail=False)
@@ -27,7 +27,12 @@ def relocated_rings(a,cavea=False):
    spring=min(L['z']+L['opening']-g.ARCH_R-.22,top-.28-r)
    a.vault_soffit(d0,d1,spring)
  # Bounded inner wall is not an assertion of the third annular location.
- a.continuous_band(-BACK-.5,-BACK,-.35,20.8 if cavea else g.ATTIC_Z-.45,'vault')
+ if spectator_access:
+  assert cavea
+  import cp20_access as access
+  access.cut_provisional_backing_wall(a)
+ else:
+  a.continuous_band(-BACK-.5,-BACK,-.35,20.8 if cavea else g.ATTIC_Z-.45,'vault')
  a.continuous_band(-BACK-.5,-.1,-.42,-.01,'mortar')
  a.continuous_band(-(R2+THICK) if cavea else -BACK-.5,-.12,g.ATTIC_Z-.35,g.ATTIC_Z-.1,'vault')
 def details():

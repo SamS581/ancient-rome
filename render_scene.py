@@ -294,7 +294,7 @@ def stone_material(name):
     return mat
 
 start=time.monotonic()
-model=g.Scene(args.variant,split_east_cippi=args.gatti_context,split_north_portal=args.north_portal,source_annular=args.source_annular,cavea_pilot=args.arena_cavea).build();audit=g.validate(model)
+model=g.Scene(args.variant,split_east_cippi=args.gatti_context,split_north_portal=args.north_portal,source_annular=args.source_annular,cavea_pilot=args.arena_cavea,spectator_access=args.spectator_access).build();audit=g.validate(model)
 if args.context:
     context_audit=ctx.build(model,arch=False)
     audit["context_variant"]="cp3-candidate"
@@ -326,6 +326,7 @@ if args.arena_cavea:
     cb,ca=access20.build() if args.spectator_access else cavea.build()
     for name,b in cb.items():model.mesh[name].indexed(b.v,b.f)
     audit["cavea_pilot"]=ca
+    if args.spectator_access:ca["backing_cut_intervals"]=access20.backing_cut_intervals()
     del cb
 if args.cp8_paving:
     cp8_batches,cp8_audit=paving8.build()
@@ -729,7 +730,7 @@ if args.spectator_access:
         tangent=(Vector(cavea.point(t+.001,d,z))-Vector(cavea.point(t-.001,d,z))).normalized()
         a=p+Vector((0,0,1.15))-.33*tangent;b=p+Vector((0,0,1.15))+.33*tangent
         side=not ray(a,b)[0];shoulder+=side
-        if not(ok and free and side):failures.append({"row":row,"wedge":i,"q":d,"support":ok,"head":free,"shoulder":side})
+        if not(ok and free and side):failures.append({"row":row,"wedge":i,"q":d,"support":ok,"head":free,"shoulder":side,"floor_hit":bool(hit),"floor_hit_z":float(where.z) if hit else None,"floor_object":obj.name if hit else None})
     upper_steps=0;upper_aperture=0
     for i in range(access20.UPPER_OPENINGS):
         t=i*g.TAU/access20.UPPER_OPENINGS;z=cavea.TOP_Z;d=cavea.TOP_Q

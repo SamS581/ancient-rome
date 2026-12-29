@@ -73,11 +73,12 @@ class Batch:
         return {"vertices":len(self.v),"faces":len(self.f),"triangles":sum(len(f)-2 for f in self.f)}
 
 class Scene:
-    def __init__(self,variant="cp2",split_east_cippi=False,split_north_portal=False,source_annular=False,cavea_pilot=False):
+    def __init__(self,variant="cp2",split_east_cippi=False,split_north_portal=False,source_annular=False,cavea_pilot=False,spectator_access=False):
         self.split_east_cippi=split_east_cippi
         self.split_north_portal=split_north_portal
         self.source_annular=source_annular
         self.cavea_pilot=cavea_pilot
+        self.spectator_access=spectator_access
         self.hero_batch=False
         assert variant in ("cp1","cp2","cp5")
         self.variant=variant
@@ -449,7 +450,7 @@ class Scene:
             after=self.rng.getstate();self.audit=defaultdict(int,counts)
             self.rng.setstate(before);self.mesh=defaultdict(Batch)
             import cp15_annular as survey
-            survey.relocated_rings(self,cavea=self.cavea_pilot);new=self.mesh
+            survey.relocated_rings(self,cavea=self.cavea_pilot,spectator_access=self.spectator_access);new=self.mesh
             assert self.rng.getstate()==after
             self.mesh=shared
             for name,b in old.items():self.mesh['survey_original_'+name]=b

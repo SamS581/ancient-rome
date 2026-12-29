@@ -1,0 +1,216 @@
+{
+  "actual_missing_support_count": 16,
+  "actual_prior_support_hits": 368,
+  "actual_prior_head_shoulder_pass": 384,
+  "all_old_tread_support_passed": 1376,
+  "actual_prior_upper_treads_apertures": [
+    40,
+    20
+  ],
+  "inferred_old_wall_crossing_analytic": [
+    {
+      "row": 35,
+      "wedge": 0,
+      "q_m": 34.43438181857621,
+      "nearest_normal_offset_m": -19.026818181423778,
+      "tangential_residual_m": 0.0
+    },
+    {
+      "row": 35,
+      "wedge": 1,
+      "q_m": 34.43438181857621,
+      "nearest_normal_offset_m": -18.917049593957096,
+      "tangential_residual_m": 0.0002515110477700941
+    },
+    {
+      "row": 35,
+      "wedge": 2,
+      "q_m": 34.43438181857621,
+      "nearest_normal_offset_m": -18.78798322512869,
+      "tangential_residual_m": 0.0026059357529116807
+    },
+    {
+      "row": 35,
+      "wedge": 3,
+      "q_m": 34.43438181857621,
+      "nearest_normal_offset_m": -18.777354395477154,
+      "tangential_residual_m": 0.0007312825862094057
+    },
+    {
+      "row": 35,
+      "wedge": 4,
+      "q_m": 34.43438181857621,
+      "nearest_normal_offset_m": -18.795518181423787,
+      "tangential_residual_m": 2.1511270925686933e-16
+    },
+    {
+      "row": 35,
+      "wedge": 5,
+      "q_m": 34.43438181857621,
+      "nearest_normal_offset_m": -18.777354395477154,
+      "tangential_residual_m": 0.0007312825862102501
+    },
+    {
+      "row": 35,
+      "wedge": 6,
+      "q_m": 34.43438181857621,
+      "nearest_normal_offset_m": -18.7879832251287,
+      "tangential_residual_m": 0.002605935752899214
+    },
+    {
+      "row": 35,
+      "wedge": 7,
+      "q_m": 34.43438181857621,
+      "nearest_normal_offset_m": -18.917049593957103,
+      "tangential_residual_m": 0.00025151104776360264
+    },
+    {
+      "row": 35,
+      "wedge": 8,
+      "q_m": 34.43438181857621,
+      "nearest_normal_offset_m": -19.026818181423778,
+      "tangential_residual_m": 5.212346416608768e-16
+    },
+    {
+      "row": 35,
+      "wedge": 9,
+      "q_m": 34.43438181857621,
+      "nearest_normal_offset_m": -18.917049593957103,
+      "tangential_residual_m": 0.00025151104776360264
+    },
+    {
+      "row": 35,
+      "wedge": 10,
+      "q_m": 34.43438181857621,
+      "nearest_normal_offset_m": -18.78798322512869,
+      "tangential_residual_m": 0.0026059357529059084
+    },
+    {
+      "row": 35,
+      "wedge": 11,
+      "q_m": 34.43438181857621,
+      "nearest_normal_offset_m": -18.77735439547715,
+      "tangential_residual_m": 0.0007312825862004484
+    },
+    {
+      "row": 35,
+      "wedge": 12,
+      "q_m": 34.43438181857621,
+      "nearest_normal_offset_m": -18.795518181423787,
+      "tangential_residual_m": 6.4533812777060995e-16
+    },
+    {
+      "row": 35,
+      "wedge": 13,
+      "q_m": 34.43438181857621,
+      "nearest_normal_offset_m": -18.777354395477158,
+      "tangential_residual_m": 0.0007312825861939488
+    },
+    {
+      "row": 35,
+      "wedge": 14,
+      "q_m": 34.43438181857621,
+      "nearest_normal_offset_m": -18.787983225128706,
+      "tangential_residual_m": 0.002605935752870558
+    },
+    {
+      "row": 35,
+      "wedge": 15,
+      "q_m": 34.43438181857621,
+      "nearest_normal_offset_m": -18.91704959395711,
+      "tangential_residual_m": 0.0002515110477905548
+    }
+  ],
+  "old_wall_offset_bounds_m": [
+    -19.24750200954475,
+    -18.74750200954475
+  ],
+  "portal_floor_z_m": 19.936287208441776,
+  "old_wall_top_z_m": 20.8,
+  "new_slot_bottom_z_m": 19.916287208441776,
+  "new_slot_arc_intervals": [
+    {
+      "wedge": 0,
+      "arc_lo_m": -1.2640644245955086,
+      "arc_hi_m": 1.2640644245954866
+    },
+    {
+      "wedge": 1,
+      "arc_lo_m": 31.67951329557709,
+      "arc_hi_m": 34.271717108661
+    },
+    {
+      "wedge": 2,
+      "arc_lo_m": 64.91097872719547,
+      "arc_hi_m": 67.56804967216726
+    },
+    {
+      "wedge": 3,
+      "arc_lo_m": 99.18394791937386,
+      "arc_hi_m": 101.90039366542096
+    },
+    {
+      "wedge": 4,
+      "arc_lo_m": 134.43462665979382,
+      "arc_hi_m": 137.14787653202433
+    },
+    {
+      "wedge": 5,
+      "arc_lo_m": 169.68210952639706,
+      "arc_hi_m": 172.3985552724442
+    },
+    {
+      "wedge": 6,
+      "arc_lo_m": 204.01445351965066,
+      "arc_hi_m": 206.6715244646225
+    },
+    {
+      "wedge": 7,
+      "arc_lo_m": 237.31078608315661,
+      "arc_hi_m": 239.90298989624057
+    },
+    {
+      "wedge": 8,
+      "arc_lo_m": 270.3184387672222,
+      "arc_hi_m": 272.8465676164131
+    },
+    {
+      "wedge": 9,
+      "arc_lo_m": 303.26201648739516,
+      "arc_hi_m": 305.854220300479
+    },
+    {
+      "wedge": 10,
+      "arc_lo_m": 336.49348191901305,
+      "arc_hi_m": 339.15055286398496
+    },
+    {
+      "wedge": 11,
+      "arc_lo_m": 370.7664511111908,
+      "arc_hi_m": 373.4828968572381
+    },
+    {
+      "wedge": 12,
+      "arc_lo_m": 406.0171298516109,
+      "arc_hi_m": 408.73037972384213
+    },
+    {
+      "wedge": 13,
+      "arc_lo_m": 441.26461271821495,
+      "arc_hi_m": 443.9810584642622
+    },
+    {
+      "wedge": 14,
+      "arc_lo_m": 475.596956711468,
+      "arc_hi_m": 478.25402765644
+    },
+    {
+      "wedge": 15,
+      "arc_lo_m": 508.8932892749745,
+      "arc_hi_m": 511.48549308805855
+    }
+  ],
+  "closed_positive_volume_wall_solids": 472,
+  "total_cut_arc_m": 42.34563945925575,
+  "all_original_and_new_actual_gates_unchanged": true
+}

@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/50e4f3f81e77/rome-experience-work/cp15-work/render_scene.py", line 746, in <module>
+    assert support==head==shoulder==len(access20.LEVELS)*cavea.AISLES*12 and upper_steps==40 and upper_aperture==20,(support,head,shoulder,upper_steps,upper_aperture,failures)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: (368, 384, 384, 40, 20, [{'row': 35, 'wedge': 0, 'q': 34.43438181857621, 'support': False, 'head': True, 'shoulder': True}, {'row': 35, 'wedge': 1, 'q': 34.43438181857621, 'support': False, 'head': True, 'shoulder': True}, {'row': 35, 'wedge': 2, 'q': 34.43438181857621, 'support': False, 'head': True, 'shoulder': True}, {'row': 35, 'wedge': 3, 'q': 34.43438181857621, 'support': False, 'head': True, 'shoulder': True}, {'row': 35, 'wedge': 4, 'q': 34.43438181857621, 'support': False, 'head': True, 'shoulder': True}, {'row': 35, 'wedge': 5, 'q': 34.43438181857621, 'support': False, 'head': True, 'shoulder': True}, {'row': 35, 'wedge': 6, 'q': 34.43438181857621, 'support': False, 'head': True, 'shoulder': True}, {'row': 35, 'wedge': 7, 'q': 34.43438181857621, 'support': False, 'head': True, 'shoulder': True}, {'row': 35, 'wedge': 8, 'q': 34.43438181857621, 'support': False, 'head': True, 'shoulder': True}, {'row': 35, 'wedge': 9, 'q': 34.43438181857621, 'support': False, 'head': True, 'shoulder': True}, {'row': 35, 'wedge': 10, 'q': 34.43438181857621, 'support': False, 'head': True, 'shoulder': True}, {'row': 35, 'wedge': 11, 'q': 34.43438181857621, 'support': False, 'head': True, 'shoulder': True}, {'row': 35, 'wedge': 12, 'q': 34.43438181857621, 'support': False, 'head': True, 'shoulder': True}, {'row': 35, 'wedge': 13, 'q': 34.43438181857621, 'support': False, 'head': True, 'shoulder': True}, {'row': 35, 'wedge': 14, 'q': 34.43438181857621, 'support': False, 'head': True, 'shoulder': True}, {'row': 35, 'wedge': 15, 'q': 34.43438181857621, 'support': False, 'head': True, 'shoulder': True}])
+
+Error: script failed, file: 'render_scene.py', exiting.
+Blender 4.3.2
+
+Blender quit

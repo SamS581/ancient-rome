@@ -161,3 +161,73 @@ def expected_upper_threshold_overlap():
                     result.append({'row':j,'wedge':i,'tread':k,'q_m':d,
                         'angle_delta_rad':delta,'expected_actual_z_m':c.TOP_Z+c.RISE/2})
     return result
+
+def backing_cut_intervals():
+    """Physical lower provisional CP15 backing wall slots for upper passage.
+    Determine original outer-ellipse arc intervals whose faces overlap
+    the new CP20 aperture in the separate cavea ellipse frame.
+    """
+    import cp15_annular as survey
+    from bisect import bisect_right
+    def cavea_coord(t,d):
+        n=g.unit((math.cos(t)/g.A,math.sin(t)/g.B,0.))
+        x=g.A*math.cos(t)+n[0]*d;y=g.B*math.sin(t)+n[1]*d
+        lo,hi=0.,c.TOP_Q+2.
+        for _ in range(48):
+            q=(lo+hi)/2
+            if (x/(c.A+q))**2+(y/(c.B+q))**2>1:lo=q
+            else:hi=q
+        q=(lo+hi)/2
+        theta=math.atan2(y/(c.B+q),x/(c.A+q))
+        return theta,q
+    def root(target,d):
+        lo,hi=target-.10,target+.10
+        for _ in range(45):
+            mid=(lo+hi)/2
+            theta,q=cavea_coord(mid,d)
+            if math.remainder(theta-target,g.TAU)<0:lo=mid
+            else:hi=mid
+        return (lo+hi)/2
+    def arc(t):
+        turns=math.floor(t/g.TAU)
+        u=t-turns*g.TAU
+        i=bisect_right(g.TS,u)-1
+        return turns*g.PERIMETER+g.SS[i]+(g.SS[i+1]-g.SS[i])*(u-g.TS[i])/(g.TS[i+1]-g.TS[i])
+    ranges=[]
+    for i in range(c.AISLES):
+        center=i*g.TAU/c.AISLES
+        # Union of both wall faces' portal edges; 2mm geometric
+        # clearance avoids coincident boundary surfaces and overlap.
+        d0,d1=-survey.BACK-.5,-survey.BACK
+        t0=min(root(center-c.AISLE_HALF,d) for d in (d0,d1))
+        t1=max(root(center+c.AISLE_HALF,d) for d in (d0,d1))
+        lo,hi=arc(t0)-.002,arc(t1)+.002
+        ranges.append({'wedge':i,'arc_lo_m':lo,'arc_hi_m':hi})
+    return ranges
+
+def cut_provisional_backing_wall(scene):
+    """Keep entire backing below new upper passage floor, cut 16 slots
+    only through its existing upper 0.884m where crossing the passage.
+    The wall was provisional CP15, not measured historical fabric.
+    """
+    import cp15_annular as survey
+    z=portal(LEVELS[1])[1]-.02
+    end=20.8
+    intervals=[]
+    for q in backing_cut_intervals():
+        lo,hi=q['arc_lo_m'],q['arc_hi_m']
+        if lo<0:intervals.extend([(0.,hi),(lo+g.PERIMETER,g.PERIMETER)])
+        elif hi>g.PERIMETER:intervals.extend([(lo,g.PERIMETER),(0.,hi-g.PERIMETER)])
+        else:intervals.append((lo,hi))
+    intervals.sort()
+    d0,d1=-survey.BACK-.5,-survey.BACK
+    # Entire lower structure identical. Original ring segment spacing
+    # maintained away from new doorway cuts.
+    scene.continuous_band(d0,d1,-.35,z,'vault')
+    for i in range(g.BAYS*3):
+        a=i*g.PERIMETER/(g.BAYS*3);b=(i+1)*g.PERIMETER/(g.BAYS*3)
+        cuts=sorted(set([a,b]+[x for lo,hi in intervals for x in (lo,hi) if a<x<b]))
+        for lo,hi in zip(cuts,cuts[1:]):
+            mid=(lo+hi)/2
+            if any(a<=mid<=b for a,b in intervals):continue
+            scene.annulus(lo,hi,d0,d1,z,end,'vault')
