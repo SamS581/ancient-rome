@@ -1,0 +1,99 @@
+{
+  "selected": false,
+  "matched_settings": true,
+  "camera": {
+    "name": "baths-approach-context",
+    "position": [
+      130.0,
+      83.0,
+      1.2149999999999999
+    ],
+    "look_at": [
+      40.0,
+      115.0,
+      23.0
+    ],
+    "fov": 87
+  },
+  "candidate_render": {
+    "view": "baths-approach-context",
+    "resolution": [
+      640,
+      480
+    ],
+    "samples": 8,
+    "denoised": false,
+    "seconds": 23.775436056000217,
+    "exposure": -0.65,
+    "sun_energy": 2.8,
+    "world_strength": 0.31,
+    "sun_elevation": 32.0,
+    "sun_azimuth": -105.0
+  },
+  "baseline_render": {
+    "view": "baths-approach-context",
+    "resolution": [
+      640,
+      480
+    ],
+    "samples": 8,
+    "denoised": false,
+    "seconds": 14.949491424999906,
+    "exposure": -0.65,
+    "sun_energy": 2.8,
+    "world_strength": 0.31,
+    "sun_elevation": 32.0,
+    "sun_azimuth": -105.0
+  },
+  "hidden_candidate_batches": [
+    "bath_retaining_brick",
+    "bath_platform_stone",
+    "bath_stair_stone",
+    "bath_hillside_earth",
+    "bath_plaster_stone",
+    "bath_roof_tile",
+    "bath_approach_paving_4",
+    "bath_approach_paving_3",
+    "bath_approach_paving_2",
+    "bath_approach_paving_1",
+    "bath_approach_paving_0",
+    "bath_garden_soil",
+    "bath_tree_bark",
+    "bath_leaf_2",
+    "bath_leaf_1",
+    "bath_leaf_0"
+  ],
+  "raw": [
+    {
+      "name": "baths-approach-context-cp5-baseline.png",
+      "sha256": "d24b6cfb1be7b78bd373aba225571c64fe356c610a87f4f3fd0ac2f0ac600b70"
+    },
+    {
+      "name": "baths-approach-context.png",
+      "sha256": "b8c5d09608cb0c7eb69e2223652c2d01dd1bae4c1210f768b96e1bdaac19c0ce"
+    }
+  ],
+  "mesh_repairs": 0,
+  "mesh_batches": 51,
+  "context_tests": {
+    "actual_phase_plan_measured": false,
+    "actual_route_ground_hits": 250,
+    "actual_route_clear_eye_segments": 249,
+    "actual_stair_landing_top_hits": 119
+  },
+  "previous_architecture_tests": {
+    "actual_blender_walk_ground_hits": 80,
+    "actual_blender_open_arch_rays": 80,
+    "actual_blender_pillar_rays": 80,
+    "actual_blender_upper_opening_rays": 80,
+    "actual_blender_upper_gallery_backing_hits": 80,
+    "actual_blender_perimeter_post_hits": 80
+  },
+  "previous_context_tests": {
+    "actual_ground_hits": 286,
+    "actual_clear_path_segments": 285,
+    "actual_water_hits": 24,
+    "actual_fountain_body_hits": 24
+  },
+  "limitations": "Physical context is present but the smooth artificial hill slopes dominate and most rear architecture/garden are hidden. Not visually sufficient to promote CP6. No historical terrain survey, photo matchup or playable route claim."
+}

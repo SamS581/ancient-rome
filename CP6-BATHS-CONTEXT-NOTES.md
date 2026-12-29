@@ -124,5 +124,27 @@ blender -b -noaudio --factory-startup -t 1 --python-exit-code 1 \
   --sun-energy 2.8 --world-strength .31
 ```
 
-Actual CP6 Blender build, matched visual result and final selection
-remain pending the coordinated compute slot. CP5 remains selected main.
+## Actual result — unselected context candidate
+
+The matched context/baseline pair completed from the same 640 × 480 virtual
+walking-height pose, eight samples, one CPU thread, no denoising, and
+exactly equal camera, light, exposure and existing architecture. Candidate
+23.78 s / baseline 14.95 s, displayed Cycles peak 1024.87 MiB.
+All 51 mesh batches required zero validation corrections. All 1,099
+previous facade/context checks remain valid. A first automatic report
+misclassified the lowest 0.17 m step with a 0.20 m threshold; independent
+probe specifications show 119 stair/landing/top points when classified
+above 0.10 m (above all 0.065 m approach probes). The corrected classification
+retains all actual physical tests: 250/250 ground rays, 249/249 eye-height
+segments, 119/119 stair/landing/top hits.
+
+The actual frame establishes the mapped hill/terrace and portico context
+where the CP5 baseline had empty flat space. Nevertheless, the two large
+smooth sloping faces look artificial, the rear bath and garden are mostly
+occluded, and the low-sample noise and sparse foreground are conspicuous.
+This is insufficient as a visual realism improvement: CP6 is **unselected**
+and available on its explicit optional research branch. CP5 main remains
+selected unchanged. A substantially improved terrain/retaining structure
+and another actual eye-height approach view are prerequisites to selection.
+No historical topographic survey, measured material appearance,
+photometric reconstruction or engine navigation is asserted.

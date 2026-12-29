@@ -360,7 +360,7 @@ if args.baths_context:
         hit,loc,*_=ray((x,y,z+e),(x,y,z-.18))
         if hit and abs(loc.z-z)<.11:
             ground+=1
-            if z>bath.GRADE+.2:stairs+=1
+            if z>bath.GRADE+.10:stairs+=1
     for a0,b0 in zip(route,route[1:]):
         pa=(a0[0],a0[1],a0[2]+a0[3]);pb=(b0[0],b0[1],b0[2]+b0[3])
         if not ray(pa,pb)[0]:path+=1

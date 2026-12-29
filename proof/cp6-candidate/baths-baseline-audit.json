@@ -1,0 +1,50 @@
+{
+  "variant": "cp5 baseline; only new baths approach objects hidden",
+  "camera": {
+    "name": "baths-approach-context",
+    "position": [
+      130.0,
+      83.0,
+      1.2149999999999999
+    ],
+    "look_at": [
+      40.0,
+      115.0,
+      23.0
+    ],
+    "fov": 87
+  },
+  "hidden_objects": [
+    "bath_retaining_brick",
+    "bath_platform_stone",
+    "bath_stair_stone",
+    "bath_hillside_earth",
+    "bath_plaster_stone",
+    "bath_roof_tile",
+    "bath_approach_paving_4",
+    "bath_approach_paving_3",
+    "bath_approach_paving_2",
+    "bath_approach_paving_1",
+    "bath_approach_paving_0",
+    "bath_garden_soil",
+    "bath_tree_bark",
+    "bath_leaf_2",
+    "bath_leaf_1",
+    "bath_leaf_0"
+  ],
+  "render": {
+    "view": "baths-approach-context",
+    "resolution": [
+      640,
+      480
+    ],
+    "samples": 8,
+    "denoised": false,
+    "seconds": 14.949491424999906,
+    "exposure": -0.65,
+    "sun_energy": 2.8,
+    "world_strength": 0.31,
+    "sun_elevation": 32.0,
+    "sun_azimuth": -105.0
+  }
+}
