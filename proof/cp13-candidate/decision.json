@@ -1,0 +1,37 @@
+{
+  "decision": "unselected pending actual translated proof; prior CP11 unchanged",
+  "same_camera_and_light_settings_exact": true,
+  "all_prior_physical_probes_pass": true,
+  "north_portal_actual_tests": {
+    "actual_floor_support_hits": 48,
+    "actual_source_informed_floor_stone_hits": 45,
+    "actual_radial_eye_segments_clear": 165,
+    "actual_widened_north_opening_rays": 5,
+    "actual_retained_jamb_rays": 2,
+    "actual_camera_eye_heights": [
+      {
+        "name": "north-portal-eye",
+        "eye_above_ground_m": 1.6512043190002441
+      },
+      {
+        "name": "north-portal-translated",
+        "eye_above_ground_m": 1.6508260679244995
+      },
+      {
+        "name": "north-portal-inside",
+        "eye_above_ground_m": 1.6506640729904174
+      }
+    ]
+  },
+  "candidate_render_seconds": 49.99227654900005,
+  "baseline_render_seconds": 47.98487528300029,
+  "build_seconds": 22.566311300000052,
+  "reported_renderer_peak_MiB": 1142.36,
+  "raw_sha256": {
+    "north-portal-eye-cp11-baseline.png": "54f3f3e0258bbd8f1045d00759d9b19efd0031a8cf183ce160cf8af12713887d",
+    "north-portal-eye.png": "6e89fd2ffdd4adef761333ff9716a902345cbabba98182754c60f47c61e9b6ae"
+  },
+  "translated_render_completed": false,
+  "timeout_exit_code": 124,
+  "hard_cap_s": 150
+}

@@ -1,0 +1,64 @@
+{
+  "camera": {
+    "name": "north-portal-eye",
+    "position": [
+      -1.4867855187409154,
+      85.09090943651985,
+      1.22
+    ],
+    "look_at": [
+      0.1451523877390398,
+      74.29990491399974,
+      3.24
+    ],
+    "fov": 74
+  },
+  "render": {
+    "view": "north-portal-eye",
+    "resolution": [
+      640,
+      480
+    ],
+    "samples": 12,
+    "denoised": false,
+    "seconds": 47.98487528300029,
+    "exposure": -0.65,
+    "sun_energy": 2.8,
+    "world_strength": 0.4,
+    "sun_elevation": 28.0,
+    "sun_azimuth": 65.0
+  },
+  "restored_original_north_batches": [
+    "north_original_travertine_6",
+    "north_original_travertine_3",
+    "north_original_travertine_1",
+    "north_original_travertine_4",
+    "north_original_travertine_5",
+    "north_original_travertine_2",
+    "north_original_travertine_0"
+  ],
+  "hidden_independent_north_batches": [
+    "north_new_travertine_5",
+    "north_new_travertine_6",
+    "north_new_travertine_3",
+    "north_new_travertine_1",
+    "north_new_travertine_2",
+    "north_new_travertine_0",
+    "north_new_travertine_4",
+    "north_floor_6",
+    "north_floor_1",
+    "north_floor_0",
+    "north_floor_5",
+    "north_floor_3",
+    "north_floor_2",
+    "north_floor_4",
+    "north_stucco_base",
+    "north_stucco_trim",
+    "north_stucco_inner",
+    "north_marble_dark",
+    "north_marble_light",
+    "north_plaster_white",
+    "north_plaster_red"
+  ],
+  "cp11_gatti_retained": true
+}

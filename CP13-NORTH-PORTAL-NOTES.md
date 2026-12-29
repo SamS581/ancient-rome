@@ -92,3 +92,35 @@ blender -b -noaudio --factory-startup -t 1 --python-exit-code 1 \
 
 Candidate remains unselected until actual same-pose comparison; no
 photorealism or accurate complete interior claim.
+
+## Actual fixed-pose comparison (translation pending)
+
+The original candidate and matched CP11 baseline raw renders completed
+within the 150s one-thread cap, at 640×480, 12 samples, 49.99s and
+approximately 48s respectively. The translated render started, but the
+hard cap interrupted it (exit 124, no image). **No translated visual
+test has completed; candidate remains unselected.** No extra rendering
+was launched after cap. Physical rays for all three virtual eye positions
+were completed before rendering.
+
+All 48 floor support rays hit (45 actual new travertine floor blocks,
+three acceptable underlying support joints), 165 radial eye-path segments
+were clear, five widened aperture rays were clear and two adjacent
+jamb rays hit solid masonry. All three camera eye heights measured
+1.650–1.652 m above actual surface, zero mesh corrections and every
+earlier physical check passed. Baseline restores all seven original
+north arch material batches and excludes only independently added geometry,
+retaining CP11 road and other selected options. The same camera, lighting,
+exposure and sample settings are exact.
+
+The widened portal and red/white framing are visible in the actual
+matched comparison, but not enough to claim photorealism: interior
+depth remains schematic and dark, stucco detail is barely visible in
+the raw noise, no figural scenes or complete privilege passage exist
+and adjacent external spaces need additional work. The translated
+candidate must complete before any localized selection.
+
+- [Actual matched A/B](proof/cp13-candidate/comparison.jpg)
+- [Original candidate physical audit](proof/cp13-candidate/physical-audit.json)
+- [Exact matched baseline audit](proof/cp13-candidate/north-baseline-audit.json)
+- [Decision and raw hashes](proof/cp13-candidate/decision.json)
