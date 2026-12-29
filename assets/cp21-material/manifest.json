@@ -1,0 +1,73 @@
+{
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "caveat": "Modern geological marble and plaster photoscan analogues, not Roman material or ancient wear evidence. Marble rock color used modestly, relief strongly attenuated; no modern damage reconstructed.",
+  "maps": {
+    "marble-diff.jpg": {
+      "asset": "marble_rock_02",
+      "source": "https://polyhaven.com/a/marble_rock_02",
+      "maker": "Amal Kumar",
+      "meters_per_repeat": 2,
+      "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/marble_rock_02/marble_rock_02_diff_1k.jpg",
+      "md5": "10da23cf9e82abc7f47b5d77eccae94b",
+      "sha256": "2fa423b561fd6ce3782deb61de2c727821a128c2f5bdad552cba827cbe31c6d9",
+      "bytes": 733533,
+      "colorspace": "sRGB"
+    },
+    "marble-rough.jpg": {
+      "asset": "marble_rock_02",
+      "source": "https://polyhaven.com/a/marble_rock_02",
+      "maker": "Amal Kumar",
+      "meters_per_repeat": 2,
+      "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/marble_rock_02/marble_rock_02_rough_1k.jpg",
+      "md5": "0bf977548b92ae8baa79b10f08914c7d",
+      "sha256": "15d53b35d38a530e0323d44225637422fac90d32cdbc61110e5f7a38d1da8c8b",
+      "bytes": 350596,
+      "colorspace": "Non-Color"
+    },
+    "marble-disp.jpg": {
+      "asset": "marble_rock_02",
+      "source": "https://polyhaven.com/a/marble_rock_02",
+      "maker": "Amal Kumar",
+      "meters_per_repeat": 2,
+      "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/marble_rock_02/marble_rock_02_disp_1k.jpg",
+      "md5": "4a5aa13900af37fcbf7015323d4f0840",
+      "sha256": "5c9306fbc1c068956ce77502ceeb9be20946d8e3a07751b8a35a9ba9ca523b76",
+      "bytes": 176076,
+      "colorspace": "Non-Color"
+    },
+    "plaster-diff.jpg": {
+      "asset": "beige_wall_002",
+      "source": "https://polyhaven.com/a/beige_wall_002",
+      "maker": "Dimitrios Savva (photography), Rico Cilliers (processing)",
+      "meters_per_repeat": 3,
+      "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/beige_wall_002/beige_wall_002_diff_1k.jpg",
+      "md5": "67237dad18f795a43fb8a82d1b3aa227",
+      "sha256": "03d91dba9aa743c19effefa0d21ba76709d4a899662495dea84762fcf452e8b9",
+      "bytes": 33581,
+      "colorspace": "sRGB"
+    },
+    "plaster-rough.jpg": {
+      "asset": "beige_wall_002",
+      "source": "https://polyhaven.com/a/beige_wall_002",
+      "maker": "Dimitrios Savva (photography), Rico Cilliers (processing)",
+      "meters_per_repeat": 3,
+      "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/beige_wall_002/beige_wall_002_rough_1k.jpg",
+      "md5": "036f812703b1710f4d799a5265055fff",
+      "sha256": "d8ab0a230bc5aa89cc2c3b35765d974fe200661a8e8455e3678322ea743dc813",
+      "bytes": 30841,
+      "colorspace": "Non-Color"
+    },
+    "plaster-disp.jpg": {
+      "asset": "beige_wall_002",
+      "source": "https://polyhaven.com/a/beige_wall_002",
+      "maker": "Dimitrios Savva (photography), Rico Cilliers (processing)",
+      "meters_per_repeat": 3,
+      "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/beige_wall_002/beige_wall_002_disp_1k.jpg",
+      "md5": "cf1a6472acad8b1e7dc3f61f01da860b",
+      "sha256": "7bc70fbbcf92bc7dd3d17c2122d324db33a91f9a6493ea42c312eef986418086",
+      "bytes": 52094,
+      "colorspace": "Non-Color"
+    }
+  }
+}

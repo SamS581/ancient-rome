@@ -21,6 +21,7 @@ import cp15_annular as survey
 import cp16_stone as articulation
 import cp17_cavea as cavea
 import cp20_access as access20
+import cp21_finish as finish21
 
 # Fixed view from the earlier CP4 material experiment, whose raw CP3
 # baseline is independently preserved on the rejected CP4 branch.
@@ -56,6 +57,7 @@ P.add_argument("--arena-cavea",action="store_true",help="Independent physical lo
 P.add_argument("--cavea-second-view",action="store_true")
 P.add_argument("--spectator-access",action="store_true",help="CP20 bounded source-informed spectator portals")
 P.add_argument("--spectator-view",action="store_true",help="Render additional new supported spectator eye viewpoint")
+P.add_argument("--finished-cavea",action="store_true",help="CP21 source-informed marble panel and circulation finish pilot")
 P.add_argument("--out",default="out")
 P.add_argument("--samples",default=12,type=int)
 P.add_argument("--width",default=640,type=int)
@@ -76,6 +78,7 @@ if not args.spectator_access:
     CAMERAS=[q for q in CAMERAS if q["name"] not in {c["name"] for c in access20.cameras()}]
 assert not args.spectator_access or args.arena_cavea
 assert not args.spectator_view or (args.spectator_access and args.render)
+assert not args.finished_cavea or args.spectator_access
 out=Path(args.out);out.mkdir(parents=True,exist_ok=True)
 assert not args.context or args.variant in ("cp2","cp5")
 assert not args.compare_context or (args.context and args.render)
@@ -131,6 +134,7 @@ assert not args.denoised_preview or args.articulated_arcade
 assert not args.arena_cavea or (args.articulated_arcade and args.source_annular and not args.compare_annular and not args.compare_articulation)
 assert not args.cavea_second_view or (args.arena_cavea and args.render)
 cavea_imgs=cavea.load_materials() if args.arena_cavea else None
+finish_imgs=finish21.load_materials() if args.finished_cavea else None
 art_bundle=articulation.load_materials() if args.articulated_arcade else None
 cp8_bundle=mat8.load() if args.cp8_paving else None
 gatti_bundle=gmat.load() if args.gatti_context else None
@@ -157,6 +161,7 @@ if args.context:
         material_images[name]=im
 
 def stone_material(name):
+    if args.finished_cavea and name.startswith(("cavea_marble_","cavea_plaster_")):return finish21.make_material(name,finish_imgs,material_images["meta-marble-color.jpg"])
     if name.startswith(("arena_","cavea_")):return cavea.make_material(name,cavea_imgs,material_images["meta-marble-color.jpg"])
     if name.startswith("articulated_"):return articulation.make_material(name,art_bundle)
     if name.startswith("survey_original_"):return stone_material(name[len("survey_original_"):])
@@ -323,7 +328,7 @@ if args.articulated_arcade:
     audit["articulated_arcade"]=aa
     del ab
 if args.arena_cavea:
-    cb,ca=access20.build() if args.spectator_access else cavea.build()
+    cb,ca=finish21.build() if args.finished_cavea else access20.build() if args.spectator_access else cavea.build()
     for name,b in cb.items():model.mesh[name].indexed(b.v,b.f)
     audit["cavea_pilot"]=ca
     if args.spectator_access:ca["backing_cut_intervals"]=access20.backing_cut_intervals()
