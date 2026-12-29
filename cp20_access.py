@@ -118,3 +118,28 @@ def test_probes():
             for j in range(12):
                 d=q+.15+j*(CUT_ROWS*c.TREAD+ROOF_DEPTH-.35)/11
                 yield row,i,t,d,z
+
+def expected_upper_backing_openings():
+    """Independently intersect original upper-gallery rays with both modeled
+    faces of new upper wall, then test angular gap; no observed IDs used."""
+    import cp15_annular as survey
+    result=[]
+    height=g.LEVELS[2]['z']+1.8
+    assert c.TOP_Z<height<c.TOP_Z+2.75
+    for i in range(g.BAYS):
+        p=g.map_oval(i*g.PITCH,1.4,height)
+        v=g.sub(g.map_oval(i*g.PITCH,-survey.BACK-1,height),p)
+        intersection=[]
+        for q in (c.TOP_Q,c.TOP_Q+.36):
+            A=c.A+q;B=c.B+q
+            aa=(v[0]/A)**2+(v[1]/B)**2
+            bb=2*(p[0]*v[0]/A**2+p[1]*v[1]/B**2)
+            cc=(p[0]/A)**2+(p[1]/B)**2-1
+            t=(-bb-math.sqrt(bb*bb-4*aa*cc))/(2*aa)
+            assert 0<=t<=1
+            x,y=p[0]+v[0]*t,p[1]+v[1]*t
+            theta=math.atan2(y/B,x/A)%g.TAU
+            intersection.append(abs(math.remainder(theta,g.TAU/UPPER_OPENINGS)))
+        if max(intersection)<UPPER_HALF:
+            result.append({'original_ray_id':i,'face_angular_deltas_rad':intersection,'ray_z_m':height})
+    return result

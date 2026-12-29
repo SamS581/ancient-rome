@@ -418,17 +418,30 @@ for i in range(g.BAYS):
 assert pillars==g.BAYS,(pillars,"column ray miss")
 audit["actual_blender_pillar_rays"]=pillars
 if args.variant in ("cp2","cp5"):
-    clear_upper=0;upper_backing_hits=0;cippus_hits=0
+    clear_upper=0;upper_backing_hits=0;cippus_hits=0;missing_backing_ids=[]
     upper_z=g.LEVELS[2]["z"]+1.8
     for i in range(g.BAYS):
         s=i*g.PITCH
         if not ray(g.map_oval(s,1.4,upper_z),g.map_oval(s,-3.4,upper_z))[0]:clear_upper+=1
         hit,location,*_=ray(g.map_oval(s,1.4,upper_z),g.map_oval(s,-(survey.BACK+1) if args.source_annular else -16,upper_z))
         if hit and (location-Vector(g.map_oval(s,1.4,upper_z))).length>4.79:upper_backing_hits+=1
+        else:missing_backing_ids.append(i)
         pp=g.map_oval((i+.5)*g.PITCH,17.21,2.0)
         if ray(pp,(pp[0],pp[1],.75))[0]:cippus_hits+=1
     assert clear_upper==80,(clear_upper,"upper openings blocked")
-    assert upper_backing_hits==80,(upper_backing_hits,"upper gallery missing backing")
+    if args.spectator_access:
+        # Preserve old opaque-wall requirement as false for intentional
+        # source-backed door apertures. Independently precomputed exact
+        # geometric ray identities, not observed-count tolerance.
+        predicted=access20.expected_upper_backing_openings()
+        expected=[v["original_ray_id"] for v in predicted]
+        assert missing_backing_ids==expected and upper_backing_hits==80-len(expected),(upper_backing_hits,missing_backing_ids,expected)
+        audit["legacy_opaque_upper_gallery_gate_passed"]=(upper_backing_hits==80)
+        audit["source_aperture_predicted_upper_backing_openings"]=predicted
+        audit["actual_upper_gallery_opening_ids"]=missing_backing_ids
+    else:
+        assert upper_backing_hits==80,(upper_backing_hits,"upper gallery missing backing")
+
     assert cippus_hits==80,(cippus_hits,"perimeter post missing")
     audit["actual_blender_upper_opening_rays"]=clear_upper
     audit["actual_blender_upper_gallery_backing_hits"]=upper_backing_hits
