@@ -771,7 +771,7 @@ if args.summit_portico:
         if not ray(g.map_oval(s,d-1.2,z+3.),g.map_oval(s,d+3.3,z+3.))[0]:checks["clear_architrave_bays"]+=1
         else:fails.append(("bay",i))
         hit,loc,n,ii,obj,_=ray(g.map_oval(s,d-1.15,z+.3),g.map_oval(s,d-1.15,z-.42))
-        if hit and obj.name.startswith("vault") and abs(loc.z-z)<.025:checks["existing_deck_support"]+=1
+        if hit and obj.name=="survey_new_vault" and abs(loc.z-z)<.025:checks["existing_deck_support"]+=1
         else:fails.append(("support",i,obj.name if hit else None,float(loc.z) if hit else None))
         hit,loc,n,ii,obj,_=ray(g.map_oval(s,d+.15,g.HEIGHT),g.map_oval(s,d+.15,portico22.ENT_TOP-.3))
         if hit and obj.name.startswith("summit_roof"):checks["roof_intersection"]+=1

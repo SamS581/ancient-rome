@@ -40,3 +40,14 @@ supports, 80 roof intersections. No renders yet. Compare exact CP21
 arena and spectator-landing cameras, same sunlight, exposure, resolution,
 sample count, raw images. The translated spectator may be rendered
 separately only if the pair warrants it; no unsupported match.
+
+## Initial actual physical gate
+The run stopped before rendering: shafts, clear between-column apertures,
+timber-row supports and roof hit checks passed 80/80, 80/80, 320/320 and
+80/80. Existing deck support was mistakenly classified by the prefix
+`vault` although the source-annular object is named `survey_new_vault`.
+All 80 identical physical rays hit that exact existing object at
+34.34000015258789m (expected 34.34m, residual 0.000000153m). The original
+gate failure and exact ray identities are retained in the initial log.
+Corrected the exact source-annular object identity, not positions,
+geometry, material, or physical tolerance. No render yet.
