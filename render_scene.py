@@ -3,7 +3,7 @@
 Run: blender -b --factory-startup --python-exit-code 1 --python render_scene.py -- --render --view east-approach
 No network, plugins, stock assets, textures or music. Material colors are illustrative, not measurements.
 """
-import argparse, json, math, os, sys, time
+import argparse, hashlib, json, math, os, sys, time
 from pathlib import Path
 import bpy
 from mathutils import Vector
@@ -13,6 +13,7 @@ import geometry as g
 
 P=argparse.ArgumentParser()
 P.add_argument("--render",action="store_true")
+P.add_argument("--variant",choices=["cp1","cp2"],default="cp2")
 P.add_argument("--view",choices=[i["name"] for i in g.camera_targets()],default="east-approach")
 P.add_argument("--out",default="out")
 P.add_argument("--samples",default=12,type=int)
@@ -52,6 +53,18 @@ sunob=bpy.data.objects.new('Direct sun',sun);scene.collection.objects.link(sunob
 # Sun direction is chosen to reveal façade relief, not historical time.
 sunob.rotation_euler=Vector((-.65,.65,-.83)).to_track_quat('-Z','Y').to_euler()
 
+material_images={}
+if args.variant=="cp2":
+    root=Path(__file__).resolve().parent/'assets'
+    manifest=json.loads((root/'materials.json').read_text())
+    for source in manifest['sources'].values():
+        for name,info in source['derived'].items():
+            path=root/'material'/name
+            assert hashlib.sha256(path.read_bytes()).hexdigest()==info['sha256'],name
+            im=bpy.data.images.load(str(path),check_existing=True)
+            im.colorspace_settings.name='sRGB' if info['color_space']=='sRGB' else 'Non-Color'
+            material_images[name]=im
+
 def stone_material(name):
     mat=bpy.data.materials.new(name)
     mat.use_nodes=True
@@ -63,10 +76,11 @@ def stone_material(name):
         p.inputs['Metallic'].default_value=.84
         p.inputs['Roughness'].default_value=.39
         return mat
-    dark=name=='vault';floor=name.startswith('paving');earth=name=='earth';mortar=name=='mortar'
+    dark=name=='vault';floor=name.startswith('paving');earth=name=='earth';mortar=name=='mortar';plaster=name=='vault_plaster'
     ix=int(name.rsplit('_',1)[-1]) if name.rsplit('_',1)[-1].isdigit() else 3
     tone=1+(ix-3)*.022
     if dark:base=(.36,.295,.22)
+    elif plaster:base=(.47,.415,.315)
     elif earth:base=(.22,.15,.091)
     elif mortar:base=(.29,.25,.19)
     elif floor:base=(.62,.54,.425)
@@ -101,11 +115,39 @@ def stone_material(name):
     rough.inputs['To Min'].default_value=.48 if floor else .63
     rough.inputs['To Max'].default_value=.77 if floor else .88
     l.new(pores.outputs['Fac'],rough.inputs['Value']);l.new(rough.outputs[0],p.inputs['Roughness'])
+    if args.variant=="cp2" and (name.startswith("travertine") or name.startswith("paving") or name=="ornamental_stone"):
+        # The bundled generic CC0 1K PBR maps use triplanar world-metres
+        # projection (1.2 m per repeat, maker-stated approximate extent).
+        # Travertine001 is polished-looking so color contributes only a
+        # restrained fraction; pore depth and roughness derive from the
+        # rougher Travertine005 maps, remapped to illustrative matte stone.
+        metres=n.new("ShaderNodeVectorMath");metres.operation="SCALE";metres.inputs["Scale"].default_value=1.0/1.2
+        l.new(coord.outputs["Object"],metres.inputs[0])
+        phase=n.new("ShaderNodeVectorMath");phase.operation="ADD"
+        phase.inputs[1].default_value=(.191*ix,.317*ix,.437*ix)
+        l.new(metres.outputs[0],phase.inputs[0])
+        def mapped(name):
+            t=n.new("ShaderNodeTexImage");t.image=material_images[name]
+            t.projection="BOX";t.projection_blend=.16;t.extension="REPEAT"
+            l.new(phase.outputs[0],t.inputs["Vector"]);return t
+        color=mapped("stone-color.jpg")
+        blend=n.new("ShaderNodeMixRGB");blend.blend_type="MIX";blend.inputs[0].default_value=.28 if floor else .22
+        l.new(tint.outputs[0],blend.inputs[1]);l.new(color.outputs["Color"],blend.inputs[2])
+        l.new(blend.outputs[0],p.inputs["Base Color"])
+        h=mapped("stone-pores.png");bb=n.new("ShaderNodeBump");bb.inputs["Strength"].default_value=.33
+        bb.inputs["Distance"].default_value=.008; l.new(h.outputs["Color"],bb.inputs["Height"])
+        l.new(bump.outputs["Normal"],bb.inputs["Normal"]);l.new(bb.outputs["Normal"],p.inputs["Normal"])
+        rr=mapped("stone-roughness.png");remap=n.new("ShaderNodeMapRange")
+        remap.inputs["From Min"].default_value=0;remap.inputs["From Max"].default_value=1
+        remap.inputs["To Min"].default_value=.52 if floor else .59
+        remap.inputs["To Max"].default_value=.81 if floor else .90
+        l.new(rr.outputs["Color"],remap.inputs["Value"]);l.new(remap.outputs["Result"],p.inputs["Roughness"])
     mat.diffuse_color=tuple(x*tone for x in base)+(1.0,)
     return mat
 
 start=time.monotonic()
-model=g.Scene().build();audit=g.validate(model)
+model=g.Scene(args.variant).build();audit=g.validate(model)
+audit["material_map_names"]=sorted(material_images)
 # One batched mesh/material, not thousands of Blender objects.
 audit['blender_meshes']=len(model.mesh)
 coll=bpy.data.collections.new("Colosseum — CP1 archaeological exterior")
@@ -164,6 +206,22 @@ for i in range(g.BAYS):
     if hit:pillars+=1
 assert pillars==g.BAYS,(pillars,"column ray miss")
 audit["actual_blender_pillar_rays"]=pillars
+if args.variant=="cp2":
+    clear_upper=0;upper_backing_hits=0;cippus_hits=0
+    upper_z=g.LEVELS[2]["z"]+1.8
+    for i in range(g.BAYS):
+        s=i*g.PITCH
+        if not ray(g.map_oval(s,1.4,upper_z),g.map_oval(s,-3.4,upper_z))[0]:clear_upper+=1
+        hit,location,*_=ray(g.map_oval(s,1.4,upper_z),g.map_oval(s,-16,upper_z))
+        if hit and (location-Vector(g.map_oval(s,1.4,upper_z))).length>4.79:upper_backing_hits+=1
+        pp=g.map_oval((i+.5)*g.PITCH,17.21,2.0)
+        if ray(pp,(pp[0],pp[1],.75))[0]:cippus_hits+=1
+    assert clear_upper==80,(clear_upper,"upper openings blocked")
+    assert upper_backing_hits==80,(upper_backing_hits,"upper gallery missing backing")
+    assert cippus_hits==80,(cippus_hits,"perimeter post missing")
+    audit["actual_blender_upper_opening_rays"]=clear_upper
+    audit["actual_blender_upper_gallery_backing_hits"]=upper_backing_hits
+    audit["actual_blender_perimeter_post_hits"]=cippus_hits
 audit["camera_views"]=g.camera_targets()
 audit["build_seconds"]=time.monotonic()-start
 scene.render.engine='CYCLES';scene.cycles.device='CPU'

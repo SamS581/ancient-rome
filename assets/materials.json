@@ -1,0 +1,66 @@
+{
+  "note": "Generic procedural CC0 assets, not site photographs or measured Roman stone. CP2 blends pale color lightly and uses a separate rough pitted height map, with plausible matte roughness remapped; not a measured material.",
+  "license_page": "https://docs.ambientcg.com/license/",
+  "sources": {
+    "travertine001": {
+      "asset": "Travertine001",
+      "url": "https://ambientcg.com/get?file=Travertine001_1K-JPG.zip",
+      "license": "CC0-1.0",
+      "archive_sha256": "a5362ed94bc017fd232a986f1e4cc47c91037590b4cd5b0154b6719e619cf5fc",
+      "meters_per_repeat": 1.2,
+      "maps": {
+        "Color": "stone-color.jpg"
+      },
+      "source_page": "https://ambientcg.com/view?id=Travertine001",
+      "derived": {
+        "stone-color.jpg": {
+          "source_member": "Travertine001_1K-JPG_Color.jpg",
+          "source_sha256": "9a6e68f1e903e56c3872243fb21feaa2b375f4128f7c6dae81c6cc4bf2fe885d",
+          "sha256": "22fb6bcdbc8dc5d420d2f05d716b91a119772dc66ef210958e12e807c6fac4a8",
+          "bytes": 268166,
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "color_space": "sRGB"
+        }
+      }
+    },
+    "travertine005": {
+      "asset": "Travertine005",
+      "url": "https://ambientcg.com/get?file=Travertine005_1K-JPG.zip",
+      "license": "CC0-1.0",
+      "archive_sha256": "cf10df1546e7b6b24d677a68a262b3b78bf7b2548bc2c6e34a534b65004a7462",
+      "meters_per_repeat": 1.2,
+      "maps": {
+        "Displacement": "stone-pores.png",
+        "Roughness": "stone-roughness.png"
+      },
+      "source_page": "https://ambientcg.com/view?id=Travertine005",
+      "derived": {
+        "stone-pores.png": {
+          "source_member": "Travertine005_1K-JPG_Displacement.jpg",
+          "source_sha256": "82dab4c4f96c2bea31825fc5d642e0ec8d19fc7528711b08f528c61ed2d09e0b",
+          "sha256": "e44f1f7b3688583c5f715329ea7130401072c7caaf6b665a30ccf5dc5dfc74ce",
+          "bytes": 207116,
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "color_space": "data"
+        },
+        "stone-roughness.png": {
+          "source_member": "Travertine005_1K-JPG_Roughness.jpg",
+          "source_sha256": "05f0e52fa39664f83582e7e3fb836a37b126c950de6eef96e17d8d015170d155",
+          "sha256": "98a954766064168f59765b76ac770fe13bed290f21169f90f3dfb227b7a904b9",
+          "bytes": 554399,
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "color_space": "data"
+        }
+      }
+    }
+  }
+}

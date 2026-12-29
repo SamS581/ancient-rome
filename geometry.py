@@ -72,7 +72,9 @@ class Batch:
         return {"vertices":len(self.v),"faces":len(self.f),"triangles":sum(len(f)-2 for f in self.f)}
 
 class Scene:
-    def __init__(self):
+    def __init__(self,variant="cp2"):
+        assert variant in ("cp1","cp2")
+        self.variant=variant
         self.mesh=defaultdict(Batch);self.rng=random.Random(842);self.audit=defaultdict(int)
     def stone(self,kind="travertine"):
         return kind+"_"+str(self.rng.randrange(7))
@@ -93,7 +95,22 @@ class Scene:
     def rect(self,s,x0,x1,z0,z1,d0,d1,mat,join=.013):
         j=min(join,(x1-x0)*.15,(z1-z0)*.15)
         if x1-x0<=2*j or z1-z0<=2*j:return
-        self.extrude(s,[(x0+j,z0+j),(x1-j,z0+j),(x1-j,z1-j),(x0+j,z1-j)],d0,d1,mat)
+        if self.variant=="cp2" and mat.startswith("travertine") and d1-d0>.08 and join>=.004:
+            # A full-width backing physically closes the deep joint; only the
+            # shallow face edges are beveled. No painted lines or full-depth
+            # transparent slots. The chip profile is an inferred visual detail.
+            bevel=min(.014,.13*(x1-x0),.13*(z1-z0),.27*(d1-d0))
+            def ring(inset,d):
+                return [map_oval(s+x,d,z) for x,z in [(x0+inset,z0+inset),(x1-inset,z0+inset),(x1-inset,z1-inset),(x0+inset,z1-inset)]]
+            j2=min(j+bevel,.24*(x1-x0),.24*(z1-z0))
+            front=ring(j2,d1);edge=ring(j,d1-bevel);back=ring(0,d0)
+            faces=[(0,1,2,3),(11,10,9,8)]
+            for k in (0,4):
+                for i,jj in zip(range(4),[1,2,3,0]):faces.append((k+jj,k+i,k+i+4,k+jj+4))
+            self.mesh[mat].indexed(front+edge+back,faces)
+            self.audit["shallow_beveled_ashlars"]+=1
+        else:
+            self.extrude(s,[(x0+j,z0+j),(x1-j,z0+j),(x1-j,z1-j),(x0+j,z1-j)],d0,d1,mat)
     def courses(self,s,x0,x1,z0,z1,d0,d1,kind="travertine",height=.57):
         count=max(1,math.ceil((z1-z0)/height))
         for j in range(count):
@@ -124,6 +141,57 @@ class Scene:
             for i in range(sides):
                 j=(i+1)%sides;faces.append((low+j,low+i,high+i,high+j))
         self.mesh[mat].indexed([v for ring in rings for v in ring],faces)
+    def scroll(self,s,x,z,d,scale,mirror):
+        """Original Ionic-inspired raised coil, not an individual scanned capital."""
+        mat="ornamental_stone"
+        pts=[map_oval(s+x+mirror*scale*(1-u)*math.cos(u*TAU*1.35),
+                     d,z+scale*(1-u)*math.sin(u*TAU*1.35)) for u in [i/34 for i in range(35)]]
+        rings=[]
+        for i,p in enumerate(pts):
+            tangent=unit(sub(pts[min(i+1,len(pts)-1)],pts[max(i-1,0)]))
+            t=param(s+x);rad=unit((math.cos(t)/A,math.sin(t)/B,0))
+            side=unit(cross(tangent,rad));rad=unit(cross(side,tangent))
+            r=.040-.018*i/(len(pts)-1)
+            rings.append([add(p,add(mul(side,r*math.cos(j*TAU/8)),mul(rad,r*math.sin(j*TAU/8)))) for j in range(8)])
+        faces=[tuple(reversed(range(8))),tuple(range((len(rings)-1)*8,len(rings)*8))]
+        for k in range(len(rings)-1):
+            for i in range(8):faces.append((k*8+i,k*8+(i+1)%8,(k+1)*8+(i+1)%8,(k+1)*8+i))
+        self.mesh[mat].indexed([p for row in rings for p in row],faces)
+    def ionic_capital(self,s,z,offset):
+        # Volutes are supported as order-specific ornament; shape and spacing inferred.
+        for sign in (-1,1):
+            x=sign*.48
+            profile=[(x+.22*math.cos(k*TAU/24),z+.23*math.sin(k*TAU/24)) for k in range(24)]
+            self.extrude(s,profile,offset+.56,offset+.71,"ornamental_stone")
+            self.scroll(s,x,z,offset+.738,.185,sign)
+        self.rect(s,-.29,.29,z-.13,z+.13,offset+.51,offset+.67,"ornamental_stone",join=.005)
+        self.audit["ionic_capitals_with_volutes"]+=1
+    def acanthus_leaf(self,s,x,z,d,h,w,lean):
+        # Two curved lobed blade faces share a central ridge. Morphology is
+        # informed by Roman acanthus capital examples; no exact surviving leaf copied.
+        widths=(.12,.52,.83,.64,.94,.60,.72,.36,.02)
+        points=[];rows=len(widths)
+        for i,b in enumerate(widths):
+            t=i/(rows-1);xc=x+lean*t
+            dz=d+.04+.13*t+.09*math.sin(t*PI*.9)
+            for j in (-1,0,1):
+                depth=dz+(.027+.022*math.sin(t*PI))*(1-abs(j))
+                points.append(map_oval(s+xc+j*b*w,depth,z+h*t-(.03 if j else 0)*math.sin(t*PI)))
+        faces=[]
+        for i in range(rows-1):
+            k=i*3
+            faces.extend(((k,k+1,k+4,k+3),(k+1,k+2,k+5,k+4)))
+        self.mesh["ornamental_stone"].indexed(points,faces)
+    def corinthian_capital(self,s,z,offset,attic=False):
+        # Multiple layered acanthus-like reliefs and small upper scrolls.
+        d=offset+.37 if attic else offset+.55
+        for x in [-.39,-.13,.13,.39]:
+            self.acanthus_leaf(s,x,z,d,.45,.13,x*.12)
+        for x in [-.49,0,.49]:
+            self.acanthus_leaf(s,x,z+.24,d+.045,.40,.13,x*.16)
+        for sign in (-1,1):
+            self.scroll(s,sign*.485,z+.51,d+.22,.105,sign)
+        self.audit["corinthian_capitals_with_leaf_relief"]+=1
     def arcades(self,offset=0,levels=3,detail=True):
         thickness=THICK if detail else 1.95
         for li,L in enumerate(LEVELS[:levels]):
@@ -167,6 +235,9 @@ class Scene:
                       (top-ch-.16,.435),(top-ch,.455),(top-ch+.13,.50),(top-.16,.70),(top-.10,.70)],
                       self.stone(),18,1.0)
                     self.rect(p,-.79,.79,top-.16,top+.02,offset-.35,offset+.74,self.stone(),join=.004)
+                    if self.variant=="cp2":
+                        if li==1:self.ionic_capital(p,top-.44,offset)
+                        if li==2:self.corinthian_capital(p,top-.84,offset)
             # Profiled bands give real shadow relief rather than drawn stripes.
             e=L["cornice"];pl=L["plinth"]
             for u,v,p in [(0,.12,.06),(.12,.27,.16),(.27,.72,.08),(.72,.85,.22),(.85,1,.31)]:
@@ -199,6 +270,7 @@ class Scene:
             self.rect(p,-.70,.70,z,z+.45,-.28,.37,self.stone())
             self.rect(p,-.52,.52,z+.45,end-.72,-.28,.23,self.stone())
             self.rect(p,-.73,.73,end-.72,end,-.28,.41,self.stone())
+            if self.variant=="cp2":self.corinthian_capital(p,end-.72,0,attic=True)
             for j in [-1,0,1]:
                 # Corbel sockets are source-supported concept; shape inferred.
                 x=j*1.47;self.rect(s,x-.13,x+.13,end-1.43,end-1.10,-.10,.29,self.stone(),join=.006)
@@ -219,25 +291,59 @@ class Scene:
                 self.annulus(s0,s1,d0+.009,d1-.009,-.48,-.43,self.stone("paving"))
                 self.audit["paving_blocks"]+=1
         self.continuous_band(.8,PAVING_WIDTH,-.52,-.47,"mortar")
+        if self.variant=="cp2":
+            # The original perimeter cippi are evidenced by surviving posts.
+            # Choose the eighty aligned-column arrangement, which is debated;
+            # the profile/spacing are illustrative, not archaeological survey.
+            for i in range(BAYS):
+                s=(i+.5)*PITCH
+                self.rect(s,-.36,.36,-.43,1.18,16.94,17.49,self.stone(),join=.007)
+                self.extrude(s,[(-.36,1.18),(.36,1.18),(.26,1.28),(-.26,1.28)],16.94,17.49,self.stone())
+                self.audit["illustrative_perimeter_cippi"]+=1
         self.continuous_band(PAVING_WIDTH,55,-.70,-.49,"earth",segments=320)
         # Distant bare ground only; no claim to ancient surrounding topography.
         self.continuous_band(55,180,-.86,-.52,"earth",segments=320)
+    def vault_soffit(self,d0,d1,spring,segments=BAYS*2):
+        """Annular barrel-vault approximation spanning one ambulatory.
+        Width comes from modeled offsets; rise and thickness are inferred.
+        The viewer sees curved solid geometry, not an occlusion billboard.
+        """
+        middle=(d0+d1)/2;radius=(d1-d0)/2
+        steps=10
+        for i in range(segments):
+            a=i*PERIMETER/segments;b=(i+1)*PERIMETER/segments
+            for j in range(steps):
+                t0=PI*j/steps;t1=PI*(j+1)/steps
+                dA=middle+radius*math.cos(t0);dB=middle+radius*math.cos(t1)
+                zA=spring+radius*math.sin(t0);zB=spring+radius*math.sin(t1)
+                shell=[map_oval(a,dB,zB),map_oval(a,dA,zA),map_oval(b,dA,zA),map_oval(b,dB,zB)]
+                above=[(x,y,z+.22) for x,y,z in shell]
+                self.mesh["vault_plaster"].indexed(shell+above,[(3,2,1,0),(4,5,6,7),(0,1,5,4),(1,2,6,5),(2,3,7,6),(3,0,4,7)])
+        self.audit["inferred_annular_barrel_vaults"]+=1
     def radial_vaults(self):
-        # Darker second/third outlines and approximate annular ceiling slabs
-        # establish tangible spatial depth at the walkable exterior. Public
-        # interior access omitted until archaeologically modeled.
-        self.arcades(-5.80,levels=2,detail=False)
-        self.arcades(-10.30,levels=2,detail=False)
-        for L in LEVELS[:2]:
+        # Two source-informed inner concentric arcade outlines. CP2 extends
+        # to the upper order, reconstructs curved gallery soffits, and models
+        # the bounding seating-support annulus. It is NOT a historical survey
+        # of the interior or a delivered internal public route.
+        num=3 if self.variant=="cp2" else 2
+        self.arcades(-5.80,levels=num,detail=False)
+        self.arcades(-10.30,levels=num,detail=False)
+        for L in LEVELS[:num]:
             z=L["z"]+L["opening"]+.17
             self.continuous_band(-10.3,-2.7,z,z+.28,"vault")
-        self.continuous_band(-13,-11.0,-.35,22.7,"vault")
+            if self.variant=="cp2":
+                spring=L["z"]+L["opening"]-ARCH_R-.22
+                self.vault_soffit(-5.8,-2.7,spring)
+                self.vault_soffit(-10.3,-7.75,spring)
+        self.continuous_band(-13,-11.0,-.35,ATTIC_Z-.45 if self.variant=="cp2" else 22.7,"vault")
         self.continuous_band(-14,-.1,-.42,-.01,"mortar")
+        if self.variant=="cp2":
+            self.continuous_band(-13,-.12,ATTIC_Z-.35,ATTIC_Z-.1,"vault")
     def build(self):
         self.terrace();self.arcades();self.attic();self.radial_vaults()
         return self
     def summary(self):
-        return {"outer_dimensions_m":[2*A,2*B,HEIGHT],"bay_pitch_m":PITCH,"perimeter_m":PERIMETER,
+        return {"variant":self.variant,"outer_dimensions_m":[2*A,2*B,HEIGHT],"bay_pitch_m":PITCH,"perimeter_m":PERIMETER,
         "counts":dict(self.audit),"mesh_by_material":{k:b.stats() for k,b in sorted(self.mesh.items())},
         "vertices":sum(len(b.v) for b in self.mesh.values()),"triangles":sum(b.stats()['triangles'] for b in self.mesh.values()),
         "scope":"Complete schematic exterior; approximate two innermost ring outlines and paving. No measured survey or photorealism claim."}
@@ -262,7 +368,13 @@ def camera_targets():
 def validate(s):
     a=s.summary();assert abs(PERIMETER-543)<5
     assert a["counts"]["outer_arches"]==240
-    assert a["counts"]["inner_arches"]==320
+    assert a["counts"]["inner_arches"]==(480 if s.variant=="cp2" else 320)
+    if s.variant=="cp2":
+        assert a["counts"]["ionic_capitals_with_volutes"]==80
+        assert a["counts"]["corinthian_capitals_with_leaf_relief"]==160
+        assert a["counts"]["illustrative_perimeter_cippi"]==80
+        assert a["counts"]["inferred_annular_barrel_vaults"]==6
+        assert a["counts"]["shallow_beveled_ashlars"]>1000
     assert a["counts"]["attic_windows"]==40
     assert a["counts"]["inferred_bronze_roundels"]==40
     assert 33<ATTIC_Z<40
@@ -283,5 +395,7 @@ def validate(s):
     return a
 
 if __name__=="__main__":
-    print(json.dumps(validate(Scene().build()),indent=2))
+    import argparse
+    p=argparse.ArgumentParser();p.add_argument("--variant",choices=["cp1","cp2"],default="cp2")
+    print(json.dumps(validate(Scene(p.parse_args().variant).build()),indent=2))
 
