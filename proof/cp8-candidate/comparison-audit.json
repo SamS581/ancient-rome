@@ -1,0 +1,84 @@
+{
+  "matched_pair_equal_render_settings": true,
+  "matched_baseline_camera": {
+    "name": "terrace-ground-pilot",
+    "position": [
+      -92.83417658371674,
+      -33.75774790893723,
+      1.22
+    ],
+    "look_at": [
+      -84.05398141931467,
+      -40.36984810587129,
+      0.25
+    ],
+    "fov": 78
+  },
+  "translated_camera": {
+    "name": "terrace-ground-translated",
+    "position": [
+      -91.80132606152068,
+      -35.68464224595993,
+      1.22
+    ],
+    "look_at": [
+      -82.84968887002293,
+      -42.05097975979989,
+      0.25
+    ],
+    "fov": 78
+  },
+  "candidate_render": {
+    "view": "terrace-ground-pilot",
+    "resolution": [
+      640,
+      480
+    ],
+    "samples": 8,
+    "denoised": false,
+    "seconds": 26.17668738499924,
+    "exposure": -0.65,
+    "sun_energy": 2.8,
+    "world_strength": 0.32,
+    "sun_elevation": 27.0,
+    "sun_azimuth": -112.0
+  },
+  "baseline_render": {
+    "view": "terrace-ground-pilot",
+    "resolution": [
+      640,
+      480
+    ],
+    "samples": 8,
+    "denoised": false,
+    "seconds": 29.46527326799969,
+    "exposure": -0.65,
+    "sun_energy": 2.8,
+    "world_strength": 0.32,
+    "sun_elevation": 27.0,
+    "sun_azimuth": -112.0
+  },
+  "translated_render": {
+    "view": "terrace-ground-translated",
+    "resolution": [
+      640,
+      480
+    ],
+    "samples": 8,
+    "denoised": false,
+    "seconds": 25.117284824000308,
+    "exposure": -0.65,
+    "sun_energy": 2.8,
+    "world_strength": 0.32,
+    "sun_elevation": 27.0,
+    "sun_azimuth": -112.0
+  },
+  "no_historical_pixel_ground_truth": true,
+  "sha256": {
+    "terrace-ground-pilot-cp5-baseline.png": "e0490412f0db9cdeba0ae5b6ce392e75868be285315fbed52115b38c28b20414",
+    "terrace-ground-pilot.png": "52c795d8222be6ed12d18eec9e800a21af12c02fe60c64319e3527ce57e5d490",
+    "terrace-ground-translated.png": "aa57eecdcda2046f28fae3f96d472daaf7b4e83f3f36c72c81423265f4b7776f"
+  },
+  "selection_after_visual_review": "CP8 selected optional physical paving component; unchanged CP5 default when flag omitted",
+  "selected_scope": "surface geometry and material of exterior terrace and two existing step bands only"
+}

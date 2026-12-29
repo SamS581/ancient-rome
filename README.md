@@ -148,3 +148,38 @@ test complete connected walking routes and physical lighting. Continue the ca. 9
 urban massing only when the location and chronology are defensible.
 Improve source-constrained fountain relief and terrace-level materials,
 then validate additional translated walking views.
+
+## Checkpoint 8 — optional physical terrace paving refinement
+
+CP5 remains the reproducible base, with its existing geometry unchanged
+unless `--cp8-paving` is supplied. The selected optional pavement
+refinement uses a documented, inferred individual block layout with
+6146 physical slabs, staggered and beveled at real dimensions, with
+licensed proxy stone mineral maps. The archaeology supports the
+travertine material, raised crepidoma and original surrounding terrace;
+the exact slab pattern, joint widths, roughness and wear are not surveyed.
+
+```sh
+blender -b -noaudio --factory-startup -t 1 --python-exit-code 1 \
+ -P render_scene.py -- --variant cp5 --context --cp8-paving \
+ --compare-cp8 --cp8-second-view --render --view terrace-ground-pilot \
+ --out out/cp8 --width 640 --height 480 --samples 8 --threads 1 \
+ --sun-elevation 27 --sun-azimuth -112 --exposure -.65 \
+ --sun-energy 2.8 --world-strength .32
+```
+
+All three actual raw views completed, with 672/672 further ground
+and seam tests and 81/81 additional eye-height clearance segments;
+all 1099 previous physical tests passed. The fixed walking-height
+comparison verifies separate narrow edge shadows in the new blocks,
+and the +2.186m translated view confirms physical 3D detail.
+The source model remains schematic: prominent raw noise, pale and
+overuniform materials, simple sky and incomplete ancient surroundings
+are still far from lifelike. This optional component is selected as
+a genuine localized physical improvement, not a complete scene or exact
+historical ground appearance.
+
+- [Evidence, provenance, raw tests](CP8-TERRACE-PAVING-NOTES.md)
+- [Actual matched and translated views](proof/cp8-candidate/comparison.jpg)
+- [Raw ground crops](proof/cp8-candidate/detail-comparison.jpg)
+- [Physical audit](proof/cp8-candidate/physical-audit.json)

@@ -1,0 +1,41 @@
+{
+  "camera": {
+    "name": "terrace-ground-pilot",
+    "position": [
+      -92.83417658371674,
+      -33.75774790893723,
+      1.22
+    ],
+    "look_at": [
+      -84.05398141931467,
+      -40.36984810587129,
+      0.25
+    ],
+    "fov": 78
+  },
+  "render": {
+    "view": "terrace-ground-pilot",
+    "resolution": [
+      640,
+      480
+    ],
+    "samples": 8,
+    "denoised": false,
+    "seconds": 29.46527326799969,
+    "exposure": -0.65,
+    "sun_energy": 2.8,
+    "world_strength": 0.32,
+    "sun_elevation": 27.0,
+    "sun_azimuth": -112.0
+  },
+  "restored_paving_mesh_names": [
+    "paving_0",
+    "paving_1",
+    "paving_2",
+    "paving_3",
+    "paving_4",
+    "paving_5",
+    "paving_6"
+  ],
+  "no_other_mesh_or_material_changes": true
+}

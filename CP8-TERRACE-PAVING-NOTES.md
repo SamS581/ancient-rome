@@ -86,4 +86,37 @@ blender -b -noaudio --factory-startup -t 1 --python-exit-code 1 \
  --sun-energy 2.8 --world-strength .32
 ```
 
-Actual matched renderer and walk rays pending; unselected.
+The pre-render isolated audit was marked unselected. See the actual test and subsequent scoped selection below.
+
+## Actual matched and translated physical test
+
+All three raw images completed, 640×480, eight Cycles samples, one
+CPU thread. Candidate 26.18 s, same-camera CP5 baseline 29.47 s,
+translated candidate 25.12 s. Exact camera, scene lighting and exposure,
+sample count and all non-paving geometry/materials match in the first
+two. The translated camera is 2.186 m away from the hero position and
+not a matched baseline. Displayed peak 1058.58 MiB, zero mesh repairs.
+
+All prior 1,099 physical checks passed. All 672 additional floor
+rays passed: 224 slab centers, 224 side joints, 224 row joints, with
+actual floor-hit heights -0.4900 to -0.4275 m. All 81 walking-height
+segments were unobstructed. This proves support and clearance for
+the tested paths, not a historical ground-plane survey or interactive
+engine delivery.
+
+The actual near walking image replaces the earlier long dark
+concentric grooves with more articulated physical, staggered stone
+edges. The translated view verifies that detail persists in 3D.
+Overall colors remain too uniform, sky and geographic surroundings
+are sparse, and raw sampling noise is pronounced. No historical
+photometric ground truth or photorealism claim. CP8 is selected as an optional
+physical paving alternative on main; without the flag the CP5 base is
+unchanged. Selection is limited to this localized alternative, not a finding of exact
+ancient geometry or old-age wear.
+
+- [Actual three-view comparison](proof/cp8-candidate/comparison.jpg)
+- [Same-pixel raw ground crops](proof/cp8-candidate/detail-comparison.jpg)
+- [Original candidate](proof/cp8-candidate/terrace-ground-pilot.png)
+- [Original CP5 baseline](proof/cp8-candidate/terrace-ground-pilot-cp5-baseline.png)
+- [Original translated view](proof/cp8-candidate/terrace-ground-translated.png)
+- [Physical audit](proof/cp8-candidate/physical-audit.json)
