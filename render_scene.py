@@ -20,6 +20,7 @@ import cp13_material as nmat
 import cp15_annular as survey
 import cp16_stone as articulation
 import cp17_cavea as cavea
+import cp18_seats as seat18
 
 # Fixed view from the earlier CP4 material experiment, whose raw CP3
 # baseline is independently preserved on the rejected CP4 branch.
@@ -53,6 +54,7 @@ P.add_argument("--articulation-second-view",action="store_true")
 P.add_argument("--denoised-preview",action="store_true",help="Produce additional labeled compositor-denoised preview; raw remains primary")
 P.add_argument("--arena-cavea",action="store_true",help="Independent physical lower arena/cavea pilot; no connected route")
 P.add_argument("--cavea-second-view",action="store_true")
+P.add_argument("--profiled-seats",action="store_true",help="CP18 archaeological wedge-seat cross-section hypothesis")
 P.add_argument("--out",default="out")
 P.add_argument("--samples",default=12,type=int)
 P.add_argument("--width",default=640,type=int)
@@ -122,6 +124,7 @@ assert not args.articulation_second_view or (args.articulated_arcade and args.re
 assert not args.denoised_preview or args.articulated_arcade
 assert not args.arena_cavea or (args.articulated_arcade and args.source_annular and not args.compare_annular and not args.compare_articulation)
 assert not args.cavea_second_view or (args.arena_cavea and args.render)
+assert not args.profiled_seats or args.arena_cavea
 cavea_imgs=cavea.load_materials() if args.arena_cavea else None
 art_bundle=articulation.load_materials() if args.articulated_arcade else None
 cp8_bundle=mat8.load() if args.cp8_paving else None
@@ -315,7 +318,7 @@ if args.articulated_arcade:
     audit["articulated_arcade"]=aa
     del ab
 if args.arena_cavea:
-    cb,ca=cavea.build()
+    cb,ca=seat18.build() if args.profiled_seats else cavea.build()
     for name,b in cb.items():model.mesh[name].indexed(b.v,b.f)
     audit["cavea_pilot"]=ca
     del cb
