@@ -21,6 +21,108 @@
   "model_top_radius_q_m": 36.82380000043688,
   "model_top_seat_z_m": 23.390687208441776,
   "no_exact_ancient_seating_map_or_connected_route": true,
+  "predicted_joint_midpoints_from_original_stone_layout": [
+    {
+      "row": 3,
+      "wedge": 13,
+      "distance_to_seam_m": 0.0018321875869346642
+    },
+    {
+      "row": 4,
+      "wedge": 7,
+      "distance_to_seam_m": 0.00033804474190130224
+    },
+    {
+      "row": 4,
+      "wedge": 15,
+      "distance_to_seam_m": 0.000998625671728488
+    },
+    {
+      "row": 6,
+      "wedge": 9,
+      "distance_to_seam_m": 0.0011418333962730474
+    },
+    {
+      "row": 12,
+      "wedge": 11,
+      "distance_to_seam_m": 0.0005673191131328072
+    },
+    {
+      "row": 12,
+      "wedge": 15,
+      "distance_to_seam_m": 0.0011058575075175803
+    },
+    {
+      "row": 13,
+      "wedge": 0,
+      "distance_to_seam_m": 0.0012248739693110913
+    },
+    {
+      "row": 13,
+      "wedge": 10,
+      "distance_to_seam_m": 0.00132706559138124
+    },
+    {
+      "row": 13,
+      "wedge": 13,
+      "distance_to_seam_m": 0.0003383106918263927
+    },
+    {
+      "row": 14,
+      "wedge": 13,
+      "distance_to_seam_m": 0.0004705188887656217
+    },
+    {
+      "row": 14,
+      "wedge": 14,
+      "distance_to_seam_m": 0.0005727985984745435
+    },
+    {
+      "row": 20,
+      "wedge": 1,
+      "distance_to_seam_m": 0.0010168716724137236
+    },
+    {
+      "row": 21,
+      "wedge": 6,
+      "distance_to_seam_m": 0.0011381048463337913
+    },
+    {
+      "row": 22,
+      "wedge": 8,
+      "distance_to_seam_m": 0.0011344487960883397
+    },
+    {
+      "row": 28,
+      "wedge": 4,
+      "distance_to_seam_m": 0.0016869546384063981
+    },
+    {
+      "row": 30,
+      "wedge": 10,
+      "distance_to_seam_m": 0.0005178693421552902
+    },
+    {
+      "row": 31,
+      "wedge": 5,
+      "distance_to_seam_m": 0.001911466087848996
+    },
+    {
+      "row": 37,
+      "wedge": 10,
+      "distance_to_seam_m": 0.001435464396812501
+    },
+    {
+      "row": 37,
+      "wedge": 11,
+      "distance_to_seam_m": 0.0013356246407914508
+    },
+    {
+      "row": 39,
+      "wedge": 3,
+      "distance_to_seam_m": 0.00022381018618132666
+    }
+  ],
   "count": {
     "arena_sand_triangles": 20224,
     "wall_core": 154,

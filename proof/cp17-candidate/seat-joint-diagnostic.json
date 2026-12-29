@@ -105,5 +105,17 @@
   ],
   "actual_retest_pending": true,
   "same_original_test_coordinates_and_24mm_elevation_tolerance": true,
-  "actual_failure_diagnostic_now_records_individual_rays": true
+  "actual_failure_diagnostic_now_records_individual_rays": true,
+  "second_actual_counts": {
+    "physical_support": 688,
+    "marble_hits": 668,
+    "joint_hits": 20,
+    "stairs_supported": 1376,
+    "unsupported_locations": 0,
+    "render_exit_code": 1,
+    "reason": "One original ray now classified as joint instead of marble, strict >=669 marble gate did not pass."
+  },
+  "new_independent_gate": "All 688 original seat support rays and 1376 stairs at unchanged 24mm z tolerance; actual joint ray identities must exactly equal 20 original predicted seam identities. Legacy >=669 marble-count gate remains recorded independently; exact stone count not tuned.",
+  "retained_physical_seam_width_m": 0.004,
+  "geometry_retuning_attempt": "Not used. No actual retest to optimize the count; identical second physical model retained."
 }

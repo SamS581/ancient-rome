@@ -29,7 +29,7 @@ def point(t,q,z):return ((A+q)*math.cos(t),(B+q)*math.sin(t),z)
 def floor_z(x,y):return ARENA_Z+.005*math.sin(x*1.8+y*.7)+.004*math.sin(y*2.41-x*.63)
 class Builder:
  def __init__(self):
-  self.mesh=defaultdict(g.Batch);self.rng=random.Random(179601);self.count=defaultdict(int)
+  self.mesh=defaultdict(g.Batch);self.rng=random.Random(179601);self.count=defaultdict(int);self.seat_sector_i=0;self.predicted_joint_midpoints=[]
  def block(self,t0,t1,q0,q1,z0,z1,mat,bevel=.005,gap=.002):
   assert t0<t1 and q0<q1 and z0<z1
   # Circumferential joint depth scaled to physical metres.
@@ -50,6 +50,10 @@ class Builder:
    mat=matkind+str(self.rng.randrange(5)) if matkind.endswith('_') else matkind
    self.block(a,b,q0,q1,z0,z1,mat,bevel,gap);self.count[label]+=1
   if label=='seat_blocks':
+   mid=(t0+t1)/2;distance=min(abs(cut-mid)*r for cut in cuts)
+   if distance<=.002:
+    self.predicted_joint_midpoints.append({"row":self.seat_sector_i//AISLES,"wedge":self.seat_sector_i%AISLES,"distance_to_seam_m":distance})
+   self.seat_sector_i+=1
    # Recessed physical fine grit/lime seam closure at the lower arris;
    # old open numerical joints were not walk-support geometry.
    # Actual historical joint packing is not surveyed. Same stone blocks
@@ -149,7 +153,7 @@ def build():
  'arena_z_inferred':ARENA_Z,'podium_width_m':PODIUM_WIDTH,'podium_height_proposed_m':PODIUM_HEIGHT,'podium_ramp_slope_evidence_deg':19,
  'podium_terraces_hypothesis':5,'modeled_cavea_rows':ROWS,'historical_row_estimate_approx':48,'row_tread_m':TREAD,'row_rise_m':RISE,
  'row_slope_deg':math.degrees(math.atan(RISE/TREAD)),'aisle_count_inferred':AISLES,'model_top_radius_q_m':TOP_Q,'model_top_seat_z_m':TOP_Z,
- 'no_exact_ancient_seating_map_or_connected_route':True,'count':dict(b.count),'mesh_stats':stats,
+ 'no_exact_ancient_seating_map_or_connected_route':True,'predicted_joint_midpoints_from_original_stone_layout':b.predicted_joint_midpoints,'count':dict(b.count),'mesh_stats':stats,
  'vertices':sum(q['vertices'] for q in stats.values()),'triangles':sum(q['triangles'] for q in stats.values())}
 def cameras():
  return [{'name':'arena-eye','position':(-16.,-6.,floor_z(-16.,-6.)+1.65),'look_at':(11.,21.,11.5),'fov':82},
