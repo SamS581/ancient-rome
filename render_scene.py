@@ -15,6 +15,7 @@ import cp8_paving as paving8
 import cp8_material as mat8
 import ludus_context as ludus
 import ludus_materials as lmat
+import cp10_plaza as plaza10
 
 # Fixed view from the earlier CP4 material experiment, whose raw CP3
 # baseline is independently preserved on the rejected CP4 branch.
@@ -22,7 +23,7 @@ CP5_NEAR={'name':'stone-terrace-detail','position':g.walk_point(44.70*g.PITCH,5.
           'look_at':g.map_oval(45.55*g.PITCH,0,3.4),'fov':76}
 CAMERAS=g.camera_targets()+ctx.cameras()+[CP5_NEAR,
     {'name':'cornice-upward','position':g.walk_point(45.0*g.PITCH,4.8),
-     'look_at':g.map_oval(45.50*g.PITCH,0,8.7),'fov':75}]+paving8.cameras()+ludus.cameras()
+     'look_at':g.map_oval(45.50*g.PITCH,0,8.7),'fov':75}]+paving8.cameras()+ludus.cameras()+plaza10.cameras()
 
 P=argparse.ArgumentParser()
 P.add_argument("--render",action="store_true")
@@ -36,6 +37,8 @@ P.add_argument("--cp8-second-view",action="store_true",help="Render translated C
 P.add_argument("--ludus-context",action="store_true",help="Optional inferred late-Flavian ca. 95–96 CE Ludus Magnus context")
 P.add_argument("--compare-ludus",action="store_true",help="Render matched baseline without added Ludus context only")
 P.add_argument("--ludus-second-view",action="store_true",help="Render translated actual candidate after matched baseline")
+P.add_argument("--gatti-context",action="store_true",help="Optional bounded actual 1895 source-informed eastern road, five cippi and north portico")
+P.add_argument("--gatti-second-view",action="store_true",help="Actual translated Gatti road camera after matched comparison")
 P.add_argument("--out",default="out")
 P.add_argument("--samples",default=12,type=int)
 P.add_argument("--width",default=640,type=int)
@@ -90,6 +93,8 @@ assert not args.cp8_second_view or (args.cp8_paving and args.render)
 assert not args.ludus_context or (args.context and args.cp8_paving and args.variant=="cp5")
 assert not args.compare_ludus or (args.ludus_context and args.render)
 assert not args.ludus_second_view or (args.ludus_context and args.render)
+assert not args.gatti_context or args.ludus_context
+assert not args.gatti_second_view or (args.gatti_context and args.render)
 cp8_bundle=mat8.load() if args.cp8_paving else None
 ludus_bundle=lmat.load() if args.ludus_context else None
 material_images={}
@@ -116,6 +121,8 @@ if args.context:
 
 def stone_material(name):
     if name.startswith("ludus_"):return lmat.make(name,cp8_bundle,ludus_bundle,(ludus.U,ludus.V))
+    if name.startswith("gatti_original_cippus_"):return stone_material("travertine_"+name[-1])
+    if name=="gatti_refined_cippi":return mat8.make("paving_3",cp8_bundle)
     mat=bpy.data.materials.new(name)
     mat.use_nodes=True
     n=mat.node_tree.nodes;l=mat.node_tree.links
@@ -245,7 +252,7 @@ def stone_material(name):
     return mat
 
 start=time.monotonic()
-model=g.Scene(args.variant).build();audit=g.validate(model)
+model=g.Scene(args.variant,split_east_cippi=args.gatti_context).build();audit=g.validate(model)
 if args.context:
     context_audit=ctx.build(model,arch=False)
     audit["context_variant"]="cp3-candidate"
@@ -254,7 +261,14 @@ if args.context:
     context_audit["vertices"]=sum(q["vertices"] for q in context_audit["mesh_by_material"].values())
     context_audit["triangles"]=sum(q["triangles"] for q in context_audit["mesh_by_material"].values())
 if args.ludus_context:
-    ludus_build=ludus.build(model.mesh)
+    ludus_build=ludus.build(model.mesh,road_extra=plaza10.road_zone if args.gatti_context else None)
+    if args.gatti_context:
+        pg=plaza10.build()
+        ga=plaza10.audit(pg)
+        for name,b in pg.mesh.items():model.mesh[name].indexed(b.v,b.f)
+        ga["cippi"]=plaza10.cippi(model.mesh)
+        audit["gatti_context"]=ga
+        del pg
     audit["ludus_context"]=ludus.audit(ludus_build)
     del ludus_build
 if args.cp8_paving:
@@ -280,6 +294,8 @@ for name,batch in model.mesh.items():
             face.use_smooth=abs(face.normal.z)<.95
     obj=bpy.data.objects.new(name,m);coll.objects.link(obj)
     obj.data.materials.append(stone_material(name))
+    if args.gatti_context and name.startswith("gatti_original_cippus_"):
+        obj.hide_viewport=True;obj.hide_render=True
     if args.cp8_paving and name in cp8_batches:
         orig=m
         replacement=cp8_batches[name]
@@ -426,6 +442,45 @@ if args.ludus_context:
         assert hit and 1.55<=z-loc.z<=1.76,(cam["name"],z-loc.z)
         eyes.append({"name":cam["name"],"actual_eye_above_ground_m":z-loc.z})
     q["actual_camera_ground_clearance"]=eyes
+if args.gatti_context:
+    q=audit["gatti_context"];ground=0;paved=0;clear=0
+    for i in range(101):
+        s=(2.5+4.0*i/100)*g.PITCH
+        p=g.map_oval(s,21.,1.25);hit,loc,normal,index,obj,matrix=ray(p,(p[0],p[1],-1.))
+        if hit and -.55<=loc.z<=-.37:
+            ground+=1
+            if obj.name.startswith("ludus_road_"):paved+=1
+        if i:
+            a=g.map_oval((2.5+4.0*(i-1)/100)*g.PITCH,21.,1.25)
+            if not ray(a,p)[0]:clear+=1
+    assert ground==101 and paved>=85 and clear==100,(ground,paved,clear)
+    q["actual_perimeter_ground_hits"]=ground;q["actual_new_perimeter_road_hits"]=paved;q["actual_perimeter_clear_segments"]=clear
+    front=sum(y for _,y in plaza10.CENTERS[1:6])/5
+    openings=0;rear=0
+    for (x0,y0),(x1,y1) in zip(plaza10.CENTERS[1:5],plaza10.CENTERS[2:6]):
+        x=(x0+x1)/2
+        if not ray((x,front-2.3,1.6),(x,front+4.0,1.6))[0]:openings+=1
+        if ray((x,front+3.,1.6),(x,front+8.0,1.6))[0]:rear+=1
+    assert openings==4 and rear==4,(openings,rear)
+    q["actual_portico_openings"]=openings;q["actual_portico_backing_hits"]=rear
+    sockets=0;depths=[]
+    for f in (3.5,4.,4.5,5.,5.5):
+        for dx in (-.27,-.09,.09,.27):
+            for zz in (-.43+.47,-.43+1.08):
+                s=f*g.PITCH+dx
+                a=g.map_oval(s,16.91-.06,zz);b=g.map_oval(s,16.91+.20,zz)
+                hit,loc,normal,index,obj,matrix=ray(a,b)
+                if hit and obj.name=="gatti_refined_cippi":
+                    dist=(loc-Vector(a)).length-.06
+                    if .075<=dist<=.115:sockets+=1;depths.append(dist)
+    assert sockets==40,(sockets,"actual cippi socket depth")
+    q["actual_cippi_socket_ray_hits"]=sockets;q["actual_cippi_socket_depth_range_m"]=min(depths),max(depths)
+    eyes=[]
+    for cam in plaza10.cameras():
+        x,y,z=cam["position"];hit,loc,*_=ray((x,y,z),(x,y,-1.))
+        assert hit and 1.55<=z-loc.z<=1.76,(cam["name"],z-loc.z)
+        eyes.append({"name":cam["name"],"actual_eye_above_ground_m":z-loc.z})
+    q["actual_camera_ground_clearance"]=eyes
 audit["camera_views"]=CAMERAS
 audit["build_seconds"]=time.monotonic()-start
 scene.render.engine='CYCLES';scene.cycles.device='CPU'
@@ -469,13 +524,27 @@ if args.cp8_second_view:
 if args.compare_ludus:
     hidden=[]
     for ob in coll.objects:
-        if ob.name.startswith("ludus_"):
+        if ob.name.startswith("ludus_") or (args.gatti_context and ob.name=="gatti_refined_cippi"):
             hidden.append(ob.name);ob.hide_render=True
-    assert len(hidden)==len(audit["ludus_context"]["mesh_stats"])
+        if args.gatti_context and ob.name.startswith("gatti_original_cippus_"):
+            ob.hide_viewport=False;ob.hide_render=False
+    assert len(hidden)==len(audit["ludus_context"]["mesh_stats"])+(1 if args.gatti_context else 0)
+    bpy.context.view_layer.update()
     scene.render.filepath=str((out/(args.view+"-cp8-baseline.png")).resolve())
     t=time.monotonic();bpy.ops.render.render(write_still=True)
     (out/"ludus-baseline-audit.json").write_text(json.dumps({"camera":next(q for q in CAMERAS if q["name"]==args.view),"render":dict(audit["render"],seconds=time.monotonic()-t),"hidden_objects":hidden,"cp8_paving_retained":True},indent=2))
     for name in hidden:bpy.data.objects[name].hide_render=False
+    if args.gatti_context:
+        for ob in coll.objects:
+            if ob.name.startswith("gatti_original_cippus_"):ob.hide_viewport=True;ob.hide_render=True
+        bpy.context.view_layer.update()
+if args.gatti_second_view:
+    scene.camera=bpy.data.objects["gatti-road-translated"]
+    scene.render.filepath=str((out/"gatti-road-translated.png").resolve())
+    t=time.monotonic();bpy.ops.render.render(write_still=True)
+    audit["gatti_translated_render"]=dict(audit["render"],view="gatti-road-translated",seconds=time.monotonic()-t)
+    (out/"physical-audit.json").write_text(json.dumps(audit,indent=2))
+    scene.camera=bpy.data.objects[args.view]
 if args.ludus_second_view:
     scene.camera=bpy.data.objects["ludus-approach-translated"]
     scene.render.filepath=str((out/"ludus-approach-translated.png").resolve())

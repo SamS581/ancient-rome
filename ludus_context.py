@@ -215,17 +215,18 @@ def in_road(p):
  if not outside(p):return False
  if c.dist(p,WEST)<7.8:return True
  return any(c.segment_dist(p,a,b)<3.7 for line in STREETS for a,b in zip(line,line[1:]))
-def ground_mesh(build):
+def ground_mesh(build,road_extra=None):
  rng=random.Random(959618)
  # Bounded individually articulated basalt-like road route, interpreted
  # width, joints and shape; no copied modern pavement.
  step=.64
- lo=(110,-24);hi=(273,99)
+ lo=(-16,-60) if road_extra else (110,-24);hi=(273,125) if road_extra else (273,99)
+ isroad=lambda p: in_road(p) or (road_extra is not None and outside(p) and road_extra(p))
  seeds={(i,j):(i*step+rng.uniform(-.19,.19),j*step+rng.uniform(-.19,.19))
  for i in range(math.floor(lo[0]/step)-2,math.ceil(hi[0]/step)+2)
  for j in range(math.floor(lo[1]/step)-2,math.ceil(hi[1]/step)+2)}
  for (i,j),p in seeds.items():
-  if not in_road(p):continue
+  if not isroad(p):continue
   x,y=p;poly=[(x-.9,y-.9),(x+.9,y-.9),(x+.9,y+.9),(x-.9,y+.9)]
   for ii in range(i-2,i+3):
    for jj in range(j-2,j+3):
@@ -235,7 +236,7 @@ def ground_mesh(build):
     poly=c.clip(poly,n,h)
     if len(poly)<3:break
    if len(poly)<3:break
-  if len(poly)<3 or not all(in_road(v) for v in poly):continue
+  if len(poly)<3 or not all(isroad(v) for v in poly):continue
   mid=(sum(v[0] for v in poly)/len(poly),sum(v[1] for v in poly)/len(poly));z=BASE+.066+rng.uniform(-.007,.008)
   top=[c.add(mid,c.mul(c.sub(v,mid),.94)) for v in poly]
   rim=[c.add(mid,c.mul(c.sub(v,mid),.987)) for v in poly];k=len(poly)
@@ -259,8 +260,8 @@ def ground_mesh(build):
  # Stone threshold across likely west entrance.
  build.box(-W-.35,-W+.75,-2.20,2.20,BASE-.06,BASE+.045,'ludus_travertine')
 
-def build(batches=None):
- a=Build(batches);a.frontage();a.courtyard();ground_mesh(a)
+def build(batches=None,road_extra=None):
+ a=Build(batches);a.frontage();a.courtyard();ground_mesh(a,road_extra)
  return a
 def walk_samples():
  # From original terrain/terrace toward interpreted west gate, stop
