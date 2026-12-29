@@ -1,0 +1,75 @@
+{
+  "camera": {
+    "name": "annular-north-eye",
+    "position": [
+      -0.2697281125073768,
+      73.79967017334944,
+      1.656
+    ],
+    "look_at": [
+      -13.807213867907718,
+      73.81762467645645,
+      3.2
+    ],
+    "fov": 76
+  },
+  "render": {
+    "view": "annular-north-eye",
+    "resolution": [
+      640,
+      480
+    ],
+    "samples": 8,
+    "denoised": false,
+    "seconds": 59.95401442000002,
+    "exposure": 0.65,
+    "sun_energy": 2.8,
+    "world_strength": 0.4,
+    "sun_elevation": 28.0,
+    "sun_azimuth": 65.0,
+    "light_transport": {
+      "max_bounces": 6,
+      "diffuse_bounces": 4
+    }
+  },
+  "hidden_candidate_batches": [
+    "survey_new_vault",
+    "survey_new_travertine_3",
+    "survey_new_travertine_2",
+    "survey_new_travertine_5",
+    "survey_new_travertine_4",
+    "survey_new_travertine_0",
+    "survey_new_travertine_1",
+    "survey_new_travertine_6",
+    "survey_new_vault_plaster",
+    "survey_new_mortar",
+    "survey_new_north_marble_light",
+    "survey_new_north_marble_dark",
+    "survey_new_north_plaster_white",
+    "survey_new_north_plaster_red",
+    "survey_new_north_floor_5",
+    "survey_new_north_floor_4",
+    "survey_new_north_floor_0",
+    "survey_new_north_floor_3",
+    "survey_new_north_floor_1",
+    "survey_new_north_floor_2",
+    "survey_new_north_floor_6"
+  ],
+  "restored_original_batches": [
+    "survey_original_vault",
+    "survey_original_travertine_3",
+    "survey_original_travertine_2",
+    "survey_original_travertine_5",
+    "survey_original_travertine_4",
+    "survey_original_travertine_0",
+    "survey_original_travertine_1",
+    "survey_original_travertine_6",
+    "survey_original_vault_plaster",
+    "survey_original_mortar",
+    "survey_original_north_marble_light",
+    "survey_original_north_marble_dark",
+    "survey_original_north_plaster_white",
+    "survey_original_north_plaster_red"
+  ],
+  "cp13_north_portal_retained": true
+}

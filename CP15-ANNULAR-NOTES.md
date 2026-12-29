@@ -81,3 +81,37 @@ yet. Match candidate and CP13 under the exact same camera, sun,
 exposure, sky and bounce configuration. Test true 2.4m translated
 near corridor view before selection. Raw sampling noise and unobserved
 historical detail must remain explicit.
+
+## Actual matched results: geometry passes, visual quality not selected
+
+Both actual 640×480 Cycles images completed exit 0 (candidate 57.00s;
+baseline 59.95s, peak reported scene memory 1185.77 MiB). They share
+exact 8 samples, raw/un-denoised output, eye-height camera and field of
+view, exposure +0.65, sun elevation 28° and azimuth 65°, sun energy 2.8,
+sky strength .4 and max6/diffuse4 light bounces. The original CP13
+configuration was restored by hiding the independent candidate batches
+and restoring the original isolated batches; the same camera/settings
+were verified exactly from the output metadata.
+
+All predeclared physical checks passed: 640/640 actual floor-support
+rays, 640/640 annular walking segments clear, 640/640 overhead vault
+hits, 80/80 fully exterior-connected radial openings, 80/80 inner
+radial openings, 80/80 pier hits and 160/160 direct radial daylight
+paths. Actual camera eye heights 1.6478, 1.6510 and 1.6500m. Previous
+CP13 48/48 floor rays (45 stone) and 165 radial clear segments still
+passed; mesh validation corrected zero objects. These rays validate
+physical accessible geometry, not an interactive runtime or ancient
+survey.
+
+The candidate visibly opens the lateral gallery compared to the prior
+compressed geometry, with plausible oblique natural sun and deeper
+space. But both renders are noisy and the massive smooth piers, blank
+walls and floor/ceiling finish still look schematic. The stronger
+archival spatial foundation is worth keeping for masonry/lighting
+research; this is not enough visual advance to select as the default
+or claim lifelike realism. The 2.418m old/new camera pair for a further
+translated candidate is prepared and its eye support validated, but
+the translated actual was not attempted after rejecting the matched
+visual result. CP13 main remains selected. Next refine broad existing
+arcade surface detail, lighting contrast and actual masonry rather
+than another bare massing addition.
