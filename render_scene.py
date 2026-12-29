@@ -11,6 +11,8 @@ from mathutils import Vector
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 import geometry as g
 import context_scene as ctx
+import bath_context as bath
+import bath_materials as bathmat
 
 # Fixed view from the earlier CP4 material experiment, whose raw CP3
 # baseline is independently preserved on the rejected CP4 branch.
@@ -18,7 +20,7 @@ CP5_NEAR={'name':'stone-terrace-detail','position':g.walk_point(44.70*g.PITCH,5.
           'look_at':g.map_oval(45.55*g.PITCH,0,3.4),'fov':76}
 CAMERAS=g.camera_targets()+ctx.cameras()+[CP5_NEAR,
     {'name':'cornice-upward','position':g.walk_point(45.0*g.PITCH,4.8),
-     'look_at':g.map_oval(45.50*g.PITCH,0,8.7),'fov':75}]
+     'look_at':g.map_oval(45.50*g.PITCH,0,8.7),'fov':75}]+bath.cameras()
 
 P=argparse.ArgumentParser()
 P.add_argument("--render",action="store_true")
@@ -26,6 +28,8 @@ P.add_argument("--variant",choices=["cp1","cp2","cp5"],default="cp2")
 P.add_argument("--view",choices=[i["name"] for i in CAMERAS],default="east-approach")
 P.add_argument("--context",action="store_true",help="Unselected ca. 95–96 CE context candidate; requires CP2 architecture")
 P.add_argument("--compare-context",action="store_true",help="Render matched baseline by hiding the new context only")
+P.add_argument("--baths-context",action="store_true",help="CP6 unselected source-aligned bath approach massing")
+P.add_argument("--compare-baths",action="store_true",help="Render exact CP5 baseline by hiding only CP6 bath approach objects")
 P.add_argument("--out",default="out")
 P.add_argument("--samples",default=12,type=int)
 P.add_argument("--width",default=640,type=int)
@@ -40,7 +44,9 @@ P.add_argument("--sun-azimuth",default=-40.,type=float)
 args=P.parse_args(sys.argv[sys.argv.index("--")+1:] if "--" in sys.argv else [])
 out=Path(args.out);out.mkdir(parents=True,exist_ok=True)
 assert not args.context or args.variant in ("cp2","cp5")
-assert not args.compare_context or (args.context and args.render)
+assert not args.compare_context or (args.context and args.render and not args.baths_context)
+assert not args.baths_context or (args.context and args.variant=="cp5")
+assert not args.compare_baths or (args.baths_context and args.render)
 
 bpy.ops.object.select_all(action='SELECT');bpy.ops.object.delete(use_global=False)
 scene=bpy.context.scene
@@ -97,6 +103,8 @@ if args.context:
         material_images[name]=im
 
 def stone_material(name):
+    if name.startswith("bath_"):
+        return bathmat.make(name,stone_material,(bath.U,bath.V))
     mat=bpy.data.materials.new(name)
     mat.use_nodes=True
     n=mat.node_tree.nodes;l=mat.node_tree.links
@@ -234,6 +242,13 @@ if args.context:
     context_audit["mesh_by_material"]={k:b.stats() for k,b in model.mesh.items() if k.startswith(("meta_","basalt_","arch_"))}
     context_audit["vertices"]=sum(q["vertices"] for q in context_audit["mesh_by_material"].values())
     context_audit["triangles"]=sum(q["triangles"] for q in context_audit["mesh_by_material"].values())
+if args.baths_context:
+    bb=bath.Build(model.mesh).build()
+    # Audit the new isolated batches separately; no unrelated earlier
+    # geometry in the context count.
+    small=type("BathMesh",(),{"mesh":{k:v for k,v in model.mesh.items() if k.startswith("bath_")},"count":bb.count})()
+    audit["baths_context_variant"]="cp6-candidate"
+    audit["baths_context"]=bath.audit(small)
 audit["material_map_names"]=sorted(material_images)
 # One batched mesh/material, not thousands of Blender objects.
 audit['blender_meshes']=len(model.mesh)
@@ -338,6 +353,23 @@ if args.context:
     context["actual_clear_path_segments"]=clear_path
     context["actual_water_hits"]=water_hits
     context["actual_fountain_body_hits"]=body_hits
+if args.baths_context:
+    b=audit["baths_context"];route=b["route_probe_specs"]
+    ground=0;path=0;stairs=0
+    for i,(x,y,z,e) in enumerate(route):
+        hit,loc,*_=ray((x,y,z+e),(x,y,z-.18))
+        if hit and abs(loc.z-z)<.11:
+            ground+=1
+            if z>bath.GRADE+.2:stairs+=1
+    for a0,b0 in zip(route,route[1:]):
+        pa=(a0[0],a0[1],a0[2]+a0[3]);pb=(b0[0],b0[1],b0[2]+b0[3])
+        if not ray(pa,pb)[0]:path+=1
+    assert ground==len(route),(ground,len(route),"bath approach ground mismatch")
+    assert path==len(route)-1,(path,len(route)-1,"bath approach eye-height clearance mismatch")
+    assert stairs==119,(stairs,"step/landing ray count")
+    b["actual_route_ground_hits"]=ground
+    b["actual_route_clear_eye_segments"]=path
+    b["actual_stair_landing_top_hits"]=stairs
 audit["camera_views"]=CAMERAS
 audit["build_seconds"]=time.monotonic()-start
 scene.render.engine='CYCLES';scene.cycles.device='CPU'
@@ -376,5 +408,17 @@ if args.compare_context:
              "render":dict(audit["render"],seconds=time.monotonic()-t)}
     (out/"matched-baseline-audit.json").write_text(json.dumps(compare,indent=2))
 
+if args.compare_baths:
+    hidden=[]
+    for ob in coll.objects:
+        if ob.name.startswith("bath_"):
+            ob.hide_render=True;hidden.append(ob.name)
+    assert len(hidden)==len(audit["baths_context"]["mesh_by_material"])
+    scene.render.filepath=str((out/(args.view+'-cp5-baseline.png')).resolve())
+    t=time.monotonic();bpy.ops.render.render(write_still=True)
+    before={"variant":"cp5 baseline; only new baths approach objects hidden",
+            "camera":next(q for q in CAMERAS if q["name"]==args.view),
+            "hidden_objects":hidden,"render":dict(audit["render"],seconds=time.monotonic()-t)}
+    (out/"baths-baseline-audit.json").write_text(json.dumps(before,indent=2))
 print("ROME_AUDIT",json.dumps(audit,separators=(',',':')))
 
