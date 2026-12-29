@@ -1,0 +1,125 @@
+{
+  "selected": false,
+  "completed_pair": [
+    {
+      "camera": {
+        "name": "stone-terrace-detail",
+        "position": [
+          -91.76874018220707,
+          -33.205619957880494,
+          1.22
+        ],
+        "look_at": [
+          -84.02862844789617,
+          -35.68769620974014,
+          3.4
+        ],
+        "fov": 76
+      },
+      "variant": "cp4",
+      "render": {
+        "view": "stone-terrace-detail",
+        "resolution": [
+          640,
+          480
+        ],
+        "samples": 8,
+        "denoised": false,
+        "seconds": 35.45948252199992,
+        "exposure": -0.65,
+        "sun_energy": 2.8,
+        "world_strength": 0.31,
+        "sun_elevation": 32.0,
+        "sun_azimuth": -105.0
+      }
+    },
+    {
+      "camera": {
+        "name": "stone-terrace-detail",
+        "position": [
+          -91.76874018220707,
+          -33.205619957880494,
+          1.22
+        ],
+        "look_at": [
+          -84.02862844789617,
+          -35.68769620974014,
+          3.4
+        ],
+        "fov": 76
+      },
+      "variant": "cp3",
+      "render": {
+        "view": "stone-terrace-detail",
+        "resolution": [
+          640,
+          480
+        ],
+        "samples": 8,
+        "denoised": false,
+        "seconds": 43.88185710399989,
+        "exposure": -0.65,
+        "sun_energy": 2.8,
+        "world_strength": 0.31,
+        "sun_elevation": 32.0,
+        "sun_azimuth": -105.0
+      }
+    }
+  ],
+  "candidate_status": "visual gain too subtle to promote; second fountain pair timed out; OIDN unavailable in current build",
+  "matched_settings_confirmed": true,
+  "files": [
+    {
+      "name": "stone-terrace-detail-cp3.png",
+      "sha256": "7017a04c3cc724674ab0edc1cb28ebdab2c44533e763f3d3ffe025600a208a6b"
+    },
+    {
+      "name": "stone-terrace-detail.png",
+      "sha256": "754e8676b719452f0244a436630a77df2c4046ef224f83f9683c4808a87e7dad"
+    }
+  ],
+  "actual_material_batches": [
+    "paving_0",
+    "paving_3",
+    "paving_1",
+    "paving_4",
+    "paving_2",
+    "paving_5",
+    "paving_6",
+    "mortar",
+    "travertine_4",
+    "travertine_6",
+    "travertine_5",
+    "travertine_3",
+    "travertine_0",
+    "travertine_1",
+    "travertine_2",
+    "earth",
+    "ornamental_stone",
+    "vault",
+    "vault_plaster",
+    "meta_marble",
+    "meta_wet_marble",
+    "basalt_3",
+    "basalt_1",
+    "basalt_4",
+    "basalt_0",
+    "basalt_2"
+  ],
+  "blender_meshes": 28,
+  "mesh_corrections": 0,
+  "cp2_geometry_tests": {
+    "actual_blender_walk_ground_hits": 80,
+    "actual_blender_open_arch_rays": 80,
+    "actual_blender_pillar_rays": 80,
+    "actual_blender_upper_opening_rays": 80,
+    "actual_blender_upper_gallery_backing_hits": 80,
+    "actual_blender_perimeter_post_hits": 80
+  },
+  "context_geometry_tests": {
+    "actual_ground_hits": 286,
+    "actual_clear_path_segments": 285,
+    "actual_water_hits": 24,
+    "actual_fountain_body_hits": 24
+  }
+}

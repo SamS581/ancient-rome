@@ -20,7 +20,7 @@ unsubstantiated city geometry or a higher checkpoint count.
   and intrinsic stone/mineral texture; no artificial dark cavity shadows.
 - [Geochemical research on central Italian Roman lava paving](https://onlinelibrary.wiley.com/doi/10.1111/arcm.12321/full)
   reports variable volcanically sourced paving composition, including
-  historic sites in Rome. The four-dimensional variation of our
+  historic sites in Rome. The multi-scale variation of our
   basalt-like surface is illustrative, not an attribution of stone from
   a particular quarry in this precise intersection. The route and
   original paving arrangement remain inferred.
@@ -106,4 +106,30 @@ blender -b -noaudio --factory-startup -t 1 --python-exit-code 1 \
  --sun-energy 2.8 --world-strength .31
 ```
 
-Actual Blender shader/ray validation and render selection are pending.
+## Actual result: unselected
+
+The initial denoise attempt reached rendering but the reset Blender build
+reported that OpenImageDenoise is not supported. No image from that attempt
+exists. The identical no-denoising fallback completed the predeclared
+near-terrace candidate and baseline before the explicit 112-second process
+cap. The second fountain view began but did not produce a complete image;
+there is no fountain material comparison.
+
+The completed images use exactly the same metric camera, 640 × 480,
+eight samples, one CPU thread, exposure, 32-degree solar elevation and sky,
+with no denoising. CP4 was rendered in 35.46 s; CP3 in 43.88 s. Displayed
+Cycles peak was 891.10 MiB. All 26 modified material batches built, all 28
+scene meshes required zero repairs, and the earlier 1,099 physical rays
+and clearance tests still passed. The raw comparison files and SHA-256
+hashes are preserved under `proof/cp4-candidate`.
+
+Visual judgment: the change is only modestly less uniformly pale and
+otherwise hard to distinguish from the baseline at the available sample
+quality. It does not demonstrate a substantial gain in lifelike realism.
+The very close view highlights the repeated sharp ashlar seams, insufficient
+architectural profile fidelity and visible Monte Carlo noise. The
+candidate remains unselected; CP3 main is unchanged. A stronger next
+step is an evidence-backed physical column/capital and fascia profile
+revision plus higher-sample actual near-view tests, rather than promoting
+an almost indistinguishable shader change. Independent relief source
+notes are saved in `CP5-RELIEF-SOURCE-NOTES.md`.

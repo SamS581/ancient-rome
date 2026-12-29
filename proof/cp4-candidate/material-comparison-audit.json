@@ -1,0 +1,66 @@
+[
+  {
+    "camera": {
+      "name": "stone-terrace-detail",
+      "position": [
+        -91.76874018220707,
+        -33.205619957880494,
+        1.22
+      ],
+      "look_at": [
+        -84.02862844789617,
+        -35.68769620974014,
+        3.4
+      ],
+      "fov": 76
+    },
+    "variant": "cp4",
+    "render": {
+      "view": "stone-terrace-detail",
+      "resolution": [
+        640,
+        480
+      ],
+      "samples": 8,
+      "denoised": false,
+      "seconds": 35.45948252199992,
+      "exposure": -0.65,
+      "sun_energy": 2.8,
+      "world_strength": 0.31,
+      "sun_elevation": 32.0,
+      "sun_azimuth": -105.0
+    }
+  },
+  {
+    "camera": {
+      "name": "stone-terrace-detail",
+      "position": [
+        -91.76874018220707,
+        -33.205619957880494,
+        1.22
+      ],
+      "look_at": [
+        -84.02862844789617,
+        -35.68769620974014,
+        3.4
+      ],
+      "fov": 76
+    },
+    "variant": "cp3",
+    "render": {
+      "view": "stone-terrace-detail",
+      "resolution": [
+        640,
+        480
+      ],
+      "samples": 8,
+      "denoised": false,
+      "seconds": 43.88185710399989,
+      "exposure": -0.65,
+      "sun_energy": 2.8,
+      "world_strength": 0.31,
+      "sun_elevation": 32.0,
+      "sun_azimuth": -105.0
+    }
+  }
+]
