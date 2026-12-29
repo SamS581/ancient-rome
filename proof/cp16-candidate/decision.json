@@ -1,0 +1,35 @@
+{
+  "selected_optional_CP15_plus_CP16": true,
+  "CP13_default_retained": true,
+  "translated_actual_exit_code": 0,
+  "translation_m": 2.4184519678377496,
+  "equal_architecture_context_and_floor_audit": true,
+  "equal_render_settings_except_view_and_timing": true,
+  "translated_render": {
+    "view": "annular-north-translated",
+    "resolution": [
+      640,
+      480
+    ],
+    "samples": 8,
+    "denoised": false,
+    "seconds": 59.74572390200001,
+    "exposure": 0.65,
+    "sun_energy": 2.8,
+    "world_strength": 0.4,
+    "sun_elevation": 28.0,
+    "sun_azimuth": 65.0,
+    "light_transport": {
+      "max_bounces": 6,
+      "diffuse_bounces": 4
+    },
+    "supplementary_denoised_preview": false
+  },
+  "raw_first_sha256": "cf50e9983cd55f10a7a36ceee5c2ed540a9ef4b849ed7d866b09ab5ed978feaa",
+  "raw_translated_sha256": "31ab5e038e0aa48a8eff915006c043d6c0ea346e06aebc20387db48c78c56c53",
+  "actual_articulated_pier_hits": 400,
+  "actual_articulated_return_hits": 474,
+  "actual_transverse_band_hits": 160,
+  "all_previous_physical_gates_passed": true,
+  "visual_decision": "Actual coherent curved banded vault and larger physical coursed joints persist under translated view; optional localized architecture/geometry gain, not photographically realistic. Surrounding city and lighting/material quality remain unfinished."
+}

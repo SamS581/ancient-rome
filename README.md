@@ -241,3 +241,53 @@ far from lifelike. This is not a delivered imperial route or complete city.
 - [Original physical audit](proof/cp13-candidate/physical-audit.json)
 - [Translated physical audit](proof/cp13-candidate/translated-physical-audit.json)
 - [Decision and exact proof hashes](proof/cp13-candidate/decision.json)
+
+## Checkpoint 16 — optional source-scaled articulated annular arcade
+
+The CP13 configuration remains unchanged by default. For a more
+defensible arcaded walking interior, add **both** flags
+`--source-annular --articulated-arcade` to the CP13 command.
+Their paired source foundation relocates the two outer bearing
+rings to approximately 7.74m and 14.00m from the external wall,
+using the public-domain Taylor/Cresy 1822 plan with explicit
+relative-reading uncertainty. Neither constant all-round ring
+depth nor exact ancient masonry dimensions are measured facts.
+The combined option has 480 repositioned arches, six actual vaults,
+240 extra floor blocks and broad physical masonry articulation:
+400 pier faces, 400 pilaster faces, 474 jamb returns and 160 curved
+transverse vault bands. These add 25,076 individual new stone
+pieces with real geometry and beveled joints; CC0 photographic
+generic stone grain is an explicitly qualified modern analogue,
+not Roman site photogrammetry. CP14 deeper tunnel is excluded.
+
+Reproduce either actual walking-height camera:
+
+```sh
+blender -b -noaudio --factory-startup -t 1 --python-exit-code 1 \
+ -P render_scene.py -- --variant cp5 --context --cp8-paving \
+ --gatti-context --north-portal --source-annular --articulated-arcade \
+ --render --view annular-north-eye --out out/cp16 --width 640 \
+ --height 480 --samples 8 --threads 1 --sun-elevation 28 \
+ --sun-azimuth 65 --exposure .65 --sun-energy 2.8 --world-strength .4
+```
+
+Use `--view annular-north-translated` for the second 2.418m
+independently verified view. Both actuals pass 640 floor-support,
+640 walking-segment, 640 overhead-vault, 160 daylight-path checks
+and all 400 pier, 474 return and 160 vault-band new geometry rays.
+The original CP13/CP15 comparison raw images were archived on the
+previous branch and their exact camera/settings verified when
+pairing with CP16. The new curved banded ceilings and genuine
+stone joints hold up under room-scale camera translation. The
+images remain visibly noisy and schematic, with empty incomplete
+surroundings and absent deeper routes/cavea, not lifelike.
+This is a selected scoped architectural enhancement, not an
+interactive deliverable or survey of exact historic appearance.
+
+- [CP15 measured-plan relative source and tests](CP15-ANNULAR-NOTES.md)
+- [CP16 primary artifact, material provenance, and physical tests](CP16-ARTICULATION-NOTES.md)
+- [Actual matched CP13, CP15 and CP16 renders](proof/cp16-candidate/comparison.jpg)
+- [Actual translated raw image](proof/cp16-candidate/annular-north-translated.png)
+- [First physical audit](proof/cp16-candidate/physical-audit.json)
+- [Translated physical audit](proof/cp16-candidate/translated-physical-audit.json)
+- [Decision and exact proof hashes](proof/cp16-candidate/decision.json)

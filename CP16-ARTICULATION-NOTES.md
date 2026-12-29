@@ -117,3 +117,26 @@ still simplified and empty. The translated raw was interrupted at
 sample 5/8 by the 150s total cap and no translated image exists yet.
 Keep this on experimental branch until that actual independent view
 is complete and visually reviewed. No interaction or photoreal claim.
+
+## Translated actual and optional selection
+
+The second separately bounded one-thread render completed exit0
+in 59.75s. Its camera is translated 2.418m from the matched CP16
+walking station, physically at 1.651m actual ground clearance.
+All CP16 masonry, CP15 annular, CP13 north-portal, CP11 context,
+CP8 paving and earlier context QA objects compare exactly between
+the two independently built scenes. Same 8 raw samples, 640×480,
+light transport, sun, exposure, and sky. Both images are raw
+un-denoised actuals. The translated actual shows the stone courses
+and curved ribbed vault consistently, as well as the still empty
+unreconstructed context beyond the outer opening. This is a
+localized physical architecture improvement, not photorealism
+or an interactive runtime.
+
+Promote the combined source-scaled CP15 ring foundation and CP16
+articulation as **optional flags together**. The weaker CP15-only
+render did not previously merit visual selection, and CP14 dark
+deep passage is not included or depended on. CP13 remains the
+default without the new flags. No change to earlier optional
+configurations, and no claim of exact ancient block bond,
+all-around historical accuracy, or finished city.
