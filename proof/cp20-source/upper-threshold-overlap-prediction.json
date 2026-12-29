@@ -1,0 +1,41 @@
+{
+  "first_retest_actual_unchanged_tread_hits": 988,
+  "legacy_original_expected": 992,
+  "actual_failure_ids_not_recorded": true,
+  "physical_geometry_unchanged": true,
+  "tolerance_unchanged": true,
+  "prediction": [
+    {
+      "row": 42,
+      "wedge": 0,
+      "tread": 1,
+      "q_m": 36.639650000434344,
+      "angle_delta_rad": 0.0,
+      "expected_actual_z_m": 23.606587208441777
+    },
+    {
+      "row": 42,
+      "wedge": 4,
+      "tread": 1,
+      "q_m": 36.639650000434344,
+      "angle_delta_rad": 0.0,
+      "expected_actual_z_m": 23.606587208441777
+    },
+    {
+      "row": 42,
+      "wedge": 8,
+      "tread": 1,
+      "q_m": 36.639650000434344,
+      "angle_delta_rad": 0.0,
+      "expected_actual_z_m": 23.606587208441777
+    },
+    {
+      "row": 42,
+      "wedge": 12,
+      "tread": 1,
+      "q_m": 36.639650000434344,
+      "angle_delta_rad": 0.0,
+      "expected_actual_z_m": 23.606587208441777
+    }
+  ]
+}

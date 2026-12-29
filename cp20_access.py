@@ -143,3 +143,21 @@ def expected_upper_backing_openings():
         if max(intersection)<UPPER_HALF:
             result.append({'original_ray_id':i,'face_angular_deltas_rad':intersection,'ray_z_m':height})
     return result
+
+def expected_upper_threshold_overlap():
+    """Exact prior stair midpoint identities inside new first upper tread.
+    Independently predicted from angular and radial design bounds."""
+    result=[]
+    q0=c.TOP_Q-.28;q1=c.TOP_Q
+    for j in range(c.ROWS):
+        if cut_level(j) is not None:continue
+        for i in range(c.AISLES):
+            t=g.TAU*i/c.AISLES
+            delta=abs(math.remainder(t,g.TAU/UPPER_OPENINGS))
+            if delta>=UPPER_HALF:continue
+            for k in (0,1):
+                d=c.PODIUM_WIDTH+(j+.25+.5*k)*c.TREAD
+                if q0<d<q1:
+                    result.append({'row':j,'wedge':i,'tread':k,'q_m':d,
+                        'angle_delta_rad':delta,'expected_actual_z_m':c.TOP_Z+c.RISE/2})
+    return result

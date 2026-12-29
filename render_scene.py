@@ -637,7 +637,7 @@ if args.articulated_arcade:
     aq.update(actual_articulated_pier_hits=faces,actual_articulated_return_hits=returns,actual_transverse_band_hits=bands)
 if args.arena_cavea:
     q=audit["cavea_pilot"]
-    ground=0;clear=0;podium=0;gate=0;seats=0;seatstone=0;seatjoint=0;seatfails=[];seatjoint_locations=[];stairs=0;replacement_support=0;eyes=[]
+    ground=0;clear=0;podium=0;gate=0;seats=0;seatstone=0;seatjoint=0;seatfails=[];seatjoint_locations=[];stairs=0;replacement_support=0;threshold_overlap_hits=[];unchanged_stair_failures=[];eyes=[]
     # Arena support across center and 8 concentric sets.
     for k in range(1,9):
         for i in range(40):
@@ -656,6 +656,7 @@ if args.arena_cavea:
         if hit and obj.name.startswith("cavea_"):podium+=1
     for t in (0.,math.pi):
         if not ray(cavea.point(t,-1.,1.5),cavea.point(t,3.6,1.5))[0]:gate+=1
+    expected_threshold_overlaps={(p["row"],p["wedge"],p["tread"]):p["expected_actual_z_m"] for p in access20.expected_upper_threshold_overlap()} if args.spectator_access else {}
     # Each row in each of 16 wedges has visible physically supported
     # stone slab at its center; both intermediate stair treads also checked.
     for j in range(cavea.ROWS):
@@ -684,6 +685,9 @@ if args.arena_cavea:
                     continue
                 hit,loc,n,ii,obj,_=ray(cavea.point(t,d,z+.8),cavea.point(t,d,z-.6))
                 if hit and obj.name.startswith("cavea_marble") and abs(loc.z-z)<.024:stairs+=1
+                elif (j,i,k) in expected_threshold_overlaps and hit and obj.name.startswith("cavea_marble") and abs(loc.z-expected_threshold_overlaps[(j,i,k)])<.024:
+                    threshold_overlap_hits.append({"row":j,"wedge":i,"tread":k,"expected_actual_z_m":expected_threshold_overlaps[(j,i,k)],"actual_z_m":float(loc.z)})
+                else:unchanged_stair_failures.append({"row":j,"wedge":i,"tread":k,"hit":bool(hit),"expected_z":z,"actual_z":float(loc.z) if hit else None,"object":obj.name if hit else None})
     for c in cavea.cameras():
         x,y,z=c["position"];hit,loc,*_=ray((x,y,z),(x,y,-.8))
         assert hit and 1.60<=z-loc.z<=1.70
@@ -699,7 +703,8 @@ if args.arena_cavea:
     predicted={(x["row"],x["wedge"]) for x in q["predicted_joint_midpoints_from_original_stone_layout"]}
     observed={(x["row"],x["wedge"]) for x in seatjoint_locations}
     assert len(predicted)==20
-    assert seats==cavea.ROWS*cavea.AISLES and stairs+replacement_support==cavea.ROWS*cavea.AISLES*2 and stairs==q["count"]["aisle_treads"] and replacement_support==q["count"].get("replaced_aisle_treads",0) and observed==predicted,(seats,seatstone,seatjoint,stairs,seatfails,seatjoint_locations,sorted(predicted),sorted(observed))
+    actual_threshold={(p["row"],p["wedge"],p["tread"]) for p in threshold_overlap_hits}
+    assert not unchanged_stair_failures and actual_threshold==set(expected_threshold_overlaps) and seats==cavea.ROWS*cavea.AISLES and stairs+replacement_support+len(threshold_overlap_hits)==cavea.ROWS*cavea.AISLES*2 and stairs+len(threshold_overlap_hits)==q["count"]["aisle_treads"] and replacement_support==q["count"].get("replaced_aisle_treads",0) and observed==predicted,(seats,seatstone,seatjoint,stairs,replacement_support,seatfails,unchanged_stair_failures,threshold_overlap_hits,sorted(expected_threshold_overlaps),seatjoint_locations,sorted(predicted),sorted(observed))
     q["legacy_marble_count_gate_669_passed"]=legacy_marble_count_gate
     q["independent_joint_geometry_match"]=True
 
@@ -707,6 +712,9 @@ if args.arena_cavea:
       actual_podium_wall_hits=podium,actual_gate_apertures=gate,actual_seat_midpoint_support=seats,actual_seat_stone_hits=seatstone,actual_seat_joint_hits=seatjoint,actual_seat_joint_locations=seatjoint_locations,actual_aisle_tread_support=stairs,actual_eye_heights=eyes)
     if args.spectator_access:
         q["actual_replaced_tread_floor_support"]=replacement_support
+        q["legacy_expected_992_uncovered_stairs_gate_passed"]=(stairs==q["count"]["aisle_treads"])
+        q["predicted_threshold_overlaps"]=access20.expected_upper_threshold_overlap()
+        q["actual_threshold_overlap_hits"]=threshold_overlap_hits
 if args.spectator_access:
     q=audit["cavea_pilot"];support=0;head=0;shoulder=0
     failures=[]
