@@ -20,4 +20,21 @@ Only the selected derived images (full 1024×1024 resolution) and hash ledger ar
 
 The CP1 wide-context raw render has conspicuous sky visible through third-tier openings. `evaluate_cp2.py` defines seven fixed small pixel patches at 640×480, based only on CP1 (not candidate renders). The next exact same-pose, same-exposure, same-sample comparison tests whether genuine interior geometry removes this visible-sky defect. Pixel brightness is descriptive, not ground-truth historical accuracy.
 
-CP2 pure geometry validates 240 exterior arches, 480 inner arches, 40 attic windows, 6 annular vaults, 80/160 new capital reliefs, 80 illustrative cippi, 6,374 paving blocks, 26,440 bevelled ashlar fronts, 943,312 vertices and 1,546,248 triangles. CP1 variant regeneration is numerically identical to the original geometry. A matched rendered result and actual Blender ray checks will be recorded after execution. 
+CP2 pure geometry validates 240 exterior arches, 480 inner arches, 40 attic windows, 6 annular vaults, 80/160 new capital reliefs, 80 illustrative cippi, 6,374 paving blocks, 26,440 bevelled ashlar fronts, 943,312 vertices and 1,546,248 triangles. CP1 variant regeneration is numerically identical to the original geometry. The matched actual rendered result is now verified. 
+
+## Actual result and selection
+
+The bounded Blender CPU run generated all 20 meshes with no validation
+corrections. 480 actual scene rays passed (six groups of 80). Third-order
+occlusion is now visible from the exact CP1 wide-context view with identical
+render settings. All seven predeclared fixed samples darkened, with mean
+encoded luminance declining from 0.79377 to 0.16639. This indicates that the
+previous visible sky has been replaced by shaded volumetric surfaces, not
+a measure of truth to the historical scene. The raw PNG, actual build audit
+and numerical comparison are linked in README. Render duration 46.76s;
+displayed Cycles peak 836.5 MiB on one CPU thread. The visual comparison
+also exposes ongoing limitations: uniform finish, unpopulated and
+topographically incomplete surroundings, low-sample noise, simple attic
+decorations, and lack of a separately verified close-range CP2 view.
+The candidate is selected as a physical depth improvement, not a
+photorealistic deliverable.

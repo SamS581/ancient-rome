@@ -1,0 +1,176 @@
+{
+  "view": {
+    "name": "wide-context",
+    "position": [
+      156.28067789453647,
+      -40.174628861465294,
+      1.13
+    ],
+    "look_at": [
+      0.0,
+      0.0,
+      21.0
+    ],
+    "fov": 74
+  },
+  "fixed_boxes": [
+    {
+      "box": [
+        226,
+        137,
+        233,
+        146
+      ],
+      "before_encoded_rgb": [
+        0.700280112044818,
+        0.7370681605975724,
+        0.779333955804544
+      ],
+      "after_encoded_rgb": [
+        0.1643946467475879,
+        0.15736072206660442,
+        0.13837535014005603
+      ],
+      "before_encoded_luma": 0.7322986118892001,
+      "after_encoded_luma": 0.1574853906006847
+    },
+    {
+      "box": [
+        260,
+        137,
+        267,
+        146
+      ],
+      "before_encoded_rgb": [
+        0.7393713040771864,
+        0.7757236227824462,
+        0.8168067226890756
+      ],
+      "after_encoded_rgb": [
+        0.21419234360410833,
+        0.2118269530034236,
+        0.19190787426081543
+      ],
+      "before_encoded_luma": 0.7709613196389666,
+      "after_encoded_luma": 0.21089167755991287
+    },
+    {
+      "box": [
+        298,
+        137,
+        305,
+        146
+      ],
+      "before_encoded_rgb": [
+        0.758169934640523,
+        0.787177093059446,
+        0.8252100840336134
+      ],
+      "after_encoded_rgb": [
+        0.18450046685340804,
+        0.17354497354497353,
+        0.15007780890133832
+      ],
+      "before_encoded_luma": 0.7837561531279179,
+      "after_encoded_luma": 0.17417978213507623
+    },
+    {
+      "box": [
+        337,
+        137,
+        344,
+        146
+      ],
+      "before_encoded_rgb": [
+        0.7757858699035171,
+        0.801058201058201,
+        0.8331154684095861
+      ],
+      "after_encoded_rgb": [
+        0.1424214130096483,
+        0.12953625894802365,
+        0.10650482415188298
+      ],
+      "before_encoded_luma": 0.7979998381574852,
+      "after_encoded_luma": 0.13061277310924368
+    },
+    {
+      "box": [
+        376,
+        137,
+        383,
+        146
+      ],
+      "before_encoded_rgb": [
+        0.7955182072829132,
+        0.8153750389044506,
+        0.841518829754124
+      ],
+      "after_encoded_rgb": [
+        0.13619670090258323,
+        0.12530345471521942,
+        0.10507314036725801
+      ],
+      "before_encoded_luma": 0.8130410582010582,
+      "after_encoded_luma": 0.12615873015873014
+    },
+    {
+      "box": [
+        414,
+        137,
+        421,
+        146
+      ],
+      "before_encoded_rgb": [
+        0.8129474011826953,
+        0.8276999688764395,
+        0.8501089324618736
+      ],
+      "after_encoded_rgb": [
+        0.1762215997510115,
+        0.16483037659508248,
+        0.14198568316215376
+      ],
+      "before_encoded_luma": 0.8261815001556178,
+      "after_encoded_luma": 0.16560276377217553
+    },
+    {
+      "box": [
+        452,
+        137,
+        459,
+        146
+      ],
+      "before_encoded_rgb": [
+        0.8221599751011516,
+        0.8332399626517274,
+        0.8509803921568627
+      ],
+      "after_encoded_rgb": [
+        0.20560224089635856,
+        0.20031123560535327,
+        0.1771553065670713
+      ],
+      "before_encoded_luma": 0.8321652163087456,
+      "after_encoded_luma": 0.19976424525365702
+    }
+  ],
+  "mean_before_encoded_luma": 0.7937719567827131,
+  "mean_after_encoded_luma": 0.16638505179849716,
+  "mean_reduction": 0.6273869049842159,
+  "fractional_reduction": 0.7903868354421554,
+  "matched_render_settings": {
+    "view": "wide-context",
+    "resolution": [
+      640,
+      480
+    ],
+    "samples": 12,
+    "denoised": false,
+    "seconds": 46.75575294700002,
+    "exposure": -0.85,
+    "sun_energy": 2.8,
+    "world_strength": 0.4
+  },
+  "limits": "Fixed samples of rendered arcade brightness only. Lower brightness plus geometry ray tests support reduced visible sky; does not establish exact ancient architecture, physical radiometry or realism."
+}

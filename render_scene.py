@@ -1,7 +1,7 @@
 """Build the first Ancient Rome exterior scene with Blender 4.3+.
 
 Run: blender -b --factory-startup --python-exit-code 1 --python render_scene.py -- --render --view east-approach
-No network, plugins, stock assets, textures or music. Material colors are illustrative, not measurements.
+No network, plugins, proprietary assets or music. CP2 uses bundled, hash-verified generic CC0 material maps; colors are illustrative, not measurements.
 """
 import argparse, hashlib, json, math, os, sys, time
 from pathlib import Path
@@ -150,7 +150,7 @@ model=g.Scene(args.variant).build();audit=g.validate(model)
 audit["material_map_names"]=sorted(material_images)
 # One batched mesh/material, not thousands of Blender objects.
 audit['blender_meshes']=len(model.mesh)
-coll=bpy.data.collections.new("Colosseum — CP1 archaeological exterior")
+coll=bpy.data.collections.new("Colosseum — " + args.variant.upper() + " archaeological exterior")
 scene.collection.children.link(coll)
 changed=0
 for name,batch in model.mesh.items():
