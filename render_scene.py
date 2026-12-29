@@ -15,6 +15,8 @@ import cp8_paving as paving8
 import cp8_material as mat8
 import cp11_gatti as gatti
 import cp11_gatti_materials as gmat
+import cp12_oppian as opp
+import cp12_material as opmat
 
 # Fixed view from the earlier CP4 material experiment, whose raw CP3
 # baseline is independently preserved on the rejected CP4 branch.
@@ -36,6 +38,10 @@ P.add_argument("--cp8-second-view",action="store_true",help="Render translated C
 P.add_argument("--gatti-context",action="store_true",help="Independent optional original-1895 eastern road, five cippi and north portico interpretation")
 P.add_argument("--compare-gatti",action="store_true",help="Restore exact CP8 geometry for matched view, without independent Gatti context")
 P.add_argument("--gatti-second-view",action="store_true",help="Render translated Gatti camera after exact matched pair")
+P.add_argument("--oppian-context",action="store_true",help="Optional source-constrained Oppian terrace hypothesis behind CP11")
+P.add_argument("--oppian-earth",action="store_true",help="Separate optional plausible mineral-earth surface; included in matched baseline restoration")
+P.add_argument("--compare-oppian",action="store_true",help="Restore exact CP11 with same camera/light")
+P.add_argument("--oppian-second-view",action="store_true",help="Render translated CP12 after matched baseline")
 P.add_argument("--out",default="out")
 P.add_argument("--samples",default=12,type=int)
 P.add_argument("--width",default=640,type=int)
@@ -90,6 +96,10 @@ assert not args.cp8_second_view or (args.cp8_paving and args.render)
 assert not args.gatti_context or (args.context and args.cp8_paving and args.variant=="cp5")
 assert not args.compare_gatti or (args.gatti_context and args.render)
 assert not args.gatti_second_view or (args.gatti_context and args.render)
+assert not args.oppian_context or args.gatti_context
+assert not args.oppian_earth or args.oppian_context
+assert not args.compare_oppian or (args.oppian_context and args.render)
+assert not args.oppian_second_view or (args.oppian_context and args.render)
 cp8_bundle=mat8.load() if args.cp8_paving else None
 gatti_bundle=gmat.load() if args.gatti_context else None
 material_images={}
@@ -115,6 +125,7 @@ if args.context:
         material_images[name]=im
 
 def stone_material(name):
+    if name.startswith("oppian_"):return opmat.make(name,cp8_bundle,gatti_bundle)
     if name.startswith("gatti_original_cippus_"):return stone_material("travertine_"+name[-1])
     if name.startswith("gatti_"):return gmat.make(name,cp8_bundle,gatti_bundle,((1.,0.),(0.,1.)))
     mat=bpy.data.materials.new(name)
@@ -259,6 +270,11 @@ if args.gatti_context:
     for name,b in ga.mesh.items():model.mesh[name].indexed(b.v,b.f)
     audit["gatti_context"]=gaudit
     del ga
+if args.oppian_context:
+    batches,op_audit=opp.build()
+    for name,b in batches.items():model.mesh[name].indexed(b.v,b.f)
+    audit["oppian_context"]=op_audit
+    del batches
 if args.cp8_paving:
     cp8_batches,cp8_audit=paving8.build()
     assert set(cp8_batches)=={k for k in model.mesh if k.startswith("paving_")}
@@ -270,6 +286,7 @@ coll=bpy.data.collections.new("Colosseum — " + args.variant.upper() + " archae
 scene.collection.children.link(coll)
 changed=0
 cp8_originals={}
+cp12_original_earth=None
 for name,batch in model.mesh.items():
     m=bpy.data.meshes.new(name)
     m.from_pydata(batch.v,[],batch.f)
@@ -282,6 +299,9 @@ for name,batch in model.mesh.items():
             face.use_smooth=abs(face.normal.z)<.95
     obj=bpy.data.objects.new(name,m);coll.objects.link(obj)
     obj.data.materials.append(stone_material(name))
+    if args.oppian_earth and name=="earth":
+        cp12_original_earth=obj.data.materials[0]
+        obj.data.materials[0]=opmat.make("oppian_earth",cp8_bundle,gatti_bundle)
     if args.gatti_context and name.startswith("gatti_original_cippus_"):
         obj.hide_viewport=True;obj.hide_render=True
     if args.cp8_paving and name in cp8_batches:
@@ -450,6 +470,16 @@ if args.gatti_context:
     assert north_ground==69 and north_paved>=60,(north_ground,north_paved)
     q["actual_northern_road_ground_hits"]=north_ground
     q["actual_northern_road_stone_hits"]=north_paved
+if args.oppian_context:
+    q=audit["oppian_context"];ground=0;clear=0
+    for v,zz in opp.probes():
+        a=opp.xyz(0,v,zz+1.65);b=opp.xyz(0,v,zz-.40)
+        hit,loc,normal,index,obj,matrix=ray(a,b)
+        if hit and abs(loc.z-zz)<.035 and obj.name.startswith("oppian_"):ground+=1
+        if not ray(opp.xyz(-.45,v,zz+1.65),opp.xyz(.45,v,zz+1.65))[0]:clear+=1
+    assert ground==len(opp.probes()) and clear==len(opp.probes()),(ground,clear)
+    q["actual_stair_support_hits"]=ground;q["actual_stair_eye_clearance"]=clear
+    q["earth_material_option"]=args.oppian_earth
 audit["camera_views"]=CAMERAS
 audit["build_seconds"]=time.monotonic()-start
 scene.render.engine='CYCLES';scene.cycles.device='CPU'
@@ -512,6 +542,26 @@ if args.gatti_second_view:
     scene.render.filepath=str((out/"gatti-road-translated.png").resolve())
     t=time.monotonic();bpy.ops.render.render(write_still=True)
     audit["gatti_translated_render"]=dict(audit["render"],view="gatti-road-translated",seconds=time.monotonic()-t)
+    (out/"physical-audit.json").write_text(json.dumps(audit,indent=2))
+    scene.camera=bpy.data.objects[args.view]
+if args.compare_oppian:
+    hidden=[]
+    for ob in coll.objects:
+        if ob.name.startswith("oppian_"):ob.hide_render=True;hidden.append(ob.name)
+    assert len(hidden)==len(audit["oppian_context"]["mesh_stats"])
+    if args.oppian_earth:bpy.data.objects["earth"].data.materials[0]=cp12_original_earth
+    bpy.context.view_layer.update()
+    scene.render.filepath=str((out/(args.view+"-cp11-baseline.png")).resolve())
+    t=time.monotonic();bpy.ops.render.render(write_still=True)
+    (out/"oppian-baseline-audit.json").write_text(json.dumps({"camera":next(q for q in CAMERAS if q["name"]==args.view),"render":dict(audit["render"],seconds=time.monotonic()-t),"hidden_context_objects":hidden,"restored_earth_material":bool(args.oppian_earth),"cp11_gatti_retained":True},indent=2))
+    for name in hidden:bpy.data.objects[name].hide_render=False
+    if args.oppian_earth:bpy.data.objects["earth"].data.materials[0]=opmat.make("oppian_earth",cp8_bundle,gatti_bundle)
+    bpy.context.view_layer.update()
+if args.oppian_second_view:
+    scene.camera=bpy.data.objects["gatti-road-translated"]
+    scene.render.filepath=str((out/"oppian-translated.png").resolve())
+    t=time.monotonic();bpy.ops.render.render(write_still=True)
+    audit["oppian_translated_render"]=dict(audit["render"],view="gatti-road-translated",seconds=time.monotonic()-t)
     (out/"physical-audit.json").write_text(json.dumps(audit,indent=2))
     scene.camera=bpy.data.objects[args.view]
 if args.compare_context:

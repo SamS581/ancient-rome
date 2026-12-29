@@ -1,0 +1,208 @@
+{
+  "selected": false,
+  "no_rejected_work_dependency": true,
+  "count": {
+    "inferred_treads": 106,
+    "inferred_recessed_arch_bays": 36,
+    "physical_leaf_blades": 8280,
+    "generic_garden_trees": 8,
+    "rear_bath_mass_volumes_inferred": 3,
+    "inferred_stair_foot_pavers": 121
+  },
+  "mesh_stats": {
+    "oppian_stair": {
+      "vertices": 1824,
+      "faces": 1368,
+      "triangles": 2736
+    },
+    "oppian_stair_nosing": {
+      "vertices": 848,
+      "faces": 636,
+      "triangles": 1272
+    },
+    "oppian_brick": {
+      "vertices": 1696,
+      "faces": 1272,
+      "triangles": 2544
+    },
+    "oppian_cap": {
+      "vertices": 936,
+      "faces": 702,
+      "triangles": 1404
+    },
+    "oppian_archstone": {
+      "vertices": 5184,
+      "faces": 3888,
+      "triangles": 7776
+    },
+    "oppian_plaster": {
+      "vertices": 5658,
+      "faces": 4236,
+      "triangles": 8466
+    },
+    "oppian_bark": {
+      "vertices": 992,
+      "faces": 656,
+      "triangles": 1664
+    },
+    "oppian_leaf2": {
+      "vertices": 8648,
+      "faces": 2162,
+      "triangles": 4324
+    },
+    "oppian_leaf0": {
+      "vertices": 8100,
+      "faces": 2025,
+      "triangles": 4050
+    },
+    "oppian_leaf1": {
+      "vertices": 8244,
+      "faces": 2061,
+      "triangles": 4122
+    },
+    "oppian_leaf3": {
+      "vertices": 8128,
+      "faces": 2032,
+      "triangles": 4064
+    },
+    "oppian_tile0": {
+      "vertices": 672,
+      "faces": 168,
+      "triangles": 336
+    },
+    "oppian_tile1": {
+      "vertices": 672,
+      "faces": 168,
+      "triangles": 336
+    },
+    "oppian_tile2": {
+      "vertices": 664,
+      "faces": 166,
+      "triangles": 332
+    },
+    "oppian_shadow": {
+      "vertices": 72,
+      "faces": 54,
+      "triangles": 108
+    }
+  },
+  "source_anchor": {
+    "phase": "late Flavian ca. 95\u201396 CE; location and chronology supported; terrace architecture inferred",
+    "primary_sources": [
+      "https://www.sovraintendenzaroma.it/node/2316",
+      "https://formaurbis.stanford.edu/fragment_110.html",
+      "https://commons.wikimedia.org/wiki/File:Rodolfo_Lanciani_-_Forma_Urbis_Romae_-_Tavola_29.jpg",
+      "https://commons.wikimedia.org/wiki/File:Rodolfo_Lanciani_-_Forma_Urbis_Romae_-_Tavola_30.jpg"
+    ],
+    "origin_m": [
+      74.05297320105413,
+      109.69223961197994
+    ],
+    "axis_u": [
+      0.9425272616297526,
+      0.33412925804951543
+    ],
+    "axis_v": [
+      -0.33412925804951543,
+      0.9425272616297526
+    ],
+    "anchor_local_m": {
+      "stair_base": [
+        74.05297320105413,
+        109.69223961197994
+      ],
+      "stair_lower_landing": [
+        67.55776718676921,
+        125.42561424704022
+      ],
+      "stair_upper_landing": [
+        66.47376822270884,
+        130.08168521520858
+      ],
+      "stair_top": [
+        57.54176148180739,
+        153.24045673516017
+      ],
+      "terrace_front_left": [
+        9.533030026910296,
+        112.07265141002924
+      ],
+      "terrace_front_right": [
+        124.13009311179525,
+        152.69771682935442
+      ],
+      "rear_left": [
+        -13.227285910256052,
+        211.12310872622783
+      ],
+      "rear_right": [
+        78.16925711167994,
+        243.5625157166303
+      ],
+      "bath_body_center": [
+        40.16994274589632,
+        202.8048712052693
+      ],
+      "front_terrace_center": [
+        54.49118268840896,
+        160.93099411044503
+      ]
+    },
+    "map_picks": {
+      "stair_base": [
+        475,
+        972
+      ],
+      "stair_lower_landing": [
+        474,
+        900
+      ],
+      "stair_upper_landing": [
+        477,
+        880
+      ],
+      "stair_top": [
+        478,
+        775
+      ],
+      "terrace_front_left": [
+        225,
+        862
+      ],
+      "terrace_front_right": [
+        739,
+        881
+      ],
+      "rear_left": [
+        290,
+        437
+      ],
+      "rear_right": [
+        700,
+        452
+      ],
+      "bath_body_center": [
+        487,
+        553
+      ],
+      "front_terrace_center": [
+        478,
+        740
+      ]
+    },
+    "registration": "CP6 source-only Lanciani sheet registration; 8 reserved ideal ellipse trace median 0.489m, maximum2.499m; retrospective plan not geodetic precision",
+    "reported_rise_m_approx": 18,
+    "source_scope": "80 CE dedication, Oppian slope, large access stairs, vaulted approach, terraced platform with probable garden; later Hadrianic/third century additions excluded; exact Flavian elevations and design inferred"
+  },
+  "measured_staircase": false,
+  "measured_terrace_grade": false,
+  "inferred_vertical_rise_m": 18.0,
+  "nominal_terrace_m": [
+    120,
+    105
+  ],
+  "constrained_stair_run_m": 46.56,
+  "vertices": 52338,
+  "triangles": 43534,
+  "predeclared_stair_ray_pairs": 108
+}
