@@ -15,6 +15,8 @@ import cp8_paving as paving8
 import cp8_material as mat8
 import cp11_gatti as gatti
 import cp11_gatti_materials as gmat
+import cp13_north as north
+import cp13_material as nmat
 
 # Fixed view from the earlier CP4 material experiment, whose raw CP3
 # baseline is independently preserved on the rejected CP4 branch.
@@ -22,7 +24,7 @@ CP5_NEAR={'name':'stone-terrace-detail','position':g.walk_point(44.70*g.PITCH,5.
           'look_at':g.map_oval(45.55*g.PITCH,0,3.4),'fov':76}
 CAMERAS=g.camera_targets()+ctx.cameras()+[CP5_NEAR,
     {'name':'cornice-upward','position':g.walk_point(45.0*g.PITCH,4.8),
-     'look_at':g.map_oval(45.50*g.PITCH,0,8.7),'fov':75}]+paving8.cameras()+gatti.cameras()
+     'look_at':g.map_oval(45.50*g.PITCH,0,8.7),'fov':75}]+paving8.cameras()+gatti.cameras()+north.cameras()
 
 P=argparse.ArgumentParser()
 P.add_argument("--render",action="store_true")
@@ -36,6 +38,9 @@ P.add_argument("--cp8-second-view",action="store_true",help="Render translated C
 P.add_argument("--gatti-context",action="store_true",help="Independent optional original-1895 eastern road, five cippi and north portico interpretation")
 P.add_argument("--compare-gatti",action="store_true",help="Restore exact CP8 geometry for matched view, without independent Gatti context")
 P.add_argument("--gatti-second-view",action="store_true",help="Render translated Gatti camera after exact matched pair")
+P.add_argument("--north-portal",action="store_true",help="Independent source-constrained northern portal and cladding")
+P.add_argument("--compare-north",action="store_true",help="Actual same-pose restore of CP11 original north aperture")
+P.add_argument("--north-second-view",action="store_true",help="Render translated northern portal after matched pair")
 P.add_argument("--out",default="out")
 P.add_argument("--samples",default=12,type=int)
 P.add_argument("--width",default=640,type=int)
@@ -90,6 +95,9 @@ assert not args.cp8_second_view or (args.cp8_paving and args.render)
 assert not args.gatti_context or (args.context and args.cp8_paving and args.variant=="cp5")
 assert not args.compare_gatti or (args.gatti_context and args.render)
 assert not args.gatti_second_view or (args.gatti_context and args.render)
+assert not args.north_portal or args.gatti_context
+assert not args.compare_north or (args.north_portal and args.render)
+assert not args.north_second_view or (args.north_portal and args.render)
 cp8_bundle=mat8.load() if args.cp8_paving else None
 gatti_bundle=gmat.load() if args.gatti_context else None
 material_images={}
@@ -115,6 +123,8 @@ if args.context:
         material_images[name]=im
 
 def stone_material(name):
+    if name.startswith("north_original_travertine_") or name.startswith("north_new_travertine_"):return stone_material("travertine_"+name[-1])
+    if name.startswith("north_"):return nmat.make(name,cp8_bundle,material_images["meta-marble-color.jpg"])
     if name.startswith("gatti_original_cippus_"):return stone_material("travertine_"+name[-1])
     if name.startswith("gatti_"):return gmat.make(name,cp8_bundle,gatti_bundle,((1.,0.),(0.,1.)))
     mat=bpy.data.materials.new(name)
@@ -246,7 +256,7 @@ def stone_material(name):
     return mat
 
 start=time.monotonic()
-model=g.Scene(args.variant,split_east_cippi=args.gatti_context).build();audit=g.validate(model)
+model=g.Scene(args.variant,split_east_cippi=args.gatti_context,split_north_portal=args.north_portal).build();audit=g.validate(model)
 if args.context:
     context_audit=ctx.build(model,arch=False)
     audit["context_variant"]="cp3-candidate"
@@ -259,6 +269,11 @@ if args.gatti_context:
     for name,b in ga.mesh.items():model.mesh[name].indexed(b.v,b.f)
     audit["gatti_context"]=gaudit
     del ga
+if args.north_portal:
+    nb,na=north.build()
+    for name,b in nb.items():model.mesh[name].indexed(b.v,b.f)
+    audit["north_portal"]=na
+    del nb
 if args.cp8_paving:
     cp8_batches,cp8_audit=paving8.build()
     assert set(cp8_batches)=={k for k in model.mesh if k.startswith("paving_")}
@@ -282,6 +297,8 @@ for name,batch in model.mesh.items():
             face.use_smooth=abs(face.normal.z)<.95
     obj=bpy.data.objects.new(name,m);coll.objects.link(obj)
     obj.data.materials.append(stone_material(name))
+    if args.north_portal and name.startswith("north_original_"):
+        obj.hide_viewport=True;obj.hide_render=True
     if args.gatti_context and name.startswith("gatti_original_cippus_"):
         obj.hide_viewport=True;obj.hide_render=True
     if args.cp8_paving and name in cp8_batches:
@@ -450,6 +467,33 @@ if args.gatti_context:
     assert north_ground==69 and north_paved>=60,(north_ground,north_paved)
     q["actual_northern_road_ground_hits"]=north_ground
     q["actual_northern_road_stone_hits"]=north_paved
+if args.north_portal:
+    q=audit["north_portal"];ground=0;stone=0;clear=0
+    for p in north.probes():
+        hit,loc,normal,index,obj,matrix=ray(p,(p[0],p[1],-.15))
+        if hit and -.03<loc.z<.04:
+            ground+=1
+            if obj.name.startswith("north_floor_"):stone+=1
+    assert ground==len(north.probes()) and stone>=43,(ground,stone)
+    for s in (-.80,0.,.80):
+        for i in range(55):
+            a=g.map_oval(north.S+s,.40-i*.20,1.66);b=g.map_oval(north.S+s,.40-(i+1)*.20,1.66)
+            if not ray(a,b)[0]:clear+=1
+    assert clear==165,clear
+    wide=0;solid=0
+    for s in (-2.30,-2.20,0.,2.20,2.30):
+        if not ray(g.map_oval(north.S+s,1.05,1.8),g.map_oval(north.S+s,-2.40,1.8))[0]:wide+=1
+    for s in (-2.56,2.56):
+        if ray(g.map_oval(north.S+s,1.05,1.8),g.map_oval(north.S+s,-2.40,1.8))[0]:solid+=1
+    assert wide==5 and solid==2,(wide,solid)
+    q["actual_floor_support_hits"]=ground;q["actual_source_informed_floor_stone_hits"]=stone;q["actual_radial_eye_segments_clear"]=clear
+    q["actual_widened_north_opening_rays"]=wide;q["actual_retained_jamb_rays"]=solid
+    eyes=[]
+    for cam in north.cameras():
+        x,y,z=cam["position"];hit,loc,*_=ray((x,y,z),(x,y,-.6))
+        assert hit and 1.56<=z-loc.z<=1.76,(cam["name"],z-loc.z)
+        eyes.append({"name":cam["name"],"eye_above_ground_m":z-loc.z})
+    q["actual_camera_eye_heights"]=eyes
 audit["camera_views"]=CAMERAS
 audit["build_seconds"]=time.monotonic()-start
 scene.render.engine='CYCLES';scene.cycles.device='CPU'
@@ -512,6 +556,26 @@ if args.gatti_second_view:
     scene.render.filepath=str((out/"gatti-road-translated.png").resolve())
     t=time.monotonic();bpy.ops.render.render(write_still=True)
     audit["gatti_translated_render"]=dict(audit["render"],view="gatti-road-translated",seconds=time.monotonic()-t)
+    (out/"physical-audit.json").write_text(json.dumps(audit,indent=2))
+    scene.camera=bpy.data.objects[args.view]
+if args.compare_north:
+    hidden=[];old=[]
+    for ob in coll.objects:
+        if ob.name.startswith("north_original_"):ob.hide_viewport=False;ob.hide_render=False;old.append(ob.name)
+        elif ob.name.startswith("north_"):ob.hide_render=True;hidden.append(ob.name)
+    assert len(hidden)==len(audit["north_portal"]["mesh_stats"]) and old
+    bpy.context.view_layer.update()
+    scene.render.filepath=str((out/(args.view+"-cp11-baseline.png")).resolve())
+    t=time.monotonic();bpy.ops.render.render(write_still=True)
+    (out/"north-baseline-audit.json").write_text(json.dumps({"camera":next(q for q in CAMERAS if q["name"]==args.view),"render":dict(audit["render"],seconds=time.monotonic()-t),"restored_original_north_batches":old,"hidden_independent_north_batches":hidden,"cp11_gatti_retained":True},indent=2))
+    for name in hidden:bpy.data.objects[name].hide_render=False
+    for name in old:bpy.data.objects[name].hide_viewport=True;bpy.data.objects[name].hide_render=True
+    bpy.context.view_layer.update()
+if args.north_second_view:
+    scene.camera=bpy.data.objects["north-portal-translated"]
+    scene.render.filepath=str((out/"north-portal-translated.png").resolve())
+    t=time.monotonic();bpy.ops.render.render(write_still=True)
+    audit["north_translated_render"]=dict(audit["render"],view="north-portal-translated",seconds=time.monotonic()-t)
     (out/"physical-audit.json").write_text(json.dumps(audit,indent=2))
     scene.camera=bpy.data.objects[args.view]
 if args.compare_context:

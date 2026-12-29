@@ -1,0 +1,17 @@
+{
+  "first_order_original_split_group_position_and_oriented_face_digests_exact": true,
+  "rng_final_states_exact": true,
+  "count_dict_exact": true,
+  "split_group_names": [
+    "north_original_travertine_2",
+    "north_original_travertine_0",
+    "north_original_travertine_3",
+    "north_original_travertine_4",
+    "north_original_travertine_1",
+    "north_original_travertine_5",
+    "north_original_travertine_6"
+  ],
+  "total_original_vertices": 238768,
+  "total_original_faces": 210356,
+  "method": "sum mod 2^256 of SHA256 deterministic point and oriented face tuples aggregated by original material; same RNG and counts"
+}

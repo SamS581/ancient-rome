@@ -73,11 +73,15 @@ class Batch:
         return {"vertices":len(self.v),"faces":len(self.f),"triangles":sum(len(f)-2 for f in self.f)}
 
 class Scene:
-    def __init__(self,variant="cp2",split_east_cippi=False):
+    def __init__(self,variant="cp2",split_east_cippi=False,split_north_portal=False):
         self.split_east_cippi=split_east_cippi
+        self.split_north_portal=split_north_portal
+        self.hero_batch=False
         assert variant in ("cp1","cp2","cp5")
         self.variant=variant
         self.mesh=defaultdict(Batch);self.rng=random.Random(842);self.audit=defaultdict(int)
+    def mesh_for(self,mat):
+        return self.mesh[("north_original_"+mat) if self.hero_batch else mat]
     def stone(self,kind="travertine"):
         return kind+"_"+str(self.rng.randrange(7))
     def poly(self,mat,pts):
@@ -93,7 +97,7 @@ class Scene:
         faces=[tuple(range(k)),tuple(reversed(range(k,k+k)))]
         for i,j in zip(range(k),[*range(1,k),0]):
             faces.append((j,i,k+i,k+j))
-        self.mesh[mat].indexed(front+back,faces)
+        self.mesh_for(mat).indexed(front+back,faces)
     def rect(self,s,x0,x1,z0,z1,d0,d1,mat,join=.013):
         j=min(join,(x1-x0)*.15,(z1-z0)*.15)
         # Tight dressed-ashlar joints are an inferred near-surface study,
@@ -114,7 +118,7 @@ class Scene:
             faces=[(0,1,2,3),(11,10,9,8)]
             for k in (0,4):
                 for i,jj in zip(range(4),[1,2,3,0]):faces.append((k+jj,k+i,k+i+4,k+jj+4))
-            self.mesh[mat].indexed(front+edge+back,faces)
+            self.mesh_for(mat).indexed(front+edge+back,faces)
             self.audit["shallow_beveled_ashlars"]+=1
         else:
             self.extrude(s,[(x0+j,z0+j),(x1-j,z0+j),(x1-j,z1-j),(x0+j,z1-j)],d0,d1,mat)
@@ -270,6 +274,7 @@ class Scene:
             top=z+h+HAUNCH;half=PITCH/2
             for i in range(BAYS):
                 s=i*PITCH;ri=ARCH_R;ro=R
+                self.hero_batch=self.split_north_portal and detail and li==0 and i==20
                 # Plane of the opening is fixed at source width/height; the
                 # 2.4 m measured pier leaves slight model spacing differences.
                 if detail:
@@ -296,6 +301,7 @@ class Scene:
                     self.extrude(s,[(x0+.003,zz0+.008),(x1-.003,zz1+.008),(x1-.003,top-.008),(x0+.003,top-.008)],
                         offset-thickness,offset,self.stone())
                 self.audit["outer_arches" if detail else "inner_arches"]+=1
+                self.hero_batch=False
                 if li>0:
                     self.rect(s,-ri,ri,z,z+.57,offset-.5,offset+.04,self.stone(),join=.006)
                 if detail:

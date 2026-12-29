@@ -1,0 +1,130 @@
+{
+  "selected": false,
+  "source_ratio": 1.1486486486486487,
+  "modeled_adjacent_width_m": 4.2,
+  "modeled_north_clear_width_m": 4.824324324324325,
+  "width_surveyed": false,
+  "source_caveats": "Coner antiquarian relative measurement, exact Flavian aperture/grade uncertain; panels and stone finish inference",
+  "count": {
+    "substantial_travertine_blocks": 291,
+    "thickness_45cm": 233,
+    "thickness_90cm": 58,
+    "unfigured_stucco_panel_frames": 15,
+    "inferred_rosette_junctions": 8,
+    "clad_jamb_modules": 6,
+    "interior_clad_jamb_modules": 4
+  },
+  "mesh_stats": {
+    "north_new_travertine_5": {
+      "vertices": 156,
+      "faces": 122,
+      "triangles": 244
+    },
+    "north_new_travertine_6": {
+      "vertices": 256,
+      "faces": 202,
+      "triangles": 404
+    },
+    "north_new_travertine_3": {
+      "vertices": 248,
+      "faces": 198,
+      "triangles": 396
+    },
+    "north_new_travertine_1": {
+      "vertices": 156,
+      "faces": 124,
+      "triangles": 248
+    },
+    "north_new_travertine_2": {
+      "vertices": 84,
+      "faces": 66,
+      "triangles": 132
+    },
+    "north_new_travertine_0": {
+      "vertices": 124,
+      "faces": 98,
+      "triangles": 196
+    },
+    "north_new_travertine_4": {
+      "vertices": 120,
+      "faces": 94,
+      "triangles": 188
+    },
+    "north_floor_6": {
+      "vertices": 492,
+      "faces": 410,
+      "triangles": 820
+    },
+    "north_floor_1": {
+      "vertices": 540,
+      "faces": 450,
+      "triangles": 900
+    },
+    "north_floor_0": {
+      "vertices": 564,
+      "faces": 470,
+      "triangles": 940
+    },
+    "north_floor_5": {
+      "vertices": 480,
+      "faces": 400,
+      "triangles": 800
+    },
+    "north_floor_3": {
+      "vertices": 516,
+      "faces": 430,
+      "triangles": 860
+    },
+    "north_floor_2": {
+      "vertices": 432,
+      "faces": 360,
+      "triangles": 720
+    },
+    "north_floor_4": {
+      "vertices": 468,
+      "faces": 390,
+      "triangles": 780
+    },
+    "north_stucco_base": {
+      "vertices": 332,
+      "faces": 83,
+      "triangles": 166
+    },
+    "north_stucco_trim": {
+      "vertices": 5976,
+      "faces": 4540,
+      "triangles": 8824
+    },
+    "north_stucco_inner": {
+      "vertices": 3840,
+      "faces": 2880,
+      "triangles": 5760
+    },
+    "north_marble_dark": {
+      "vertices": 128,
+      "faces": 96,
+      "triangles": 192
+    },
+    "north_marble_light": {
+      "vertices": 80,
+      "faces": 60,
+      "triangles": 120
+    },
+    "north_plaster_white": {
+      "vertices": 160,
+      "faces": 120,
+      "triangles": 240
+    },
+    "north_plaster_red": {
+      "vertices": 80,
+      "faces": 60,
+      "triangles": 120
+    }
+  },
+  "vertices": 15232,
+  "triangles": 23050,
+  "predeclared_floor_support_hits": 48,
+  "predeclared_clear_segments": 165,
+  "predeclared_width_hits": 5,
+  "predeclared_jamb_hits": 2
+}
