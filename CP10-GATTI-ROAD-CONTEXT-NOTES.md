@@ -116,3 +116,39 @@ blender -b -noaudio --factory-startup -t 1 --python-exit-code 1 \
 ```
 
 Actual rendered validation pending; candidate unselected.
+
+## Actual matched and translated result
+
+All three actual un-denoised 640×480 eight-sample views completed,
+one CPU thread. Candidate 17.99s, CP8 baseline 18.17s, translated
+18.73s; displayed peak 1206.38 MiB, zero mesh validation repairs.
+Exact camera/illumination/sample parameters for fixed A/B are
+independent of the translated image.
+
+All previous CP8 and CP9 physical checks passed; 101/101 new road
+support points and 99 actual new perimeter road stone hits, 100/100
+clear eye segments, four portico clear openings plus four rear wall
+hits. 40/40 actual cippi recessed-socket depth rays hit the physical
+stone backing at depths 0.09376–0.09440m. Exact new camera eye
+heights are 1.644 and 1.642m above actual road surface. Socket depth
+is geometry validation of our inferred detail, **not** proof the
+ancient sockets had this depth.
+
+The fixed candidate visibly replaces the previously bare foreground
+with articulated polygonal road, more complete rounded stone cippi
+and the distant physical portico. The translated view confirms the
+actual 3D road/cippi/architecture. This is a genuine localized
+improvement in physical connection to the known excavated road;
+the remainder of the environment is visibly sparse, dark and noisy,
+and not lifelike. The current architecture is incomplete; portico end
+conditions and source-specific ancient finishes remain uncertain.
+The Ludus hypothesis is outside this hero camera but still included
+by the existing optional `--ludus-context` flag, and is not
+independently selected. Keep earlier CP8 selected until scoped
+selection can separate these candidate parts.
+
+- [Actual three-view comparison](proof/cp10-candidate/comparison.jpg)
+- [Original candidate](proof/cp10-candidate/gatti-road-portico.png)
+- [Original CP8 baseline](proof/cp10-candidate/gatti-road-portico-cp8-baseline.png)
+- [Original translated view](proof/cp10-candidate/gatti-road-translated.png)
+- [Actual physical audit](proof/cp10-candidate/physical-audit.json)

@@ -1,0 +1,68 @@
+{
+  "matched_pair_equal_render_settings": true,
+  "matched_camera": {
+    "name": "gatti-road-portico",
+    "position": [
+      106.3247397724134,
+      38.768481566838055,
+      1.236
+    ],
+    "look_at": [
+      67.0,
+      96.5,
+      10.0
+    ],
+    "fov": 90
+  },
+  "candidate_render": {
+    "view": "gatti-road-portico",
+    "resolution": [
+      640,
+      480
+    ],
+    "samples": 8,
+    "denoised": false,
+    "seconds": 17.992863972000123,
+    "exposure": -0.65,
+    "sun_energy": 2.8,
+    "world_strength": 0.4,
+    "sun_elevation": 32.0,
+    "sun_azimuth": -135.0
+  },
+  "baseline_render": {
+    "view": "gatti-road-portico",
+    "resolution": [
+      640,
+      480
+    ],
+    "samples": 8,
+    "denoised": false,
+    "seconds": 18.16900093000004,
+    "exposure": -0.65,
+    "sun_energy": 2.8,
+    "world_strength": 0.4,
+    "sun_elevation": 32.0,
+    "sun_azimuth": -135.0
+  },
+  "translated_render": {
+    "view": "gatti-road-translated",
+    "resolution": [
+      640,
+      480
+    ],
+    "samples": 8,
+    "denoised": false,
+    "seconds": 18.727588161999847,
+    "exposure": -0.65,
+    "sun_energy": 2.8,
+    "world_strength": 0.4,
+    "sun_elevation": 32.0,
+    "sun_azimuth": -135.0
+  },
+  "raw_sha256": {
+    "gatti-road-portico-cp8-baseline.png": "20175419d39268bdd9fcc32b86880f175d1069a3491e8527b3fdfd8f17ccbee8",
+    "gatti-road-portico.png": "2b7ce91596082606bdb5a3fa101de105a5428a5619266e22cd10a649420a8329",
+    "gatti-road-translated.png": "02c41b543c7b5b6bade8e6ab136bcbd2b49fe3efe2513c0a286828dc2c785be7"
+  },
+  "visual_review": "Meaningful localized physical roadway and stone-post improvement. Still stark, dark and sparse. CP9 Ludus absent from image but is part of optional candidate flag, not selected independently. Main unchanged pending scoped selection."
+}
