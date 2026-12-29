@@ -1,0 +1,108 @@
+{
+  "selected": false,
+  "source_depths_m": [
+    19.584007538224565,
+    23.942806523171143,
+    28.54732022854708
+  ],
+  "nominal_next_annular_front_m": 34.19500154529694,
+  "rise_m_inferred": 0.9,
+  "count": {
+    "proxy_splice_arch": 1,
+    "sloped_large_floor_blocks": 124,
+    "source_positioned_intermediate_arches": 3,
+    "inferred_clad_side_panels": 10,
+    "inferred_recessed_side_bays": 6,
+    "deep_barrel_shells": 1,
+    "bounded_annular_gallery_segments": 1
+  },
+  "mesh_stats": {
+    "deep_splice": {
+      "vertices": 80,
+      "faces": 60,
+      "triangles": 120
+    },
+    "deep_travertine": {
+      "vertices": 128,
+      "faces": 96,
+      "triangles": 192
+    },
+    "deep_cap": {
+      "vertices": 208,
+      "faces": 156,
+      "triangles": 312
+    },
+    "deep_archstone": {
+      "vertices": 480,
+      "faces": 360,
+      "triangles": 720
+    },
+    "deep_plaster": {
+      "vertices": 728,
+      "faces": 546,
+      "triangles": 1092
+    },
+    "deep_floor_5": {
+      "vertices": 228,
+      "faces": 190,
+      "triangles": 380
+    },
+    "deep_floor_2": {
+      "vertices": 264,
+      "faces": 220,
+      "triangles": 440
+    },
+    "deep_floor_3": {
+      "vertices": 108,
+      "faces": 90,
+      "triangles": 180
+    },
+    "deep_floor_4": {
+      "vertices": 240,
+      "faces": 200,
+      "triangles": 400
+    },
+    "deep_floor_6": {
+      "vertices": 228,
+      "faces": 190,
+      "triangles": 380
+    },
+    "deep_floor_1": {
+      "vertices": 200,
+      "faces": 166,
+      "triangles": 332
+    },
+    "deep_floor_0": {
+      "vertices": 228,
+      "faces": 190,
+      "triangles": 380
+    },
+    "deep_plaster_red": {
+      "vertices": 80,
+      "faces": 60,
+      "triangles": 120
+    },
+    "deep_brick": {
+      "vertices": 112,
+      "faces": 84,
+      "triangles": 168
+    },
+    "deep_vault_plaster": {
+      "vertices": 384,
+      "faces": 288,
+      "triangles": 576
+    }
+  },
+  "vertices": 3696,
+  "triangles": 5792,
+  "existing_proxy_rings_depths_m": [
+    5.8,
+    10.3
+  ],
+  "actual_plan_offsets_m_approx": [
+    7.73531712711808,
+    13.99750200954475
+  ],
+  "not_full_historical_interior": true,
+  "predeclared_floor_probes": 318
+}

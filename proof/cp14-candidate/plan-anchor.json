@@ -1,0 +1,70 @@
+{
+  "source": "George Ledwell Taylor and Edward Cresy, The Architectural Antiquities of Rome, volume II, London 1822, plate CXVI, PDF pp270\u2013271 and text pp273\u2013275",
+  "original_download": "https://upload.wikimedia.org/wikipedia/commons/9/9b/The_architectural_antiquities_of_Rome_%28IA_gri_33125015059856%29.pdf",
+  "license_record": "https://commons.wikimedia.org/wiki/File:The_architectural_antiquities_of_Rome_(IA_gri_33125015059856).pdf",
+  "published_wikimedia_sha1": "36adf19eca98ca5c731e70328c08330dab147be3",
+  "source_status": "Downloaded, visually inspected, and exact published SHA-1 independently verified after recovery.",
+  "scan_transform": "PyMuPDF 2.8px/point, full pages 270 (1302\u00d72016) and271 (1330\u00d72016), origin top-left, x/y pixels",
+  "reported_transverse_diameter_m": 156.4894,
+  "source_nominal_north_width_m": 4.9784,
+  "source_nominal_ordinary_width_m": 4.4196,
+  "picks": [
+    {
+      "page": 270,
+      "x": 1267,
+      "north_outer_y": 358,
+      "south_outer_y": 1631,
+      "ring2_front_y": 420,
+      "ring3_front_y": 472,
+      "intermediate_y": [
+        516,
+        551,
+        589
+      ],
+      "next_corridor_front_y": 632,
+      "px_per_m": 8.134736282457471,
+      "radial_offsets_m": [
+        7.621636135113903,
+        14.013976119402983,
+        19.422879183032205,
+        23.725415710919087,
+        28.396741084053414,
+        33.68271453260015
+      ]
+    },
+    {
+      "page": 271,
+      "x": 21,
+      "north_outer_y": 350,
+      "south_outer_y": 1626,
+      "ring2_front_y": 414,
+      "ring3_front_y": 464,
+      "intermediate_y": [
+        511,
+        547,
+        584
+      ],
+      "next_corridor_front_y": 633,
+      "px_per_m": 8.153906909988793,
+      "radial_offsets_m": [
+        7.848998119122256,
+        13.981027899686518,
+        19.745135893416926,
+        24.160197335423195,
+        28.697899373040748,
+        34.70728855799373
+      ]
+    }
+  ],
+  "mean_radial_offsets_m": [
+    7.73531712711808,
+    13.99750200954475,
+    19.584007538224565,
+    23.942806523171143,
+    28.54732022854708,
+    34.19500154529694
+  ],
+  "scope": "approximate relative reading of nineteenth-century plan near fold; no survey or historical floor grade precision; CP13 proxy inner ring offsets 5.8/10.3m retained in transition; plan suggests deeper true offsets",
+  "source_sha1": "36adf19eca98ca5c731e70328c08330dab147be3",
+  "source_sha256": "f1631fac677f6709c029431ea80cea314904891b6ebc83cc87cb1936b4b96b18"
+}

@@ -73,9 +73,10 @@ class Batch:
         return {"vertices":len(self.v),"faces":len(self.f),"triangles":sum(len(f)-2 for f in self.f)}
 
 class Scene:
-    def __init__(self,variant="cp2",split_east_cippi=False,split_north_portal=False):
+    def __init__(self,variant="cp2",split_east_cippi=False,split_north_portal=False,split_north_backing=False):
         self.split_east_cippi=split_east_cippi
         self.split_north_portal=split_north_portal
+        self.split_north_backing=split_north_backing
         self.hero_batch=False
         assert variant in ("cp1","cp2","cp5")
         self.variant=variant
@@ -431,7 +432,14 @@ class Scene:
                 spring=L["z"]+L["opening"]-ARCH_R-.22
                 self.vault_soffit(-5.8,-2.7,spring)
                 self.vault_soffit(-10.3,-7.75,spring)
-        self.continuous_band(-13,-11.0,-.35,ATTIC_Z-.45 if self.variant in ("cp2","cp5") else 22.7,"vault")
+        if self.split_north_backing:
+            # Split exact original central 4 segments, preserving all
+            # other face geometry. Candidate restores upper support and
+            # introduces ground-level passage at this approximate proxy ring.
+            for i in range(BAYS*3):
+                self.annulus(i*PERIMETER/(BAYS*3),(i+1)*PERIMETER/(BAYS*3),-13,-11.,-.35,ATTIC_Z-.45,"deep_original_vault" if i in (58,59,60,61) else "vault")
+        else:
+            self.continuous_band(-13,-11.0,-.35,ATTIC_Z-.45 if self.variant in ("cp2","cp5") else 22.7,"vault")
         self.continuous_band(-14,-.1,-.42,-.01,"mortar")
         if self.variant in ("cp2","cp5"):
             self.continuous_band(-13,-.12,ATTIC_Z-.35,ATTIC_Z-.1,"vault")

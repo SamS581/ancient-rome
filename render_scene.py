@@ -17,6 +17,7 @@ import cp11_gatti as gatti
 import cp11_gatti_materials as gmat
 import cp13_north as north
 import cp13_material as nmat
+import cp14_gallery as deep
 
 # Fixed view from the earlier CP4 material experiment, whose raw CP3
 # baseline is independently preserved on the rejected CP4 branch.
@@ -24,7 +25,7 @@ CP5_NEAR={'name':'stone-terrace-detail','position':g.walk_point(44.70*g.PITCH,5.
           'look_at':g.map_oval(45.55*g.PITCH,0,3.4),'fov':76}
 CAMERAS=g.camera_targets()+ctx.cameras()+[CP5_NEAR,
     {'name':'cornice-upward','position':g.walk_point(45.0*g.PITCH,4.8),
-     'look_at':g.map_oval(45.50*g.PITCH,0,8.7),'fov':75}]+paving8.cameras()+gatti.cameras()+north.cameras()
+     'look_at':g.map_oval(45.50*g.PITCH,0,8.7),'fov':75}]+paving8.cameras()+gatti.cameras()+north.cameras()+deep.cameras()
 
 P=argparse.ArgumentParser()
 P.add_argument("--render",action="store_true")
@@ -41,6 +42,10 @@ P.add_argument("--gatti-second-view",action="store_true",help="Render translated
 P.add_argument("--north-portal",action="store_true",help="Independent source-constrained northern portal and cladding")
 P.add_argument("--compare-north",action="store_true",help="Actual same-pose restore of CP11 original north aperture")
 P.add_argument("--north-second-view",action="store_true",help="Render translated northern portal after matched pair")
+P.add_argument("--deep-gallery",action="store_true",help="Source-depth guided radial extension behind optional CP13 north portal")
+P.add_argument("--compare-deep",action="store_true",help="Restore same CP13 walls at matched pose/light")
+P.add_argument("--deep-second-view",action="store_true",help="Render translated approach after matched comparison")
+P.add_argument("--deep-light-transport",action="store_true",help="Greater physically diffuse bounce count for both matched interior views")
 P.add_argument("--out",default="out")
 P.add_argument("--samples",default=12,type=int)
 P.add_argument("--width",default=640,type=int)
@@ -98,6 +103,9 @@ assert not args.gatti_second_view or (args.gatti_context and args.render)
 assert not args.north_portal or args.gatti_context
 assert not args.compare_north or (args.north_portal and args.render)
 assert not args.north_second_view or (args.north_portal and args.render)
+assert not args.deep_gallery or args.north_portal
+assert not args.compare_deep or (args.deep_gallery and args.render)
+assert not args.deep_second_view or (args.deep_gallery and args.render)
 cp8_bundle=mat8.load() if args.cp8_paving else None
 gatti_bundle=gmat.load() if args.gatti_context else None
 material_images={}
@@ -123,6 +131,13 @@ if args.context:
         material_images[name]=im
 
 def stone_material(name):
+    if name in ("deep_original_vault","deep_splice"):return stone_material("vault")
+    if name.startswith("deep_floor_"):return nmat.make("north_floor_"+name[-1],cp8_bundle,material_images["meta-marble-color.jpg"])
+    if name in ("deep_travertine","deep_archstone"):return mat8.make("paving_"+("3" if name=="deep_travertine" else "4"),cp8_bundle)
+    if name in ("deep_plaster","deep_vault_plaster","deep_plaster_red","deep_cap"):
+        n={"deep_plaster":"north_plaster_white","deep_vault_plaster":"north_stucco_base","deep_plaster_red":"north_plaster_red","deep_cap":"north_marble_dark"}[name]
+        return nmat.make(n,cp8_bundle,material_images["meta-marble-color.jpg"])
+    if name=="deep_brick":return gmat.make("gatti_brick",cp8_bundle,gatti_bundle,((1.,0.),(0.,1.)))
     if name.startswith("north_original_travertine_") or name.startswith("north_new_travertine_"):return stone_material("travertine_"+name[-1])
     if name.startswith("north_"):return nmat.make(name,cp8_bundle,material_images["meta-marble-color.jpg"])
     if name.startswith("gatti_original_cippus_"):return stone_material("travertine_"+name[-1])
@@ -256,7 +271,7 @@ def stone_material(name):
     return mat
 
 start=time.monotonic()
-model=g.Scene(args.variant,split_east_cippi=args.gatti_context,split_north_portal=args.north_portal).build();audit=g.validate(model)
+model=g.Scene(args.variant,split_east_cippi=args.gatti_context,split_north_portal=args.north_portal,split_north_backing=args.deep_gallery).build();audit=g.validate(model)
 if args.context:
     context_audit=ctx.build(model,arch=False)
     audit["context_variant"]="cp3-candidate"
@@ -274,6 +289,11 @@ if args.north_portal:
     for name,b in nb.items():model.mesh[name].indexed(b.v,b.f)
     audit["north_portal"]=na
     del nb
+if args.deep_gallery:
+    db,da=deep.build()
+    for name,b in db.items():model.mesh[name].indexed(b.v,b.f)
+    audit["deep_gallery"]=da
+    del db
 if args.cp8_paving:
     cp8_batches,cp8_audit=paving8.build()
     assert set(cp8_batches)=={k for k in model.mesh if k.startswith("paving_")}
@@ -297,6 +317,8 @@ for name,batch in model.mesh.items():
             face.use_smooth=abs(face.normal.z)<.95
     obj=bpy.data.objects.new(name,m);coll.objects.link(obj)
     obj.data.materials.append(stone_material(name))
+    if args.deep_gallery and name=="deep_original_vault":
+        obj.hide_viewport=True;obj.hide_render=True
     if args.north_portal and name.startswith("north_original_"):
         obj.hide_viewport=True;obj.hide_render=True
     if args.gatti_context and name.startswith("gatti_original_cippus_"):
@@ -494,6 +516,36 @@ if args.north_portal:
         assert hit and 1.56<=z-loc.z<=1.76,(cam["name"],z-loc.z)
         eyes.append({"name":cam["name"],"eye_above_ground_m":z-loc.z})
     q["actual_camera_eye_heights"]=eyes
+if args.deep_gallery:
+    q=audit["deep_gallery"];good=0;new=0;clear=0
+    for x,d,z in deep.probes():
+        a=deep.xyz(x,d,z+1.65);b=deep.xyz(x,d,z-.25)
+        hit,loc,normal,index,obj,matrix=ray(a,b)
+        if hit and abs(loc.z-z)<.035:
+            good+=1
+            if obj.name.startswith("deep_floor"):new+=1
+    assert good==len(deep.probes()) and new>=len(deep.probes())-14,(good,new,len(deep.probes()))
+    for x in (-.65,0.,.65):
+        ds=[d for xx,d,z in deep.probes() if xx==x]
+        for a,b in zip(ds,ds[1:]):
+            if not ray(deep.xyz(x,a,deep.grade(a)+1.65),deep.xyz(x,b,deep.grade(b)+1.65))[0]:clear+=1
+    assert clear==len(deep.probes())-3,(clear,len(deep.probes())-3)
+    arches=0;piers=0;vaults=0
+    for d in deep.DEPTHS:
+        z=deep.grade(-d)+1.65
+        if not ray(deep.xyz(0,-d+1.5,z),deep.xyz(0,-d-1.5,z))[0]:arches+=1
+        for x in (-2.0,2.0):
+            if ray(deep.xyz(x,-d+1.5,z),deep.xyz(x,-d-1.5,z))[0]:piers+=1
+        hit,loc,*_=ray(deep.xyz(0,-d,z),deep.xyz(0,-d,7.5))
+        if hit and 5.95<loc.z<7.35:vaults+=1
+    assert arches==3 and piers==6 and vaults==3,(arches,piers,vaults)
+    eyes=[]
+    for cam in deep.cameras():
+        x,y,z=cam["position"];hit,loc,*_=ray((x,y,z),(x,y,-.6))
+        assert hit and 1.55<=z-loc.z<=1.76,(cam["name"],z-loc.z)
+        eyes.append({"name":cam["name"],"actual_eye_above_ground_m":z-loc.z})
+    q["actual_floor_support_hits"]=good;q["actual_new_floor_hits"]=new;q["actual_clear_radial_segments"]=clear
+    q["actual_three_deep_arch_openings"]=arches;q["actual_six_solid_arch_jambs"]=piers;q["actual_overhead_vault_hits"]=vaults;q["actual_camera_eye_heights"]=eyes
 audit["camera_views"]=CAMERAS
 audit["build_seconds"]=time.monotonic()-start
 scene.render.engine='CYCLES';scene.cycles.device='CPU'
@@ -501,8 +553,8 @@ scene.render.threads_mode='FIXED';scene.render.threads=args.threads
 scene.cycles.samples=args.samples
 scene.cycles.adaptive_threshold=.13
 scene.cycles.use_denoising=False
-scene.cycles.max_bounces=4
-scene.cycles.diffuse_bounces=2
+scene.cycles.max_bounces=6 if args.deep_light_transport else 4
+scene.cycles.diffuse_bounces=4 if args.deep_light_transport else 2
 scene.cycles.glossy_bounces=2
 scene.render.resolution_x=args.width;scene.render.resolution_y=args.height;scene.render.resolution_percentage=100
 scene.view_settings.view_transform="AgX"
@@ -515,6 +567,7 @@ if args.render:
     scene.render.filepath=str((out/(args.view+'.png')).resolve())
     t=time.monotonic();bpy.ops.render.render(write_still=True)
     audit["render"]={"view":args.view,"resolution":[args.width,args.height],"samples":args.samples,"denoised":False,"seconds":time.monotonic()-t,"exposure":args.exposure,"sun_energy":args.sun_energy,"world_strength":args.world_strength,"sun_elevation":args.sun_elevation,"sun_azimuth":args.sun_azimuth}
+if args.deep_light_transport and "render" in audit:audit["render"]["light_transport"]={"max_bounces":6,"diffuse_bounces":4}
 (out/"physical-audit.json").write_text(json.dumps(audit,indent=2))
 if args.compare_cp8:
     cp8_replacements={ob.name:ob.data for ob in coll.objects if ob.name in cp8_originals}
@@ -576,6 +629,26 @@ if args.north_second_view:
     scene.render.filepath=str((out/"north-portal-translated.png").resolve())
     t=time.monotonic();bpy.ops.render.render(write_still=True)
     audit["north_translated_render"]=dict(audit["render"],view="north-portal-translated",seconds=time.monotonic()-t)
+    (out/"physical-audit.json").write_text(json.dumps(audit,indent=2))
+    scene.camera=bpy.data.objects[args.view]
+if args.compare_deep:
+    hidden=[]
+    for ob in coll.objects:
+        if ob.name=="deep_original_vault":ob.hide_viewport=False;ob.hide_render=False
+        elif ob.name.startswith("deep_"):ob.hide_render=True;hidden.append(ob.name)
+    assert len(hidden)==len(audit["deep_gallery"]["mesh_stats"])
+    bpy.context.view_layer.update()
+    scene.render.filepath=str((out/(args.view+"-cp13-baseline.png")).resolve())
+    t=time.monotonic();bpy.ops.render.render(write_still=True)
+    (out/"deep-baseline-audit.json").write_text(json.dumps({"camera":next(q for q in CAMERAS if q["name"]==args.view),"render":dict(audit["render"],seconds=time.monotonic()-t),"hidden_deep_geometry":hidden,"restored_original_backing":"deep_original_vault","cp13_north_portal_retained":True},indent=2))
+    bpy.data.objects["deep_original_vault"].hide_viewport=True;bpy.data.objects["deep_original_vault"].hide_render=True
+    for name in hidden:bpy.data.objects[name].hide_render=False
+    bpy.context.view_layer.update()
+if args.deep_second_view:
+    scene.camera=bpy.data.objects["north-deep-translated"]
+    scene.render.filepath=str((out/"north-deep-translated.png").resolve())
+    t=time.monotonic();bpy.ops.render.render(write_still=True)
+    audit["deep_translated_render"]=dict(audit["render"],view="north-deep-translated",seconds=time.monotonic()-t)
     (out/"physical-audit.json").write_text(json.dumps(audit,indent=2))
     scene.camera=bpy.data.objects[args.view]
 if args.compare_context:
