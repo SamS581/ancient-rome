@@ -88,8 +88,14 @@ def make(name,old_stone_material,axes):
         fibers=noise(5.5,4,.73,scale_vec(pos,(2.6,2.6,.35)))
         l.new(ramp(fibers,(.055,.032,.016),(.22,.13,.057)),p.inputs["Base Color"])
         l.new(bump(fibers,.014,.42),p.inputs["Normal"]);p.inputs["Roughness"].default_value=.84
-    elif name.startswith("bath_leaf_"):
-        ix=int(name[-1]);f=.012*ix
+    elif name=="bath_tufa_analog":
+        # Original regional porous volcanic-stone analog, not an identified
+        # specific exposed Roman quarry outcrop.
+        l.new(ramp(broad,(.21,.17,.12),(.42,.35,.25)),p.inputs["Base Color"])
+        l.new(bump(grain,.012,.34),p.inputs["Normal"])
+        p.inputs["Roughness"].default_value=.84
+    elif name.startswith("bath_leaf_") or name=="bath_slope_leaf":
+        ix=int(name[-1]) if name.startswith("bath_leaf_") else 1;f=.012*ix
         l.new(ramp(broad,(.032+f,.082+f,.018),(.11+f,.25+f,.047)),p.inputs["Base Color"])
         p.inputs["Roughness"].default_value=.61
         # Thin actual geometric blades, subtly translucent in back-light.

@@ -45,6 +45,9 @@ WIDTH=120.   # approximate literature 105 × 120 m, front aligned to atlas
 FRONT=23.8
 REAR=FRONT+105.
 STAIR_W=14.0
+# Modern historic atlas hachure foot boundary manually read before this
+# geometry revision. It is a shape guide, NOT a late-Flavian DEM.
+SLOPE_HACHURE_PICKS=[(214,945),(280,980),(350,1005),(420,1020),(475,1010),(540,1024),(600,1036),(670,1045),(730,1045)]
 L0=17.0
 L1=21.75
 L2=46.56
@@ -58,7 +61,8 @@ def uv(x,y):
  return dot(p,U),dot(p,V)
 
 class Build:
- def __init__(self,mesh=None):
+ def __init__(self,mesh=None,refined=False):
+  self.refined=refined
   self.mesh=mesh if mesh is not None else defaultdict(g.Batch)
   self.rng=random.Random(96080)
   self.count=defaultdict(int)
@@ -139,6 +143,39 @@ class Build:
     u=a+(b-a)*k/7
     self.box(u-.42,u+.42,v+5.0,v+5.6,z,z+5.88,"bath_plaster_stone")
    self.count["inferred_portico_wings"]+=1
+ def lower_vaulted_frontage(self):
+  # The partly surviving approach was faced by a vaulted portico per
+  # Stanford and antiquarian evidence. The exact construction phase,
+  # arcade count, grade and composition are unresolved. These are
+  # human-scale massing hypotheses flanking the central ascent.
+  for side in (-1,1):
+   for k in range(6):
+    u=side*(10.9+k*4.8)
+    v=4.4
+    self.arch(u,1.68,v,v+1.22,GRADE,2.50,GRADE+5.15,.37)
+    # A physical, vaulted corridor. Curved intrados and outer shell,
+    # supported by the arch's actual piers and a buried back retaining wall.
+    for i in range(12):
+     t0=i*math.pi/12;t1=(i+1)*math.pi/12
+     ri=1.68;ro=ri+.26;zc=GRADE+2.50
+     self.extrude([(u+ri*math.cos(t1),zc+ri*math.sin(t1)),
+                   (u+ri*math.cos(t0),zc+ri*math.sin(t0)),
+                   (u+ro*math.cos(t0),zc+ro*math.sin(t0)),
+                   (u+ro*math.cos(t1),zc+ro*math.sin(t1))],
+                  v+1.19,v+5.85,"bath_retaining_brick")
+    self.box(u-2.31,u-1.68,v+1.19,v+5.85,GRADE,GRADE+2.5,"bath_retaining_brick")
+    self.box(u+1.68,u+2.31,v+1.19,v+5.85,GRADE,GRADE+2.5,"bath_retaining_brick")
+    self.box(u-2.31,u+2.31,v+5.55,v+5.85,GRADE,GRADE+5.15,"bath_retaining_brick")
+   a,b=(-37.2,-8.4) if side<0 else (8.4,37.2)
+   self.box(a,b,4.34,10.27,GRADE+5.03,GRADE+5.39,"bath_platform_stone")
+   self.box(a,b,4.26,4.70,GRADE+5.39,GRADE+5.67,"bath_stair_stone")
+   # Intermediate retaining shelf physically interrupts blank terrain; its
+   # exact height and face treatment are hypothetical, anchored to the
+   # approach zone rather than a free-floating wall.
+   self.box(a,b,15.2,16.0,GRADE,GRADE+9.15,"bath_retaining_brick")
+   self.box(a-.09,b+.09,15.05,16.17,GRADE+9.15,GRADE+9.38,"bath_stair_stone")
+  self.count["inferred_lower_vaulted_corridors"]=12
+  self.count["inferred_intermediate_retaining_shelves"]=2
  def gabled_roof(self,u0,u1,v0,v1,z0,rise):
   mid=(u0+u1)/2
   self.extrude([(u0-.28,z0),(u1+.28,z0),(mid,z0+rise)],v0-.25,v1+.25,"bath_roof_tile")
@@ -173,11 +210,20 @@ class Build:
   # Inferred bounded slope tied only to the reported 18 m rise, not a DEM
   # or reconstructed ancient grade. It joins flat CP3 earth at the margins
   # and leaves the stair axis unobstructed.
-  us=list(range(-92,93,4));vs=list(range(-20,153,4))
+  grid=2 if self.refined else 4
+  us=list(range(-92,93,grid));vs=list(range(-20,153,grid))
+  guide=sorted(uv(*map_local(p)) for p in SLOPE_HACHURE_PICKS)
+  def slope_start(u):
+   if u<=guide[0][0]:return guide[0][1]
+   if u>=guide[-1][0]:return guide[-1][1]
+   for a,b in zip(guide,guide[1:]):
+    if a[0]<=u<=b[0]:
+     t=(u-a[0])/(b[0]-a[0]);return a[1]*(1-t)+b[1]*t
   vertices=[]
   for v in vs:
    for u in us:
-    t=max(0.,min(1.,(v+16.)/(FRONT+16.)))
+    start=slope_start(u) if self.refined else -16.
+    t=max(0.,min(1.,(v-start)/(FRONT-start)))
     smooth=t*t*(3.-2.*t)
     lateral=max(0.,min(1.,(88.-abs(u))/24.))
     rear=max(0.,min(1.,(150.-v)/20.))
@@ -187,12 +233,25 @@ class Build:
     tline=max(0.,min(1.,dot(pv,ab)/dot(ab,ab)))
     approach_dist=norm(sub(pv,mul(ab,tline)))
     on_terrace=math.hypot(xy[0]/(g.A+17.6),xy[1]/(g.B+17.6))<1.04
-    if on_terrace or (abs(u)<=8.5 and v<L2) or (v<1. and approach_dist<6.5):height=GRADE-.065
+    front_flat=self.refined and ((abs(u)<20.7 and -6.5<v<4.4) or (8.0<abs(u)<38.0 and 3.7<v<10.4))
+    if front_flat or on_terrace or (abs(u)<=8.5 and v<L2) or (v<1. and approach_dist<6.5):height=GRADE-.065
     else:
      gate=max(0.,min(1.,(abs(u)-8.5)/5.)) if v<L2 else 1.
-     height=GRADE-.045+(RISE-.36)*smooth*lateral*rear*gate
+     # The refined version preserves the 18m terrace but keeps significant
+     # lower structural retaining faces exposed. The hachure-derived
+     # transition is asymmetric; max grade below the portico is a chosen
+     # hypothesis, not a reconstruction of the original hill.
+     maximum=RISE-.36
+     if self.refined and v<FRONT+2:
+      maximum=10.65
+      if abs(u)<37.2 and v<10.3:maximum=min(maximum,4.1)
+     height=GRADE-.045+maximum*smooth*lateral*rear*gate
     # Original mild local undulation, never above platform.
-    j=0. if on_terrace or (v<1. and approach_dist<6.5) or (abs(u)<=8.5 and v<L2) else .12*math.sin(u*.29)*math.sin(v*.21)*smooth*lateral*rear
+    j=0. if front_flat or on_terrace or (v<1. and approach_dist<6.5) or (abs(u)<=8.5 and v<L2) else .12*math.sin(u*.29)*math.sin(v*.21)*smooth*lateral*rear
+    if self.refined and not (front_flat or on_terrace or (v<1. and approach_dist<6.5) or (abs(u)<=8.5 and v<L2)):
+     # Low-frequency and metre-scale physical surface irregularity, not
+     # a generic flat grass carpet. Fade into historic-context boundary.
+     j+=smooth*lateral*rear*(.24*math.sin(u*.41+v*.21)+.15*math.sin(u*.83-v*.59))
     vertices.append(xyz(u,v,min(TOP-.20,height+j)))
   faces=[]
   for a in range(len(vs)-1):
@@ -201,6 +260,51 @@ class Build:
     faces.append((k,k+1,k+w+1,k+w))
   self.mesh["bath_hillside_earth"].indexed(vertices,faces)
   self.count["inferred_hillside_quads"]=len(faces)
+  self.terrain_grid=(us,vs,vertices)
+ def terrain_height(self,u,v):
+  us,vs,verts=self.terrain_grid;du=us[1]-us[0];dv=vs[1]-vs[0]
+  x=(u-us[0])/du;y=(v-vs[0])/dv
+  i=max(0,min(len(us)-2,int(x)));j=max(0,min(len(vs)-2,int(y)))
+  fx=max(0.,min(1.,x-i));fy=max(0.,min(1.,y-j));k=j*len(us)+i;w=len(us)
+  return (1-fy)*((1-fx)*verts[k][2]+fx*verts[k+1][2])+fy*((1-fx)*verts[k+w][2]+fx*verts[k+w+1][2])
+ def slope_details(self):
+  rng=random.Random(9616)
+  # Sparse illustrative geological texture/planting outside the interpreted
+  # access and portico. No claim of site-specific rock exposures or flora.
+  for k in range(56):
+   side=-1 if k%2 else 1
+   u=side*rng.uniform(41.,74.);v=rng.uniform(-4.,FRONT-1.)
+   z=self.terrain_height(u,v)
+   if z<GRADE+.45:continue
+   center=xyz(u,v,z-.12);rx=rng.uniform(.24,.84);ry=rx*rng.uniform(.72,1.45);rz=rx*rng.uniform(.34,.66)
+   verts=[g.add(center,(0.,0.,-rz*.55))];rings=[]
+   phase=rng.random()*g.TAU
+   for i in range(1,5):
+    t=i*math.pi/5;ring=[]
+    for j in range(9):
+     a=j*g.TAU/9+phase;f=rng.uniform(.83,1.16)
+     q=(rx*math.sin(t)*math.cos(a)*f,ry*math.sin(t)*math.sin(a)*f,-rz*.60*math.cos(t))
+     ring.append(len(verts));verts.append(g.add(center,q))
+    rings.append(ring)
+   top=len(verts);verts.append(g.add(center,(0.1*rx,-.12*ry,rz*.78)))
+   faces=[]
+   for j in range(9):faces.append((0,rings[0][(j+1)%9],rings[0][j]))
+   for a,b in zip(rings,rings[1:]):
+    for j in range(9):faces.append((a[j],a[(j+1)%9],b[(j+1)%9],b[j]))
+   for j in range(9):faces.append((rings[-1][j],rings[-1][(j+1)%9],top))
+   self.mesh["bath_tufa_analog"].indexed(verts,faces);self.count["inferred_slope_rocks"]+=1
+  for k in range(28):
+   u=(-1 if k%2 else 1)*rng.uniform(41,72);v=rng.uniform(-2.,FRONT-1.)
+   z=self.terrain_height(u,v)
+   if z<GRADE+.4:continue
+   center=xyz(u,v,z+.35)
+   for j in range(100):
+    q=(center[0]+rng.gauss(0,.31),center[1]+rng.gauss(0,.28),max(z+.06,center[2]+rng.gauss(0,.24)))
+    a=rng.random()*g.TAU;l=rng.uniform(.06,.14)
+    axis=g.unit((math.cos(a),math.sin(a),rng.uniform(.15,1.0)));side=g.unit(g.cross(axis,(0,0,1)))
+    self.mesh["bath_slope_leaf"].indexed([g.add(q,g.mul(axis,-l)),g.add(q,g.mul(side,l*.29)),
+      g.add(q,g.mul(axis,l)),g.add(q,g.mul(side,-l*.29))],[(0,1,2,3)])
+   self.count["inferred_slope_shrubs"]+=1
  def road(self):
   # The source records approach from the amphitheatre; the exact stones,
   # width and grade are reconstructed, not antiquity mapping.
@@ -230,6 +334,23 @@ class Build:
       j2=(i+1)%4;faces.append((off+j2,off+i,off+i+4,off+j2+4))
     self.mesh["bath_approach_paving_"+str(self.rng.randrange(5))].indexed(top+shoulder+lower,faces)
     self.count["inferred_approach_pavers"]+=1
+ def forecourt(self):
+  rng=random.Random(96081)
+  ab=sub(ORIGIN,GATE);den=dot(ab,ab)
+  for i in range(-33,34):
+   for j in range(-10,7):
+    u0=i*.60;v0=j*.60
+    p=xyz(u0+.3,v0+.3,0.)[:2]
+    t=max(0.,min(1.,dot(sub(p,GATE),ab)/den));dist=norm(sub(sub(p,GATE),mul(ab,t)))
+    if dist<4.95 or (abs(u0)<7.2 and v0>=-.4):continue
+    # A bounded illustrative approach forecourt, in the flat part only;
+    # do not draw invented city-wide ancient road slabs.
+    if abs(u0)>20 or v0>3.8 or v0<-5.9:continue
+    if math.hypot(p[0]/(g.A+17.6),p[1]/(g.B+17.6))<1.04:continue
+    z=GRADE+.056+rng.uniform(-.005,.009)
+    self.box(u0+.018,u0+.58,v0+.018,v0+.58,GRADE-.013,z,
+             "bath_approach_paving_"+str(rng.randrange(5)))
+    self.count["inferred_forecourt_stones"]+=1
  def tree(self,u,v,height):
   # Generic broadleaf trees are candidate garden plantings, not evidence
   # of a particular species or surviving tree location.
@@ -275,6 +396,7 @@ class Build:
   self.count["inferred_garden_beds"]=2
  def build(self):
   self.terrace();self.terrain();self.portico();self.hall();self.road();self.garden()
+  if self.refined:self.lower_vaulted_frontage();self.forecourt();self.slope_details()
   return self
 
 def npmean(points):return tuple(sum(p[i] for p in points)/len(points) for i in range(len(points[0])))
@@ -308,7 +430,7 @@ def audit(build):
  assert abs(norm(sub(LAND["terrace_front_left"],LAND["terrace_front_right"]))-120)<4.
  assert abs(norm(sub(LAND["stair_top"],LAND["stair_base"]))-L2)<2.
  assert abs(RISE-(TOP-GRADE))<1e-10
- return {"selected":False,"source_context":"Flavian Baths of Titus exterior approach, approximate ca.95–96 CE",
+ return {"selected":False,"refined_terrain_portico_trial":build.refined,"source_context":"Flavian Baths of Titus exterior approach, approximate ca.95–96 CE",
          "cartographic_anchors_local_m":LAND,"stair_base_m":GRADE,"terrace_top_m":TOP,"stair_run_m":L2,
          "nominal_literature_terrace_m":[WIDTH,105.],"stair_rise_m":RISE,
          "actual_phase_plan_measured":False,"ancient_grade_measured":False,
@@ -323,10 +445,12 @@ def cameras():
  return [{"name":"baths-approach-context","position":[130.,83.,GRADE+.065+1.65],
           "look_at":[40.,115.,23.],"fov":87},
          {"name":"baths-stair-foot","position":list(xyz(3.,-4.,GRADE+.065+1.65)),
-          "look_at":list(xyz(0.,33.,12.0)),"fov":72}]
+          "look_at":list(xyz(0.,33.,12.0)),"fov":72},
+         {"name":"baths-terrace-walk","position":list(xyz(0.,52.,TOP+1.65)),
+          "look_at":list(xyz(0.,93.,TOP+7.5)),"fov":78}]
 
 if __name__=="__main__":
  import argparse
- p=argparse.ArgumentParser();p.add_argument("--out",type=Path,required=True);a=p.parse_args()
- b=Build().build();r=audit(b);r["camera_views"]=cameras();a.out.write_text(json.dumps(r,indent=2)+"\n")
+ p=argparse.ArgumentParser();p.add_argument("--out",type=Path,required=True);p.add_argument("--refined",action="store_true");a=p.parse_args()
+ b=Build(refined=a.refined).build();r=audit(b);r["camera_views"]=cameras();a.out.write_text(json.dumps(r,indent=2)+"\n")
  print(json.dumps({k:v for k,v in r.items() if k not in ("route_probe_specs","mesh_by_material")},indent=2))

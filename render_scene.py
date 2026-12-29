@@ -29,6 +29,7 @@ P.add_argument("--view",choices=[i["name"] for i in CAMERAS],default="east-appro
 P.add_argument("--context",action="store_true",help="Unselected ca. 95–96 CE context candidate; requires CP2 architecture")
 P.add_argument("--compare-context",action="store_true",help="Render matched baseline by hiding the new context only")
 P.add_argument("--baths-context",action="store_true",help="CP6 unselected source-aligned bath approach massing")
+P.add_argument("--baths-refined",action="store_true",help="CP6B unselected terrain and lower vaulted frontage revision")
 P.add_argument("--compare-baths",action="store_true",help="Render exact CP5 baseline by hiding only CP6 bath approach objects")
 P.add_argument("--out",default="out")
 P.add_argument("--samples",default=12,type=int)
@@ -47,6 +48,7 @@ assert not args.context or args.variant in ("cp2","cp5")
 assert not args.compare_context or (args.context and args.render and not args.baths_context)
 assert not args.baths_context or (args.context and args.variant=="cp5")
 assert not args.compare_baths or (args.baths_context and args.render)
+assert not args.baths_refined or args.baths_context
 
 bpy.ops.object.select_all(action='SELECT');bpy.ops.object.delete(use_global=False)
 scene=bpy.context.scene
@@ -243,11 +245,11 @@ if args.context:
     context_audit["vertices"]=sum(q["vertices"] for q in context_audit["mesh_by_material"].values())
     context_audit["triangles"]=sum(q["triangles"] for q in context_audit["mesh_by_material"].values())
 if args.baths_context:
-    bb=bath.Build(model.mesh).build()
+    bb=bath.Build(model.mesh,refined=args.baths_refined).build()
     # Audit the new isolated batches separately; no unrelated earlier
     # geometry in the context count.
-    small=type("BathMesh",(),{"mesh":{k:v for k,v in model.mesh.items() if k.startswith("bath_")},"count":bb.count})()
-    audit["baths_context_variant"]="cp6-candidate"
+    small=type("BathMesh",(),{"mesh":{k:v for k,v in model.mesh.items() if k.startswith("bath_")},"count":bb.count,"refined":bb.refined})()
+    audit["baths_context_variant"]="cp6b-candidate" if args.baths_refined else "cp6-candidate"
     audit["baths_context"]=bath.audit(small)
 audit["material_map_names"]=sorted(material_images)
 # One batched mesh/material, not thousands of Blender objects.
