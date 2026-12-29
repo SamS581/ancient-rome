@@ -616,7 +616,7 @@ if args.articulated_arcade:
     aq.update(actual_articulated_pier_hits=faces,actual_articulated_return_hits=returns,actual_transverse_band_hits=bands)
 if args.arena_cavea:
     q=audit["cavea_pilot"]
-    ground=0;clear=0;podium=0;gate=0;seats=0;stairs=0;eyes=[]
+    ground=0;clear=0;podium=0;gate=0;seats=0;seatstone=0;seatjoint=0;seatfails=[];stairs=0;eyes=[]
     # Arena support across center and 8 concentric sets.
     for k in range(1,9):
         for i in range(40):
@@ -643,7 +643,12 @@ if args.arena_cavea:
         for i in range(cavea.AISLES):
             t=g.TAU*(i+.5)/cavea.AISLES
             hit,loc,n,ii,obj,_=ray(cavea.point(t,mid,top+.8),cavea.point(t,mid,top-.6))
-            if hit and obj.name.startswith("cavea_marble") and abs(loc.z-top)<.024:seats+=1
+            if hit and abs(loc.z-top)<.024 and (obj.name.startswith("cavea_marble") or obj.name=="cavea_joint"):
+                seats+=1
+                if obj.name=="cavea_joint":seatjoint+=1
+                else:seatstone+=1
+            else:
+                seatfails.append({"row":j,"wedge":i,"expected_z":top,"hit":bool(hit),"actual_z":float(loc.z) if hit else None,"object":obj.name if hit else None})
             t=g.TAU*i/cavea.AISLES
             for k in (0,1):
                 d=cavea.PODIUM_WIDTH+(j+.25+.5*k)*cavea.TREAD
@@ -655,9 +660,9 @@ if args.arena_cavea:
         assert hit and 1.60<=z-loc.z<=1.70
         eyes.append({"name":c["name"],"actual_eye_height_m":z-loc.z})
     assert ground==320 and clear==80 and podium>=72 and gate==2,(ground,clear,podium,gate)
-    assert seats==cavea.ROWS*cavea.AISLES and stairs==cavea.ROWS*cavea.AISLES*2,(seats,stairs)
+    assert seats==cavea.ROWS*cavea.AISLES and stairs==cavea.ROWS*cavea.AISLES*2 and seatstone>=669,(seats,seatstone,seatjoint,stairs,seatfails)
     q.update(actual_arena_floor_hits=ground,actual_clear_eye_paths=clear,
-      actual_podium_wall_hits=podium,actual_gate_apertures=gate,actual_seat_midpoint_support=seats,actual_aisle_tread_support=stairs,actual_eye_heights=eyes)
+      actual_podium_wall_hits=podium,actual_gate_apertures=gate,actual_seat_midpoint_support=seats,actual_seat_stone_hits=seatstone,actual_seat_joint_hits=seatjoint,actual_aisle_tread_support=stairs,actual_eye_heights=eyes)
 audit["camera_views"]=CAMERAS
 audit["build_seconds"]=time.monotonic()-start
 scene.render.engine='CYCLES';scene.cycles.device='CPU'

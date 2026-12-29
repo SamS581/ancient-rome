@@ -1,0 +1,109 @@
+{
+  "first_actual_failure": "669/688 stone rays; 1376/1376 stair treads. Failed previous log only aggregate (no individual actual ray locations).",
+  "diagnosis": "Pure geometry independently predicts 20 old midpoint samples within 2mm of original seed-generated seam. Strong evidence for physical seam deficit; do not claim correspondence to exact 19 old actual failures before corrected actual.",
+  "pure_geometry_predicted_seams": [
+    {
+      "row": 3,
+      "wedge": 13,
+      "midpoint_to_nearest_original_stone_seam_m": 0.0018321875869346642
+    },
+    {
+      "row": 4,
+      "wedge": 7,
+      "midpoint_to_nearest_original_stone_seam_m": 0.00033804474190130224
+    },
+    {
+      "row": 4,
+      "wedge": 15,
+      "midpoint_to_nearest_original_stone_seam_m": 0.000998625671728488
+    },
+    {
+      "row": 6,
+      "wedge": 9,
+      "midpoint_to_nearest_original_stone_seam_m": 0.0011418333962730474
+    },
+    {
+      "row": 12,
+      "wedge": 11,
+      "midpoint_to_nearest_original_stone_seam_m": 0.0005673191131328072
+    },
+    {
+      "row": 12,
+      "wedge": 15,
+      "midpoint_to_nearest_original_stone_seam_m": 0.0011058575075175803
+    },
+    {
+      "row": 13,
+      "wedge": 0,
+      "midpoint_to_nearest_original_stone_seam_m": 0.0012248739693110913
+    },
+    {
+      "row": 13,
+      "wedge": 10,
+      "midpoint_to_nearest_original_stone_seam_m": 0.00132706559138124
+    },
+    {
+      "row": 13,
+      "wedge": 13,
+      "midpoint_to_nearest_original_stone_seam_m": 0.0003383106918263927
+    },
+    {
+      "row": 14,
+      "wedge": 13,
+      "midpoint_to_nearest_original_stone_seam_m": 0.0004705188887656217
+    },
+    {
+      "row": 14,
+      "wedge": 14,
+      "midpoint_to_nearest_original_stone_seam_m": 0.0005727985984745435
+    },
+    {
+      "row": 20,
+      "wedge": 1,
+      "midpoint_to_nearest_original_stone_seam_m": 0.0010168716724137236
+    },
+    {
+      "row": 21,
+      "wedge": 6,
+      "midpoint_to_nearest_original_stone_seam_m": 0.0011381048463337913
+    },
+    {
+      "row": 22,
+      "wedge": 8,
+      "midpoint_to_nearest_original_stone_seam_m": 0.0011344487960883397
+    },
+    {
+      "row": 28,
+      "wedge": 4,
+      "midpoint_to_nearest_original_stone_seam_m": 0.0016869546384063981
+    },
+    {
+      "row": 30,
+      "wedge": 10,
+      "midpoint_to_nearest_original_stone_seam_m": 0.0005178693421552902
+    },
+    {
+      "row": 31,
+      "wedge": 5,
+      "midpoint_to_nearest_original_stone_seam_m": 0.001911466087848996
+    },
+    {
+      "row": 37,
+      "wedge": 10,
+      "midpoint_to_nearest_original_stone_seam_m": 0.001435464396812501
+    },
+    {
+      "row": 37,
+      "wedge": 11,
+      "midpoint_to_nearest_original_stone_seam_m": 0.0013356246407914508
+    },
+    {
+      "row": 39,
+      "wedge": 3,
+      "midpoint_to_nearest_original_stone_seam_m": 0.00022381018618132666
+    }
+  ],
+  "actual_retest_pending": true,
+  "same_original_test_coordinates_and_24mm_elevation_tolerance": true,
+  "actual_failure_diagnostic_now_records_individual_rays": true
+}

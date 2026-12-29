@@ -104,3 +104,41 @@ include a connected spectator route. New views therefore have no
 legitimate existing CP16 supported arena-camera comparison;
 do not invent matched prior-pose realism improvement. Render
 candidate and camera-translated actuals, and judge visually.
+
+## Physical seat joint correction after actual failure
+
+The first actual Blender physical validation exited before any
+image, with 669/688 stone seat midpoint support checks and
+1376/1376 stair tread supports. All earlier assertions (arena
+support/clear paths, actual podium and gate openings, and all
+previous exterior/arcade checks) had executed successfully.
+The first log recorded the failure counts only, not individual
+ray coordinates (preserved first-failed-render.log). Do not
+invent their precise identities.
+
+The independent seeded geometry diagnosis found 20 original
+seat midpoint samples within 2mm of a circumferential joint,
+a strong explanation for the 19 actual failing support rays.
+See seat-joint-diagnostic.json for the *predicted* locations,
+not a claim of exact first actual failures. The earlier mesh
+has the full block body beneath the narrow top gap, but that
+would not be a credible supported seat surface. Add 11,664
+individually closed, positive-volume narrow physical seam
+strips of neutral grit/lime at ~9mm below the exposed marble
+surface within these actual along-course gaps. The exact
+historic seam fill is explicitly not surveyed; this is
+a physically modeled recessed joint treatment, not a
+new painted texture or relaxed ray height tolerance.
+Existing stone and RNG-seeded bond remain unchanged.
+No continuous overlapping upper slab hides the stone geometry.
+
+After the physical fix, geometry audit reports 363,569 vertices
+and 582,604 triangles, 35,988 positive-volume closed solids.
+All original 688 seat midpoint coordinates and actual elevation
+tolerance 24mm are preserved. The revised actual gate requires
+all 688 supported hits on real marble or the new recessed seam
+material, no core-support substitution, at least the original
+669 stone hits, and identifies stone and seam hits separately.
+If a test fails, the new diagnostic logs the exact actual
+row, wedge, location and hit type. Actual imagery is still
+pending. No selection.

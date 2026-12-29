@@ -31,6 +31,7 @@
     "podium_seat_blocks": 918,
     "cavea_seat_bedding": 7072,
     "seat_blocks": 12352,
+    "recessed_physical_seat_seam_strips": 11664,
     "aisle_treads": 1376,
     "bounded_upper_wall_segments": 320
   },
@@ -74,11 +75,16 @@
       "vertices": 34128,
       "faces": 28440,
       "triangles": 56880
+    },
+    "cavea_joint": {
+      "vertices": 93312,
+      "faces": 69984,
+      "triangles": 139968
     }
   },
-  "vertices": 270257,
-  "triangles": 442636,
-  "closed_positive_volume_blocks": 24324,
+  "vertices": 363569,
+  "triangles": 582604,
+  "closed_positive_volume_blocks": 35988,
   "arena_vertex_height_max_error_m": 0,
   "upper_ring_radii_approx_margin_m": [
     0.6898979900183662,

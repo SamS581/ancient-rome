@@ -49,6 +49,15 @@ class Builder:
   for a,b in zip(cuts,cuts[1:]):
    mat=matkind+str(self.rng.randrange(5)) if matkind.endswith('_') else matkind
    self.block(a,b,q0,q1,z0,z1,mat,bevel,gap);self.count[label]+=1
+  if label=='seat_blocks':
+   # Recessed physical fine grit/lime seam closure at the lower arris;
+   # old open numerical joints were not walk-support geometry.
+   # Actual historical joint packing is not surveyed. Same stone blocks
+   # and seeded divisions unchanged; this is a bounded support detail.
+   for t in cuts[1:-1]:
+    h=.002/r
+    self.block(t-h,t+h,q0+.003,q1-.003,z1-.031,z1-.009,'cavea_joint',0.,0.)
+    self.count['recessed_physical_seat_seam_strips']+=1
  def floor(self):
   # Covered physical deck with thin sand top surface; no speculative
   # exposed trapdoor locations or detailed below-deck machinery.
@@ -183,6 +192,8 @@ def make_material(name,imgs,marble):
   mix=N('ShaderNodeMixRGB');mix.blend_type='MIX';mix.inputs[0].default_value=.33;mix.inputs[1].default_value=(.72*shade,.68*shade,.60*shade,1);l.new(v.outputs['Color'],mix.inputs[2]);l.new(mix.outputs[0],p.inputs['Base Color']);p.inputs['Roughness'].default_value=.43+.035*(ix%3)
   fine=N('ShaderNodeTexNoise');fine.inputs['Scale'].default_value=95;l.new(coord.outputs['Object'],fine.inputs['Vector'])
   bump=N('ShaderNodeBump');bump.inputs['Strength'].default_value=.22;bump.inputs['Distance'].default_value=.002;l.new(fine.outputs['Fac'],bump.inputs['Height']);l.new(bump.outputs['Normal'],p.inputs['Normal'])
+ elif name=='cavea_joint':
+  p.inputs['Base Color'].default_value=(.49,.46,.38,1);p.inputs['Roughness'].default_value=.90
  elif name=='arena_deck':
   p.inputs['Base Color'].default_value=(.21,.135,.075,1);p.inputs['Roughness'].default_value=.86
  else:
