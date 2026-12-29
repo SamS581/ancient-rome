@@ -11,8 +11,16 @@ from mathutils import Vector
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 import geometry as g
 import context_scene as ctx
+import quality_materials as qm
 
-CAMERAS=g.camera_targets()+ctx.cameras()
+# Same near walking poses used for both quality material variants.
+q1=g.walk_point(44.70*g.PITCH,5.5)
+q2=(ctx.C[0]-13.5,ctx.C[1]-11.5,ctx.BASE+.07+1.65)
+QUALITY_CAMERAS=[
+    {'name':'stone-terrace-detail','position':q1,'look_at':g.map_oval(45.55*g.PITCH,0,3.4),'fov':76},
+    {'name':'marble-fountain-detail','position':q2,'look_at':(ctx.C[0]+1.0,ctx.C[1]+1.5,4.4),'fov':78},
+]
+CAMERAS=g.camera_targets()+ctx.cameras()+QUALITY_CAMERAS
 
 P=argparse.ArgumentParser()
 P.add_argument("--render",action="store_true")
@@ -20,6 +28,12 @@ P.add_argument("--variant",choices=["cp1","cp2"],default="cp2")
 P.add_argument("--view",choices=[i["name"] for i in CAMERAS],default="east-approach")
 P.add_argument("--context",action="store_true",help="Unselected ca. 95–96 CE context candidate; requires CP2 architecture")
 P.add_argument("--compare-context",action="store_true",help="Render matched baseline by hiding the new context only")
+P.add_argument("--quality-materials",action="store_true",help="Candidate CP4 material refinements; CP3 geometry unchanged")
+P.add_argument("--compare-quality",action="store_true",help="Render matched earlier materials from identical pose")
+P.add_argument("--second-quality-view",choices=[i['name'] for i in QUALITY_CAMERAS])
+P.add_argument("--denoise",action="store_true",help="Enable Cycles denoising on both matched variants")
+P.add_argument("--sun-elevation",type=float,default=42.)
+P.add_argument("--sun-azimuth",type=float,default=-40.)
 P.add_argument("--out",default="out")
 P.add_argument("--samples",default=12,type=int)
 P.add_argument("--width",default=640,type=int)
@@ -33,6 +47,9 @@ args=P.parse_args(sys.argv[sys.argv.index("--")+1:] if "--" in sys.argv else [])
 out=Path(args.out);out.mkdir(parents=True,exist_ok=True)
 assert not args.context or args.variant=="cp2"
 assert not args.compare_context or (args.context and args.render)
+assert not args.compare_quality or (args.quality_materials and args.render and not args.compare_context)
+assert not args.second_quality_view or args.compare_quality
+assert not args.quality_materials or (args.context and args.variant=="cp2")
 
 bpy.ops.object.select_all(action='SELECT');bpy.ops.object.delete(use_global=False)
 scene=bpy.context.scene
@@ -45,8 +62,8 @@ links=world.node_tree.links
 nodes.clear()
 sky=nodes.new('ShaderNodeTexSky')
 sky.sky_type='NISHITA'
-sky.sun_elevation=math.radians(42)
-sky.sun_rotation=math.radians(-40)
+sky.sun_elevation=math.radians(args.sun_elevation)
+sky.sun_rotation=math.radians(args.sun_azimuth)
 sky.sun_disc=False
 sky.altitude=.03
 sky.air_density=1.0
@@ -58,7 +75,13 @@ links.new(sky.outputs['Color'],bg.inputs['Color']);links.new(bg.outputs[0],ow.in
 sun=bpy.data.lights.new('Direct sun','SUN');sun.energy=args.sun_energy;sun.angle=.025
 sunob=bpy.data.objects.new('Direct sun',sun);scene.collection.objects.link(sunob)
 # Sun direction is chosen to reveal façade relief, not historical time.
-sunob.rotation_euler=Vector((-.65,.65,-.83)).to_track_quat('-Z','Y').to_euler()
+if args.sun_elevation==42. and args.sun_azimuth==-40.:
+    # Preserve exact CP1--CP3 render settings.
+    sunob.rotation_euler=Vector((-.65,.65,-.83)).to_track_quat('-Z','Y').to_euler()
+else:
+    elevation=math.radians(args.sun_elevation);azimuth=math.radians(args.sun_azimuth)
+    direction=(-math.cos(azimuth)*math.cos(elevation),-math.sin(azimuth)*math.cos(elevation),-math.sin(elevation))
+    sunob.rotation_euler=Vector(direction).to_track_quat('-Z','Y').to_euler()
 
 material_images={}
 if args.variant=="cp2":
@@ -226,13 +249,19 @@ audit['blender_meshes']=len(model.mesh)
 coll=bpy.data.collections.new("Colosseum — " + args.variant.upper() + " archaeological exterior")
 scene.collection.children.link(coll)
 changed=0
+quality_pairs=[]
 for name,batch in model.mesh.items():
     m=bpy.data.meshes.new(name)
     m.from_pydata(batch.v,[],batch.f)
     if m.validate():changed+=1
     m.update()
     obj=bpy.data.objects.new(name,m);coll.objects.link(obj)
-    obj.data.materials.append(stone_material(name))
+    original=stone_material(name)
+    obj.data.materials.append(original)
+    if args.quality_materials and qm.applies(name):
+        improved=qm.build(name,material_images,ctx.C)
+        quality_pairs.append((obj,original,improved))
+        obj.data.materials[0]=improved
     # Flat faces intentionally articulate individual masonry. The generator
     # itself stores indexed closed extrusions, not image planes.
 del model
@@ -325,7 +354,7 @@ scene.render.engine='CYCLES';scene.cycles.device='CPU'
 scene.render.threads_mode='FIXED';scene.render.threads=args.threads
 scene.cycles.samples=args.samples
 scene.cycles.adaptive_threshold=.13
-scene.cycles.use_denoising=False
+scene.cycles.use_denoising=args.denoise
 scene.cycles.max_bounces=4
 scene.cycles.diffuse_bounces=2
 scene.cycles.glossy_bounces=2
@@ -339,7 +368,14 @@ if args.save_blend:
 if args.render:
     scene.render.filepath=str((out/(args.view+'.png')).resolve())
     t=time.monotonic();bpy.ops.render.render(write_still=True)
-    audit["render"]={"view":args.view,"resolution":[args.width,args.height],"samples":args.samples,"denoised":False,"seconds":time.monotonic()-t,"exposure":args.exposure,"sun_energy":args.sun_energy,"world_strength":args.world_strength}
+    audit["render"]={"view":args.view,"resolution":[args.width,args.height],"samples":args.samples,"denoised":args.denoise,"seconds":time.monotonic()-t,"exposure":args.exposure,"sun_energy":args.sun_energy,"world_strength":args.world_strength,
+                    "sun_elevation":args.sun_elevation,"sun_azimuth":args.sun_azimuth}
+if args.quality_materials:
+    audit["material_quality"]="cp4-candidate"
+    audit["material_parameters"]=qm.MATERIAL_PARAMETERS
+    audit["changed_material_batches"]=[obj.name for obj,_,_ in quality_pairs]
+    assert len(quality_pairs)>20
+
 (out/"physical-audit.json").write_text(json.dumps(audit,indent=2))
 if args.compare_context:
     # Only added context objects are excluded. All earlier geometry,
@@ -359,3 +395,27 @@ if args.compare_context:
 
 print("ROME_AUDIT",json.dumps(audit,separators=(',',':')))
 
+
+if args.compare_quality:
+    # Preserve the exact same meshes and physical geometry for both
+    # comparisons. Only material slots are swapped; both variants use the
+    # same low-angle sun, sky, exposure, samples, resolution and denoiser.
+    def set_materials(improved):
+        for ob,base,new in quality_pairs:
+            ob.data.materials[0]=new if improved else base
+    def render_view(view,variant):
+        scene.camera=bpy.data.objects[view]
+        set_materials(variant=="cp4")
+        scene.render.filepath=str((out/(view+'-'+variant+'.png')).resolve())
+        start=time.monotonic();bpy.ops.render.render(write_still=True)
+        return {"camera":next(q for q in CAMERAS if q['name']==view),
+                "variant":variant,"render":dict(audit['render'],view=view,seconds=time.monotonic()-start)}
+    first={"camera":next(q for q in CAMERAS if q['name']==args.view),
+           "variant":"cp4","render":dict(audit['render'])}
+    comparison=[first,render_view(args.view,"cp3")]
+    (out/"material-comparison-audit.json").write_text(json.dumps(comparison,indent=2))
+    if args.second_quality_view:
+        comparison.append(render_view(args.second_quality_view,"cp4"))
+        comparison.append(render_view(args.second_quality_view,"cp3"))
+        (out/"material-comparison-audit.json").write_text(json.dumps(comparison,indent=2))
+    print("CP4_COMPARISON",json.dumps(comparison,separators=(',',':')))

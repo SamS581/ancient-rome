@@ -1,0 +1,64 @@
+{
+  "candidate": true,
+  "actual_render_done": false,
+  "syntax_ok": true,
+  "material_assets_sha256": {
+    "stone-color.jpg": "22fb6bcdbc8dc5d420d2f05d716b91a119772dc66ef210958e12e807c6fac4a8",
+    "stone-pores.png": "e44f1f7b3688583c5f715329ea7130401072c7caaf6b665a30ccf5dc5dfc74ce",
+    "stone-roughness.png": "98a954766064168f59765b76ac770fe13bed290f21169f90f3dfb227b7a904b9",
+    "meta-marble-color.jpg": "0a48eb6b27db7bcc2b943034daf9948f0b451080d957d54a243838ae7a260717"
+  },
+  "parameters": {
+    "travertine": {
+      "map_repeat_m": 1.2,
+      "generic_color_mix": 0.4,
+      "broad_roughness": [
+        0.59,
+        0.86
+      ],
+      "pore_bump_m": 0.0045,
+      "fine_bump_m": 0.0014
+    },
+    "paving": {
+      "map_repeat_m": 1.2,
+      "generic_color_mix": 0.34,
+      "broad_roughness": [
+        0.53,
+        0.79
+      ],
+      "pore_bump_m": 0.004,
+      "fine_bump_m": 0.0012
+    },
+    "marble": {
+      "map_repeat_m": 1.2,
+      "generic_color_mix": 0.54,
+      "roughness": [
+        0.24,
+        0.5
+      ],
+      "fine_bump_m": 0.0013,
+      "inferred_cladding_joint_m": 0.005
+    },
+    "wet_marble": {
+      "roughness": [
+        0.13,
+        0.32
+      ],
+      "fine_bump_m": 0.001,
+      "appearance": "subtle axial wet streaks, not dynamic water-flow simulation"
+    },
+    "basalt_like": {
+      "roughness": [
+        0.48,
+        0.85
+      ],
+      "grain_bump_m": 0.0045,
+      "pits_bump_m": 0.003,
+      "appearance": "illustrative dark lava tonal families, no specific quarry attribution"
+    },
+    "dust": {
+      "appearance": "subtle warm deposits on near-ground exposed materials, no modern ruin or measured patina"
+    }
+  },
+  "limits": "Static preflight only; actual Blender shader builds and matched rendering not yet done."
+}
