@@ -1,0 +1,56 @@
+{
+  "camera": {
+    "name": "north-deep-approach",
+    "position": [
+      -0.25239215178997737,
+      74.64971341686366,
+      1.656
+    ],
+    "look_at": [
+      0,
+      56.0,
+      3.35
+    ],
+    "fov": 75
+  },
+  "render": {
+    "view": "north-deep-approach",
+    "resolution": [
+      640,
+      480
+    ],
+    "samples": 8,
+    "denoised": false,
+    "seconds": 43.932645197000056,
+    "exposure": 1.2,
+    "sun_energy": 2.8,
+    "world_strength": 0.4,
+    "sun_elevation": 28.0,
+    "sun_azimuth": 65.0,
+    "light_transport": {
+      "max_bounces": 6,
+      "diffuse_bounces": 4
+    }
+  },
+  "hidden_deep_geometry": [
+    "deep_splice",
+    "deep_travertine",
+    "deep_cap",
+    "deep_archstone",
+    "deep_plaster",
+    "deep_floor_5",
+    "deep_floor_2",
+    "deep_floor_3",
+    "deep_floor_4",
+    "deep_floor_6",
+    "deep_floor_1",
+    "deep_floor_0",
+    "deep_floor_bedding",
+    "deep_floor_mortar",
+    "deep_plaster_red",
+    "deep_brick",
+    "deep_vault_plaster"
+  ],
+  "restored_original_backing": "deep_original_vault",
+  "cp13_north_portal_retained": true
+}

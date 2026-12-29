@@ -138,3 +138,31 @@ count >=200 and actual shallow seam-fill count >=80 reflect the
 three test lines (one straight longitudinal seam, two slab interiors).
 This is a physical missing-piece correction, not a relaxed pass
 threshold. Actual validation remains pending.
+
+## Corrected physical audit and visual decision
+
+The original Blender test rejected 95 unsupported center-line floor
+samples (223/318 supported, 221 stone). The revised physical construction
+contains 31 continuous lime/pozzolana bedding cells below the 124 stone
+slabs and 123 narrow, recessed probable joint-fill strips, without
+loosening any floor tolerance. This gives 4,928 vertices and 7,640
+triangles for the independent addition. The corrected real scene supports
+all 318 floor samples (221 stone, 97 joint material), all 315 radial
+walking-height segment checks, with measured local segment grade range
+1.984–5.706 percent and inferred continuous design slope 3.872 percent.
+The predeclared arch, jamb, overhead and eye-height tests all passed.
+
+Both raw matched 640×480 Cycles images used 8 samples, no denoising,
+identical camera, exposure +1.2, sun elevation 28 degrees / azimuth 65,
+sun energy 2.8, world strength 0.4, max6/diffuse4 bounce counts; candidate
+49.13s and restored CP13 comparison 43.93s, peak scene allocation
+approximately 1,149.55 MiB. The 150s wall-clock cap stopped the third
+translated image at sample 1/8; no translated image exists and no
+translated appearance claim is made. The near opening now reveals
+physical depth where CP13's proxy wall was blind, but the deeper scene
+is mostly black and visibly Monte Carlo noisy. The provisional splice
+also appears conspicuously rectangular from this location. This is
+**not selected**; retain CP13 on main until deeper lighting and the
+entrance transition are convincingly reconstructed. No historical lamp
+placement is asserted; natural indirect illumination and coherent
+source-supported aperture geometry are the next research goals.
