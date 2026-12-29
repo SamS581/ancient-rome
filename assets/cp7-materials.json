@@ -1,0 +1,540 @@
+{
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "historical_material_measured": false,
+  "caveat": "Modern generic surface analogues. Crops were manually constrained to individual unmarked stone interiors. Ancient travertine grain, paving material color, wear and quarry composition are not measurements. No source mortar alignments are applied.",
+  "sources": {
+    "white_sandstone_blocks_02": {
+      "maker": "Rob Tuytel / Poly Haven",
+      "source": "https://polyhaven.com/a/white_sandstone_blocks_02",
+      "nominal_width_m": 2.0,
+      "maps": {
+        "Diffuse": {
+          "size": 3780151,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/white_sandstone_blocks_02/white_sandstone_blocks_02_diff_2k.jpg",
+          "md5": "141a8964984195586d2d6fac4ee34fef",
+          "sha256": "a6bf9a91fcd5221dfa6ea458740916b03cdc9ce56796779471c8f400c6937dd3"
+        },
+        "Bump": {
+          "size": 4750172,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/white_sandstone_blocks_02/white_sandstone_blocks_02_bump_2k.jpg",
+          "md5": "bf65bbe4208b3f909afa5d1f76ed1ce5",
+          "sha256": "26ac531cabf81b2a48f3bbfd10541b8c77fa622da8ad63add33709388b676f0a"
+        },
+        "Rough": {
+          "size": 2545799,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/white_sandstone_blocks_02/white_sandstone_blocks_02_rough_2k.jpg",
+          "md5": "8ab4fe8a2e489ea63f835a0d6bc5ecdf",
+          "sha256": "cc26076e4dcf108c3d74d5926866341eed44ac15c8f42ab94fd4de98792c0e95"
+        }
+      }
+    },
+    "stone_floor": {
+      "maker": "Dimitrios Savva / Poly Haven",
+      "source": "https://polyhaven.com/a/stone_floor",
+      "nominal_width_m": 1.8,
+      "maps": {
+        "Diffuse": {
+          "size": 3800807,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/stone_floor/stone_floor_diff_2k.jpg",
+          "md5": "f786fb0cd3c4119fa9db9445f74cf3aa",
+          "sha256": "ce19d3cb1e683419b6a596e1baffbf2b429f970f8ddba81e391ad9a38f310ed8"
+        },
+        "Displacement": {
+          "size": 1201730,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/stone_floor/stone_floor_disp_2k.jpg",
+          "md5": "d635f077ae8991b776a9aebdca125fe0",
+          "sha256": "12eff4e09929180e3b807dec94b5a72ff9183455b56b7ab90900999e3bc12717"
+        },
+        "Rough": {
+          "size": 2080072,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/stone_floor/stone_floor_rough_2k.jpg",
+          "md5": "cc0196a0f255a910575d922f55bb0f95",
+          "sha256": "cd8e7c6f7e7a9f483e45286b65c0ba7308bc943e7dc51ee9fd4532158cf44612"
+        }
+      }
+    }
+  },
+  "derived": {
+    "dressed0-color.jpg": {
+      "source": "white_sandstone_blocks_02",
+      "map": "Diffuse",
+      "crop_xyxy": [
+        660,
+        57,
+        1010,
+        143
+      ],
+      "mirrored_dimensions": [
+        700,
+        172
+      ],
+      "meter_extent_xy": [
+        0.68359375,
+        0.16796875
+      ],
+      "color_space": "sRGB",
+      "sha256": "e09d379a0674f7652d563ecd63a92461b61e55f5abfa3f0de0714c553562a6df"
+    },
+    "dressed0-height.png": {
+      "source": "white_sandstone_blocks_02",
+      "map": "Bump",
+      "crop_xyxy": [
+        660,
+        57,
+        1010,
+        143
+      ],
+      "mirrored_dimensions": [
+        700,
+        172
+      ],
+      "meter_extent_xy": [
+        0.68359375,
+        0.16796875
+      ],
+      "color_space": "Non-Color",
+      "sha256": "5e932560c67f3ec0b01b1dd4111216372aff61bf13ddb5a2c4ad6587309b6efb"
+    },
+    "dressed0-rough.png": {
+      "source": "white_sandstone_blocks_02",
+      "map": "Rough",
+      "crop_xyxy": [
+        660,
+        57,
+        1010,
+        143
+      ],
+      "mirrored_dimensions": [
+        700,
+        172
+      ],
+      "meter_extent_xy": [
+        0.68359375,
+        0.16796875
+      ],
+      "color_space": "Non-Color",
+      "sha256": "5883afa903e6a10fff2776ff94e8f29db28692eeb3dca2f8eee1a91f652d4e52"
+    },
+    "dressed1-color.jpg": {
+      "source": "white_sandstone_blocks_02",
+      "map": "Diffuse",
+      "crop_xyxy": [
+        835,
+        225,
+        1140,
+        307
+      ],
+      "mirrored_dimensions": [
+        610,
+        164
+      ],
+      "meter_extent_xy": [
+        0.595703125,
+        0.16015625
+      ],
+      "color_space": "sRGB",
+      "sha256": "30a594a952b0b1b3e2eeccf377d10507c7eaf7f2ca20892862492eb9236469c4"
+    },
+    "dressed1-height.png": {
+      "source": "white_sandstone_blocks_02",
+      "map": "Bump",
+      "crop_xyxy": [
+        835,
+        225,
+        1140,
+        307
+      ],
+      "mirrored_dimensions": [
+        610,
+        164
+      ],
+      "meter_extent_xy": [
+        0.595703125,
+        0.16015625
+      ],
+      "color_space": "Non-Color",
+      "sha256": "2a3cf5358ffa670759dfcb387add1ca3f5147f0d50b6e946494ae8891d551d7f"
+    },
+    "dressed1-rough.png": {
+      "source": "white_sandstone_blocks_02",
+      "map": "Rough",
+      "crop_xyxy": [
+        835,
+        225,
+        1140,
+        307
+      ],
+      "mirrored_dimensions": [
+        610,
+        164
+      ],
+      "meter_extent_xy": [
+        0.595703125,
+        0.16015625
+      ],
+      "color_space": "Non-Color",
+      "sha256": "365448ef97b389ba8c4417285017dbc2f9e32b225abfd2812f6b0a3069f80aa1"
+    },
+    "dressed2-color.jpg": {
+      "source": "white_sandstone_blocks_02",
+      "map": "Diffuse",
+      "crop_xyxy": [
+        580,
+        634,
+        881,
+        740
+      ],
+      "mirrored_dimensions": [
+        602,
+        212
+      ],
+      "meter_extent_xy": [
+        0.587890625,
+        0.20703125
+      ],
+      "color_space": "sRGB",
+      "sha256": "774163bf0a7cc4f2162c8635543ee024759a2e9b74cd9710eb68a5e3fb17800b"
+    },
+    "dressed2-height.png": {
+      "source": "white_sandstone_blocks_02",
+      "map": "Bump",
+      "crop_xyxy": [
+        580,
+        634,
+        881,
+        740
+      ],
+      "mirrored_dimensions": [
+        602,
+        212
+      ],
+      "meter_extent_xy": [
+        0.587890625,
+        0.20703125
+      ],
+      "color_space": "Non-Color",
+      "sha256": "c5af3944cf2484fff590f86c22eeaca6303211d98ec20ac42fef15fc4bf8978d"
+    },
+    "dressed2-rough.png": {
+      "source": "white_sandstone_blocks_02",
+      "map": "Rough",
+      "crop_xyxy": [
+        580,
+        634,
+        881,
+        740
+      ],
+      "mirrored_dimensions": [
+        602,
+        212
+      ],
+      "meter_extent_xy": [
+        0.587890625,
+        0.20703125
+      ],
+      "color_space": "Non-Color",
+      "sha256": "e0718188704ab3d5fcdd40dd67ea9fdc6545374b13fff370e84da932d97de5cc"
+    },
+    "dressed3-color.jpg": {
+      "source": "white_sandstone_blocks_02",
+      "map": "Diffuse",
+      "crop_xyxy": [
+        1260,
+        856,
+        1520,
+        949
+      ],
+      "mirrored_dimensions": [
+        520,
+        186
+      ],
+      "meter_extent_xy": [
+        0.5078125,
+        0.181640625
+      ],
+      "color_space": "sRGB",
+      "sha256": "1820d8aa0c9de2129354e3dbd6acebb979209408124bd5a2187c06a156a17778"
+    },
+    "dressed3-height.png": {
+      "source": "white_sandstone_blocks_02",
+      "map": "Bump",
+      "crop_xyxy": [
+        1260,
+        856,
+        1520,
+        949
+      ],
+      "mirrored_dimensions": [
+        520,
+        186
+      ],
+      "meter_extent_xy": [
+        0.5078125,
+        0.181640625
+      ],
+      "color_space": "Non-Color",
+      "sha256": "55a6bdf4b69865e88d0932767c8104f8f621b82e00841660aed7dbd105260c7f"
+    },
+    "dressed3-rough.png": {
+      "source": "white_sandstone_blocks_02",
+      "map": "Rough",
+      "crop_xyxy": [
+        1260,
+        856,
+        1520,
+        949
+      ],
+      "mirrored_dimensions": [
+        520,
+        186
+      ],
+      "meter_extent_xy": [
+        0.5078125,
+        0.181640625
+      ],
+      "color_space": "Non-Color",
+      "sha256": "1b59554a571151a79fcb44bdbe5faf102658ff85ef93cf486e047d9d1e977aba"
+    },
+    "walk0-color.jpg": {
+      "source": "stone_floor",
+      "map": "Diffuse",
+      "crop_xyxy": [
+        194,
+        63,
+        277,
+        143
+      ],
+      "mirrored_dimensions": [
+        166,
+        160
+      ],
+      "meter_extent_xy": [
+        0.1458984375,
+        0.140625
+      ],
+      "color_space": "sRGB",
+      "sha256": "d14429ee27f000d540f103785d5eba5c023f0ee412667095f271d96f4c73e72b"
+    },
+    "walk0-height.png": {
+      "source": "stone_floor",
+      "map": "Displacement",
+      "crop_xyxy": [
+        194,
+        63,
+        277,
+        143
+      ],
+      "mirrored_dimensions": [
+        166,
+        160
+      ],
+      "meter_extent_xy": [
+        0.1458984375,
+        0.140625
+      ],
+      "color_space": "Non-Color",
+      "sha256": "4981820b29ad7d8f290761317b4ed2721a10ac6e17db75bec9f81df154fecf94"
+    },
+    "walk0-rough.png": {
+      "source": "stone_floor",
+      "map": "Rough",
+      "crop_xyxy": [
+        194,
+        63,
+        277,
+        143
+      ],
+      "mirrored_dimensions": [
+        166,
+        160
+      ],
+      "meter_extent_xy": [
+        0.1458984375,
+        0.140625
+      ],
+      "color_space": "Non-Color",
+      "sha256": "2e97fe63c301eac296b5307cbfb01def692f4f1d02604cff950ac2af60e93690"
+    },
+    "walk1-color.jpg": {
+      "source": "stone_floor",
+      "map": "Diffuse",
+      "crop_xyxy": [
+        1228,
+        180,
+        1310,
+        250
+      ],
+      "mirrored_dimensions": [
+        164,
+        140
+      ],
+      "meter_extent_xy": [
+        0.144140625,
+        0.123046875
+      ],
+      "color_space": "sRGB",
+      "sha256": "13c99798d824e970457f5887379263e58958013066ba4e95b8c58614b3b9d09e"
+    },
+    "walk1-height.png": {
+      "source": "stone_floor",
+      "map": "Displacement",
+      "crop_xyxy": [
+        1228,
+        180,
+        1310,
+        250
+      ],
+      "mirrored_dimensions": [
+        164,
+        140
+      ],
+      "meter_extent_xy": [
+        0.144140625,
+        0.123046875
+      ],
+      "color_space": "Non-Color",
+      "sha256": "aad97ad4da34d2156699e0c20fc82218baa0b07843617a8f85620d19b03acfdc"
+    },
+    "walk1-rough.png": {
+      "source": "stone_floor",
+      "map": "Rough",
+      "crop_xyxy": [
+        1228,
+        180,
+        1310,
+        250
+      ],
+      "mirrored_dimensions": [
+        164,
+        140
+      ],
+      "meter_extent_xy": [
+        0.144140625,
+        0.123046875
+      ],
+      "color_space": "Non-Color",
+      "sha256": "b8b3a3170b7ae7f577dc78c3639707a9b109eaa8d45c5e9771c57a5cd48d55ba"
+    },
+    "walk2-color.jpg": {
+      "source": "stone_floor",
+      "map": "Diffuse",
+      "crop_xyxy": [
+        738,
+        405,
+        814,
+        484
+      ],
+      "mirrored_dimensions": [
+        152,
+        158
+      ],
+      "meter_extent_xy": [
+        0.13359375,
+        0.13886718750000002
+      ],
+      "color_space": "sRGB",
+      "sha256": "1df605d88a969ae5ebf20dd411ee03d1cc91c1e8da4a95b0e425ce1cd7ad9f8d"
+    },
+    "walk2-height.png": {
+      "source": "stone_floor",
+      "map": "Displacement",
+      "crop_xyxy": [
+        738,
+        405,
+        814,
+        484
+      ],
+      "mirrored_dimensions": [
+        152,
+        158
+      ],
+      "meter_extent_xy": [
+        0.13359375,
+        0.13886718750000002
+      ],
+      "color_space": "Non-Color",
+      "sha256": "8226816738c1a21fdf2908c020355cbd66adc1ff4d2d79175577c7b75838ca17"
+    },
+    "walk2-rough.png": {
+      "source": "stone_floor",
+      "map": "Rough",
+      "crop_xyxy": [
+        738,
+        405,
+        814,
+        484
+      ],
+      "mirrored_dimensions": [
+        152,
+        158
+      ],
+      "meter_extent_xy": [
+        0.13359375,
+        0.13886718750000002
+      ],
+      "color_space": "Non-Color",
+      "sha256": "5f8cddd1929804742aef487663b891b6fe520494e68f0994431a68e5179e5f9d"
+    },
+    "walk3-color.jpg": {
+      "source": "stone_floor",
+      "map": "Diffuse",
+      "crop_xyxy": [
+        150,
+        628,
+        220,
+        703
+      ],
+      "mirrored_dimensions": [
+        140,
+        150
+      ],
+      "meter_extent_xy": [
+        0.123046875,
+        0.1318359375
+      ],
+      "color_space": "sRGB",
+      "sha256": "96d84328c47fb774b271abf477ddd8fa2dc5b7fac9e422b79af50c7e38567adb"
+    },
+    "walk3-height.png": {
+      "source": "stone_floor",
+      "map": "Displacement",
+      "crop_xyxy": [
+        150,
+        628,
+        220,
+        703
+      ],
+      "mirrored_dimensions": [
+        140,
+        150
+      ],
+      "meter_extent_xy": [
+        0.123046875,
+        0.1318359375
+      ],
+      "color_space": "Non-Color",
+      "sha256": "363dd8fbf3b83a629bfaeb60955a75dc10c87ec562ce0a1222f74c5fe182d1b6"
+    },
+    "walk3-rough.png": {
+      "source": "stone_floor",
+      "map": "Rough",
+      "crop_xyxy": [
+        150,
+        628,
+        220,
+        703
+      ],
+      "mirrored_dimensions": [
+        140,
+        150
+      ],
+      "meter_extent_xy": [
+        0.123046875,
+        0.1318359375
+      ],
+      "color_space": "Non-Color",
+      "sha256": "3e07a8d4c15e44e8e0637b61d88bd0ffc114b0078624bfa51a3f74f843a15e2f"
+    }
+  }
+}

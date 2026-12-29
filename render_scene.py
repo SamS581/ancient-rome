@@ -11,6 +11,7 @@ from mathutils import Vector
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 import geometry as g
 import context_scene as ctx
+import cp7_material
 
 # Fixed view from the earlier CP4 material experiment, whose raw CP3
 # baseline is independently preserved on the rejected CP4 branch.
@@ -26,6 +27,8 @@ P.add_argument("--variant",choices=["cp1","cp2","cp5"],default="cp2")
 P.add_argument("--view",choices=[i["name"] for i in CAMERAS],default="east-approach")
 P.add_argument("--context",action="store_true",help="Unselected ca. 95–96 CE context candidate; requires CP2 architecture")
 P.add_argument("--compare-context",action="store_true",help="Render matched baseline by hiding the new context only")
+P.add_argument("--cp7-material",action="store_true",help="Test modern CC0 cut-stone samples as physical material analogues")
+P.add_argument("--compare-cp7",action="store_true",help="Render CP5 same scene, camera and lighting without candidate materials")
 P.add_argument("--out",default="out")
 P.add_argument("--samples",default=12,type=int)
 P.add_argument("--width",default=640,type=int)
@@ -74,6 +77,9 @@ else:
     direction=(-math.cos(azimuth)*math.cos(elevation),-math.sin(azimuth)*math.cos(elevation),-math.sin(elevation))
     sunob.rotation_euler=Vector(direction).to_track_quat('-Z','Y').to_euler()
 
+assert not args.cp7_material or args.variant=="cp5"
+assert not args.compare_cp7 or (args.cp7_material and args.render)
+cp7_bundle=cp7_material.load() if args.cp7_material else None
 material_images={}
 if args.variant in ("cp2","cp5"):
     root=Path(__file__).resolve().parent/'assets'
@@ -240,6 +246,7 @@ audit['blender_meshes']=len(model.mesh)
 coll=bpy.data.collections.new("Colosseum — " + args.variant.upper() + " archaeological exterior")
 scene.collection.children.link(coll)
 changed=0
+cp7_originals={}
 for name,batch in model.mesh.items():
     m=bpy.data.meshes.new(name)
     m.from_pydata(batch.v,[],batch.f)
@@ -251,7 +258,16 @@ for name,batch in model.mesh.items():
         for face in m.polygons:
             face.use_smooth=abs(face.normal.z)<.95
     obj=bpy.data.objects.new(name,m);coll.objects.link(obj)
-    obj.data.materials.append(stone_material(name))
+    mat=stone_material(name)
+    if cp7_bundle is not None:
+        new=mat.copy()
+        if cp7_material.apply(new,name,cp7_bundle):
+            cp7_originals[name]=mat
+            mat=new
+            mat.name=name+" • CP7"
+        else:
+            bpy.data.materials.remove(new)
+    obj.data.materials.append(mat)
     # Flat faces intentionally articulate individual masonry. The generator
     # itself stores indexed closed extrusions, not image planes.
 del model
@@ -338,6 +354,7 @@ if args.context:
     context["actual_clear_path_segments"]=clear_path
     context["actual_water_hits"]=water_hits
     context["actual_fountain_body_hits"]=body_hits
+audit["cp7_material_variant"]=sorted(cp7_originals)
 audit["camera_views"]=CAMERAS
 audit["build_seconds"]=time.monotonic()-start
 scene.render.engine='CYCLES';scene.cycles.device='CPU'
@@ -360,6 +377,12 @@ if args.render:
     t=time.monotonic();bpy.ops.render.render(write_still=True)
     audit["render"]={"view":args.view,"resolution":[args.width,args.height],"samples":args.samples,"denoised":False,"seconds":time.monotonic()-t,"exposure":args.exposure,"sun_energy":args.sun_energy,"world_strength":args.world_strength,"sun_elevation":args.sun_elevation,"sun_azimuth":args.sun_azimuth}
 (out/"physical-audit.json").write_text(json.dumps(audit,indent=2))
+if args.compare_cp7:
+    for ob in coll.objects:
+        if ob.name in cp7_originals:ob.data.materials[0]=cp7_originals[ob.name]
+    scene.render.filepath=str((out/(args.view+'-cp5-baseline.png')).resolve())
+    t=time.monotonic();bpy.ops.render.render(write_still=True)
+    (out/"cp7-baseline-audit.json").write_text(json.dumps({"camera":next(q for q in CAMERAS if q["name"]==args.view),"render":dict(audit["render"],seconds=time.monotonic()-t),"restored_material_names":sorted(cp7_originals)},indent=2))
 if args.compare_context:
     # Only added context objects are excluded. All earlier geometry,
     # materials, camera, light, exposure and samples remain unchanged.
