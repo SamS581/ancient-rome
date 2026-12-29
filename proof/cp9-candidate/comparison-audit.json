@@ -1,0 +1,69 @@
+{
+  "matched_pair_equal_render_settings": true,
+  "baseline_camera": {
+    "name": "ludus-approach-context",
+    "position": [
+      132.5,
+      -12.2,
+      1.236
+    ],
+    "look_at": [
+      147.0,
+      44.0,
+      7.0
+    ],
+    "fov": 96
+  },
+  "candidate_render": {
+    "view": "ludus-approach-context",
+    "resolution": [
+      640,
+      480
+    ],
+    "samples": 8,
+    "denoised": false,
+    "seconds": 13.362465508999776,
+    "exposure": -0.65,
+    "sun_energy": 2.8,
+    "world_strength": 0.4,
+    "sun_elevation": 32.0,
+    "sun_azimuth": -135.0
+  },
+  "baseline_render": {
+    "view": "ludus-approach-context",
+    "resolution": [
+      640,
+      480
+    ],
+    "samples": 8,
+    "denoised": false,
+    "seconds": 11.05262909799967,
+    "exposure": -0.65,
+    "sun_energy": 2.8,
+    "world_strength": 0.4,
+    "sun_elevation": 32.0,
+    "sun_azimuth": -135.0
+  },
+  "translated_render": {
+    "view": "ludus-approach-translated",
+    "resolution": [
+      640,
+      480
+    ],
+    "samples": 8,
+    "denoised": false,
+    "seconds": 12.302378539000529,
+    "exposure": -0.65,
+    "sun_energy": 2.8,
+    "world_strength": 0.4,
+    "sun_elevation": 32.0,
+    "sun_azimuth": -135.0
+  },
+  "all_original_png_sha256": {
+    "ludus-approach-context-cp8-baseline.png": "93d66af7fccf421ecb44d92b7fbf515114193d810c861a826e56bc1c251e0ad4",
+    "ludus-approach-context.png": "4657ff6e34d241c6c61c16178b8d4278e293fc6f72b8b6a226fdcc01512d743d",
+    "ludus-approach-translated.png": "09d5dba7a2dc85963c9ec2863dcc6bb917e3f229e13ff7d49a77d85c42fa8f3e"
+  },
+  "selection": false,
+  "reason": "Genuine context geometry visible, but weak composition (Colosseum nearly off left), broad blank earth plaza and generic unarticulated visual result remain. CP8 main unchanged."
+}

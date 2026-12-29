@@ -124,3 +124,34 @@ Ludus objects, restoring the identical selected CP8 scene and
 same camera/light/samples. A +2.12m eye-shift verifies real scene
 geometry if the bounded third render completes. The model and
 visual trial are unselected until actual validation.
+
+## Actual matched and translated result — unselected
+
+All three actual views completed on one CPU thread, 640×480, eight
+raw samples: candidate 13.36s, exact CP8 baseline 11.05s, translated
+candidate 12.30s, displayed peak 1133.87 MiB; zero mesh validation
+corrections. No denoising. All 1,852 preceding actual checks remained
+valid, plus 258/258 new route ground probes, of which 252 were
+actual new road stone hits, 257/257 new eye-clearance segments, both
+north and west gate opening rays and both corresponding wall flank
+rays. Measured hero eye heights above actual ground are 1.644 and
+1.654m. This is geometry validation, not an ancient grade measurement.
+
+The scene establishes an approximately anchored Ludus exterior and
+foreground individually modeled road surface where the baseline was
+empty. The actual context camera points too far eastward to show the
+Colosseum; most of it is outside the left edge. The mid-ground is a
+broad empty earth intersection, and the Ludus frontage still looks
+too flat, repetitive and simplified. The second actual translated
+view confirms the new architecture and individual pavement are 3D
+but does not resolve the visual defect. No context or photorealism
+selection: CP9 remains on its optional experimental branch, CP8
+main unchanged. A defensibly grounded connected plaza, visible
+surface-scale architecture and an actual view which includes both
+sites are prerequisites for selecting the urban context.
+
+- [Actual matched and translated images](proof/cp9-candidate/comparison.jpg)
+- [Original context pixels](proof/cp9-candidate/ludus-approach-context.png)
+- [Original baseline pixels](proof/cp9-candidate/ludus-approach-context-cp8-baseline.png)
+- [Original translated pixels](proof/cp9-candidate/ludus-approach-translated.png)
+- [Physical audit](proof/cp9-candidate/physical-audit.json)
