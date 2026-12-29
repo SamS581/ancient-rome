@@ -10,11 +10,16 @@ from mathutils import Vector
 
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 import geometry as g
+import context_scene as ctx
+
+CAMERAS=g.camera_targets()+ctx.cameras()
 
 P=argparse.ArgumentParser()
 P.add_argument("--render",action="store_true")
 P.add_argument("--variant",choices=["cp1","cp2"],default="cp2")
-P.add_argument("--view",choices=[i["name"] for i in g.camera_targets()],default="east-approach")
+P.add_argument("--view",choices=[i["name"] for i in CAMERAS],default="east-approach")
+P.add_argument("--context",action="store_true",help="Unselected ca. 95–96 CE context candidate; requires CP2 architecture")
+P.add_argument("--compare-context",action="store_true",help="Render matched baseline by hiding the new context only")
 P.add_argument("--out",default="out")
 P.add_argument("--samples",default=12,type=int)
 P.add_argument("--width",default=640,type=int)
@@ -26,6 +31,8 @@ P.add_argument("--sun-energy",default=3.10,type=float)
 P.add_argument("--world-strength",default=.55,type=float)
 args=P.parse_args(sys.argv[sys.argv.index("--")+1:] if "--" in sys.argv else [])
 out=Path(args.out);out.mkdir(parents=True,exist_ok=True)
+assert not args.context or args.variant=="cp2"
+assert not args.compare_context or (args.context and args.render)
 
 bpy.ops.object.select_all(action='SELECT');bpy.ops.object.delete(use_global=False)
 scene=bpy.context.scene
@@ -65,12 +72,71 @@ if args.variant=="cp2":
             im.colorspace_settings.name='sRGB' if info['color_space']=='sRGB' else 'Non-Color'
             material_images[name]=im
 
+if args.context:
+    root=Path(__file__).resolve().parent/'assets'
+    manifest=json.loads((root/'context-materials.json').read_text())
+    for name,info in manifest['derived'].items():
+        path=root/'material'/name
+        assert hashlib.sha256(path.read_bytes()).hexdigest()==info['sha256'],name
+        im=bpy.data.images.load(str(path),check_existing=True)
+        im.colorspace_settings.name='sRGB'
+        material_images[name]=im
+
 def stone_material(name):
     mat=bpy.data.materials.new(name)
     mat.use_nodes=True
     n=mat.node_tree.nodes;l=mat.node_tree.links
     n.clear();p=n.new('ShaderNodeBsdfPrincipled');o=n.new('ShaderNodeOutputMaterial')
     l.new(p.outputs['BSDF'],o.inputs['Surface'])
+    if name=='meta_water':
+        # Physical clean shallow water, no photographic illusion or animated
+        # historical flow claim. Small bump imitates illustrative ripples.
+        p.inputs['Base Color'].default_value=(.94,.97,.97,1)
+        p.inputs['Transmission Weight'].default_value=1.
+        p.inputs['IOR'].default_value=1.333
+        p.inputs['Roughness'].default_value=.09
+        co=n.new('ShaderNodeTexCoord')
+        noise=n.new('ShaderNodeTexNoise');noise.inputs['Scale'].default_value=18.
+        noise.inputs['Detail'].default_value=2.
+        l.new(co.outputs['Object'],noise.inputs['Vector'])
+        bump=n.new('ShaderNodeBump');bump.inputs['Strength'].default_value=.27;bump.inputs['Distance'].default_value=.007
+        l.new(noise.outputs['Fac'],bump.inputs['Height']);l.new(bump.outputs['Normal'],p.inputs['Normal'])
+        return mat
+    if name.startswith('meta_') or name.startswith('basalt_') or name=='arch_marble':
+        basalt=name.startswith('basalt_');wet=name=='meta_wet_marble'
+        ix=int(name[-1]) if basalt else 2
+        co=n.new('ShaderNodeTexCoord')
+        texture=n.new('ShaderNodeTexNoise');texture.inputs['Scale'].default_value=12 if basalt else 4.
+        texture.inputs['Detail'].default_value=4.
+        texture.inputs['Roughness'].default_value=.75
+        l.new(co.outputs['Object'],texture.inputs['Vector'])
+        ramp=n.new('ShaderNodeValToRGB')
+        shade=(ix-2)*.007 if basalt else 0
+        low=(.048+shade,.050+shade,.043+shade) if basalt else (.54,.52,.47)
+        high=(.20+shade,.19+shade,.17+shade) if basalt else (.83,.80,.74)
+        ramp.color_ramp.elements[0].color=(*low,1)
+        ramp.color_ramp.elements[1].color=(*high,1)
+        l.new(texture.outputs['Fac'],ramp.inputs[0])
+        if basalt:
+            l.new(ramp.outputs['Color'],p.inputs['Base Color'])
+        else:
+            scale=n.new('ShaderNodeVectorMath');scale.operation='SCALE';scale.inputs['Scale'].default_value=1/1.2
+            l.new(co.outputs['Object'],scale.inputs[0])
+            im=n.new('ShaderNodeTexImage');im.image=material_images['meta-marble-color.jpg']
+            im.projection='BOX';im.projection_blend=.17;im.extension='REPEAT'
+            l.new(scale.outputs[0],im.inputs['Vector'])
+            mix=n.new('ShaderNodeMixRGB');mix.blend_type='MIX';mix.inputs[0].default_value=.50
+            l.new(ramp.outputs['Color'],mix.inputs[1]);l.new(im.outputs['Color'],mix.inputs[2])
+            l.new(mix.outputs[0],p.inputs['Base Color'])
+        grain=n.new('ShaderNodeTexNoise');grain.inputs['Scale'].default_value=110 if basalt else 65
+        grain.inputs['Detail'].default_value=2.5
+        l.new(co.outputs['Object'],grain.inputs['Vector'])
+        bump=n.new('ShaderNodeBump');bump.inputs['Strength'].default_value=.38 if basalt else .10
+        bump.inputs['Distance'].default_value=.0075 if basalt else .002
+        l.new(grain.outputs['Fac'],bump.inputs['Height']);l.new(bump.outputs['Normal'],p.inputs['Normal'])
+        p.inputs['Roughness'].default_value=.72 if basalt else (.20 if wet else .39)
+        p.inputs['IOR'].default_value=1.49 if not basalt else 1.52
+        return mat
     if name=='bronze':
         p.inputs['Base Color'].default_value=(.30,.15,.045,1)
         p.inputs['Metallic'].default_value=.84
@@ -147,6 +213,13 @@ def stone_material(name):
 
 start=time.monotonic()
 model=g.Scene(args.variant).build();audit=g.validate(model)
+if args.context:
+    context_audit=ctx.build(model,arch=False)
+    audit["context_variant"]="cp3-candidate"
+    audit["context"]=context_audit
+    context_audit["mesh_by_material"]={k:b.stats() for k,b in model.mesh.items() if k.startswith(("meta_","basalt_","arch_"))}
+    context_audit["vertices"]=sum(q["vertices"] for q in context_audit["mesh_by_material"].values())
+    context_audit["triangles"]=sum(q["triangles"] for q in context_audit["mesh_by_material"].values())
 audit["material_map_names"]=sorted(material_images)
 # One batched mesh/material, not thousands of Blender objects.
 audit['blender_meshes']=len(model.mesh)
@@ -167,7 +240,7 @@ audit["blender_meshes_requiring_validation_correction"]=changed
 assert changed==0, "Unexpected mesh validation correction; inspect before rendering"
 cams=bpy.data.collections.new("Eye-height exterior tour • local metres")
 scene.collection.children.link(cams)
-for p in g.camera_targets():
+for p in CAMERAS:
     ca=bpy.data.cameras.new(p['name']);ca.angle=math.radians(p['fov'])
     ca.clip_start=.04;ca.clip_end=500.
     ob=bpy.data.objects.new(p['name'],ca);cams.objects.link(ob)
@@ -222,7 +295,31 @@ if args.variant=="cp2":
     audit["actual_blender_upper_opening_rays"]=clear_upper
     audit["actual_blender_upper_gallery_backing_hits"]=upper_backing_hits
     audit["actual_blender_perimeter_post_hits"]=cippus_hits
-audit["camera_views"]=g.camera_targets()
+if args.context:
+    context=audit["context"]
+    walk=context["walk_probes_xy_m"]
+    hit_ground=0;clear_path=0;water_hits=0;body_hits=0
+    for x,y in walk:
+        hit,loc,*_=ray((x,y,1.22),(x,y,-1.))
+        if hit and -.54<=loc.z<=-.39:hit_ground+=1
+    for a,b in zip(walk,walk[1:]):
+        if not ray((*a,1.22),(*b,1.22))[0]:clear_path+=1
+    for i in range(24):
+        t=i*math.tau/24
+        x=ctx.C[0]+6*math.cos(t);y=ctx.C[1]+6*math.sin(t)
+        hit,loc,*_=ray((x,y,2),(x,y,-.30))
+        if hit and abs(loc.z-(ctx.BASE+.72))<.025:water_hits+=1
+        q=(ctx.C[0]+4.5*math.cos(t),ctx.C[1]+4.5*math.sin(t),ctx.BASE+5.3)
+        if ray(q,(*ctx.C,ctx.BASE+5.3))[0]:body_hits+=1
+    assert hit_ground==len(walk),(hit_ground,len(walk),"context ground discontinuity")
+    assert clear_path==len(walk)-1,(clear_path,len(walk)-1,"context path obstruction")
+    assert water_hits==24,(water_hits,"water surface ray miss")
+    assert body_hits==24,(body_hits,"fountain body collision proxy miss")
+    context["actual_ground_hits"]=hit_ground
+    context["actual_clear_path_segments"]=clear_path
+    context["actual_water_hits"]=water_hits
+    context["actual_fountain_body_hits"]=body_hits
+audit["camera_views"]=CAMERAS
 audit["build_seconds"]=time.monotonic()-start
 scene.render.engine='CYCLES';scene.cycles.device='CPU'
 scene.render.threads_mode='FIXED';scene.render.threads=args.threads
@@ -244,5 +341,21 @@ if args.render:
     t=time.monotonic();bpy.ops.render.render(write_still=True)
     audit["render"]={"view":args.view,"resolution":[args.width,args.height],"samples":args.samples,"denoised":False,"seconds":time.monotonic()-t,"exposure":args.exposure,"sun_energy":args.sun_energy,"world_strength":args.world_strength}
 (out/"physical-audit.json").write_text(json.dumps(audit,indent=2))
+if args.compare_context:
+    # Only added context objects are excluded. All earlier geometry,
+    # materials, camera, light, exposure and samples remain unchanged.
+    hidden=[]
+    for ob in coll.objects:
+        if ob.name.startswith(("meta_","basalt_","arch_")):
+            ob.hide_render=True;hidden.append(ob.name)
+    assert len(hidden)==8,hidden
+    scene.render.filepath=str((out/(args.view+'-cp2-baseline.png')).resolve())
+    t=time.monotonic();bpy.ops.render.render(write_still=True)
+    compare={"variant":"cp2 baseline, new context objects hidden",
+             "camera":next(q for q in CAMERAS if q["name"]==args.view),
+             "hidden_context_objects":hidden,
+             "render":dict(audit["render"],seconds=time.monotonic()-t)}
+    (out/"matched-baseline-audit.json").write_text(json.dumps(compare,indent=2))
+
 print("ROME_AUDIT",json.dumps(audit,separators=(',',':')))
 

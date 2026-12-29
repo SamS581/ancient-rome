@@ -1,0 +1,310 @@
+{
+  "arch_of_titus_manual_pier_picks_px": [
+    [
+      68.5,
+      461.0
+    ],
+    [
+      53.0,
+      500.5
+    ]
+  ],
+  "arch_of_titus_axis_candidate": [
+    -0.0019227614924014356,
+    -0.9999981514924132
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Lanciani_1893%E2%80%931901_%E2%80%93_Foro_Romano,_Colosseo.jpg",
+  "source_sha256": "0e8fe0afb00d02fba050773dc88303d51494ec92a13f5f6762ea3d26cb091cb9",
+  "source_license": "Public Domain Mark",
+  "map_mixed_dates": true,
+  "selected_scene": false,
+  "caveat": "Partial historical plan aligned to ideal CP1 ellipse; held-out points test only the edge fit, not absolute position or dating.",
+  "ideal_ellipse_axes_m": [
+    189,
+    156
+  ],
+  "center_px": [
+    1430.618183924156,
+    722.5961045270792
+  ],
+  "pixels_per_m": 4.688022887220624,
+  "angle_clockwise_from_raster_x_rad": 0.3720191573066015,
+  "train": {
+    "n": 25,
+    "median_px": 0.8233440654521466,
+    "max_px": 2.3740141441380906,
+    "median_nominal_m": 0.1756271428828882
+  },
+  "reserve": {
+    "n": 25,
+    "median_px": 1.1518564644381062,
+    "max_px": 13.386483705501252,
+    "median_nominal_m": 0.24570197120368675
+  },
+  "train_trace_px": [
+    [
+      1110.0,
+      433.5
+    ],
+    [
+      1150.0,
+      405.5
+    ],
+    [
+      1190.0,
+      382.5
+    ],
+    [
+      1230.0,
+      368.5
+    ],
+    [
+      1270.0,
+      357.5
+    ],
+    [
+      1310.0,
+      351.5
+    ],
+    [
+      1350.0,
+      347.5
+    ],
+    [
+      1390.0,
+      346.5
+    ],
+    [
+      1430.0,
+      349.5
+    ],
+    [
+      1470.0,
+      353.5
+    ],
+    [
+      1510.0,
+      362.5
+    ],
+    [
+      1550.0,
+      376.5
+    ],
+    [
+      1590.0,
+      394.5
+    ],
+    [
+      1630.0,
+      413.5
+    ],
+    [
+      1039.5,
+      520.0
+    ],
+    [
+      1018.5,
+      560.0
+    ],
+    [
+      1008.5,
+      600.0
+    ],
+    [
+      1000.5,
+      640.0
+    ],
+    [
+      996.5,
+      680.0
+    ],
+    [
+      999.5,
+      720.0
+    ],
+    [
+      1007.5,
+      760.0
+    ],
+    [
+      1020.5,
+      800.0
+    ],
+    [
+      1038.5,
+      840.0
+    ],
+    [
+      1063.5,
+      880.0
+    ],
+    [
+      1095.5,
+      920.0
+    ]
+  ],
+  "reserved_trace_px": [
+    [
+      1130.0,
+      416.5
+    ],
+    [
+      1170.0,
+      393.5
+    ],
+    [
+      1210.0,
+      374.5
+    ],
+    [
+      1250.0,
+      362.5
+    ],
+    [
+      1290.0,
+      354.5
+    ],
+    [
+      1330.0,
+      349.5
+    ],
+    [
+      1370.0,
+      346.5
+    ],
+    [
+      1410.0,
+      347.5
+    ],
+    [
+      1450.0,
+      350.5
+    ],
+    [
+      1490.0,
+      359.5
+    ],
+    [
+      1530.0,
+      368.5
+    ],
+    [
+      1570.0,
+      385.5
+    ],
+    [
+      1610.0,
+      416.5
+    ],
+    [
+      1053.5,
+      500.0
+    ],
+    [
+      1025.5,
+      540.0
+    ],
+    [
+      1012.5,
+      580.0
+    ],
+    [
+      1003.5,
+      620.0
+    ],
+    [
+      997.5,
+      660.0
+    ],
+    [
+      997.5,
+      700.0
+    ],
+    [
+      1002.5,
+      740.0
+    ],
+    [
+      1013.5,
+      780.0
+    ],
+    [
+      1028.5,
+      820.0
+    ],
+    [
+      1050.5,
+      860.0
+    ],
+    [
+      1079.5,
+      900.0
+    ],
+    [
+      1113.5,
+      940.0
+    ]
+  ],
+  "landmarks": {
+    "Meta Sudans": {
+      "manual_pick_px": [
+        831,
+        761
+      ],
+      "estimated_local_m": [
+        -116.1772837911845,
+        -54.12439967102323
+      ],
+      "date_gate": "candidate late Flavian only; completion date uncertain, not selected",
+      "historical_source": "https://colosseo.it/en/area/arch-of-constantine-and-meta-sudans/"
+    },
+    "Arch of Titus": {
+      "manual_pick_px": [
+        60,
+        480
+      ],
+      "estimated_local_m": [
+        -291.17700155274116,
+        -58.06594880294473
+      ],
+      "date_gate": "candidate Domitianic monument; plan is later position, possible ancient relocation remains disputed",
+      "historical_source": "https://colosseo.it/en/marvels/arch-of-titus/"
+    },
+    "Colossus base": {
+      "manual_pick_px": [
+        938,
+        390
+      ],
+      "estimated_local_m": [
+        -123.68082413287988,
+        27.89654223641739
+      ],
+      "date_gate": "exclude; later Hadrianic relocation, not early Flavian position",
+      "historical_source": "https://colosseo.it/en/marvels/temple-of-venus-and-roma/"
+    },
+    "Temple of Venus and Roma": {
+      "manual_pick_px": [
+        460,
+        368
+      ],
+      "estimated_local_m": [
+        -220.3739283999963,
+        -4.794545952122105
+      ],
+      "date_gate": "exclude; construction began 121 CE",
+      "historical_source": "https://colosseo.it/en/marvels/temple-of-venus-and-roma/"
+    },
+    "Arch of Constantine": {
+      "manual_pick_px": [
+        832,
+        923
+      ],
+      "estimated_local_m": [
+        -103.41750326082534,
+        -86.23920433925842
+      ],
+      "date_gate": "exclude; dedicated 315 CE",
+      "historical_source": "https://colosseo.it/en/area/arch-of-constantine-and-meta-sudans/"
+    }
+  }
+}

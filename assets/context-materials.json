@@ -1,0 +1,21 @@
+{
+  "source": "Marble001 generic procedural CC0 white marble, not architectural original or measured Roman material",
+  "license_page": "https://docs.ambientcg.com/license/",
+  "source_page": "https://ambientcg.com/view?id=Marble001",
+  "archive_url": "https://ambientcg.com/get?file=Marble001_1K-JPG.zip",
+  "archive_sha256": "76468a81047917a4f4d6c8c789c828e6e39c8a4e9b71e904787d79752e0fa34e",
+  "meters_per_repeat_inferred": 1.2,
+  "derived": {
+    "meta-marble-color.jpg": {
+      "source_member": "Marble001_1K-JPG_Color.jpg",
+      "source_sha256": "953f608af2db75ad55d041bca4626a5a8255eeeb2e7cd18fd2467921b011e90a",
+      "sha256": "0a48eb6b27db7bcc2b943034daf9948f0b451080d957d54a243838ae7a260717",
+      "bytes": 167780,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "color_space": "sRGB"
+    }
+  }
+}

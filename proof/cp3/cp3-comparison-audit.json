@@ -1,0 +1,25 @@
+{
+  "type": "matched physical render, no reference photograph",
+  "identical_camera_and_render_settings": true,
+  "context_objects_hidden_in_baseline": [
+    "meta_marble",
+    "meta_wet_marble",
+    "meta_water",
+    "basalt_3",
+    "basalt_1",
+    "basalt_4",
+    "basalt_0",
+    "basalt_2"
+  ],
+  "raw_files": [
+    {
+      "name": "fountain-approach-cp2-baseline.png",
+      "sha256": "ff5e7f6586c5189048413915a869b6c02d6f639d94c62ed6871e80e0d93c2d2f"
+    },
+    {
+      "name": "fountain-approach.png",
+      "sha256": "de9159faa31cf44f6f439198787c01228da1042975bbfe35ecec9db622534b15"
+    }
+  ],
+  "limits": "No historical photo target, numerical image error, photoreal or complete street claim. Baseline has no fountain or paving; context introduces literature-constrained structure and inferred surfaces."
+}

@@ -1,12 +1,14 @@
 # Ancient Rome — Flavian Amphitheatre
 
-**Checkpoint 2: verified physical interior depth, ornamental relief and metric material scale.** Late Flavian Rome, nominally ca. 84 CE (an illustrative post-completion reconstruction; not an authenticated view of that specific year). The project begins at the Colosseum and eventually expands toward the historic Forum as a minimal-interface, lifelike guided exploration.
+**Checkpoint 3: verified first late-Flavian context foundation.** Late Flavian Rome. The verified CP2 amphitheatre exterior remains a nominal ca. 84 CE illustration; the optional CP3 context uses an approximate ca. 95–96 CE convention, retaining the completed Flavian architecture. Neither is an authenticated view of a specific historic day. The project begins at the Colosseum and eventually expands toward the historic Forum as a minimal-interface, lifelike guided exploration.
 
-![Matched actual Blender Cycles comparison, CP1 left / CP2 right](proof/cp2/cp2-comparison.jpg)
+![Matched actual CP2 and CP3 physical renders](proof/cp3/cp3-comparison.jpg)
+
+![Earlier matched actual Blender Cycles comparison, CP1 left / CP2 right](proof/cp2/cp2-comparison.jpg)
 
 ![Actual CP1 Blender Cycles close exterior render](proof/east-approach.jpg)
 
-These are actual offline physical renders, not reference photographs, UI mockups, or AI-generated concept images. CP2 replaces the empty third-order backgrounds with actual vaulted geometry and shading. The building still looks diagrammatic and **is not lifelike**. The paving, surface wear and ornament remain approximations, and the surrounding ancient city, statues, people, vegetation, awning and arena are not modeled. The matched wide view has low-sample noise and uses illustrative terrain outside the source-informed terrace. No real-time browser experience, authenticated 84 CE reconstruction, or improvement in close-range material fidelity is claimed.
+These are actual offline physical renders, not reference photographs, UI mockups, or AI-generated concept images. CP2 replaces the empty third-order backgrounds with actual vaulted geometry and shading. The building still looks diagrammatic and **is not lifelike**. CP3 adds a source-dimensioned Meta Sudans fountain and physical, interpreted stone paving at the approximated historical-plan anchor. The fountain is too uniform and spare, and the low-sample renders are visibly noisy; its top, decorative details, water flow, exact grades and paving arrangement are uncertain. The paving, surface wear and ornament remain approximations, and most surrounding ancient city, statues, people, vegetation, awning and arena are not modeled. The matched wide view has low-sample noise and uses illustrative terrain outside the source-informed terrace. No real-time browser experience, authenticated 84 CE reconstruction, or improvement in close-range material fidelity is claimed.
 
 ## Run
 
@@ -57,13 +59,51 @@ or interactive-performance claim.
 - [Matched fixed-region numerical comparison](proof/cp2/cp2-occlusion-comparison.json)
 - [Earlier CP1 raw matched PNG](proof/wide-context.png)
 
+## Checkpoint 3 — context foundation (selected optional scene)
+
+Use the verified two-image low-sample matched context benchmark:
+
+```sh
+blender -b --factory-startup -t 1 --python-exit-code 1 -P render_scene.py -- --variant cp2 --context --compare-context --render --view fountain-approach --out out/cp3 --width 640 --height 480 --samples 8 --threads 1 --exposure -.85 --sun-energy 2.8 --world-strength .40
+```
+
+This is a source-informed approximate late-Flavian fountain/intersection
+illustration, not a completed reconstruction of the ancient city. The
+optional CP3 context is chosen as an architectural massing and physical
+material foundation. The CP2-only experience remains reproducible without
+`--context`. A baseline render within the same scene hides exactly eight
+new context objects, preserving the original camera, exposure, samples,
+lighting and amphitheatre. No source photograph of the complete historic
+fountain exists, so we do not report photometric accuracy.
+
+The six closed fountain solids and 3,912 inferred physical pavers add
+76,448 vertices and 137,232 triangles. All 480 CP2 rays still passed.
+**286 new ground hits, 285 clear provisional route segments, 24 water
+surface and 24 fountain body rays passed**; zero mesh repairs across 28
+Blender batches. The 70.58 m provisional path is not a surveyed ancient
+street and not yet an interactive route. Actual candidate/baseline
+render times were 22.33/26.36 s at 640 × 480, eight samples, one CPU
+thread, no denoising; the candidate's displayed Cycles peak was
+881.78 MiB. Context uses a verified generic CC0 marble map, original
+procedural basalt-like material and physical transmissive water.
+The debated position and elevation of the Arch of Titus make it an
+**unselected massing study only**, absent from the selected CP3 render.
+
+- [CP3 evidence and chronology](CP3-CONTEXT-PREP.md)
+- [Actual raw CP3 render](proof/cp3/fountain-approach.png)
+- [Actual matched CP2 raw render](proof/cp3/fountain-approach-cp2-baseline.png)
+- [Physical scene audit](proof/cp3/physical-audit.json)
+- [Matched baseline audit](proof/cp3/matched-baseline-audit.json)
+- [Raw comparison hashes](proof/cp3/cp3-comparison-audit.json)
+- [Generic context marble source hashes](assets/context-materials.json)
+
 ## Direction
 
 Prioritize close eye-height views of physical stone, capitals, terrace
 paving and representative upper-tier sculpture, using independent
 rights-verified and historically qualified references. Develop the
 geographically anchored surrounding late-Flavian urban context, then
-test complete connected walking routes and physical lighting. A
-separate context research candidate dates to ca. 95–96 CE; it is not
-included in this nominal 84 CE CP2 scene and must reconcile the amphitheatre
-with the later snapshot before integration.
+test complete connected walking routes and physical lighting. Continue the ca. 95–96 CE contextual branch with phase-specific
+urban massing only when the location and chronology are defensible.
+Improve source-constrained fountain relief and terrace-level materials,
+then validate additional translated walking views.

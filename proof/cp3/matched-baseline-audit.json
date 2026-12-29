@@ -1,0 +1,40 @@
+{
+  "variant": "cp2 baseline, new context objects hidden",
+  "camera": {
+    "name": "fountain-approach",
+    "position": [
+      -132.1772837911845,
+      -68.12439967102323,
+      1.22
+    ],
+    "look_at": [
+      -71.0,
+      -28.0,
+      16.5
+    ],
+    "fov": 80
+  },
+  "hidden_context_objects": [
+    "meta_marble",
+    "meta_wet_marble",
+    "meta_water",
+    "basalt_3",
+    "basalt_1",
+    "basalt_4",
+    "basalt_0",
+    "basalt_2"
+  ],
+  "render": {
+    "view": "fountain-approach",
+    "resolution": [
+      640,
+      480
+    ],
+    "samples": 8,
+    "denoised": false,
+    "seconds": 26.35604023899998,
+    "exposure": -0.85,
+    "sun_energy": 2.8,
+    "world_strength": 0.4
+  }
+}

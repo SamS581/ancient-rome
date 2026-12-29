@@ -1,0 +1,55 @@
+{
+  "selected": false,
+  "center_m": [
+    -116.1772837911845,
+    -54.12439967102323
+  ],
+  "nominal_basin_diameter_m": 16.000000000000014,
+  "nominal_height_m": 17.0,
+  "minimum_expanded_ellipse_norm": 1.1076629366880506,
+  "grade_m_inferred": -0.5,
+  "solid_checks": {
+    "fountain_basin_rim": {
+      "verts": 960,
+      "faces": 960,
+      "watertight": true,
+      "outward_winding": true,
+      "signed_volume_m3": 21.538437129864572
+    },
+    "fountain_basin_bed": {
+      "verts": 194,
+      "faces": 288,
+      "watertight": true,
+      "outward_winding": true,
+      "signed_volume_m3": 55.91648591196748
+    },
+    "fountain_main_body": {
+      "verts": 1346,
+      "faces": 1440,
+      "watertight": true,
+      "outward_winding": true,
+      "signed_volume_m3": 235.35228988821618
+    },
+    "fountain_taper": {
+      "verts": 962,
+      "faces": 1056,
+      "watertight": true,
+      "outward_winding": true,
+      "signed_volume_m3": 80.89003979920666
+    },
+    "fountain_disputed_sphere": {
+      "verts": 2210,
+      "faces": 2304,
+      "watertight": true,
+      "outward_winding": true,
+      "signed_volume_m3": 0.6934335674255522
+    },
+    "fountain_water": {
+      "verts": 384,
+      "faces": 384,
+      "watertight": true,
+      "outward_winding": true,
+      "signed_volume_m3": 55.29814693857185
+    }
+  }
+}
