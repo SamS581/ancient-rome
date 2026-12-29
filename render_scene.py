@@ -11,6 +11,8 @@ from mathutils import Vector
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 import geometry as g
 import context_scene as ctx
+import cp8_paving as paving8
+import cp8_material as mat8
 
 # Fixed view from the earlier CP4 material experiment, whose raw CP3
 # baseline is independently preserved on the rejected CP4 branch.
@@ -18,7 +20,7 @@ CP5_NEAR={'name':'stone-terrace-detail','position':g.walk_point(44.70*g.PITCH,5.
           'look_at':g.map_oval(45.55*g.PITCH,0,3.4),'fov':76}
 CAMERAS=g.camera_targets()+ctx.cameras()+[CP5_NEAR,
     {'name':'cornice-upward','position':g.walk_point(45.0*g.PITCH,4.8),
-     'look_at':g.map_oval(45.50*g.PITCH,0,8.7),'fov':75}]
+     'look_at':g.map_oval(45.50*g.PITCH,0,8.7),'fov':75}]+paving8.cameras()
 
 P=argparse.ArgumentParser()
 P.add_argument("--render",action="store_true")
@@ -26,6 +28,9 @@ P.add_argument("--variant",choices=["cp1","cp2","cp5"],default="cp2")
 P.add_argument("--view",choices=[i["name"] for i in CAMERAS],default="east-approach")
 P.add_argument("--context",action="store_true",help="Unselected ca. 95–96 CE context candidate; requires CP2 architecture")
 P.add_argument("--compare-context",action="store_true",help="Render matched baseline by hiding the new context only")
+P.add_argument("--cp8-paving",action="store_true",help="Test alternate physically articulated travertine slab layout")
+P.add_argument("--compare-cp8",action="store_true",help="Restore previous CP5 paving geometry and material in matched view")
+P.add_argument("--cp8-second-view",action="store_true",help="Render translated CP8 eye-height view before restoring baseline")
 P.add_argument("--out",default="out")
 P.add_argument("--samples",default=12,type=int)
 P.add_argument("--width",default=640,type=int)
@@ -74,6 +79,10 @@ else:
     direction=(-math.cos(azimuth)*math.cos(elevation),-math.sin(azimuth)*math.cos(elevation),-math.sin(elevation))
     sunob.rotation_euler=Vector(direction).to_track_quat('-Z','Y').to_euler()
 
+assert not args.cp8_paving or args.variant=="cp5"
+assert not args.compare_cp8 or (args.cp8_paving and args.render)
+assert not args.cp8_second_view or (args.cp8_paving and args.render)
+cp8_bundle=mat8.load() if args.cp8_paving else None
 material_images={}
 if args.variant in ("cp2","cp5"):
     root=Path(__file__).resolve().parent/'assets'
@@ -234,12 +243,17 @@ if args.context:
     context_audit["mesh_by_material"]={k:b.stats() for k,b in model.mesh.items() if k.startswith(("meta_","basalt_","arch_"))}
     context_audit["vertices"]=sum(q["vertices"] for q in context_audit["mesh_by_material"].values())
     context_audit["triangles"]=sum(q["triangles"] for q in context_audit["mesh_by_material"].values())
+if args.cp8_paving:
+    cp8_batches,cp8_audit=paving8.build()
+    assert set(cp8_batches)=={k for k in model.mesh if k.startswith("paving_")}
+    audit["cp8_paving"]=cp8_audit
 audit["material_map_names"]=sorted(material_images)
 # One batched mesh/material, not thousands of Blender objects.
 audit['blender_meshes']=len(model.mesh)
 coll=bpy.data.collections.new("Colosseum — " + args.variant.upper() + " archaeological exterior")
 scene.collection.children.link(coll)
 changed=0
+cp8_originals={}
 for name,batch in model.mesh.items():
     m=bpy.data.meshes.new(name)
     m.from_pydata(batch.v,[],batch.f)
@@ -252,9 +266,20 @@ for name,batch in model.mesh.items():
             face.use_smooth=abs(face.normal.z)<.95
     obj=bpy.data.objects.new(name,m);coll.objects.link(obj)
     obj.data.materials.append(stone_material(name))
+    if args.cp8_paving and name in cp8_batches:
+        orig=m
+        replacement=cp8_batches[name]
+        m8=bpy.data.meshes.new(name+"_cp8")
+        m8.from_pydata(replacement.v,[],replacement.f)
+        if m8.validate():changed+=1
+        m8.update()
+        m8.materials.append(mat8.make(name,cp8_bundle))
+        obj.data=m8
+        cp8_originals[name]=orig
     # Flat faces intentionally articulate individual masonry. The generator
     # itself stores indexed closed extrusions, not image planes.
 del model
+if args.cp8_paving:del cp8_batches
 audit["blender_meshes_requiring_validation_correction"]=changed
 assert changed==0, "Unexpected mesh validation correction; inspect before rendering"
 cams=bpy.data.collections.new("Eye-height exterior tour • local metres")
@@ -338,6 +363,26 @@ if args.context:
     context["actual_clear_path_segments"]=clear_path
     context["actual_water_hits"]=water_hits
     context["actual_fountain_body_hits"]=body_hits
+if args.cp8_paving:
+    stats={k:0 for k in ("center","side_joint","row_joint")}
+    zvals=[]
+    for q in audit["cp8_paving"]["probe_specs"]:
+        p=q["position_m"]
+        hit,loc,*_=ray(p,(p[0],p[1],-1.))
+        if hit and -.54<=loc.z<=-.40:
+            stats[q["kind"]]+=1
+            zvals.append(loc.z)
+    expected={k:sum(q["kind"]==k for q in audit["cp8_paving"]["probe_specs"]) for k in stats}
+    assert stats==expected,(stats,expected,"candidate pavement support continuity")
+    audit["cp8_paving"]["actual_ground_ray_counts"]=stats
+    audit["cp8_paving"]["actual_ground_ray_z_range"]=min(zvals),max(zvals)
+    clear=0
+    start_s=44.70*g.PITCH
+    for j in range(81):
+        a=g.walk_point(start_s+j*.10,6.7);b=g.walk_point(start_s+(j+1)*.10,6.7)
+        if not ray(a,b)[0]:clear+=1
+    assert clear==81,(clear,"candidate near walk blocked")
+    audit["cp8_paving"]["actual_clear_tour_segments"]=clear
 audit["camera_views"]=CAMERAS
 audit["build_seconds"]=time.monotonic()-start
 scene.render.engine='CYCLES';scene.cycles.device='CPU'
@@ -360,6 +405,24 @@ if args.render:
     t=time.monotonic();bpy.ops.render.render(write_still=True)
     audit["render"]={"view":args.view,"resolution":[args.width,args.height],"samples":args.samples,"denoised":False,"seconds":time.monotonic()-t,"exposure":args.exposure,"sun_energy":args.sun_energy,"world_strength":args.world_strength,"sun_elevation":args.sun_elevation,"sun_azimuth":args.sun_azimuth}
 (out/"physical-audit.json").write_text(json.dumps(audit,indent=2))
+if args.compare_cp8:
+    cp8_replacements={ob.name:ob.data for ob in coll.objects if ob.name in cp8_originals}
+    for ob in coll.objects:
+        if ob.name in cp8_originals:ob.data=cp8_originals[ob.name]
+    bpy.context.view_layer.update()
+    scene.render.filepath=str((out/(args.view+"-cp5-baseline.png")).resolve())
+    t=time.monotonic();bpy.ops.render.render(write_still=True)
+    (out/"cp8-baseline-audit.json").write_text(json.dumps({"camera":next(q for q in CAMERAS if q["name"]==args.view),"render":dict(audit["render"],seconds=time.monotonic()-t),"restored_paving_mesh_names":sorted(cp8_originals),"no_other_mesh_or_material_changes":True},indent=2))
+    for ob in coll.objects:
+        if ob.name in cp8_replacements:ob.data=cp8_replacements[ob.name]
+    bpy.context.view_layer.update()
+if args.cp8_second_view:
+    scene.camera=bpy.data.objects["terrace-ground-translated"]
+    scene.render.filepath=str((out/"terrace-ground-translated.png").resolve())
+    t=time.monotonic();bpy.ops.render.render(write_still=True)
+    audit["cp8_translated_render"]=dict(audit["render"],view="terrace-ground-translated",seconds=time.monotonic()-t)
+    (out/"physical-audit.json").write_text(json.dumps(audit,indent=2))
+    scene.camera=bpy.data.objects[args.view]
 if args.compare_context:
     # Only added context objects are excluded. All earlier geometry,
     # materials, camera, light, exposure and samples remain unchanged.
