@@ -1,0 +1,204 @@
+{
+  "source_shoulder_clear_axes_m": [
+    87.47760000000001,
+    54.940200000000004
+  ],
+  "inferred_arena_axes_m": [
+    82.07760000000002,
+    49.540200000000006
+  ],
+  "arena_z_inferred": -0.15,
+  "podium_width_m": 5.15,
+  "podium_height_proposed_m": 3.2,
+  "row_tread_m": 0.73660000001016,
+  "row_rise_m": 0.43179999999999996,
+  "modeled_cavea_rows": 43,
+  "historical_row_estimate_approx": 48,
+  "predicted_joint_midpoints_from_original_stone_layout": [
+    {
+      "row": 3,
+      "wedge": 13,
+      "distance_to_seam_m": 0.0018321875869346642
+    },
+    {
+      "row": 4,
+      "wedge": 7,
+      "distance_to_seam_m": 0.00033804474190130224
+    },
+    {
+      "row": 4,
+      "wedge": 15,
+      "distance_to_seam_m": 0.000998625671728488
+    },
+    {
+      "row": 6,
+      "wedge": 9,
+      "distance_to_seam_m": 0.0011418333962730474
+    },
+    {
+      "row": 12,
+      "wedge": 11,
+      "distance_to_seam_m": 0.0005673191131328072
+    },
+    {
+      "row": 12,
+      "wedge": 15,
+      "distance_to_seam_m": 0.0011058575075175803
+    },
+    {
+      "row": 13,
+      "wedge": 0,
+      "distance_to_seam_m": 0.0012248739693110913
+    },
+    {
+      "row": 13,
+      "wedge": 10,
+      "distance_to_seam_m": 0.00132706559138124
+    },
+    {
+      "row": 13,
+      "wedge": 13,
+      "distance_to_seam_m": 0.0003383106918263927
+    },
+    {
+      "row": 14,
+      "wedge": 13,
+      "distance_to_seam_m": 0.0004705188887656217
+    },
+    {
+      "row": 14,
+      "wedge": 14,
+      "distance_to_seam_m": 0.0005727985984745435
+    },
+    {
+      "row": 20,
+      "wedge": 1,
+      "distance_to_seam_m": 0.0010168716724137236
+    },
+    {
+      "row": 21,
+      "wedge": 6,
+      "distance_to_seam_m": 0.0011381048463337913
+    },
+    {
+      "row": 22,
+      "wedge": 8,
+      "distance_to_seam_m": 0.0011344487960883397
+    },
+    {
+      "row": 28,
+      "wedge": 4,
+      "distance_to_seam_m": 0.0016869546384063981
+    },
+    {
+      "row": 30,
+      "wedge": 10,
+      "distance_to_seam_m": 0.0005178693421552902
+    },
+    {
+      "row": 31,
+      "wedge": 5,
+      "distance_to_seam_m": 0.001911466087848996
+    },
+    {
+      "row": 37,
+      "wedge": 10,
+      "distance_to_seam_m": 0.001435464396812501
+    },
+    {
+      "row": 37,
+      "wedge": 11,
+      "distance_to_seam_m": 0.0013356246407914508
+    },
+    {
+      "row": 39,
+      "wedge": 3,
+      "distance_to_seam_m": 0.00022381018618132666
+    }
+  ],
+  "row_slope_deg": 30.37912601102355,
+  "count": {
+    "arena_sand_triangles": 20224,
+    "wall_core": 154,
+    "podium_facing_blocks": 936,
+    "podium_cap_blocks": 166,
+    "generic_major_axis_gate_openings": 2,
+    "podium_terrace_bed": 706,
+    "podium_seat_blocks": 918,
+    "cavea_seat_bedding": 7072,
+    "seat_blocks": 12352,
+    "recessed_physical_seat_seam_strips": 11664,
+    "aisle_treads": 992,
+    "replaced_aisle_treads": 384,
+    "bounded_recessed_vomitoria": 32,
+    "upper_wall_openings": 20,
+    "upper_threshold_treads": 40
+  },
+  "mesh_stats": {
+    "arena_sand": {
+      "vertices": 10241,
+      "faces": 10240,
+      "triangles": 20224
+    },
+    "arena_deck": {
+      "vertices": 528,
+      "faces": 270,
+      "triangles": 1044
+    },
+    "cavea_core": {
+      "vertices": 67856,
+      "faces": 50892,
+      "triangles": 101784
+    },
+    "cavea_marble_1": {
+      "vertices": 42900,
+      "faces": 35750,
+      "triangles": 71500
+    },
+    "cavea_marble_4": {
+      "vertices": 34872,
+      "faces": 29060,
+      "triangles": 58120
+    },
+    "cavea_marble_0": {
+      "vertices": 34548,
+      "faces": 28790,
+      "triangles": 57580
+    },
+    "cavea_marble_2": {
+      "vertices": 49264,
+      "faces": 40904,
+      "triangles": 81808
+    },
+    "cavea_marble_3": {
+      "vertices": 34128,
+      "faces": 28440,
+      "triangles": 56880
+    },
+    "cavea_joint": {
+      "vertices": 93312,
+      "faces": 69984,
+      "triangles": 139968
+    }
+  },
+  "vertices": 367649,
+  "triangles": 588908,
+  "section_relative_portal_rows": [
+    21,
+    35
+  ],
+  "cut_rows_per_mouth": 6,
+  "roof_head_m_inferred": 2.25,
+  "bounded_corridor_depth_m": 1.2,
+  "upper_openings_source_count": 20,
+  "exact_portal_position_or_full_route_claim": false,
+  "closed_positive_volume_block_count": 36452,
+  "unchanged_source_joint_identities": 20,
+  "minimum_approx_clear_width_m": 1.120223773064239,
+  "upper_step_annular_approx_margins": [
+    0.409897990018365,
+    0.17859799001836052
+  ],
+  "planned_actual_floor_body_probes": 384,
+  "actual_blender_pending": true
+}

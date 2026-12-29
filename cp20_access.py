@@ -1,0 +1,120 @@
+"""Bounded source-informed vomitoria in two reconstructed cavea levels.
+
+Original Taylor/Cresy record describes middle and third 16 stairs plus
+20 access openings in upper wall. Section-relative row placement is an
+inference, not surveyed original location or continuous route.
+"""
+import cp17_cavea as c
+import geometry as g
+import math
+LEVELS=(21,35) # section-relative approximate opening foot row
+CUT_ROWS=6 # rise over 6*17in allows head beneath seat slope
+SIDE=.0027
+ROOF_HEAD=2.25
+ROOF_DEPTH=1.20
+UPPER_OPENINGS=20
+UPPER_HALF=.013
+ZBASE=c.ARENA_Z+c.PODIUM_HEIGHT+c.PODIUM_RISE
+def portal(row):
+    return c.PODIUM_WIDTH+row*c.TREAD,ZBASE+row*c.RISE
+def cut_level(row):
+    return next((j for j in LEVELS if j<=row<j+CUT_ROWS),None)
+def floor_target(row):
+    return portal(row)[1]
+class AccessBuilder(c.Builder):
+    def cavea(self):
+        pitch=g.TAU/c.AISLES
+        # Same CP17 deterministic stone divisions, rows, and all original
+        # seat midpoint identities. Replace only aisle treads at recesses.
+        for j in range(c.ROWS):
+            q0=c.PODIUM_WIDTH+j*c.TREAD;q1=q0+c.TREAD
+            z=ZBASE+(j+1)*c.RISE
+            for i in range(c.AISLES):
+                center=i*pitch
+                a=center+c.AISLE_HALF;b=center+pitch-c.AISLE_HALF
+                self.split(a,b,q0,q1,z-c.RISE-.045,z-c.RISE-.012,'cavea_core',span=2.,bevel=0.,gap=0.,label='cavea_seat_bedding')
+                self.split(a,b,q0,q1,z-c.RISE-.012,z,'cavea_marble_',span=1.12,label='seat_blocks')
+                if cut_level(j) is not None:
+                    self.count['replaced_aisle_treads']+=2
+                    continue
+                for k in (0,1):
+                    lo=q0+c.TREAD*k/2;hi=lo+c.TREAD/2;zt=ZBASE+j*c.RISE+c.RISE*(k+1)/2
+                    self.block(center-c.AISLE_HALF,center+c.AISLE_HALF,lo,hi,zt-c.RISE*.5-.06,zt,'cavea_marble_2',.005,.001)
+                    self.count['aisle_treads']+=1
+        for row in LEVELS:
+            q,z=portal(row)
+            L=CUT_ROWS*c.TREAD
+            for i in range(c.AISLES):
+                center=i*pitch;a=center-c.AISLE_HALF;b=center+c.AISLE_HALF
+                # The flat cut descends behind the arena-facing aisle.
+                # Actual cheek walls and closed support, not a black plane.
+                for j in range(CUT_ROWS):
+                    lo=q+c.TREAD*j;hi=q+c.TREAD*(j+1)
+                    self.block(a,b,lo,hi,z-.25,z,'cavea_marble_2',0,0)
+                    ztop=z+c.RISE*(j+1)
+                    for t0,t1 in ((a,a+SIDE),(b-SIDE,b)):
+                        self.block(t0,t1,lo,hi,z-.1,ztop,'cavea_marble_1',.003,0)
+                # Covered, bounded corridor just beyond the mouth.
+                # Truncated after 1.2m; no inferred access to the outer rings.
+                end=q+L
+                self.block(a,b,end,end+ROOF_DEPTH,z-.25,z,'cavea_marble_2',0,0)
+                for t0,t1 in ((a,a+SIDE),(b-SIDE,b)):
+                    self.block(t0,t1,end,end+ROOF_DEPTH,z-.1,z+ROOF_HEAD+.18,'cavea_core',0,0)
+                self.block(a,b,end,end+ROOF_DEPTH,z+ROOF_HEAD,z+ROOF_HEAD+.18,'cavea_core',0,0)
+                self.block(a,b,end+ROOF_DEPTH-.10,end+ROOF_DEPTH,z,z+ROOF_HEAD,'cavea_core',0,0)
+                self.block(a,b,end-.12,end+.10,z+ROOF_HEAD-.08,z+ROOF_HEAD+.18,'cavea_marble_1',.004,0)
+                self.count['bounded_recessed_vomitoria']+=1
+        # 20 rectangular upper wall access mouths recorded in archival text.
+        # Positions evenly distributed in ellipse: exact phase uncertain.
+        q=c.TOP_Q;z=c.TOP_Z;top=z+c.TOP_WALL_H
+        for i in range(UPPER_OPENINGS):
+            center=g.TAU*i/UPPER_OPENINGS;a=center-UPPER_HALF;b=center+UPPER_HALF
+            # Build separated wall bays around aperture without fake dark panels.
+            after=center+g.TAU/UPPER_OPENINGS-UPPER_HALF
+            for j in range(16):
+                t0=b+(after-b)*j/16;t1=b+(after-b)*(j+1)/16
+                self.block(t0,t1,q,q+.36,z-.12,top,'cavea_core',0,0)
+                self.block(t0,t1,q-.05,q+.39,top-.14,top,'cavea_marble_1',.003,.001)
+            self.block(a,b,q,q+.36,z+2.75,top,'cavea_core',0,0)
+            self.block(a,b,q-.05,q+.39,top-.14,top,'cavea_marble_1',.003,.001)
+            # Two steps in bounded doorway depth only; no guessed route beyond.
+            for j in range(2):
+                lo=q-.28+.28*j;hi=q-.28+.28*(j+1);zt=z+c.RISE*(j+1)/2
+                self.block(a,b,lo,hi,z-.12,zt,'cavea_marble_2',.004,0)
+            self.count['upper_wall_openings']+=1
+            self.count['upper_threshold_treads']+=2
+
+def build():
+    b=AccessBuilder();b.floor();b.gates_and_podium();b.cavea()
+    # Metadata mirrors CP17 but altered count is explicit.
+    stats={k:v.stats() for k,v in b.mesh.items()}
+    m=b.mesh
+    q={'source_shoulder_clear_axes_m':list(c.SHOULDER),'inferred_arena_axes_m':[2*c.A,2*c.B],
+       'arena_z_inferred':c.ARENA_Z,'podium_width_m':c.PODIUM_WIDTH,'podium_height_proposed_m':c.PODIUM_HEIGHT,
+       'row_tread_m':c.TREAD,'row_rise_m':c.RISE,'modeled_cavea_rows':c.ROWS,
+       'historical_row_estimate_approx':48,'predicted_joint_midpoints_from_original_stone_layout':b.predicted_joint_midpoints,
+       'row_slope_deg':math.degrees(math.atan(c.RISE/c.TREAD)),
+       'count':dict(b.count),'mesh_stats':stats,
+       'vertices':sum(v['vertices'] for v in stats.values()),
+       'triangles':sum(v['triangles'] for v in stats.values())}
+    assert b.count['aisle_treads']+b.count['replaced_aisle_treads']==c.ROWS*c.AISLES*2
+    assert b.count['bounded_recessed_vomitoria']==len(LEVELS)*c.AISLES
+    q.update({'section_relative_portal_rows':list(LEVELS),'cut_rows_per_mouth':CUT_ROWS,
+              'roof_head_m_inferred':ROOF_HEAD,'bounded_corridor_depth_m':ROOF_DEPTH,
+              'upper_openings_source_count':20,'exact_portal_position_or_full_route_claim':False})
+    return m,q
+def cameras():
+    t=5*g.TAU/c.AISLES
+    q,z=portal(LEVELS[0])
+    return [{'name':'spectator-landing-eye','position':c.point(t,q+.7,z+1.65),'look_at':(10.,-12.,7.),'fov':82},
+            {'name':'spectator-landing-translated','position':c.point(t,q+2.7,z+1.65),'look_at':(10.,-12.,7.),'fov':82}]
+def test_probes():
+    # centers for all bounded openings. Actual ray verify eye height,
+    # head/shoulder and support; not complete public navigation.
+    for row in LEVELS:
+        q,z=portal(row)
+        for i in range(c.AISLES):
+            t=i*g.TAU/c.AISLES
+            for j in range(12):
+                d=q+.15+j*(CUT_ROWS*c.TREAD+ROOF_DEPTH-.35)/11
+                yield row,i,t,d,z

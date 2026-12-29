@@ -20,6 +20,7 @@ import cp13_material as nmat
 import cp15_annular as survey
 import cp16_stone as articulation
 import cp17_cavea as cavea
+import cp20_access as access20
 
 # Fixed view from the earlier CP4 material experiment, whose raw CP3
 # baseline is independently preserved on the rejected CP4 branch.
@@ -27,7 +28,7 @@ CP5_NEAR={'name':'stone-terrace-detail','position':g.walk_point(44.70*g.PITCH,5.
           'look_at':g.map_oval(45.55*g.PITCH,0,3.4),'fov':76}
 CAMERAS=g.camera_targets()+ctx.cameras()+[CP5_NEAR,
     {'name':'cornice-upward','position':g.walk_point(45.0*g.PITCH,4.8),
-     'look_at':g.map_oval(45.50*g.PITCH,0,8.7),'fov':75}]+paving8.cameras()+gatti.cameras()+north.cameras()+survey.cameras()+cavea.cameras()
+     'look_at':g.map_oval(45.50*g.PITCH,0,8.7),'fov':75}]+paving8.cameras()+gatti.cameras()+north.cameras()+survey.cameras()+cavea.cameras()+access20.cameras()
 
 P=argparse.ArgumentParser()
 P.add_argument("--render",action="store_true")
@@ -53,6 +54,8 @@ P.add_argument("--articulation-second-view",action="store_true")
 P.add_argument("--denoised-preview",action="store_true",help="Produce additional labeled compositor-denoised preview; raw remains primary")
 P.add_argument("--arena-cavea",action="store_true",help="Independent physical lower arena/cavea pilot; no connected route")
 P.add_argument("--cavea-second-view",action="store_true")
+P.add_argument("--spectator-access",action="store_true",help="CP20 bounded source-informed spectator portals")
+P.add_argument("--spectator-view",action="store_true",help="Render additional new supported spectator eye viewpoint")
 P.add_argument("--out",default="out")
 P.add_argument("--samples",default=12,type=int)
 P.add_argument("--width",default=640,type=int)
@@ -68,6 +71,11 @@ args=P.parse_args(sys.argv[sys.argv.index("--")+1:] if "--" in sys.argv else [])
 if not args.arena_cavea:
     assert args.view not in {q["name"] for q in cavea.cameras()},"Arena cameras require the physical arena-cavea pilot"
     CAMERAS=[q for q in CAMERAS if q["name"] not in {c["name"] for c in cavea.cameras()}]
+if not args.spectator_access:
+    assert args.view not in {q["name"] for q in access20.cameras()}
+    CAMERAS=[q for q in CAMERAS if q["name"] not in {c["name"] for c in access20.cameras()}]
+assert not args.spectator_access or args.arena_cavea
+assert not args.spectator_view or (args.spectator_access and args.render)
 out=Path(args.out);out.mkdir(parents=True,exist_ok=True)
 assert not args.context or args.variant in ("cp2","cp5")
 assert not args.compare_context or (args.context and args.render)
@@ -315,7 +323,7 @@ if args.articulated_arcade:
     audit["articulated_arcade"]=aa
     del ab
 if args.arena_cavea:
-    cb,ca=cavea.build()
+    cb,ca=access20.build() if args.spectator_access else cavea.build()
     for name,b in cb.items():model.mesh[name].indexed(b.v,b.f)
     audit["cavea_pilot"]=ca
     del cb
@@ -616,7 +624,7 @@ if args.articulated_arcade:
     aq.update(actual_articulated_pier_hits=faces,actual_articulated_return_hits=returns,actual_transverse_band_hits=bands)
 if args.arena_cavea:
     q=audit["cavea_pilot"]
-    ground=0;clear=0;podium=0;gate=0;seats=0;seatstone=0;seatjoint=0;seatfails=[];seatjoint_locations=[];stairs=0;eyes=[]
+    ground=0;clear=0;podium=0;gate=0;seats=0;seatstone=0;seatjoint=0;seatfails=[];seatjoint_locations=[];stairs=0;replacement_support=0;eyes=[]
     # Arena support across center and 8 concentric sets.
     for k in range(1,9):
         for i in range(40):
@@ -655,6 +663,12 @@ if args.arena_cavea:
             for k in (0,1):
                 d=cavea.PODIUM_WIDTH+(j+.25+.5*k)*cavea.TREAD
                 z=top-cavea.RISE*(1-k)/2
+                region=access20.cut_level(j) if args.spectator_access else None
+                if region is not None:
+                    zn=access20.floor_target(region)
+                    hit,loc,n,ii,obj,_=ray(cavea.point(t,d,zn+.1),cavea.point(t,d,zn-.1))
+                    if hit and abs(loc.z-zn)<.024 and obj.name.startswith("cavea_marble"):replacement_support+=1
+                    continue
                 hit,loc,n,ii,obj,_=ray(cavea.point(t,d,z+.8),cavea.point(t,d,z-.6))
                 if hit and obj.name.startswith("cavea_marble") and abs(loc.z-z)<.024:stairs+=1
     for c in cavea.cameras():
@@ -672,12 +686,44 @@ if args.arena_cavea:
     predicted={(x["row"],x["wedge"]) for x in q["predicted_joint_midpoints_from_original_stone_layout"]}
     observed={(x["row"],x["wedge"]) for x in seatjoint_locations}
     assert len(predicted)==20
-    assert seats==cavea.ROWS*cavea.AISLES and stairs==cavea.ROWS*cavea.AISLES*2 and observed==predicted,(seats,seatstone,seatjoint,stairs,seatfails,seatjoint_locations,sorted(predicted),sorted(observed))
+    assert seats==cavea.ROWS*cavea.AISLES and stairs+replacement_support==cavea.ROWS*cavea.AISLES*2 and stairs==q["count"]["aisle_treads"] and replacement_support==q["count"].get("replaced_aisle_treads",0) and observed==predicted,(seats,seatstone,seatjoint,stairs,seatfails,seatjoint_locations,sorted(predicted),sorted(observed))
     q["legacy_marble_count_gate_669_passed"]=legacy_marble_count_gate
     q["independent_joint_geometry_match"]=True
 
     q.update(actual_arena_floor_hits=ground,actual_clear_eye_paths=clear,
       actual_podium_wall_hits=podium,actual_gate_apertures=gate,actual_seat_midpoint_support=seats,actual_seat_stone_hits=seatstone,actual_seat_joint_hits=seatjoint,actual_seat_joint_locations=seatjoint_locations,actual_aisle_tread_support=stairs,actual_eye_heights=eyes)
+    if args.spectator_access:
+        q["actual_replaced_tread_floor_support"]=replacement_support
+if args.spectator_access:
+    q=audit["cavea_pilot"];support=0;head=0;shoulder=0
+    failures=[]
+    for row,i,t,d,z in access20.test_probes():
+        p=Vector(cavea.point(t,d,z));hi=p+Vector((0,0,1.65))
+        hit,where,n,ii,obj,_=ray(hi,p-Vector((0,0,.2)))
+        ok=bool(hit and obj.name.startswith("cavea_marble") and abs(where.z-z)<.024)
+        support+=ok
+        free=not ray(hi,p+Vector((0,0,2.05)))[0]
+        head+=free
+        # Tangent in actual metres, not approximate arc angle.
+        tangent=(Vector(cavea.point(t+.001,d,z))-Vector(cavea.point(t-.001,d,z))).normalized()
+        a=p+Vector((0,0,1.15))-.33*tangent;b=p+Vector((0,0,1.15))+.33*tangent
+        side=not ray(a,b)[0];shoulder+=side
+        if not(ok and free and side):failures.append({"row":row,"wedge":i,"q":d,"support":ok,"head":free,"shoulder":side})
+    upper_steps=0;upper_aperture=0
+    for i in range(access20.UPPER_OPENINGS):
+        t=i*g.TAU/access20.UPPER_OPENINGS;z=cavea.TOP_Z;d=cavea.TOP_Q
+        if not ray(cavea.point(t,d-.12,z+1.65),cavea.point(t,d+.38,z+1.65))[0]:upper_aperture+=1
+        for j in range(2):
+            qf=d-.28+.28*(j+.5);zf=z+cavea.RISE*(j+1)/2
+            hit,loc,n,ii,obj,_=ray(cavea.point(t,qf,zf+.3),cavea.point(t,qf,zf-.15))
+            if hit and obj.name.startswith("cavea_marble") and abs(loc.z-zf)<.024:upper_steps+=1
+    views=[]
+    for c in access20.cameras():
+        x,y,z=c["position"];hit,loc,*_=ray((x,y,z),(x,y,z-2.))
+        assert hit and 1.60<=z-loc.z<=1.70
+        views.append({"name":c["name"],"eye_height_m":z-loc.z})
+    assert support==head==shoulder==len(access20.LEVELS)*cavea.AISLES*12 and upper_steps==40 and upper_aperture==20,(support,head,shoulder,upper_steps,upper_aperture,failures)
+    q["spectator_access_physical_checks"]={"supported_floor":support,"head_clearance":head,"shoulder_clearance":shoulder,"upper_threshold_steps":upper_steps,"upper_apertures":upper_aperture,"camera_eye_heights":views,"connected_route_tested":False}
 # Diagnose actual camera-visible bowl surfaces and direct sunlight,
 # independently of the visual selection. No shader/display changes.
 if args.arena_cavea:
@@ -804,6 +850,14 @@ if args.north_second_view:
     scene.render.filepath=str((out/"north-portal-translated.png").resolve())
     t=time.monotonic();bpy.ops.render.render(write_still=True)
     audit["north_translated_render"]=dict(audit["render"],view="north-portal-translated",seconds=time.monotonic()-t)
+    (out/"physical-audit.json").write_text(json.dumps(audit,indent=2))
+    scene.camera=bpy.data.objects[args.view]
+if args.spectator_view:
+    scene.camera=bpy.data.objects["spectator-landing-eye"]
+    preview_name("spectator-landing-eye")
+    scene.render.filepath=str((out/"spectator-landing-eye.png").resolve())
+    t=time.monotonic();bpy.ops.render.render(write_still=True)
+    audit["spectator_render"]=dict(audit["render"],view="spectator-landing-eye",seconds=time.monotonic()-t)
     (out/"physical-audit.json").write_text(json.dumps(audit,indent=2))
     scene.camera=bpy.data.objects[args.view]
 if args.cavea_second_view:
