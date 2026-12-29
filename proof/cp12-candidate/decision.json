@@ -1,0 +1,19 @@
+{
+  "decision": "unselected; preserve CP11 main",
+  "reason": "added distant context and stable geometric stair/terrace, but too regular, schematic and conjectural to select; trees and architecture lack real material/livable visual detail, broad foreground remains blank and low-sample raw noise prominent",
+  "same_pose_lighting_exact": true,
+  "cp11_prior_baseline_rgb_pixels_identical": true,
+  "all_prior_probes_pass": true,
+  "additional_support_and_clear_count": 216,
+  "candidate_render_seconds": 31.261800532000052,
+  "baseline_render_seconds": 25.044086674000027,
+  "translated_render_seconds": 25.922795774000406,
+  "build_seconds": 22.817224298000838,
+  "reported_renderer_peak_MiB": 1147.59,
+  "raw_sha256": {
+    "gatti-road-portico-cp11-baseline.png": "62fef98a1cfa3b6466d0244b1f0ed87ca5da29f1770d9b637adf6390403dc862",
+    "gatti-road-portico.png": "bf74f4d87269fce598719b7ca44229c57bbb09ee6dc10888e6331ad28aac1159",
+    "oppian-translated.png": "e92cddce632ea1784bb8c340a7c66ec192992401b0ea0dd60ed5e269e2fe567f"
+  },
+  "earth_material_option": false
+}

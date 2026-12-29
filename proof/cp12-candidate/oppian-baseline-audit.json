@@ -1,0 +1,50 @@
+{
+  "camera": {
+    "name": "gatti-road-portico",
+    "position": [
+      106.3247397724134,
+      38.768481566838055,
+      1.236
+    ],
+    "look_at": [
+      67.0,
+      96.5,
+      10.0
+    ],
+    "fov": 90
+  },
+  "render": {
+    "view": "gatti-road-portico",
+    "resolution": [
+      640,
+      480
+    ],
+    "samples": 12,
+    "denoised": false,
+    "seconds": 25.044086674000027,
+    "exposure": -0.65,
+    "sun_energy": 2.8,
+    "world_strength": 0.4,
+    "sun_elevation": 37.0,
+    "sun_azimuth": -25.0
+  },
+  "hidden_context_objects": [
+    "oppian_stair",
+    "oppian_stair_nosing",
+    "oppian_brick",
+    "oppian_cap",
+    "oppian_archstone",
+    "oppian_plaster",
+    "oppian_bark",
+    "oppian_leaf2",
+    "oppian_leaf0",
+    "oppian_leaf1",
+    "oppian_leaf3",
+    "oppian_tile0",
+    "oppian_tile1",
+    "oppian_tile2",
+    "oppian_shadow"
+  ],
+  "restored_earth_material": false,
+  "cp11_gatti_retained": true
+}

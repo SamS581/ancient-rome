@@ -75,3 +75,30 @@ requires actual visible scene-wide improvement, not just higher object
 count or successful physical rays. If incomplete or too generic, retain
 CP11 as selected without CP12. No exact historical photograph exists
 to validate image pixel accuracy.
+
+## Actual result: unselected
+
+All three original 640×480 12-sample raw one-thread Cycles images completed
+in the bounded run. Candidate 31.26s, baseline 25.04s, translated 25.92s;
+reported peak 1147.59 MiB, zero mesh corrections. All 108 stair ground
+and 108 eye clearance rays and prior physical tests passed. Candidate and
+baseline had identical camera, sun, exposure, samples, and material
+settings apart from the newly introduced geometry. The replacement
+CP11 baseline has **exactly the same RGB pixels** as the previously
+selected CP11 actual (zero per-channel error). No alternative earth
+treatment was enabled.
+
+The candidate fills much of the blank horizon, with a real physical stair
+and two stepped wings; the translated +2.59m actual confirms spatial
+continuity. However the arches and large wings are too repetitive and
+schematic, and their exact first-century facade is not known. The upper
+garden foliage and bath volumes are tiny and lack detail; the foreground
+remains very incomplete and the low-sample noise is substantial. The
+localized CP11 roadway remains selected, and CP12's **conjectural
+surrounding architecture is preserved only on the experimental branch**.
+Do not confuse more complete scene coverage with lifelike quality.
+
+- [Raw matched and translated comparison](proof/cp12-candidate/comparison.jpg)
+- [Actual physical audit](proof/cp12-candidate/physical-audit.json)
+- [Exact matched baseline parameters](proof/cp12-candidate/oppian-baseline-audit.json)
+- [Decision and raw hashes](proof/cp12-candidate/decision.json)
