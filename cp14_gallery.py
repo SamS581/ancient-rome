@@ -44,6 +44,27 @@ class Gallery:
     fs=[(3,2,1,0),(8,9,10,11),*((k+i,k+(i+1)%4,k+(i+1)%4+4,k+i+4) for k in (0,4) for i in range(4))]
     self.solid(pts,fs,'floor_'+str(self.rng.randrange(7)))
     self.count['sloped_large_floor_blocks']+=1
+  # Source-supported physical bedding below 0.45m blocks, plus
+  # explicitly inferred thin lime/grit joint closure high in the seam.
+  # The structural bed itself is not the historical exposed walking floor.
+  def graded_volume(x0,x1,d0,d1,h0,h1,mat):
+   low=[xyz(x,d,grade(d)+h0) for x,d in [(x0,d0),(x1,d0),(x1,d1),(x0,d1)]]
+   top=[xyz(x,d,grade(d)+h1) for x,d in [(x0,d0),(x1,d0),(x1,d1),(x0,d1)]]
+   self.solid(low+top,[(3,2,1,0),(4,5,6,7),(0,1,5,4),(1,2,6,5),(2,3,7,6),(3,0,4,7)],mat)
+  for j in range(steps):
+   da=d_start+(d_end-d_start)*j/steps;db=d_start+(d_end-d_start)*(j+1)/steps
+   d0,d1=min(da,db),max(da,db)
+   graded_volume(-HALF-.075,HALF+.075,d0,d1,-.49,-.45,'floor_bedding')
+   self.count['continuous_bedding_cells']+=1
+   # A few millimetres of seam fill at the bevel's lower arris rather than
+   # an invisible duplicate solid occupying each entire stone volume.
+   for i in range(1,4):
+    x=-HALF-.04+i*(2*HALF+.08)/4
+    graded_volume(x-.0035,x+.0035,d0+.0035,d1-.0035,-.025,-.012,'floor_mortar')
+    self.count['inferred_thin_joint_fill_strips']+=1
+   if j>0:
+    graded_volume(-HALF-.04,HALF+.04,d1-.0035,d1+.0035,-.025,-.012,'floor_mortar')
+    self.count['inferred_thin_joint_fill_strips']+=1
   # Final third annular gallery transverse floor, nominal grade.
   self.box(-7.4,7.4,-GROUND_END-5.,-GROUND_END,grade(-GROUND_END)-.45,grade(-GROUND_END)-.006,'floor_1')
  def splice(self):

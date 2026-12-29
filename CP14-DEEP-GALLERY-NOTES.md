@@ -114,3 +114,27 @@ north-deep-translated with identical settings (or by
 north-deep-inside camera is inside the new candidate extension, not
 a matched CP13 comparison because CP13 had a solid wall there.
 No rendering or quality selection has occurred yet.
+
+## First actual support test failed; physical correction before retry
+
+Actual Blender construction reached the new floor test but only
+223/318 rays met the original floor-elevation tolerance (221 hit
+new surfaces). The run stopped at that assertion; **no image was
+rendered and the renderer was immediately released**. The expected
+cause is the regular longitudinal center joint between the four
+physical slab rows: without a continuous bedding surface, center
+probes fell through gaps in the extension. The source excavation
+report establishes actual lime/pozzolana support preparation.
+
+The candidate now includes 31 physically closed continuous sloped
+bedding cells under the entire gallery slab extent, at the actual
+block bases, plus 123 thin inferred lime/grit joint-fill strips across
+slab seams, with level-following top 0.012m below the slabs. The structural
+bed itself is below the 0.45m blocks and is not exposed; only the
+proposed shallow joints close gaps. The original floor-support count and 0.035m
+height tolerance are unchanged: **all 318 rays must still hit physical
+support**. Distinct predeclared new surface count >=304, actual slab
+count >=200 and actual shallow seam-fill count >=80 reflect the
+three test lines (one straight longitudinal seam, two slab interiors).
+This is a physical missing-piece correction, not a relaxed pass
+threshold. Actual validation remains pending.

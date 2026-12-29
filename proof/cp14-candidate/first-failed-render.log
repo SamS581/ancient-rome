@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/50e4f3f81e77/rome-experience-work/render_scene.py", line 527, in <module>
+    assert good==len(deep.probes()) and new>=len(deep.probes())-14,(good,new,len(deep.probes()))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: (223, 221, 318)
+
+Error: script failed, file: 'render_scene.py', exiting.
+Blender 4.3.2
+
+Blender quit

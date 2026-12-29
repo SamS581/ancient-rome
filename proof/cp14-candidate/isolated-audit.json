@@ -10,6 +10,8 @@
   "count": {
     "proxy_splice_arch": 1,
     "sloped_large_floor_blocks": 124,
+    "continuous_bedding_cells": 31,
+    "inferred_thin_joint_fill_strips": 123,
     "source_positioned_intermediate_arches": 3,
     "inferred_clad_side_panels": 10,
     "inferred_recessed_side_bays": 6,
@@ -77,6 +79,16 @@
       "faces": 190,
       "triangles": 380
     },
+    "deep_floor_bedding": {
+      "vertices": 248,
+      "faces": 186,
+      "triangles": 372
+    },
+    "deep_floor_mortar": {
+      "vertices": 984,
+      "faces": 738,
+      "triangles": 1476
+    },
     "deep_plaster_red": {
       "vertices": 80,
       "faces": 60,
@@ -93,8 +105,8 @@
       "triangles": 576
     }
   },
-  "vertices": 3696,
-  "triangles": 5792,
+  "vertices": 4928,
+  "triangles": 7640,
   "existing_proxy_rings_depths_m": [
     5.8,
     10.3
@@ -104,5 +116,14 @@
     13.99750200954475
   ],
   "not_full_historical_interior": true,
-  "predeclared_floor_probes": 318
+  "predeclared_floor_probes": 318,
+  "first_failed_actual_support": {
+    "all_support_hits": 223,
+    "new_surface_hits": 221,
+    "total": 318,
+    "renderer_exit": 1,
+    "no_render_produced": true
+  },
+  "first_fix": "source-supported continuous lime bedding beneath actual block bases and separate thin inferred seam fill, physical 318 support gate and same tolerance retained",
+  "design_slope_percent": 3.871800129787873
 }

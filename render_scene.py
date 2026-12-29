@@ -132,6 +132,7 @@ if args.context:
 
 def stone_material(name):
     if name in ("deep_original_vault","deep_splice"):return stone_material("vault")
+    if name in ("deep_floor_mortar","deep_floor_bedding"):return stone_material("mortar")
     if name.startswith("deep_floor_"):return nmat.make("north_floor_"+name[-1],cp8_bundle,material_images["meta-marble-color.jpg"])
     if name in ("deep_travertine","deep_archstone"):return mat8.make("paving_"+("3" if name=="deep_travertine" else "4"),cp8_bundle)
     if name in ("deep_plaster","deep_vault_plaster","deep_plaster_red","deep_cap"):
@@ -517,14 +518,20 @@ if args.north_portal:
         eyes.append({"name":cam["name"],"eye_above_ground_m":z-loc.z})
     q["actual_camera_eye_heights"]=eyes
 if args.deep_gallery:
-    q=audit["deep_gallery"];good=0;new=0;clear=0
+    q=audit["deep_gallery"];good=0;new=0;stone=0;bed=0;clear=0;actual_floors=[]
     for x,d,z in deep.probes():
         a=deep.xyz(x,d,z+1.65);b=deep.xyz(x,d,z-.25)
         hit,loc,normal,index,obj,matrix=ray(a,b)
         if hit and abs(loc.z-z)<.035:
-            good+=1
-            if obj.name.startswith("deep_floor"):new+=1
-    assert good==len(deep.probes()) and new>=len(deep.probes())-14,(good,new,len(deep.probes()))
+            good+=1;actual_floors.append((x,d,loc.z))
+            if obj.name.startswith("deep_floor"):
+                new+=1
+                if obj.name in ("deep_floor_mortar","deep_floor_bedding"):bed+=1
+                else:stone+=1
+    # Centerline intentionally tests longitudinal seams; actual stone
+    # and physical bedding hits are distinct; every single floor ray
+    # still must hit real support at the predeclared elevation tolerance.
+    assert good==len(deep.probes()) and new>=len(deep.probes())-14 and stone>=200 and bed>=80,(good,new,stone,bed,len(deep.probes()))
     for x in (-.65,0.,.65):
         ds=[d for xx,d,z in deep.probes() if xx==x]
         for a,b in zip(ds,ds[1:]):
@@ -544,7 +551,15 @@ if args.deep_gallery:
         x,y,z=cam["position"];hit,loc,*_=ray((x,y,z),(x,y,-.6))
         assert hit and 1.55<=z-loc.z<=1.76,(cam["name"],z-loc.z)
         eyes.append({"name":cam["name"],"actual_eye_above_ground_m":z-loc.z})
-    q["actual_floor_support_hits"]=good;q["actual_new_floor_hits"]=new;q["actual_clear_radial_segments"]=clear
+    q["actual_floor_support_hits"]=good;q["actual_new_floor_hits"]=new;q["actual_floor_stone_hits"]=stone;q["actual_bedding_joint_hits"]=bed;q["actual_clear_radial_segments"]=clear
+    q["inferred_design_slope_percent"]=100*.90/(deep.GROUND_END-10.95)
+    slopes=[]
+    for x in (-.65,0.,.65):
+        a=[(d,z) for xx,d,z in actual_floors if xx==x and -deep.GROUND_END<d<-11.1]
+        slopes.extend(abs((z2-z1)/(d2-d1))*100 for (d1,z1),(d2,z2) in zip(a,a[1:]))
+    assert slopes and max(slopes)<14.0,(max(slopes),"actual seam-scale slope excursion")
+    q["actual_floor_segment_grade_range_percent"]=[min(slopes),max(slopes)]
+    q["actual_floor_samples"]=actual_floors
     q["actual_three_deep_arch_openings"]=arches;q["actual_six_solid_arch_jambs"]=piers;q["actual_overhead_vault_hits"]=vaults;q["actual_camera_eye_heights"]=eyes
 audit["camera_views"]=CAMERAS
 audit["build_seconds"]=time.monotonic()-start
