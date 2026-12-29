@@ -1,0 +1,138 @@
+{
+  "selected": false,
+  "reason": "Source-supported portals now literally visible from arena floor, and newly physically supported middle landing shows amphitheatre shape. However, both actuals remain very flat, white and noisy; no strong enough scene visual quality gain to select. Preserve source-grounded physical advance in experimental branch, CP16 main unchanged.",
+  "baseline_sha": "5af1bd22d085f4d52ecfb0b396a9b4394b626479",
+  "baseline_raw_sha256": "ce66a0b6887a6fb93cb54fa8c841422030d002a1988ae9ac2af9e564ca66bf43",
+  "exact_arena_eye_camera_and_render_settings": true,
+  "raw_candidate_hashes": [
+    "27e510c43b55632491a63c4ae034b2143b7e79a078bff032b7a788f777810a19",
+    "036ecb66a89458ea261eae61a03db6944e27df3dc8e591244fac8cb6b1d345ad"
+  ],
+  "actual_render": {
+    "view": "arena-eye",
+    "resolution": [
+      640,
+      480
+    ],
+    "samples": 8,
+    "denoised": false,
+    "seconds": 28.68446625100023,
+    "exposure": -0.35,
+    "sun_energy": 2.8,
+    "world_strength": 0.4,
+    "sun_elevation": 55.53843321268785,
+    "sun_azimuth": 223.82815577351818,
+    "light_transport": {
+      "max_bounces": 6,
+      "diffuse_bounces": 4
+    },
+    "supplementary_denoised_preview": false
+  },
+  "spectator_render": {
+    "view": "spectator-landing-eye",
+    "resolution": [
+      640,
+      480
+    ],
+    "samples": 8,
+    "denoised": false,
+    "seconds": 32.1426743789998,
+    "exposure": -0.35,
+    "sun_energy": 2.8,
+    "world_strength": 0.4,
+    "sun_elevation": 55.53843321268785,
+    "sun_azimuth": 223.82815577351818,
+    "light_transport": {
+      "max_bounces": 6,
+      "diffuse_bounces": 4
+    },
+    "supplementary_denoised_preview": false
+  },
+  "actual_checks": {
+    "legacy_marble_count_gate_669_passed": false,
+    "independent_joint_geometry_match": true,
+    "actual_arena_floor_hits": 320,
+    "actual_clear_eye_paths": 80,
+    "actual_podium_wall_hits": 76,
+    "actual_gate_apertures": 2,
+    "actual_seat_midpoint_support": 688,
+    "actual_seat_stone_hits": 668,
+    "actual_seat_joint_hits": 20,
+    "actual_aisle_tread_support": 988,
+    "actual_eye_heights": [
+      {
+        "name": "arena-eye",
+        "actual_eye_height_m": 1.6488460903412945
+      },
+      {
+        "name": "arena-eye-translated",
+        "actual_eye_height_m": 1.6493458062072404
+      },
+      {
+        "name": "arena-podium-close",
+        "actual_eye_height_m": 1.6495224628903984
+      }
+    ],
+    "actual_replaced_tread_floor_support": 384,
+    "legacy_expected_992_uncovered_stairs_gate_passed": false,
+    "actual_threshold_overlap_hits": [
+      {
+        "row": 42,
+        "wedge": 0,
+        "tread": 1,
+        "expected_actual_z_m": 23.606587208441777,
+        "actual_z_m": 23.606586456298828
+      },
+      {
+        "row": 42,
+        "wedge": 4,
+        "tread": 1,
+        "expected_actual_z_m": 23.606587208441777,
+        "actual_z_m": 23.606586456298828
+      },
+      {
+        "row": 42,
+        "wedge": 8,
+        "tread": 1,
+        "expected_actual_z_m": 23.606587208441777,
+        "actual_z_m": 23.606586456298828
+      },
+      {
+        "row": 42,
+        "wedge": 12,
+        "tread": 1,
+        "expected_actual_z_m": 23.606587208441777,
+        "actual_z_m": 23.606586456298828
+      }
+    ],
+    "spectator_access_physical_checks": {
+      "supported_floor": 384,
+      "head_clearance": 384,
+      "shoulder_clearance": 384,
+      "upper_threshold_steps": 40,
+      "upper_apertures": 20,
+      "camera_eye_heights": [
+        {
+          "name": "spectator-landing-eye",
+          "eye_height_m": 1.649999676398318
+        },
+        {
+          "name": "spectator-landing-translated",
+          "eye_height_m": 1.649999676398318
+        }
+      ],
+      "connected_route_tested": false
+    },
+    "actual_upper_gallery_opening_ids": [
+      0,
+      20,
+      40,
+      60
+    ],
+    "legacy_opaque_upper_gallery_gate_passed": false
+  },
+  "spectator_view_has_no_same_pose_baseline": true,
+  "actual_blender_exit_code": 0,
+  "no_connected_route_claim": true,
+  "positions_inferred": true
+}
