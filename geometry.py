@@ -8,6 +8,7 @@ from dataclasses import dataclass, field
 from bisect import bisect_right
 from collections import defaultdict
 import json, math, random
+import relief_profiles as rp
 
 TAU=math.tau
 PI=math.pi
@@ -73,7 +74,7 @@ class Batch:
 
 class Scene:
     def __init__(self,variant="cp2"):
-        assert variant in ("cp1","cp2")
+        assert variant in ("cp1","cp2","cp5")
         self.variant=variant
         self.mesh=defaultdict(Batch);self.rng=random.Random(842);self.audit=defaultdict(int)
     def stone(self,kind="travertine"):
@@ -94,12 +95,17 @@ class Scene:
         self.mesh[mat].indexed(front+back,faces)
     def rect(self,s,x0,x1,z0,z1,d0,d1,mat,join=.013):
         j=min(join,(x1-x0)*.15,(z1-z0)*.15)
+        # Tight dressed-ashlar joints are an inferred near-surface study,
+        # not a measured Roman joint width. Backing remains opaque.
+        if self.variant=="cp5" and mat.startswith("travertine") and join>=.004:
+            j=min(j,.0035+.0015*(.5+.5*math.sin(s*3.49+x0*29.1+z0*27.3)))
         if x1-x0<=2*j or z1-z0<=2*j:return
-        if self.variant=="cp2" and mat.startswith("travertine") and d1-d0>.08 and join>=.004:
+        if self.variant in ("cp2","cp5") and mat.startswith("travertine") and d1-d0>.08 and join>=.004:
             # A full-width backing physically closes the deep joint; only the
             # shallow face edges are beveled. No painted lines or full-depth
             # transparent slots. The chip profile is an inferred visual detail.
-            bevel=min(.014,.13*(x1-x0),.13*(z1-z0),.27*(d1-d0))
+            max_bevel=.014 if self.variant!="cp5" else .006+.004*(.5+.5*math.sin(s*1.77+x0*11.1+z0*15.7))
+            bevel=min(max_bevel,.13*(x1-x0),.13*(z1-z0),.27*(d1-d0))
             def ring(inset,d):
                 return [map_oval(s+x,d,z) for x,z in [(x0+inset,z0+inset),(x1-inset,z0+inset),(x1-inset,z1-inset),(x0+inset,z1-inset)]]
             j2=min(j+bevel,.24*(x1-x0),.24*(z1-z0))
@@ -163,7 +169,8 @@ class Scene:
             x=sign*.48
             profile=[(x+.22*math.cos(k*TAU/24),z+.23*math.sin(k*TAU/24)) for k in range(24)]
             self.extrude(s,profile,offset+.56,offset+.71,"ornamental_stone")
-            self.scroll(s,x,z,offset+.738,.185,sign)
+            if self.variant!="cp5":self.scroll(s,x,z,offset+.738,.185,sign)
+            else:self.audit["inferred_blocked_out_ionic_volutes"]+=1
         self.rect(s,-.29,.29,z-.13,z+.13,offset+.51,offset+.67,"ornamental_stone",join=.005)
         self.audit["ionic_capitals_with_volutes"]+=1
     def acanthus_leaf(self,s,x,z,d,h,w,lean):
@@ -185,6 +192,24 @@ class Scene:
     def corinthian_capital(self,s,z,offset,attic=False):
         # Multiple layered acanthus-like reliefs and small upper scrolls.
         d=offset+.37 if attic else offset+.55
+        if self.variant=="cp5" and not attic:
+            # Desgodetz text and Coner drawing describe blocked-out third
+            # order ornament. Two broad leaf masses, no invented fine
+            # acanthus undercuts or spiral engraving.
+            for tier,xs in [(0,(-.39,-.13,.13,.39)),(1,(-.46,0,.46))]:
+                for x in xs:
+                    zz=z+tier*.23;ww=.112;h=.42-.035*tier
+                    profile=[(x-ww*.65,zz),(x+ww*.65,zz),
+                             (x+ww,zz+h*.48),(x+ww*.70,zz+h*.81),
+                             (x,zz+h),(x-ww*.70,zz+h*.81),(x-ww,zz+h*.48)]
+                    self.extrude(s,profile,d,d+.14+.035*tier,"ornamental_stone")
+            for sign in (-1,1):
+                xx=sign*.44;zz=z+.51
+                profile=[(xx+.10*math.cos(i*TAU/20),zz+.10*math.sin(i*TAU/20)) for i in range(20)]
+                self.extrude(s,profile,d+.05,d+.17,"ornamental_stone")
+            self.audit["third_order_blocked_out_capitals"]+=1
+            self.audit["corinthian_capitals_with_leaf_relief"]+=1
+            return
         for x in [-.39,-.13,.13,.39]:
             self.acanthus_leaf(s,x,z,d,.45,.13,x*.12)
         for x in [-.49,0,.49]:
@@ -192,6 +217,51 @@ class Scene:
         for sign in (-1,1):
             self.scroll(s,sign*.485,z+.51,d+.22,.105,sign)
         self.audit["corinthian_capitals_with_leaf_relief"]+=1
+    def profile_band(self,base_d,top,height,tier,mat,segments=320):
+        # Continuous, true-volume stepped/sloped section, not stripes
+        # painted into a texture, with per-level evidence-constrained shape.
+        style=rp.cornice(tier)
+        section=[(base_d-THICK,top)]+[(base_d+projection,top+t*height) for t,projection in style]+[(base_d-THICK,top+height)]
+        points=[map_oval(j*PERIMETER/segments,d,z) for d,z in section for j in range(segments)]
+        faces=[]
+        for i in range(len(section)):
+            k=(i+1)%len(section)
+            for j in range(segments):
+                q=(j+1)%segments
+                faces.append((i*segments+j,i*segments+q,k*segments+q,k*segments+j))
+        self.mesh[mat].indexed(points,faces)
+        self.audit["source_constrained_cornice_ring_profiles"]+=1
+    def arch_band_detail(self,s,spring,ri,ro,offset):
+        # Two bands noted by Desgodetz for first-order arch: narrow,
+        # distinct physical projection, whole underlying ring stays solid.
+        mid=ri+(ro-ri)*.44
+        for k in range(15):
+            a=k*PI/15+.0018;b=(k+1)*PI/15-.0018
+            for lo,hi,depth in [(ri+.007,mid-.005,.063),(mid+.005,ro-.008,.108)]:
+                profile=[(lo*math.cos(b),spring+lo*math.sin(b)),
+                         (lo*math.cos(a),spring+lo*math.sin(a)),
+                         (hi*math.cos(a),spring+hi*math.sin(a)),
+                         (hi*math.cos(b),spring+hi*math.sin(b))]
+                self.extrude(s,profile,offset+.013,offset+depth,self.stone())
+                self.audit["ground_arch_raised_band_segments"]+=1
+        # Dressing at arch impost / spring, does not intrude into aperture.
+        for x0,x1 in [(-ro-.055,-ri-.008),(ri+.008,ro+.055)]:
+            self.rect(s,x0,x1,spring-.12,spring-.04,offset-.02,offset+.105,self.stone(),join=.001)
+            self.rect(s,x0,x1,spring-.04,spring+.037,offset-.02,offset+.148,self.stone(),join=.001)
+        self.audit["ground_arch_impost_pairs"]+=1
+    def cornice_supports(self,tier,top,height,offset):
+        if tier=="Tuscan":
+            count=round(PERIMETER/.33);w=.095;frac=(.675,.727);d=(.137,.245)
+            key="first_order_inferred_dentils"
+        elif tier=="Corinthian":
+            count=round(PERIMETER/.53);w=.145;frac=(.69,.763);d=(.12,.27)
+            key="third_order_inferred_square_modillions"
+        else:return
+        for i in range(count):
+            s=i*PERIMETER/count
+            self.rect(s,-w,w,top+height*frac[0],top+height*frac[1],
+                      offset+d[0],offset+d[1],self.stone(),join=.001)
+        self.audit[key]+=count
     def arcades(self,offset=0,levels=3,detail=True):
         thickness=THICK if detail else 1.95
         for li,L in enumerate(LEVELS[:levels]):
@@ -215,6 +285,7 @@ class Scene:
                     t0=j*PI/steps+.002;t1=(j+1)*PI/steps-.002
                     self.extrude(s,[(ri*math.cos(t1),spring+ri*math.sin(t1)),(ri*math.cos(t0),spring+ri*math.sin(t0)),
                     (ro*math.cos(t0),spring+ro*math.sin(t0)),(ro*math.cos(t1),spring+ro*math.sin(t1))],offset-thickness,offset+.018,self.stone())
+                if self.variant=="cp5" and detail and li==0:self.arch_band_detail(s,spring,ri,ro,offset)
                 # Narrow haunch joints, solid wedges between arch and cornice.
                 for j in range(steps):
                     t0=j*PI/steps;t1=(j+1)*PI/steps
@@ -231,17 +302,28 @@ class Scene:
                     # approximations; Ionic/Corinthian sculptural details TBD.
                     p=s+half;bh=.45+(li>0)*.12;ch=.62+li*.10
                     self.rect(p,-.78,.78,z,z+bh,offset-.35,offset+.68,self.stone(),join=.006)
-                    self.cylinder(p,offset+.045,[(z+bh,.65),(z+bh+.09,.66),(z+bh+.17,.54),(z+bh+.28,.50),
-                      (top-ch-.16,.435),(top-ch,.455),(top-ch+.13,.50),(top-.16,.70),(top-.10,.70)],
-                      self.stone(),18,1.0)
+                    if self.variant=="cp5":
+                        profile=rp.shaft(L["name"],z+bh,top-.12,ch)
+                        shaft_material=self.stone().replace("travertine_","travertine_shaft_")
+                        shaft_offset=offset+(.056 if li<2 else 0.)
+                        self.cylinder(p,shaft_offset,profile,shaft_material,36,1.0)
+                        self.audit["source_constrained_refined_shafts"]+=1
+                    else:
+                        self.cylinder(p,offset+.045,[(z+bh,.65),(z+bh+.09,.66),(z+bh+.17,.54),(z+bh+.28,.50),
+                          (top-ch-.16,.435),(top-ch,.455),(top-ch+.13,.50),(top-.16,.70),(top-.10,.70)],
+                          self.stone(),18,1.0)
                     self.rect(p,-.79,.79,top-.16,top+.02,offset-.35,offset+.74,self.stone(),join=.004)
-                    if self.variant=="cp2":
+                    if self.variant in ("cp2","cp5"):
                         if li==1:self.ionic_capital(p,top-.44,offset)
                         if li==2:self.corinthian_capital(p,top-.84,offset)
             # Profiled bands give real shadow relief rather than drawn stripes.
             e=L["cornice"];pl=L["plinth"]
-            for u,v,p in [(0,.12,.06),(.12,.27,.16),(.27,.72,.08),(.72,.85,.22),(.85,1,.31)]:
-                self.continuous_band(offset-thickness,offset+(p if detail else .02),top+e*u,top+e*v,self.stone())
+            if self.variant=="cp5" and detail:
+                self.profile_band(offset,top,e,L["name"],self.stone())
+                self.cornice_supports(L["name"],top,e,offset)
+            else:
+                for u,v,p in [(0,.12,.06),(.12,.27,.16),(.27,.72,.08),(.72,.85,.22),(.85,1,.31)]:
+                    self.continuous_band(offset-thickness,offset+(p if detail else .02),top+e*u,top+e*v,self.stone())
             if detail:
                 for i in range(BAYS):self.courses(i*PITCH,-PITCH/2,PITCH/2,top+e,top+e+pl,offset-thickness,offset)
             else:self.continuous_band(offset-thickness,offset,top+e,top+e+pl,"vault")
@@ -270,7 +352,7 @@ class Scene:
             self.rect(p,-.70,.70,z,z+.45,-.28,.37,self.stone())
             self.rect(p,-.52,.52,z+.45,end-.72,-.28,.23,self.stone())
             self.rect(p,-.73,.73,end-.72,end,-.28,.41,self.stone())
-            if self.variant=="cp2":self.corinthian_capital(p,end-.72,0,attic=True)
+            if self.variant in ("cp2","cp5"):self.corinthian_capital(p,end-.72,0,attic=True)
             for j in [-1,0,1]:
                 # Corbel sockets are source-supported concept; shape inferred.
                 x=j*1.47;self.rect(s,x-.13,x+.13,end-1.43,end-1.10,-.10,.29,self.stone(),join=.006)
@@ -291,7 +373,7 @@ class Scene:
                 self.annulus(s0,s1,d0+.009,d1-.009,-.48,-.43,self.stone("paving"))
                 self.audit["paving_blocks"]+=1
         self.continuous_band(.8,PAVING_WIDTH,-.52,-.47,"mortar")
-        if self.variant=="cp2":
+        if self.variant in ("cp2","cp5"):
             # The original perimeter cippi are evidenced by surviving posts.
             # Choose the eighty aligned-column arrangement, which is debated;
             # the profile/spacing are illustrative, not archaeological survey.
@@ -325,19 +407,19 @@ class Scene:
         # to the upper order, reconstructs curved gallery soffits, and models
         # the bounding seating-support annulus. It is NOT a historical survey
         # of the interior or a delivered internal public route.
-        num=3 if self.variant=="cp2" else 2
+        num=3 if self.variant in ("cp2","cp5") else 2
         self.arcades(-5.80,levels=num,detail=False)
         self.arcades(-10.30,levels=num,detail=False)
         for L in LEVELS[:num]:
             z=L["z"]+L["opening"]+.17
             self.continuous_band(-10.3,-2.7,z,z+.28,"vault")
-            if self.variant=="cp2":
+            if self.variant in ("cp2","cp5"):
                 spring=L["z"]+L["opening"]-ARCH_R-.22
                 self.vault_soffit(-5.8,-2.7,spring)
                 self.vault_soffit(-10.3,-7.75,spring)
-        self.continuous_band(-13,-11.0,-.35,ATTIC_Z-.45 if self.variant=="cp2" else 22.7,"vault")
+        self.continuous_band(-13,-11.0,-.35,ATTIC_Z-.45 if self.variant in ("cp2","cp5") else 22.7,"vault")
         self.continuous_band(-14,-.1,-.42,-.01,"mortar")
-        if self.variant=="cp2":
+        if self.variant in ("cp2","cp5"):
             self.continuous_band(-13,-.12,ATTIC_Z-.35,ATTIC_Z-.1,"vault")
     def build(self):
         self.terrace();self.arcades();self.attic();self.radial_vaults()
@@ -368,13 +450,23 @@ def camera_targets():
 def validate(s):
     a=s.summary();assert abs(PERIMETER-543)<5
     assert a["counts"]["outer_arches"]==240
-    assert a["counts"]["inner_arches"]==(480 if s.variant=="cp2" else 320)
-    if s.variant=="cp2":
+    assert a["counts"]["inner_arches"]==(480 if s.variant in ("cp2","cp5") else 320)
+    if s.variant in ("cp2","cp5"):
         assert a["counts"]["ionic_capitals_with_volutes"]==80
         assert a["counts"]["corinthian_capitals_with_leaf_relief"]==160
         assert a["counts"]["illustrative_perimeter_cippi"]==80
         assert a["counts"]["inferred_annular_barrel_vaults"]==6
         assert a["counts"]["shallow_beveled_ashlars"]>1000
+    if s.variant=="cp5":
+        assert a["counts"]["source_constrained_refined_shafts"]==240
+        assert a["counts"]["source_constrained_cornice_ring_profiles"]==3
+        assert a["counts"]["ground_arch_raised_band_segments"]==80*15*2
+        assert a["counts"]["ground_arch_impost_pairs"]==80
+        assert a["counts"]["inferred_blocked_out_ionic_volutes"]==160
+        assert a["counts"]["third_order_blocked_out_capitals"]==80
+        assert a["counts"]["first_order_inferred_dentils"]>1000
+        assert a["counts"]["third_order_inferred_square_modillions"]>500
+        a["historical_profiles"]=rp.verify()
     assert a["counts"]["attic_windows"]==40
     assert a["counts"]["inferred_bronze_roundels"]==40
     assert 33<ATTIC_Z<40
@@ -396,6 +488,6 @@ def validate(s):
 
 if __name__=="__main__":
     import argparse
-    p=argparse.ArgumentParser();p.add_argument("--variant",choices=["cp1","cp2"],default="cp2")
+    p=argparse.ArgumentParser();p.add_argument("--variant",choices=["cp1","cp2","cp5"],default="cp2")
     print(json.dumps(validate(Scene(p.parse_args().variant).build()),indent=2))
 

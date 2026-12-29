@@ -1,0 +1,162 @@
+{
+  "variant": "cp5",
+  "outer_dimensions_m": [
+    189.0,
+    156.0,
+    48.5
+  ],
+  "bay_pitch_m": 6.789562579795456,
+  "perimeter_m": 543.1650063836365,
+  "counts": {
+    "source_constrained_cornice_ring_profiles": 3,
+    "ground_arch_raised_band_segments": 30,
+    "ground_arch_impost_pairs": 1,
+    "inferred_blocked_out_ionic_volutes": 2,
+    "ionic_capitals_with_volutes": 1,
+    "third_order_blocked_out_capitals": 1,
+    "corinthian_capitals_with_leaf_relief": 1
+  },
+  "mesh_by_material": {
+    "ornamental_stone": {
+      "vertices": 282,
+      "faces": 165,
+      "triangles": 516
+    },
+    "travertine_0": {
+      "vertices": 56,
+      "faces": 42,
+      "triangles": 84
+    },
+    "travertine_1": {
+      "vertices": 32,
+      "faces": 24,
+      "triangles": 48
+    },
+    "travertine_2": {
+      "vertices": 48,
+      "faces": 36,
+      "triangles": 72
+    },
+    "travertine_3": {
+      "vertices": 6024,
+      "faces": 6018,
+      "triangles": 12036
+    },
+    "travertine_4": {
+      "vertices": 24,
+      "faces": 18,
+      "triangles": 36
+    },
+    "travertine_5": {
+      "vertices": 48,
+      "faces": 36,
+      "triangles": 72
+    },
+    "travertine_6": {
+      "vertices": 40,
+      "faces": 30,
+      "triangles": 60
+    },
+    "travertine_shaft_3": {
+      "vertices": 3636,
+      "faces": 3534,
+      "triangles": 7260
+    }
+  },
+  "vertices": 10190,
+  "triangles": 20184,
+  "scope": "Complete schematic exterior; approximate two innermost ring outlines and paving. No measured survey or photorealism claim.",
+  "actual_full_build_done": false,
+  "isolated_profiles": {
+    "Tuscan": {
+      "published_lengths_m": {
+        "shaft_diameter": 0.8865425,
+        "monument_arch_width": 4.41241,
+        "monument_arch_height": 7.288597500000001,
+        "historic_entablature_height": 1.9964125,
+        "historic_column_height": 8.452607500000001,
+        "historic_pedestal_height": 1.0421950000000002
+      },
+      "shaft_profile_points": 36,
+      "entablature_profile_points": 26,
+      "local_shaft_body_diameter_m": 0.8865425,
+      "absolute_moulding_dimensions_measured": false
+    },
+    "Ionic": {
+      "published_lengths_m": {
+        "shaft_diameter": 0.8865425,
+        "monument_arch_width": 4.41241,
+        "monument_arch_height": 6.618615,
+        "historic_entablature_height": 2.016715,
+        "historic_column_height": 7.841276666666667,
+        "historic_pedestal_height": 2.1182275
+      },
+      "shaft_profile_points": 33,
+      "entablature_profile_points": 22,
+      "local_shaft_body_diameter_m": 0.8865425,
+      "absolute_moulding_dimensions_measured": false
+    },
+    "Corinthian": {
+      "published_lengths_m": {
+        "shaft_diameter": 0.8865425,
+        "monument_arch_width": 4.421433333333334,
+        "monument_arch_height": 6.60508,
+        "historic_entablature_height": 2.0099475,
+        "historic_column_height": 7.79616,
+        "historic_pedestal_height": 1.94904
+      },
+      "shaft_profile_points": 32,
+      "entablature_profile_points": 21,
+      "local_shaft_body_diameter_m": 0.8865425,
+      "absolute_moulding_dimensions_measured": false
+    }
+  },
+  "isolated_edge_checks": {
+    "travertine_shaft_3": {
+      "faces": 3534,
+      "undirected_edges": 7164,
+      "unpaired_edges": 0
+    },
+    "travertine_3": {
+      "faces": 6018,
+      "undirected_edges": 12036,
+      "unpaired_edges": 0
+    },
+    "travertine_0": {
+      "faces": 42,
+      "undirected_edges": 84,
+      "unpaired_edges": 0
+    },
+    "travertine_1": {
+      "faces": 24,
+      "undirected_edges": 48,
+      "unpaired_edges": 0
+    },
+    "travertine_4": {
+      "faces": 18,
+      "undirected_edges": 36,
+      "unpaired_edges": 0
+    },
+    "travertine_2": {
+      "faces": 36,
+      "undirected_edges": 72,
+      "unpaired_edges": 0
+    },
+    "travertine_5": {
+      "faces": 36,
+      "undirected_edges": 72,
+      "unpaired_edges": 0
+    },
+    "travertine_6": {
+      "faces": 30,
+      "undirected_edges": 60,
+      "unpaired_edges": 0
+    },
+    "ornamental_stone": {
+      "faces": 165,
+      "undirected_edges": 423,
+      "unpaired_edges": 0
+    }
+  },
+  "limits": "Isolated prototype geometry only; no full-scene allocation, actual Blender ray build or render during another project heavy slot."
+}

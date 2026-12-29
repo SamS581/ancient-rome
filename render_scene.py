@@ -12,11 +12,17 @@ sys.path.insert(0,str(Path(__file__).resolve().parent))
 import geometry as g
 import context_scene as ctx
 
-CAMERAS=g.camera_targets()+ctx.cameras()
+# Fixed view from the earlier CP4 material experiment, whose raw CP3
+# baseline is independently preserved on the rejected CP4 branch.
+CP5_NEAR={'name':'stone-terrace-detail','position':g.walk_point(44.70*g.PITCH,5.5),
+          'look_at':g.map_oval(45.55*g.PITCH,0,3.4),'fov':76}
+CAMERAS=g.camera_targets()+ctx.cameras()+[CP5_NEAR,
+    {'name':'cornice-upward','position':g.walk_point(45.0*g.PITCH,4.8),
+     'look_at':g.map_oval(45.50*g.PITCH,0,8.7),'fov':75}]
 
 P=argparse.ArgumentParser()
 P.add_argument("--render",action="store_true")
-P.add_argument("--variant",choices=["cp1","cp2"],default="cp2")
+P.add_argument("--variant",choices=["cp1","cp2","cp5"],default="cp2")
 P.add_argument("--view",choices=[i["name"] for i in CAMERAS],default="east-approach")
 P.add_argument("--context",action="store_true",help="Unselected ca. 95–96 CE context candidate; requires CP2 architecture")
 P.add_argument("--compare-context",action="store_true",help="Render matched baseline by hiding the new context only")
@@ -29,9 +35,11 @@ P.add_argument("--save-blend",action="store_true")
 P.add_argument("--exposure",default=-.10,type=float)
 P.add_argument("--sun-energy",default=3.10,type=float)
 P.add_argument("--world-strength",default=.55,type=float)
+P.add_argument("--sun-elevation",default=42.,type=float)
+P.add_argument("--sun-azimuth",default=-40.,type=float)
 args=P.parse_args(sys.argv[sys.argv.index("--")+1:] if "--" in sys.argv else [])
 out=Path(args.out);out.mkdir(parents=True,exist_ok=True)
-assert not args.context or args.variant=="cp2"
+assert not args.context or args.variant in ("cp2","cp5")
 assert not args.compare_context or (args.context and args.render)
 
 bpy.ops.object.select_all(action='SELECT');bpy.ops.object.delete(use_global=False)
@@ -45,8 +53,8 @@ links=world.node_tree.links
 nodes.clear()
 sky=nodes.new('ShaderNodeTexSky')
 sky.sky_type='NISHITA'
-sky.sun_elevation=math.radians(42)
-sky.sun_rotation=math.radians(-40)
+sky.sun_elevation=math.radians(args.sun_elevation)
+sky.sun_rotation=math.radians(args.sun_azimuth)
 sky.sun_disc=False
 sky.altitude=.03
 sky.air_density=1.0
@@ -58,10 +66,16 @@ links.new(sky.outputs['Color'],bg.inputs['Color']);links.new(bg.outputs[0],ow.in
 sun=bpy.data.lights.new('Direct sun','SUN');sun.energy=args.sun_energy;sun.angle=.025
 sunob=bpy.data.objects.new('Direct sun',sun);scene.collection.objects.link(sunob)
 # Sun direction is chosen to reveal façade relief, not historical time.
-sunob.rotation_euler=Vector((-.65,.65,-.83)).to_track_quat('-Z','Y').to_euler()
+if args.sun_elevation==42. and args.sun_azimuth==-40.:
+    # Preserve exact CP1--CP3 render settings.
+    sunob.rotation_euler=Vector((-.65,.65,-.83)).to_track_quat('-Z','Y').to_euler()
+else:
+    elevation=math.radians(args.sun_elevation);azimuth=math.radians(args.sun_azimuth)
+    direction=(-math.cos(azimuth)*math.cos(elevation),-math.sin(azimuth)*math.cos(elevation),-math.sin(elevation))
+    sunob.rotation_euler=Vector(direction).to_track_quat('-Z','Y').to_euler()
 
 material_images={}
-if args.variant=="cp2":
+if args.variant in ("cp2","cp5"):
     root=Path(__file__).resolve().parent/'assets'
     manifest=json.loads((root/'materials.json').read_text())
     for source in manifest['sources'].values():
@@ -181,7 +195,7 @@ def stone_material(name):
     rough.inputs['To Min'].default_value=.48 if floor else .63
     rough.inputs['To Max'].default_value=.77 if floor else .88
     l.new(pores.outputs['Fac'],rough.inputs['Value']);l.new(rough.outputs[0],p.inputs['Roughness'])
-    if args.variant=="cp2" and (name.startswith("travertine") or name.startswith("paving") or name=="ornamental_stone"):
+    if args.variant in ("cp2","cp5") and (name.startswith("travertine") or name.startswith("paving") or name=="ornamental_stone"):
         # The bundled generic CC0 1K PBR maps use triplanar world-metres
         # projection (1.2 m per repeat, maker-stated approximate extent).
         # Travertine001 is polished-looking so color contributes only a
@@ -231,6 +245,11 @@ for name,batch in model.mesh.items():
     m.from_pydata(batch.v,[],batch.f)
     if m.validate():changed+=1
     m.update()
+    if name.startswith("travertine_shaft_"):
+        # Smooth the physically revolved cylindrical side surface; keep
+        # near-horizontal end caps flat and the separate abacus block sharp.
+        for face in m.polygons:
+            face.use_smooth=abs(face.normal.z)<.95
     obj=bpy.data.objects.new(name,m);coll.objects.link(obj)
     obj.data.materials.append(stone_material(name))
     # Flat faces intentionally articulate individual masonry. The generator
@@ -279,7 +298,7 @@ for i in range(g.BAYS):
     if hit:pillars+=1
 assert pillars==g.BAYS,(pillars,"column ray miss")
 audit["actual_blender_pillar_rays"]=pillars
-if args.variant=="cp2":
+if args.variant in ("cp2","cp5"):
     clear_upper=0;upper_backing_hits=0;cippus_hits=0
     upper_z=g.LEVELS[2]["z"]+1.8
     for i in range(g.BAYS):
@@ -339,7 +358,7 @@ if args.save_blend:
 if args.render:
     scene.render.filepath=str((out/(args.view+'.png')).resolve())
     t=time.monotonic();bpy.ops.render.render(write_still=True)
-    audit["render"]={"view":args.view,"resolution":[args.width,args.height],"samples":args.samples,"denoised":False,"seconds":time.monotonic()-t,"exposure":args.exposure,"sun_energy":args.sun_energy,"world_strength":args.world_strength}
+    audit["render"]={"view":args.view,"resolution":[args.width,args.height],"samples":args.samples,"denoised":False,"seconds":time.monotonic()-t,"exposure":args.exposure,"sun_energy":args.sun_energy,"world_strength":args.world_strength,"sun_elevation":args.sun_elevation,"sun_azimuth":args.sun_azimuth}
 (out/"physical-audit.json").write_text(json.dumps(audit,indent=2))
 if args.compare_context:
     # Only added context objects are excluded. All earlier geometry,
