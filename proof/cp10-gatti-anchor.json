@@ -1,0 +1,412 @@
+{
+  "source": "Giuseppe Gatti, Notizie degli Scavi di Antichit\u00e0 1895, pp.101, 226\u2013227; Fig 1 original print plan.",
+  "source_scan_page227": "https://archive.org/download/notiziedegliscav1895accauoft/page/n232.jpg",
+  "source_scan_page101": "https://archive.org/download/notiziedegliscav1895accauoft/page/n104.jpg",
+  "source_scan_original_text": "https://archive.org/download/notiziedegliscav1895accauoft/notiziedegliscav1895accauoft_djvu.txt",
+  "source_fig1_sha256": "8bedfe5aeeade21b23d30e60190c14825bb0425e576d33d5ce024e6dbd46bdf4",
+  "source_p101_sha256": "a74bbb41fa2664eef0f42b5fb65f6c2e061f2708786c35a67035e2a0fe1ec1ee",
+  "source_year": 1895,
+  "source_license": "Public-domain original historical excavation publication, no contemporary plan redrawing copied.",
+  "figure_crop_xyxy": [
+    200,
+    680,
+    1650,
+    2320
+  ],
+  "figure_axes_origin_px": [
+    158.0,
+    1561.0
+  ],
+  "fit_scale_px_per_m": 11.028805011401083,
+  "axis_orientation": "diagram drawn axial orientation, not a geodetic map",
+  "pier_sample_pixels": [
+    [
+      46.0,
+      699.0
+    ],
+    [
+      122.0,
+      699.0
+    ],
+    [
+      203.0,
+      698.0
+    ],
+    [
+      278.0,
+      699.0
+    ],
+    [
+      350.0,
+      712.0
+    ],
+    [
+      422.0,
+      726.0
+    ],
+    [
+      492.0,
+      746.0
+    ],
+    [
+      562.0,
+      767.0
+    ],
+    [
+      632.0,
+      795.0
+    ],
+    [
+      695.0,
+      824.0
+    ],
+    [
+      758.0,
+      865.0
+    ],
+    [
+      820.0,
+      908.0
+    ],
+    [
+      874.0,
+      951.0
+    ],
+    [
+      930.0,
+      997.0
+    ],
+    [
+      984.0,
+      1053.0
+    ],
+    [
+      1028.0,
+      1112.0
+    ]
+  ],
+  "train_indices": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14
+  ],
+  "held_indices": [
+    1,
+    3,
+    5,
+    7,
+    9,
+    11,
+    13,
+    15
+  ],
+  "held_ideal_ellipse_residual_m": {
+    "median": 0.4618314161576296,
+    "max": 1.3766321086434938,
+    "points": [
+      {
+        "local_xy_m": [
+          -3.2641795700245693,
+          78.15896637114385
+        ],
+        "nearest_arclength_m": 139.05024163421095,
+        "nearest_nominal_bay_fraction": 20.48,
+        "residual_m": 0.20542866714741947
+      },
+      {
+        "local_xy_m": [
+          10.880598566748564,
+          78.15896637114385
+        ],
+        "nearest_arclength_m": 124.96189928113539,
+        "nearest_nominal_bay_fraction": 18.405,
+        "residual_m": 0.6746577113220621
+      },
+      {
+        "local_xy_m": [
+          23.93731684684684,
+          75.71083169362542
+        ],
+        "nearest_arclength_m": 111.72225225053424,
+        "nearest_nominal_bay_fraction": 16.455000000000002,
+        "residual_m": 0.24900512099319716
+      },
+      {
+        "local_xy_m": [
+          36.6313485080535,
+          71.99329384998633
+        ],
+        "nearest_arclength_m": 98.51655303283208,
+        "nearest_nominal_bay_fraction": 14.510000000000002,
+        "residual_m": 0.08681317990381317
+      },
+      {
+        "local_xy_m": [
+          48.69067858619982,
+          66.82500953078076
+        ],
+        "nearest_arclength_m": 85.37874944092786,
+        "nearest_nominal_bay_fraction": 12.575,
+        "residual_m": 0.024056888578612035
+      },
+      {
+        "local_xy_m": [
+          60.02463542656291,
+          59.20859053405677
+        ],
+        "nearest_arclength_m": 71.69778084264001,
+        "nearest_nominal_bay_fraction": 10.559999999999999,
+        "residual_m": 0.8552168699388029
+      },
+      {
+        "local_xy_m": [
+          69.99851744608243,
+          51.13881326371825
+        ],
+        "nearest_arclength_m": 58.7297163152307,
+        "nearest_nominal_bay_fraction": 8.65,
+        "residual_m": 0.9294011041167172
+      },
+      {
+        "local_xy_m": [
+          78.88433960892709,
+          40.71157297058421
+        ],
+        "nearest_arclength_m": 44.81111302665001,
+        "nearest_nominal_bay_fraction": 6.6000000000000005,
+        "residual_m": 1.3766321086434938
+      }
+    ]
+  },
+  "portico_pier_pick_pixels": [
+    [
+      178.0,
+      338.0
+    ],
+    [
+      307.0,
+      334.0
+    ],
+    [
+      381.0,
+      341.0
+    ],
+    [
+      445.0,
+      338.0
+    ],
+    [
+      511.0,
+      339.0
+    ],
+    [
+      580.0,
+      341.0
+    ],
+    [
+      709.0,
+      360.0
+    ]
+  ],
+  "original_portico_approx_local_m": [
+    [
+      1.8134330944580939,
+      110.89143372611244
+    ],
+    [
+      13.5100765537128,
+      111.25412034500407
+    ],
+    [
+      20.219779003207748,
+      110.61941876194373
+    ],
+    [
+      26.022764905473647,
+      110.89143372611244
+    ],
+    [
+      32.00709411718536,
+      110.80076207138954
+    ],
+    [
+      38.26343829306578,
+      110.61941876194373
+    ],
+    [
+      49.96008175232049,
+      108.89665732220854
+    ]
+  ],
+  "cippi_pick_pixels": [
+    [
+      1261.0,
+      1067.0
+    ],
+    [
+      1278.0,
+      1106.0
+    ],
+    [
+      1297.0,
+      1150.0
+    ],
+    [
+      1318.0,
+      1194.0
+    ],
+    [
+      1333.0,
+      1238.0
+    ]
+  ],
+  "cippi_projection_to_nominal_terrace": [
+    {
+      "local_xy_m": [
+        100.01083515936388,
+        44.79179743311492
+      ],
+      "nearest_arclength_m": 37.10495949858217,
+      "nearest_nominal_bay_fraction": 5.465,
+      "residual_m": 1.171809273134775
+    },
+    {
+      "local_xy_m": [
+        101.55225328965327,
+        41.25560289892164
+      ],
+      "nearest_arclength_m": 34.01570852477524,
+      "nearest_nominal_bay_fraction": 5.010000000000001,
+      "residual_m": 0.7194934345877443
+    },
+    {
+      "local_xy_m": [
+        103.27501472938845,
+        37.26605009111383
+      ],
+      "nearest_arclength_m": 30.553031609079554,
+      "nearest_nominal_bay_fraction": 4.5,
+      "residual_m": 0.3903039258294134
+    },
+    {
+      "local_xy_m": [
+        105.17911947856945,
+        33.27649728330602
+      ],
+      "nearest_arclength_m": 27.022459067585917,
+      "nearest_nominal_bay_fraction": 3.98,
+      "residual_m": 0.4402319758952627
+    },
+    {
+      "local_xy_m": [
+        106.53919429941303,
+        29.286944475498217
+      ],
+      "nearest_arclength_m": 23.661625590587168,
+      "nearest_nominal_bay_fraction": 3.4850000000000003,
+      "residual_m": 0.20452781684489582
+    }
+  ],
+  "paved_road_fragment_pixels": [
+    [
+      1232.0,
+      829.0
+    ],
+    [
+      1185.0,
+      896.0
+    ],
+    [
+      1278.0,
+      1000.0
+    ],
+    [
+      1324.0,
+      1103.0
+    ],
+    [
+      1367.0,
+      1248.0
+    ],
+    [
+      1379.0,
+      1315.0
+    ]
+  ],
+  "paved_road_approx_local_m": [
+    [
+      97.38135717239965,
+      66.37165125716623
+    ],
+    [
+      93.11978940042313,
+      60.29665039073162
+    ],
+    [
+      101.55225328965327,
+      50.86679829954954
+    ],
+    [
+      105.72314940690688,
+      41.52761786309035
+    ],
+    [
+      109.62203055999179,
+      28.38022792826917
+    ],
+    [
+      110.71009041666663,
+      22.305227061834557
+    ]
+  ],
+  "northern_road_fragment_pixels": [
+    [
+      570.0,
+      516.0
+    ],
+    [
+      700.0,
+      530.0
+    ],
+    [
+      835.0,
+      565.0
+    ],
+    [
+      966.0,
+      603.0
+    ],
+    [
+      1000.0,
+      632.0
+    ]
+  ],
+  "northern_road_approx_local_m": [
+    [
+      37.35672174583674,
+      94.75187918543541
+    ],
+    [
+      49.14403685981435,
+      93.48247601931475
+    ],
+    [
+      61.38471024740648,
+      90.30896810401308
+    ],
+    [
+      73.262697016107,
+      86.8634452245427
+    ],
+    [
+      76.34553327668576,
+      84.23396723757847
+    ]
+  ],
+  "explicit_uncertainty": "Nominal graphic shape agreement only; source drawing rough structure size, registration to ideal CP5 ellipse, original phase road width only partly excavated. Actual report: terrace 17.70m from plinth; road exposed 4.50m, overall unknown; cippi 1.75\u00d7.76\u00d7.60m, mean separation reported 3.40m, diagram near 4.1m center distance. First/last portico piers offset forward and 10m from nearest, five intermediate clear spacing 4.30m. Later encroaching pillars explicitly excluded."
+}

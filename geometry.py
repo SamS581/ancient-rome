@@ -73,7 +73,8 @@ class Batch:
         return {"vertices":len(self.v),"faces":len(self.f),"triangles":sum(len(f)-2 for f in self.f)}
 
 class Scene:
-    def __init__(self,variant="cp2"):
+    def __init__(self,variant="cp2",split_east_cippi=False):
+        self.split_east_cippi=split_east_cippi
         assert variant in ("cp1","cp2","cp5")
         self.variant=variant
         self.mesh=defaultdict(Batch);self.rng=random.Random(842);self.audit=defaultdict(int)
@@ -97,10 +98,10 @@ class Scene:
         j=min(join,(x1-x0)*.15,(z1-z0)*.15)
         # Tight dressed-ashlar joints are an inferred near-surface study,
         # not a measured Roman joint width. Backing remains opaque.
-        if self.variant=="cp5" and mat.startswith("travertine") and join>=.004:
+        if self.variant=="cp5" and (mat.startswith("travertine") or mat.startswith("gatti_original_cippus_")) and join>=.004:
             j=min(j,.0035+.0015*(.5+.5*math.sin(s*3.49+x0*29.1+z0*27.3)))
         if x1-x0<=2*j or z1-z0<=2*j:return
-        if self.variant in ("cp2","cp5") and mat.startswith("travertine") and d1-d0>.08 and join>=.004:
+        if self.variant in ("cp2","cp5") and (mat.startswith("travertine") or mat.startswith("gatti_original_cippus_")) and d1-d0>.08 and join>=.004:
             # A full-width backing physically closes the deep joint; only the
             # shallow face edges are beveled. No painted lines or full-depth
             # transparent slots. The chip profile is an inferred visual detail.
@@ -379,8 +380,15 @@ class Scene:
             # the profile/spacing are illustrative, not archaeological survey.
             for i in range(BAYS):
                 s=(i+.5)*PITCH
-                self.rect(s,-.36,.36,-.43,1.18,16.94,17.49,self.stone(),join=.007)
-                self.extrude(s,[(-.36,1.18),(.36,1.18),(.26,1.28),(-.26,1.28)],16.94,17.49,self.stone())
+                m1=self.stone();m2=self.stone()
+                # Optional measured eastern-five experiment separates only
+                # the three existing overlapping cippi as original meshes.
+                # Both RNG selections still occur; CP5 default unchanged.
+                if self.split_east_cippi and i in (3,4,5):
+                    m1="gatti_original_cippus_"+m1[-1]
+                    m2="gatti_original_cippus_"+m2[-1]
+                self.rect(s,-.36,.36,-.43,1.18,16.94,17.49,m1,join=.007)
+                self.extrude(s,[(-.36,1.18),(.36,1.18),(.26,1.28),(-.26,1.28)],16.94,17.49,m2)
                 self.audit["illustrative_perimeter_cippi"]+=1
         self.continuous_band(PAVING_WIDTH,55,-.70,-.49,"earth",segments=320)
         # Distant bare ground only; no claim to ancient surrounding topography.

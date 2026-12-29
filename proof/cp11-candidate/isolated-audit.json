@@ -1,0 +1,169 @@
+{
+  "selected": false,
+  "source_road_exposed_width_m": 4.5,
+  "inferred_road_band_m": 6.4,
+  "source_portico_width_behind_piers_m": 7.1,
+  "source_centers_approx_m": [
+    [
+      1.8134330944580939,
+      110.89143372611244
+    ],
+    [
+      13.5100765537128,
+      111.25412034500407
+    ],
+    [
+      20.219779003207748,
+      110.61941876194373
+    ],
+    [
+      26.022764905473647,
+      110.89143372611244
+    ],
+    [
+      32.00709411718536,
+      110.80076207138954
+    ],
+    [
+      38.26343829306578,
+      110.61941876194373
+    ],
+    [
+      49.96008175232049,
+      108.89665732220854
+    ]
+  ],
+  "count": {
+    "source_anchored_original_portico_piers": 7,
+    "physically_reconstructed_central_portico_openings": 4,
+    "source_backwall_distance_m_approx": 7.1,
+    "physical_source_informed_road_stones": 6972,
+    "inferred_compact_road_shoulder_cells": 453
+  },
+  "mesh_stats": {
+    "gatti_stone_base": {
+      "vertices": 56,
+      "faces": 42,
+      "triangles": 84
+    },
+    "gatti_brick": {
+      "vertices": 2658,
+      "faces": 2102,
+      "triangles": 4400
+    },
+    "gatti_plaster_1": {
+      "vertices": 896,
+      "faces": 672,
+      "triangles": 1344
+    },
+    "gatti_travertine": {
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    "gatti_footpath_stone": {
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    "gatti_terracotta": {
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    "gatti_road_2": {
+      "vertices": 31416,
+      "faces": 24456,
+      "triangles": 55808
+    },
+    "gatti_road_0": {
+      "vertices": 31263,
+      "faces": 24300,
+      "triangles": 55610
+    },
+    "gatti_road_3": {
+      "vertices": 31758,
+      "faces": 24688,
+      "triangles": 56484
+    },
+    "gatti_road_1": {
+      "vertices": 31035,
+      "faces": 24148,
+      "triangles": 55154
+    },
+    "gatti_shoulder": {
+      "vertices": 1812,
+      "faces": 453,
+      "triangles": 906
+    },
+    "gatti_refined_cippi": {
+      "vertices": 1770,
+      "faces": 1275,
+      "triangles": 2760
+    }
+  },
+  "vertices": 132688,
+  "triangles": 232586,
+  "camera_views": [
+    {
+      "name": "gatti-road-portico",
+      "position": [
+        106.3247397724134,
+        38.768481566838055,
+        1.236
+      ],
+      "look_at": [
+        67.0,
+        96.5,
+        10.0
+      ],
+      "fov": 90
+    },
+    {
+      "name": "gatti-road-translated",
+      "position": [
+        105.14528415475463,
+        41.07277290117592,
+        1.236
+      ],
+      "look_at": [
+        65.0,
+        98.3,
+        10.0
+      ],
+      "fov": 90
+    },
+    {
+      "name": "gatti-north-portico-close",
+      "position": [
+        47.0,
+        102.5,
+        1.236
+      ],
+      "look_at": [
+        25.0,
+        111.0,
+        4.6
+      ],
+      "fov": 78
+    }
+  ],
+  "cippi": {
+    "source_anchored_cippi": 5,
+    "dimensions_m": [
+      1.75,
+      0.76,
+      0.6
+    ],
+    "nominal_bay_s": [
+      3.5,
+      4.0,
+      4.5,
+      5.0,
+      5.5
+    ],
+    "inward_rectangular_socket_count": 40,
+    "socket_dimensions_inferred": true
+  },
+  "ludus_dependency": false
+}

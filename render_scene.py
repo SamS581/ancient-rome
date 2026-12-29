@@ -13,6 +13,8 @@ import geometry as g
 import context_scene as ctx
 import cp8_paving as paving8
 import cp8_material as mat8
+import cp11_gatti as gatti
+import cp11_gatti_materials as gmat
 
 # Fixed view from the earlier CP4 material experiment, whose raw CP3
 # baseline is independently preserved on the rejected CP4 branch.
@@ -20,7 +22,7 @@ CP5_NEAR={'name':'stone-terrace-detail','position':g.walk_point(44.70*g.PITCH,5.
           'look_at':g.map_oval(45.55*g.PITCH,0,3.4),'fov':76}
 CAMERAS=g.camera_targets()+ctx.cameras()+[CP5_NEAR,
     {'name':'cornice-upward','position':g.walk_point(45.0*g.PITCH,4.8),
-     'look_at':g.map_oval(45.50*g.PITCH,0,8.7),'fov':75}]+paving8.cameras()
+     'look_at':g.map_oval(45.50*g.PITCH,0,8.7),'fov':75}]+paving8.cameras()+gatti.cameras()
 
 P=argparse.ArgumentParser()
 P.add_argument("--render",action="store_true")
@@ -31,6 +33,9 @@ P.add_argument("--compare-context",action="store_true",help="Render matched base
 P.add_argument("--cp8-paving",action="store_true",help="Test alternate physically articulated travertine slab layout")
 P.add_argument("--compare-cp8",action="store_true",help="Restore previous CP5 paving geometry and material in matched view")
 P.add_argument("--cp8-second-view",action="store_true",help="Render translated CP8 eye-height view before restoring baseline")
+P.add_argument("--gatti-context",action="store_true",help="Independent optional original-1895 eastern road, five cippi and north portico interpretation")
+P.add_argument("--compare-gatti",action="store_true",help="Restore exact CP8 geometry for matched view, without independent Gatti context")
+P.add_argument("--gatti-second-view",action="store_true",help="Render translated Gatti camera after exact matched pair")
 P.add_argument("--out",default="out")
 P.add_argument("--samples",default=12,type=int)
 P.add_argument("--width",default=640,type=int)
@@ -82,7 +87,11 @@ else:
 assert not args.cp8_paving or args.variant=="cp5"
 assert not args.compare_cp8 or (args.cp8_paving and args.render)
 assert not args.cp8_second_view or (args.cp8_paving and args.render)
+assert not args.gatti_context or (args.context and args.cp8_paving and args.variant=="cp5")
+assert not args.compare_gatti or (args.gatti_context and args.render)
+assert not args.gatti_second_view or (args.gatti_context and args.render)
 cp8_bundle=mat8.load() if args.cp8_paving else None
+gatti_bundle=gmat.load() if args.gatti_context else None
 material_images={}
 if args.variant in ("cp2","cp5"):
     root=Path(__file__).resolve().parent/'assets'
@@ -106,6 +115,8 @@ if args.context:
         material_images[name]=im
 
 def stone_material(name):
+    if name.startswith("gatti_original_cippus_"):return stone_material("travertine_"+name[-1])
+    if name.startswith("gatti_"):return gmat.make(name,cp8_bundle,gatti_bundle,((1.,0.),(0.,1.)))
     mat=bpy.data.materials.new(name)
     mat.use_nodes=True
     n=mat.node_tree.nodes;l=mat.node_tree.links
@@ -235,7 +246,7 @@ def stone_material(name):
     return mat
 
 start=time.monotonic()
-model=g.Scene(args.variant).build();audit=g.validate(model)
+model=g.Scene(args.variant,split_east_cippi=args.gatti_context).build();audit=g.validate(model)
 if args.context:
     context_audit=ctx.build(model,arch=False)
     audit["context_variant"]="cp3-candidate"
@@ -243,6 +254,11 @@ if args.context:
     context_audit["mesh_by_material"]={k:b.stats() for k,b in model.mesh.items() if k.startswith(("meta_","basalt_","arch_"))}
     context_audit["vertices"]=sum(q["vertices"] for q in context_audit["mesh_by_material"].values())
     context_audit["triangles"]=sum(q["triangles"] for q in context_audit["mesh_by_material"].values())
+if args.gatti_context:
+    ga,gaudit=gatti.build_independent()
+    for name,b in ga.mesh.items():model.mesh[name].indexed(b.v,b.f)
+    audit["gatti_context"]=gaudit
+    del ga
 if args.cp8_paving:
     cp8_batches,cp8_audit=paving8.build()
     assert set(cp8_batches)=={k for k in model.mesh if k.startswith("paving_")}
@@ -266,6 +282,8 @@ for name,batch in model.mesh.items():
             face.use_smooth=abs(face.normal.z)<.95
     obj=bpy.data.objects.new(name,m);coll.objects.link(obj)
     obj.data.materials.append(stone_material(name))
+    if args.gatti_context and name.startswith("gatti_original_cippus_"):
+        obj.hide_viewport=True;obj.hide_render=True
     if args.cp8_paving and name in cp8_batches:
         orig=m
         replacement=cp8_batches[name]
@@ -383,6 +401,55 @@ if args.cp8_paving:
         if not ray(a,b)[0]:clear+=1
     assert clear==81,(clear,"candidate near walk blocked")
     audit["cp8_paving"]["actual_clear_tour_segments"]=clear
+if args.gatti_context:
+    q=audit["gatti_context"];ground=0;paved=0;clear=0
+    for i in range(101):
+        s=(2.5+4.0*i/100)*g.PITCH
+        p=g.map_oval(s,21.,1.25);hit,loc,normal,index,obj,matrix=ray(p,(p[0],p[1],-1.))
+        if hit and -.55<=loc.z<=-.37:
+            ground+=1
+            if obj.name.startswith("gatti_road_"):paved+=1
+        if i:
+            a=g.map_oval((2.5+4.0*(i-1)/100)*g.PITCH,21.,1.25)
+            if not ray(a,p)[0]:clear+=1
+    assert ground==101 and paved>=85 and clear==100,(ground,paved,clear)
+    q["actual_perimeter_ground_hits"]=ground;q["actual_new_perimeter_road_hits"]=paved;q["actual_perimeter_clear_segments"]=clear
+    front=sum(y for _,y in gatti.CENTERS[1:6])/5
+    openings=0;rear=0
+    for (x0,y0),(x1,y1) in zip(gatti.CENTERS[1:5],gatti.CENTERS[2:6]):
+        x=(x0+x1)/2
+        if not ray((x,front-2.3,1.6),(x,front+4.0,1.6))[0]:openings+=1
+        if ray((x,front+3.,1.6),(x,front+8.0,1.6))[0]:rear+=1
+    assert openings==4 and rear==4,(openings,rear)
+    q["actual_portico_openings"]=openings;q["actual_portico_backing_hits"]=rear
+    sockets=0;depths=[]
+    for f in (3.5,4.,4.5,5.,5.5):
+        for dx in (-.27,-.09,.09,.27):
+            for zz in (-.43+.47,-.43+1.08):
+                s=f*g.PITCH+dx
+                a=g.map_oval(s,16.91-.06,zz);b=g.map_oval(s,16.91+.20,zz)
+                hit,loc,normal,index,obj,matrix=ray(a,b)
+                if hit and obj.name=="gatti_refined_cippi":
+                    dist=(loc-Vector(a)).length-.06
+                    if .075<=dist<=.115:sockets+=1;depths.append(dist)
+    assert sockets==40,(sockets,"actual cippi socket depth")
+    q["actual_cippi_socket_ray_hits"]=sockets;q["actual_cippi_socket_depth_range_m"]=min(depths),max(depths)
+    eyes=[]
+    for cam in gatti.cameras()[:2]:
+        x,y,z=cam["position"];hit,loc,*_=ray((x,y,z),(x,y,-1.))
+        assert hit and 1.55<=z-loc.z<=1.76,(cam["name"],z-loc.z)
+        eyes.append({"name":cam["name"],"actual_eye_above_ground_m":z-loc.z})
+    q["actual_camera_ground_clearance"]=eyes
+    north_ground=0;north_paved=0
+    for i in range(69):
+        x=0.+i*1.0;y=102.0
+        hit,loc,normal,index,obj,matrix=ray((x,y,1.25),(x,y,-1.))
+        if hit and -.55<=loc.z<=-.37:
+            north_ground+=1
+            if obj.name.startswith("gatti_road_"):north_paved+=1
+    assert north_ground==69 and north_paved>=60,(north_ground,north_paved)
+    q["actual_northern_road_ground_hits"]=north_ground
+    q["actual_northern_road_stone_hits"]=north_paved
 audit["camera_views"]=CAMERAS
 audit["build_seconds"]=time.monotonic()-start
 scene.render.engine='CYCLES';scene.cycles.device='CPU'
@@ -421,6 +488,30 @@ if args.cp8_second_view:
     scene.render.filepath=str((out/"terrace-ground-translated.png").resolve())
     t=time.monotonic();bpy.ops.render.render(write_still=True)
     audit["cp8_translated_render"]=dict(audit["render"],view="terrace-ground-translated",seconds=time.monotonic()-t)
+    (out/"physical-audit.json").write_text(json.dumps(audit,indent=2))
+    scene.camera=bpy.data.objects[args.view]
+if args.compare_gatti:
+    hidden=[]
+    oldposts=[]
+    for ob in coll.objects:
+        if ob.name.startswith("gatti_original_cippus_"):
+            oldposts.append(ob.name);ob.hide_viewport=False;ob.hide_render=False
+        elif ob.name.startswith("gatti_"):
+            hidden.append(ob.name);ob.hide_render=True
+    assert len(hidden)==len(audit["gatti_context"]["mesh_stats"])
+    assert oldposts
+    bpy.context.view_layer.update()
+    scene.render.filepath=str((out/(args.view+"-cp8-baseline.png")).resolve())
+    t=time.monotonic();bpy.ops.render.render(write_still=True)
+    (out/"gatti-baseline-audit.json").write_text(json.dumps({"camera":next(q for q in CAMERAS if q["name"]==args.view),"render":dict(audit["render"],seconds=time.monotonic()-t),"hidden_independent_context_objects":hidden,"restored_original_cippus_batches":oldposts,"cp8_paving_retained":True,"no_ludus_dependency":True},indent=2))
+    for name in hidden:bpy.data.objects[name].hide_render=False
+    for name in oldposts:bpy.data.objects[name].hide_viewport=True;bpy.data.objects[name].hide_render=True
+    bpy.context.view_layer.update()
+if args.gatti_second_view:
+    scene.camera=bpy.data.objects["gatti-road-translated"]
+    scene.render.filepath=str((out/"gatti-road-translated.png").resolve())
+    t=time.monotonic();bpy.ops.render.render(write_still=True)
+    audit["gatti_translated_render"]=dict(audit["render"],view="gatti-road-translated",seconds=time.monotonic()-t)
     (out/"physical-audit.json").write_text(json.dumps(audit,indent=2))
     scene.camera=bpy.data.objects[args.view]
 if args.compare_context:
