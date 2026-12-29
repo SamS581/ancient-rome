@@ -1,6 +1,8 @@
 # Ancient Rome — Flavian Amphitheatre
 
-**Checkpoint 3: verified first late-Flavian context foundation.** Late Flavian Rome. The verified CP2 amphitheatre exterior remains a nominal ca. 84 CE illustration; the optional CP3 context uses an approximate ca. 95–96 CE convention, retaining the completed Flavian architecture. Neither is an authenticated view of a specific historic day. The project begins at the Colosseum and eventually expands toward the historic Forum as a minimal-interface, lifelike guided exploration.
+**Checkpoint 5: verified source-informed local architectural geometry, with CP3 context retained.** Late Flavian Rome. The verified CP2 amphitheatre exterior remains a nominal ca. 84 CE illustration; the optional CP3 context uses an approximate ca. 95–96 CE convention, retaining the completed Flavian architecture. Neither is an authenticated view of a specific historic day. The project begins at the Colosseum and eventually expands toward the historic Forum as a minimal-interface, lifelike guided exploration.
+
+![Matched actual CP3 and CP5 near-architecture render](proof/cp5/cp5-terrace-comparison.jpg)
 
 ![Matched actual CP2 and CP3 physical renders](proof/cp3/cp3-comparison.jpg)
 
@@ -96,6 +98,45 @@ The debated position and elevation of the Arch of Titus make it an
 - [Matched baseline audit](proof/cp3/matched-baseline-audit.json)
 - [Raw comparison hashes](proof/cp3/cp3-comparison-audit.json)
 - [Generic context marble source hashes](assets/context-materials.json)
+
+## Checkpoint 5 — local architectural relief (selected geometry)
+
+The earlier CP4 material-only near-view experiment was rejected as a
+subtle and insufficient change; its
+[actual raw comparison and experiment](https://github.com/SamS581/ancient-rome/commit/3987a25baad8defd0e9fdfa6946ed3f5da893d60)
+remain available. CP5 instead uses a public-domain historical survey
+and corroborating architectural descriptions to develop actual local
+geometry: better-rounded and smoother curved shafts, three distinct
+cornice profiles, two physical lower arch fascia bands and impost
+profiles, first-order dentils, third-order square modillions and
+restrained closed-backed ashlar seams. The simpler blocked-out second
+and third-order capitals respect archival descriptions instead of
+inventing finely carved versions. Local exact measurements and later
+changes remain uncertain, and the established modern-source macro
+envelope is unchanged.
+
+Reproduce the selected CP5 near-view:
+
+```sh
+blender -b -noaudio --factory-startup -t 1 --python-exit-code 1 -P render_scene.py -- --variant cp5 --context --render --view stone-terrace-detail --out out/cp5 --width 640 --height 480 --samples 8 --threads 1 --sun-elevation 32 --sun-azimuth -105 --exposure -.65 --sun-energy 2.8 --world-strength .31
+```
+
+The exact previous CP3 near baseline was reused with verified camera,
+sun, sky, exposure, sample count and resolution. The physical scene
+validation kept all 1,099 facade/context rays valid with zero repairs
+across 35 meshes. CP5 has 1,143,160 architecture vertices / 1,949,500
+triangles and unchanged 76,448 context vertices / 137,232 triangles.
+This is a physically meaningful near-facade improvement; there is
+still visible raw-render noise, incompleteness, and a large gap to
+lifelike quality. The upper forms require separate visual tests.
+Render took 36.31 s, displayed Cycles peak 999.11 MiB (single CPU
+thread). No photometric or interactive-performance claim.
+
+- [CP5 historical measurements, geometry and caveats](CP5-RELIEF-SOURCE-NOTES.md)
+- [Actual raw CP5 near-view](proof/cp5/stone-terrace-detail.png)
+- [Matched earlier CP3 near-view baseline](proof/cp5/stone-terrace-detail-cp3.png)
+- [Full physical scene audit](proof/cp5/physical-audit.json)
+- [Exact matched comparison and raw hashes](proof/cp5/cp5-comparison-audit.json)
 
 ## Direction
 

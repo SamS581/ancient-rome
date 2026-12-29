@@ -134,9 +134,7 @@ illustrative parameters, not traced or measured original geometry.
 
 The isolated finite/index and paired-edge profile test created 10,190
 vertices and 20,184 triangles, all 19,995 undirected edges paired across
-nine batches. The full-scene build and actual independent geometry
-ray checks/render are still pending the coordinated slot. Main remains
-verified CP3, and the CP4 surface trial remains separately unselected.
+nine batches. The full-scene build and actual geometry ray checks/render have now completed. CP5 is selected as a near-architecture physical refinement; CP4 surface trial remains separately unselected.
 
 Predeclared actual comparison: the same stone-terrace-detail camera and
 raw 640 × 480 8-sample low-angle sunlight settings as the already
@@ -157,3 +155,28 @@ Raw CP3 benchmark source:
 [verified CP4 candidate baseline](https://github.com/SamS581/ancient-rome/blob/3987a25baad8defd0e9fdfa6946ed3f5da893d60/proof/cp4-candidate/stone-terrace-detail-cp3.png).
 The absence of OIDN in the current reset Blender binary and the low-sample
 noise remain limitations. No photo-error or lifelike claim.
+
+## Actual selection result
+
+The exact prior raw CP3 near-view baseline (SHA-256
+`7017a04c3cc724674ab0edc1cb28ebdab2c44533e763f3d3ffe025600a208a6b`)
+was reused from its verified CP4 experiment; no need to render it again.
+The CP5 raw candidate's camera/lighting/sampling audit is an exact match
+to that baseline. All 35 Blender batches validated with zero corrections;
+architecture 1,143,160 vertices and 1,949,500 triangles; CP3 context
+adds 76,448 vertices and 137,232 triangles. All 480 original facade
+rays and 619 context ground/path/body/water rays still pass.
+
+The actual near view visibly replaces the pronounced black grid of
+coarse ashlar joins with narrower joints, gives the ground shaft a
+smoother round silhouette, and introduces real raised arch fascia and
+impost/entablature profiles. This is a meaningful physical improvement
+consistent with the documented profile descriptions, not a numerical
+claim of historical image accuracy. CP5 is selected as the preferred
+architecture option. The remaining upper-order forms have not been
+separately visually assessed, their precise shapes/spacing are inferred,
+and no interactive or lifelike claim is made. Eight-sample un-denoised
+noise, uniform stone finish, empty context and limited current view
+coverage remain conspicuous. Build 14.25 s; raw render 36.31 s; displayed
+Cycles peak 999.11 MiB, single CPU thread. The CP3 baseline and CP3
+context remain reproducible as before.

@@ -1,0 +1,101 @@
+{
+  "selected": true,
+  "candidate": "source-constrained local profile architecture, not exact survey or historic photo match",
+  "matched_settings": true,
+  "baseline_commit": "3987a25baad8defd0e9fdfa6946ed3f5da893d60",
+  "camera": {
+    "name": "stone-terrace-detail",
+    "position": [
+      -91.76874018220707,
+      -33.205619957880494,
+      1.22
+    ],
+    "look_at": [
+      -84.02862844789617,
+      -35.68769620974014,
+      3.4
+    ],
+    "fov": 76
+  },
+  "baseline_render": {
+    "view": "stone-terrace-detail",
+    "resolution": [
+      640,
+      480
+    ],
+    "samples": 8,
+    "denoised": false,
+    "seconds": 43.88185710399989,
+    "exposure": -0.65,
+    "sun_energy": 2.8,
+    "world_strength": 0.31,
+    "sun_elevation": 32.0,
+    "sun_azimuth": -105.0
+  },
+  "candidate_render": {
+    "view": "stone-terrace-detail",
+    "resolution": [
+      640,
+      480
+    ],
+    "samples": 8,
+    "denoised": false,
+    "seconds": 36.311701460999984,
+    "exposure": -0.65,
+    "sun_energy": 2.8,
+    "world_strength": 0.31,
+    "sun_elevation": 32.0,
+    "sun_azimuth": -105.0
+  },
+  "raw": [
+    {
+      "file": "stone-terrace-detail-cp3.png",
+      "sha256": "7017a04c3cc724674ab0edc1cb28ebdab2c44533e763f3d3ffe025600a208a6b"
+    },
+    {
+      "file": "stone-terrace-detail.png",
+      "sha256": "3ce34379e354dc1e44e8ec31743650c3c7e1ea9d4ab509f45ec8f9d63dc9a67d"
+    }
+  ],
+  "model_counts": {
+    "paving_blocks": 6374,
+    "shallow_beveled_ashlars": 26440,
+    "illustrative_perimeter_cippi": 80,
+    "ground_arch_raised_band_segments": 2400,
+    "ground_arch_impost_pairs": 80,
+    "outer_arches": 240,
+    "source_constrained_refined_shafts": 240,
+    "source_constrained_cornice_ring_profiles": 3,
+    "first_order_inferred_dentils": 1646,
+    "inferred_blocked_out_ionic_volutes": 160,
+    "ionic_capitals_with_volutes": 80,
+    "third_order_blocked_out_capitals": 80,
+    "corinthian_capitals_with_leaf_relief": 160,
+    "third_order_inferred_square_modillions": 1025,
+    "attic_windows": 40,
+    "inferred_bronze_roundels": 40,
+    "inner_arches": 480,
+    "inferred_annular_barrel_vaults": 6
+  },
+  "mesh_batches": 35,
+  "mesh_validation_repairs": 0,
+  "architecture_vertices": 1143160,
+  "architecture_triangles": 1949500,
+  "context_vertices": 76448,
+  "context_triangles": 137232,
+  "original_tests": {
+    "actual_blender_walk_ground_hits": 80,
+    "actual_blender_open_arch_rays": 80,
+    "actual_blender_pillar_rays": 80,
+    "actual_blender_upper_opening_rays": 80,
+    "actual_blender_upper_gallery_backing_hits": 80,
+    "actual_blender_perimeter_post_hits": 80
+  },
+  "context_tests": {
+    "actual_ground_hits": 286,
+    "actual_clear_path_segments": 285,
+    "actual_water_hits": 24,
+    "actual_fountain_body_hits": 24
+  },
+  "limits": "Visual improvement of near facade shape and seam scale only; raw eight-sample noise and incomplete urban surroundings, no verification of precise ancient local dimensions, upper ornament or interactive quality."
+}
