@@ -291,3 +291,63 @@ interactive deliverable or survey of exact historic appearance.
 - [First physical audit](proof/cp16-candidate/physical-audit.json)
 - [Translated physical audit](proof/cp16-candidate/translated-physical-audit.json)
 - [Decision and exact proof hashes](proof/cp16-candidate/decision.json)
+
+## Optional lower arena / spectator landing pilot — CP21
+
+The previously selected exterior/arcade experience remains the
+default. CP17 reconstructed a source-relative arena and partial
+lower grand flight, CP20 introduced bounded recessed spectator
+passage openings and CP21 provided source-informed differentiated
+marble finishes and shallow panel/cornice geometry. This combination
+is selected only as an **optional, incomplete** arena architecture
+pilot, not a connected route, exact historic reconstruction or
+lifelike experience. The experimental CP18 wedge-seat geometry is
+not included. CP19 supplied a physically plausible illustrative
+afternoon direction, not a documented ancient date/hour.
+
+Reproduce the verified two actual matched poses:
+
+```sh
+blender -b -noaudio --factory-startup -t 1 --python-exit-code 1 \
+ -P render_scene.py -- --variant cp5 --context --cp8-paving \
+ --gatti-context --north-portal --source-annular --articulated-arcade \
+ --arena-cavea --spectator-access --finished-cavea --spectator-view \
+ --render --view arena-eye --out out/cp21 --width 640 --height 480 \
+ --samples 8 --threads 1 --sun-elevation 55.53843321268785 \
+ --sun-azimuth 223.82815577351818 --exposure -.35 --sun-energy 2.8 \
+ --world-strength .4
+```
+
+CP20 same-camera earlier proof and CP21 candidate match exact
+camera/exposure/raw sampling settings. The spectator landing view
+now reads individual curved rows more clearly, with warmer marble
+and separated podium/wall material. Arena floor eye-level view
+still appears overly flat and all raw images are noisy; upper bowl,
+crowds, historic surroundings, full lighting and connected route
+remain incomplete. Actual CP21 checks reproduce exact CP20
+physical results: 688 seat supports (668 marble + 20 exact
+predeclared joint IDs), 1,376 tread supports (988 exposed old
+treads, 384 deliberately replaced recess floor supports, four
+source-modeled threshold intersections), 384 each actual floor,
+head and shoulder clearance probes, 20 upper apertures and 40
+threshold steps; supported spectator camera eye heights ~1.65m.
+Three legacy count-only gates (669 marble, 992 uncovered stair,
+80 opaque backing) remain explicitly false because specific
+physically intentional seams/raised threshold/door apertures are
+independently tested instead. All failures and exact predeclared
+identity diagnostics are retained in CP20 source proof. No claim
+of full historical route or traversable connection.
+
+The modern CC0 source material analogues and source-specific
+inferences are not ancient measured stone or proven exact color.
+All new marble panels, cornices and seat source dimensions are
+qualified in corresponding notes. No modern damage or arbitrary
+ornament has been inserted.
+
+- [CP17 source and cavea limits](CP17-CAVEA-NOTES.md)
+- [CP20 source, physical corrections, and passage scope](CP20-SPECTATOR-ACCESS-NOTES.md)
+- [CP21 finish source and CC0 provenance](CP21-CAVEA-FINISH-NOTES.md)
+- [Actual paired arena and spectator comparison, CP20 left / CP21 right](proof/cp21-candidate/comparison.jpg)
+- [Actual raw spectator render](proof/cp21-candidate/spectator-landing-eye.png)
+- [Exact final physical audit](proof/cp21-candidate/physical-audit.json)
+- [Verified decision and raw hashes](proof/cp21-candidate/decision.json)
