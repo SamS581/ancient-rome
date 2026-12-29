@@ -1,0 +1,28 @@
+{
+  "decision": "selected optional localized independent historical context, CP5/CP8 unchanged without flag; not photorealistic",
+  "frame_files_sha256": {
+    "gatti-road-portico-cp8-baseline.png": "e76217cda9e76d730f25a1cdbbd9eff88d703aadf7dc067381e7cd3159002050",
+    "gatti-road-portico.png": "a3667c62a5a700dd2c7be53ea52e708755d770b1df7d4bbdb4e9caba3b18bfaa",
+    "gatti-road-translated.png": "db185bb7425b4cf6ccc1c400d83537a6b79f068a84e9aae5bb8b569052ce2778"
+  },
+  "matched_render_settings_exact": true,
+  "candidate_build_seconds": 20.645826159000535,
+  "candidate_render_seconds": 28.060833026999717,
+  "baseline_render_seconds": 25.10172642100042,
+  "translated_render_seconds": 23.622007607999876,
+  "reported_renderer_peak_MiB": 1130.33,
+  "camera_displacement_m": 2.5886046642025837,
+  "camera_height_above_surfaces_m": [
+    1.6437471494674682,
+    1.642306505203247
+  ],
+  "no_ludus_dependency": true,
+  "visual_limits": [
+    "sparse and incomplete surrounding context",
+    "bright pale stone still highly uniform",
+    "un-denoised sample noise",
+    "inferred wider road band and shoulder",
+    "actual excavation evidence for original piers and cippi; superstructure profile and material finish inferred",
+    "local post positions approximate within plan registration, not geodetic precision"
+  ]
+}

@@ -100,3 +100,30 @@ not be conflated with earlier darker CP10 pixels (different sun).
 This scope remains unselected before actual physical and visual
 verification. The city is still incomplete, not a finished
 historical or lifelike experience.
+
+## Actual result and scoped selection
+
+All three native Cycles eye-height images completed, with identical
+candidate and baseline daylight parameters at the same position. The
+translated candidate is 2.59 m away and still resolves the paving pattern,
+cippi and distant original portico interpretation as solid 3D. Visible road
+surface replaces the featureless earth of CP8; however the adjacent city is
+largely absent, the surfaces are too uniform and the raw 12-sample noise
+is emphatically not photorealistic. This is a **selected optional local
+historical context**, not a claim of complete Roman street appearance.
+The base CP5/CP8 geometry remains available without the Gatti flag.
+
+All prior 1,852 physical probes passed, with 101/101 perimeter ground
+hits (99 actual new volcanic stone hits), 100/100 clear walking segments,
+69/69 northern ground hits (63 stone hits), four distinct arch openings
+and four backing hits, 40/40 recessed socket depth rays (0.09376–0.09440 m),
+two validated eye heights (1.644 and 1.642 m), and zero mesh corrections.
+12-sample raw render times 28.06s/25.10s/23.62s, one CPU thread; exact
+parameters, file hashes and no-Ludus assertion in decision.json. There
+is no independent ancient photograph against which to validate pixel
+appearance; all local visual evidence is qualitative physical A/B.
+
+- [Matched CP8/CP11 and translated CP11 images](proof/cp11-candidate/comparison.jpg)
+- [Physical audit](proof/cp11-candidate/physical-audit.json)
+- [Matched baseline audit](proof/cp11-candidate/gatti-baseline-audit.json)
+- [Decision and hashes](proof/cp11-candidate/decision.json)

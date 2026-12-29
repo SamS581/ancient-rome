@@ -1,0 +1,54 @@
+{
+  "camera": {
+    "name": "gatti-road-portico",
+    "position": [
+      106.3247397724134,
+      38.768481566838055,
+      1.236
+    ],
+    "look_at": [
+      67.0,
+      96.5,
+      10.0
+    ],
+    "fov": 90
+  },
+  "render": {
+    "view": "gatti-road-portico",
+    "resolution": [
+      640,
+      480
+    ],
+    "samples": 12,
+    "denoised": false,
+    "seconds": 25.10172642100042,
+    "exposure": -0.65,
+    "sun_energy": 2.8,
+    "world_strength": 0.4,
+    "sun_elevation": 37.0,
+    "sun_azimuth": -25.0
+  },
+  "hidden_independent_context_objects": [
+    "gatti_stone_base",
+    "gatti_brick",
+    "gatti_plaster_1",
+    "gatti_travertine",
+    "gatti_footpath_stone",
+    "gatti_terracotta",
+    "gatti_road_2",
+    "gatti_road_0",
+    "gatti_road_3",
+    "gatti_road_1",
+    "gatti_shoulder",
+    "gatti_refined_cippi"
+  ],
+  "restored_original_cippus_batches": [
+    "gatti_original_cippus_0",
+    "gatti_original_cippus_5",
+    "gatti_original_cippus_4",
+    "gatti_original_cippus_3",
+    "gatti_original_cippus_1"
+  ],
+  "cp8_paving_retained": true,
+  "no_ludus_dependency": true
+}

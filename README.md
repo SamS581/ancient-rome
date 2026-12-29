@@ -183,3 +183,36 @@ historical ground appearance.
 - [Actual matched and translated views](proof/cp8-candidate/comparison.jpg)
 - [Raw ground crops](proof/cp8-candidate/detail-comparison.jpg)
 - [Physical audit](proof/cp8-candidate/physical-audit.json)
+
+## Checkpoint 11 — independent original roadway and north portico
+
+CP5 and optional CP8 remain reproducible as previously selected. Add
+`--gatti-context` along with `--context --cp8-paving --variant cp5`
+to enable a localized reconstruction based on Gatti's original 1895
+excavation report/plan. It uses 6,972 physical polygonal road stones,
+five source-sized semicircular perimeter cippi with forty actual recessed
+sockets, and seven source-anchored brick piers with four reconstructed
+arcade openings and a backing wall. The source establishes a minimum
+4.50m exposed road width; the 6.40m wider band, shoulder, superstructure,
+socket dimensions, aging and finish are explicitly inferred. There is
+**no Ludus Magnus dependency**, and this does not introduce speculative
+larger Baths or disputed arch locations.
+
+```sh
+blender -b -noaudio --factory-startup -t 1 --python-exit-code 1 \
+ -P render_scene.py -- --variant cp5 --context --cp8-paving \
+ --gatti-context --compare-gatti --gatti-second-view --render \
+ --view gatti-road-portico --out out/cp11 --width 640 --height 480 \
+ --samples 12 --threads 1 --sun-elevation 37 --sun-azimuth -25 \
+ --exposure -.65 --sun-energy 2.8 --world-strength .40
+```
+
+Actual same-camera/daylight raw images and a translated 2.59m view
+confirm the localized visible road and portico improvement, with all
+physical support/clearance/arch/socket probes passing. The setting
+remains sparse, pale, noisy and incomplete far beyond the local source
+evidence; it is not a lifelike or complete ancient city yet.
+
+- [Primary sources, chronology, reproduction and actual result](CP11-INDEPENDENT-GATTI-NOTES.md)
+- [Actual matched and translated raw render comparison](proof/cp11-candidate/comparison.jpg)
+- [Physical audit and selection](proof/cp11-candidate/decision.json)
