@@ -1,0 +1,100 @@
+{
+  "selected": false,
+  "reason": "Actuals are brighter but the distant bowl remains a nearly featureless white wall; daylight only does not meaningfully improve perceptual architectural realism. Keep experimental; CP16 selected main unchanged.",
+  "matched_baseline_sha": "88876f6c6fc3fb08df58ece5990c44ad5a99e33a",
+  "raw_baseline_hashes": [
+    "9b73ca5f463a719211eb6e5a1d587651a0fc7114a1acf8356866fa93afeeab4a",
+    "745a0c48fa66b27dca1daea70d1f850b5d0fd433b2d86a0db5742ffefb9806d5"
+  ],
+  "raw_candidate_hashes": [
+    "ce66a0b6887a6fb93cb54fa8c841422030d002a1988ae9ac2af9e564ca66bf43",
+    "f74401b4f9472f2d9af01b6987feaabbd1674e064f6b231dd8438fc9990ed834"
+  ],
+  "exact_geometry_and_cavea_physical_audit_equal": true,
+  "exact_matched_settings_cameras_except_sun_angles": true,
+  "actual_first_render": {
+    "view": "arena-eye",
+    "resolution": [
+      640,
+      480
+    ],
+    "samples": 8,
+    "denoised": false,
+    "seconds": 29.305686710000373,
+    "exposure": -0.35,
+    "sun_energy": 2.8,
+    "world_strength": 0.4,
+    "sun_elevation": 55.53843321268785,
+    "sun_azimuth": 223.82815577351818,
+    "light_transport": {
+      "max_bounces": 6,
+      "diffuse_bounces": 4
+    },
+    "supplementary_denoised_preview": false
+  },
+  "actual_translated_render": {
+    "view": "arena-eye-translated",
+    "resolution": [
+      640,
+      480
+    ],
+    "samples": 8,
+    "denoised": false,
+    "seconds": 30.89151534099983,
+    "exposure": -0.35,
+    "sun_energy": 2.8,
+    "world_strength": 0.4,
+    "sun_elevation": 55.53843321268785,
+    "sun_azimuth": 223.82815577351818,
+    "light_transport": {
+      "max_bounces": 6,
+      "diffuse_bounces": 4
+    },
+    "supplementary_denoised_preview": false
+  },
+  "actual_cp19_physical_gates": {
+    "legacy_marble_count_gate_669_passed": false,
+    "independent_joint_geometry_match": true,
+    "actual_arena_floor_hits": 320,
+    "actual_clear_eye_paths": 80,
+    "actual_podium_wall_hits": 76,
+    "actual_gate_apertures": 2,
+    "actual_seat_midpoint_support": 688,
+    "actual_seat_stone_hits": 668,
+    "actual_seat_joint_hits": 20,
+    "actual_aisle_tread_support": 1376,
+    "actual_eye_heights": [
+      {
+        "name": "arena-eye",
+        "actual_eye_height_m": 1.6488460903412945
+      },
+      {
+        "name": "arena-eye-translated",
+        "actual_eye_height_m": 1.6493458062072404
+      },
+      {
+        "name": "arena-podium-close",
+        "actual_eye_height_m": 1.6495224628903984
+      }
+    ]
+  },
+  "actual_first_hit_light_diagnostic": {
+    "arena-eye": {
+      "marble_hits": 79,
+      "up_facing": 1,
+      "vertical_faces": 78,
+      "original_sun": 0,
+      "afternoon_sun": 79
+    },
+    "arena-eye-translated": {
+      "marble_hits": 81,
+      "up_facing": 0,
+      "vertical_faces": 81,
+      "original_sun": 0,
+      "afternoon_sun": 80
+    }
+  },
+  "translation_m": 2.970276272097912,
+  "blender_exit_code": 0,
+  "historical_scope": "Illustrative physically plausible daylight, no historical time claim. No connected route."
+}
