@@ -75,3 +75,39 @@ public domain and referenced by link and exact hash; no need to commit its
 large raster. The candidate numerical anchor manifest contains the selected
 and reserved trace points and manual landmark picks. This is a planning
 checkpoint only; no context geometry, render or walking route is selected.
+
+## Small fountain geometry study (unselected)
+
+[An archaeological study from Padova University Press](https://quaderninorensi.padovauniversitypress.it/system/files/papers/25_Cruccas.pdf#page=17)
+reports the Flavian prototype's approximately 16 m round basin and 17 m central
+height, citing excavation literature. Daira Nocera's 2018 University of
+Pennsylvania dissertation, *Beyond the Emperor's Disgrace*, synthesizes
+excavation accounts and gives 15.9 m and approximately 7 m for the central
+element's diameter ([accessible author manuscript record](https://www.academia.edu/111804162/Beyond_The_Emperor_s_Disgrace_Reconstructing_The_Architectural_Topographical_And_Landscape_Design_Of_Domitian_s_Rome)).
+These dimensions are literature-based approximations, not independently
+measured here. The atlas basin graphic appears larger at the fitted scale;
+do not force the retrospective cartographic outline to be a measured size.
+
+The [Getty Museum's 1859 albumen photograph](https://www.getty.edu/art/collection/object/10959M)
+and [Library of Congress 1890–1900 photochrom](https://www.loc.gov/pictures/item/2001700939/)
+provide archival visual references for the remnant before demolition, not
+for a complete ancient elevation or original colors. The photochrom is
+colorized and unsuitable as a physical color target. Only links are retained.
+
+`context_fountain.py` makes six independent closed metric solids: round
+basin rim, bed, marble cylinder, taper, optional sphere and water annulus.
+Profiles, water level, grade and sphere option are explicitly inferred.
+Run after the anchor fitting step:
+
+```bash
+python context_fountain.py context-anchor-candidate.json --out context-fountain-candidate.json
+```
+
+Independent topology checks test paired directed edges, signed volumes,
+finite nondegenerate geometry, nominal maximum diameter/height and separation
+from the ideal Colosseum-plus-terrace ellipse. This is an isolated geometric
+study, not a selected fountain, finished material, final context,
+hydrodynamic simulation or view-validated reconstruction. No Blender scene
+loads or renders were required for these checks. Exact tier profiles, local
+ground levels, access paths, water flow, material appearance and ancient
+urban context still need independent evidence and visual validation.
