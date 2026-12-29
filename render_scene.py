@@ -678,6 +678,31 @@ if args.arena_cavea:
 
     q.update(actual_arena_floor_hits=ground,actual_clear_eye_paths=clear,
       actual_podium_wall_hits=podium,actual_gate_apertures=gate,actual_seat_midpoint_support=seats,actual_seat_stone_hits=seatstone,actual_seat_joint_hits=seatjoint,actual_seat_joint_locations=seatjoint_locations,actual_aisle_tread_support=stairs,actual_eye_heights=eyes)
+# Diagnose actual camera-visible bowl surfaces and direct sunlight,
+# independently of the visual selection. No shader/display changes.
+if args.arena_cavea:
+    vis={}
+    solars=[("original",37.,65.),("afternoon",55.53843321268785,223.82815577351818)]
+    for camera_name in ("arena-eye","arena-eye-translated"):
+        ob=bpy.data.objects[camera_name];rot=ob.matrix_world.to_quaternion()
+        camdir=math.tan(ob.data.angle*.5);stats={};surf=[]
+        for y in range(15):
+            for x in range(20):
+                nd=Vector(((2*(x+.5)/20-1)*camdir,(2*(y+.5)/15-1)*camdir*args.height/args.width,-1))
+                d=(rot@nd).normalized();a=ob.location
+                hit,l,n,ii,obj,_=ray(a,a+d*160)
+                name=obj.name if hit else "sky"
+                if name not in stats:stats[name]={"hits":0,"upward_faces":0,"vertical_faces":0,"direct_light":{s[0]:0 for s in solars}}
+                qv=stats[name];qv["hits"]+=1
+                if not hit:continue
+                qv["upward_faces"]+=int(n.z>.7);qv["vertical_faces"]+=int(abs(n.z)<.3)
+                for sn,el,az in solars:
+                    el,az=math.radians(el),math.radians(az);sv=Vector((math.cos(az)*math.cos(el),math.sin(az)*math.cos(el),math.sin(el)))
+                    p=l+n*.003
+                    qv["direct_light"][sn]+=int(n.dot(sv)>0 and not ray(p,p+sv*150)[0])
+                surf.append({"pixel_cell":[x,y],"object":name,"position_m":list(l),"normal":list(n)})
+        vis[camera_name]={"grid":[20,15],"first_surface_counts":stats,"hits":surf}
+    audit["arena_first_visible_surface_diagnostic"]=vis
 audit["camera_views"]=CAMERAS
 audit["build_seconds"]=time.monotonic()-start
 scene.render.engine='CYCLES';scene.cycles.device='CPU'

@@ -1,0 +1,14 @@
+{
+  "illustrative_latitude_deg": 41.89,
+  "illustrative_declination_deg": 15,
+  "illustrative_hour_angle_deg": 25,
+  "model_ENU_sun_vector": [
+    -0.40821789367673483,
+    -0.39185214707818394,
+    0.8245059406167715
+  ],
+  "elevation_deg": 55.53843321268785,
+  "math_azimuth_east_counterclockwise_deg": 223.82815577351818,
+  "evidence": "CP18 diagnostic first-visible marble direct ray counts at alternate direction 79/79 and 80/81; CP19 uses unchanged CP17 geometry, not profiled CP18",
+  "archaeological_time_not_asserted": true
+}
