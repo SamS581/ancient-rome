@@ -216,3 +216,28 @@ evidence; it is not a lifelike or complete ancient city yet.
 - [Primary sources, chronology, reproduction and actual result](CP11-INDEPENDENT-GATTI-NOTES.md)
 - [Actual matched and translated raw render comparison](proof/cp11-candidate/comparison.jpg)
 - [Physical audit and selection](proof/cp11-candidate/decision.json)
+
+## Checkpoint 13 — optional source-specific northern entrance
+
+Add `--north-portal` to the CP11 command (`--variant cp5 --context
+--cp8-paving --gatti-context`). The local widened north arch uses the
+Codex Coner 8.5:7.4 measured antiquarian relative width. It adds 291
+solid substantial travertine flooring blocks based on the original
+excavation material/thickness evidence, red/white plaster and marble
+cladding interpretation, and original physical stucco frame geometry
+informed by the public-domain Caylus engraving after da Udine.
+Exact ancient block layout, paint and panel dimensions are not known,
+and the original figurative stuccos are not recreated. All prior CP11
+options remain valid with the flag absent.
+
+The actual same-camera, same-daylight CP11/CP13 comparison and native
+translated view passed physical clearance and demonstrate the localized
+portal gain. Prominent raw sample noise, dark incomplete interior,
+unfinished stucco relief and schematic surrounding architecture remain
+far from lifelike. This is not a delivered imperial route or complete city.
+
+- [Historical source and QA notes](CP13-NORTH-PORTAL-NOTES.md)
+- [Actual matched and translated raw comparison](proof/cp13-candidate/comparison.jpg)
+- [Original physical audit](proof/cp13-candidate/physical-audit.json)
+- [Translated physical audit](proof/cp13-candidate/translated-physical-audit.json)
+- [Decision and exact proof hashes](proof/cp13-candidate/decision.json)

@@ -124,3 +124,37 @@ candidate must complete before any localized selection.
 - [Original candidate physical audit](proof/cp13-candidate/physical-audit.json)
 - [Exact matched baseline audit](proof/cp13-candidate/north-baseline-audit.json)
 - [Decision and raw hashes](proof/cp13-candidate/decision.json)
+
+## Translated view completed, localized selection
+
+The subsequent separately bounded 95s translated-only run exited 0.
+The actual raw translated image completed 53.23s, 19.93s build,
+same 640×480 and 12 samples. Exact physical geometry/material
+counts, camera definitions and CP8/CP11/north audits match the
+first run, with all 48+165+5+2 rays and three camera eye heights
+passing again. Candidate/baseline and translated share exact
+daylight and sampling. The translated location advances just over
+2.5m closer with lateral displacement, and the side panels, stone
+joint and portal edges remain coherent in the actual image.
+
+This is selected **only as an optional localized north portal
+interpretation** because it meaningfully demonstrates the source-supported
+wider opening and materially differentiated side walls and threshold, with
+stable translated physical perspective. The bare panel centers,
+unreconstructed original figural relief, dark schematic deeper gallery
+and prominent raw noise do not meet the lifelike goal. Prior CP11
+remains unchanged whenever this optional flag is absent. No actual
+ancient image or historical precision claim.
+
+```sh
+blender -b -noaudio --factory-startup -t 1 --python-exit-code 1 \
+ -P render_scene.py -- --variant cp5 --context --cp8-paving --gatti-context \
+ --north-portal --render --view north-portal-translated --out out/cp13-translation \
+ --width 640 --height 480 --samples 12 --threads 1 \
+ --sun-elevation 28 --sun-azimuth 65 --exposure -.65 \
+ --sun-energy 2.8 --world-strength .40
+```
+
+- [Actual CP11/CP13 and translated comparison](proof/cp13-candidate/comparison.jpg)
+- [Translated physical audit](proof/cp13-candidate/translated-physical-audit.json)
+- [Selection manifest and hashes](proof/cp13-candidate/decision.json)

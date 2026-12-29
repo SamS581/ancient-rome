@@ -1,5 +1,5 @@
 {
-  "decision": "unselected pending actual translated proof; prior CP11 unchanged",
+  "decision": "selected optional scoped north portal only; CP11 unchanged without flag; major realism gaps remain",
   "same_camera_and_light_settings_exact": true,
   "all_prior_physical_probes_pass": true,
   "north_portal_actual_tests": {
@@ -29,9 +29,24 @@
   "reported_renderer_peak_MiB": 1142.36,
   "raw_sha256": {
     "north-portal-eye-cp11-baseline.png": "54f3f3e0258bbd8f1045d00759d9b19efd0031a8cf183ce160cf8af12713887d",
-    "north-portal-eye.png": "6e89fd2ffdd4adef761333ff9716a902345cbabba98182754c60f47c61e9b6ae"
+    "north-portal-eye.png": "6e89fd2ffdd4adef761333ff9716a902345cbabba98182754c60f47c61e9b6ae",
+    "north-portal-translated.png": "4387950c92408b5fb4a38df8a98f76ba84798d381e7a2e71706abcb3f67990fc"
   },
-  "translated_render_completed": false,
+  "translated_render_completed": true,
   "timeout_exit_code": 124,
-  "hard_cap_s": 150
+  "hard_cap_s": 150,
+  "translated_render_seconds": 53.230421173999275,
+  "translated_build_seconds": 19.928364552999483,
+  "translated_same_geometry_audits_exact": true,
+  "translated_same_light_sample_settings_exact": true,
+  "translated_camera_displacement_m": 2.6301468825232392,
+  "translated_timeout_cap_s": 95,
+  "translated_exit_code": 0,
+  "visual_limits": [
+    "dark schematic deeper galleries",
+    "strong raw sample noise",
+    "bare stucco panel centers; historic figurative relief not reproduced",
+    "material finish and layout are interpretations",
+    "localized northern portal improvement, not completed Colosseum interior/city"
+  ]
 }
