@@ -67,7 +67,7 @@
     "inferred_garden_beds": 2,
     "inferred_lower_vaulted_corridors": 12,
     "inferred_intermediate_retaining_shelves": 2,
-    "inferred_forecourt_stones": 697,
+    "inferred_forecourt_stones": 667,
     "inferred_slope_rocks": 47,
     "inferred_slope_shrubs": 24
   },
@@ -1589,7 +1589,7 @@
       "faces": 3606,
       "triangles": 7212
     },
-    "bath_hillside_earth": {
+    "bath_hillside_earth_refined": {
       "vertices": 8091,
       "faces": 7912,
       "triangles": 15824
@@ -1605,29 +1605,29 @@
       "triangles": 136
     },
     "bath_approach_paving_4": {
-      "vertices": 2480,
-      "faces": 1974,
-      "triangles": 3948
+      "vertices": 4368,
+      "faces": 3390,
+      "triangles": 7780
     },
     "bath_approach_paving_3": {
-      "vertices": 2632,
-      "faces": 2102,
-      "triangles": 4204
+      "vertices": 5016,
+      "faces": 3890,
+      "triangles": 8940
     },
     "bath_approach_paving_2": {
-      "vertices": 2704,
-      "faces": 2158,
-      "triangles": 4316
+      "vertices": 4752,
+      "faces": 3694,
+      "triangles": 8452
     },
     "bath_approach_paving_1": {
-      "vertices": 2724,
-      "faces": 2182,
-      "triangles": 4364
+      "vertices": 4884,
+      "faces": 3802,
+      "triangles": 8676
     },
     "bath_approach_paving_0": {
-      "vertices": 2848,
-      "faces": 2276,
-      "triangles": 4552
+      "vertices": 4800,
+      "faces": 3740,
+      "triangles": 8520
     },
     "bath_garden_soil": {
       "vertices": 16,
@@ -1665,8 +1665,8 @@
       "triangles": 4800
     }
   },
-  "vertices": 101439,
-  "triangles": 92352,
+  "vertices": 111871,
+  "triangles": 113336,
   "camera_views": [
     {
       "name": "baths-approach-context",

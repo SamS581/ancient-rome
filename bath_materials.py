@@ -76,13 +76,18 @@ def make(name,old_stone_material,axes):
         ridges=noise(12,2,.6,scale_vec(pos,(.5,3.8,1.7)))
         l.new(col,p.inputs["Base Color"]);l.new(bump(ridges,.013,.3,bump(grain,.002,.23)),p.inputs["Normal"])
         p.inputs["Roughness"].default_value=.70
-    elif name in ("bath_garden_soil","bath_hillside_earth"):
+    elif name in ("bath_garden_soil","bath_hillside_earth","bath_hillside_earth_refined"):
         # Broad organically mottled soil and muted green coverage: the
         # precise ancient hill grade and plant cover are unknown.
         low=(.08,.071,.038) if name=="bath_garden_soil" else (.17,.125,.075)
         high=(.19,.24,.07) if name=="bath_garden_soil" else (.31,.29,.13)
+        if name=="bath_hillside_earth_refined":
+            # Actual hachure-guided physical surface gets uneven multi-
+            # scale warm mineral soil/grass patches, no featureless green.
+            broad=noise(.47,4,.78)
+            low=(.115,.082,.042);high=(.31,.25,.105)
         col=ramp(broad,low,high)
-        l.new(col,p.inputs["Base Color"]);l.new(bump(grain,.014,.43),p.inputs["Normal"])
+        l.new(col,p.inputs["Base Color"]);l.new(bump(grain,.014,.43,bump(noise(4,3),.035,.16) if name=="bath_hillside_earth_refined" else None),p.inputs["Normal"])
         p.inputs["Roughness"].default_value=.88
     elif name=="bath_tree_bark":
         fibers=noise(5.5,4,.73,scale_vec(pos,(2.6,2.6,.35)))

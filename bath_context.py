@@ -258,7 +258,7 @@ class Build:
    for b in range(len(us)-1):
     k=a*len(us)+b;w=len(us)
     faces.append((k,k+1,k+w+1,k+w))
-  self.mesh["bath_hillside_earth"].indexed(vertices,faces)
+  self.mesh["bath_hillside_earth_refined" if self.refined else "bath_hillside_earth"].indexed(vertices,faces)
   self.count["inferred_hillside_quads"]=len(faces)
   self.terrain_grid=(us,vs,vertices)
  def terrain_height(self,u,v):
@@ -337,19 +337,35 @@ class Build:
  def forecourt(self):
   rng=random.Random(96081)
   ab=sub(ORIGIN,GATE);den=dot(ab,ab)
-  for i in range(-33,34):
-   for j in range(-10,7):
-    u0=i*.60;v0=j*.60
-    p=xyz(u0+.3,v0+.3,0.)[:2]
+  # Staggered, irregular stone cells, physically bevelled edges and
+  # bounded widths. This is an interpreted approach surface, not exact
+  # copied modern or later paving.
+  for row,j in enumerate(range(-10,7)):
+   v0=j*.60;v1=v0+.60
+   cuts=[-20.0]
+   while cuts[-1]<19.5:
+    k=cuts[-1]+rng.uniform(.54,.71)
+    if len(cuts)==1 and row%2:k=cuts[-1]+.32
+    cuts.append(min(20.,k))
+   for a,b in zip(cuts,cuts[1:]):
+    if b-a<.25:continue
+    u0=a+.014;u1=b-.014;lo=v0+.013;hi=v1-.013
+    p=xyz((u0+u1)/2,(lo+hi)/2,0.)[:2]
     t=max(0.,min(1.,dot(sub(p,GATE),ab)/den));dist=norm(sub(sub(p,GATE),mul(ab,t)))
     if dist<4.95 or (abs(u0)<7.2 and v0>=-.4):continue
-    # A bounded illustrative approach forecourt, in the flat part only;
-    # do not draw invented city-wide ancient road slabs.
     if abs(u0)>20 or v0>3.8 or v0<-5.9:continue
     if math.hypot(p[0]/(g.A+17.6),p[1]/(g.B+17.6))<1.04:continue
-    z=GRADE+.056+rng.uniform(-.005,.009)
-    self.box(u0+.018,u0+.58,v0+.018,v0+.58,GRADE-.013,z,
-             "bath_approach_paving_"+str(rng.randrange(5)))
+    c=.035+rng.uniform(0,.021)
+    ring=[(u0+c,lo),(u1-c,lo),(u1,lo+c),(u1,hi-c),
+          (u1-c,hi),(u0+c,hi),(u0,hi-c),(u0,lo+c)]
+    mid=npmean(ring);z=GRADE+.056+rng.uniform(-.005,.009)
+    top=[add(mid,mul(sub(q,mid),.95)) for q in ring]
+    points=[xyz(*q,z) for q in top]+[xyz(*q,z-.011) for q in ring]+[xyz(*q,GRADE-.013) for q in ring]
+    n=len(ring);faces=[tuple(range(n)),tuple(reversed(range(2*n,3*n)))]
+    for off in (0,n):
+     for i in range(n):
+      j2=(i+1)%n;faces.append((off+j2,off+i,off+i+n,off+j2+n))
+    self.mesh["bath_approach_paving_"+str(rng.randrange(5))].indexed(points,faces)
     self.count["inferred_forecourt_stones"]+=1
  def tree(self,u,v,height):
   # Generic broadleaf trees are candidate garden plantings, not evidence

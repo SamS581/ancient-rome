@@ -30,7 +30,7 @@ physical lower vaulted corridors and two intermediate retaining shelves
 break up the smooth hillside, with a concrete/stone/brick-compatible
 mass, real piers, solid vault shells and shadow-bearing geometry. These
 are one plausible arrangement, not independently excavated original
-facade modules. An explicitly interpreted paved forecourt of 697 solid
+facade modules. An explicitly interpreted paved forecourt of 667 beveled, staggered irregular solid
 stone cells establishes a human-scale arrival surface; 47 small
 irregular rock solids and 24 sparse physically modeled shrubs occur
 only along the inferred flanks away from the route, not as identified
@@ -44,7 +44,7 @@ as comparison instead. At the earlier context camera, compare the
 candidate against the exact preserved CP6a actual image and prior
 CP5 baseline. No photometric historic photograph exists.
 
-Isolated finite/index test passes with 101,439 vertices and 92,352
+Isolated finite/index test passes with 111,871 vertices and 113,336
 triangles. The newly modeled lower frontage does not alter the known
 stair layout/probes. Actual Blender geometry ray checks and actual
 view comparisons remain pending. Main remains CP5.
@@ -60,6 +60,6 @@ blender -b -noaudio --factory-startup -t 1 --python-exit-code 1 \
  --sun-energy 2.8 --world-strength .31
 ```
 
-Subsequently render the real stair-foot viewpoint in the same physical
-candidate, and if feasible the terrace viewpoint rather than claiming the
+The optional flag `--second-baths-view baths-stair-foot` renders the real
+stair-foot viewpoint from the same loaded physical candidate, and if feasible the terrace viewpoint rather than claiming the
 rear building/garden is visually proven from an occluded composition.

@@ -30,6 +30,7 @@ P.add_argument("--context",action="store_true",help="Unselected ca. 95–96 CE c
 P.add_argument("--compare-context",action="store_true",help="Render matched baseline by hiding the new context only")
 P.add_argument("--baths-context",action="store_true",help="CP6 unselected source-aligned bath approach massing")
 P.add_argument("--baths-refined",action="store_true",help="CP6B unselected terrain and lower vaulted frontage revision")
+P.add_argument("--second-baths-view",choices=[q["name"] for q in bath.cameras()],help="Render one further candidate view without rebuilding the scene")
 P.add_argument("--compare-baths",action="store_true",help="Render exact CP5 baseline by hiding only CP6 bath approach objects")
 P.add_argument("--out",default="out")
 P.add_argument("--samples",default=12,type=int)
@@ -394,6 +395,14 @@ if args.render:
     t=time.monotonic();bpy.ops.render.render(write_still=True)
     audit["render"]={"view":args.view,"resolution":[args.width,args.height],"samples":args.samples,"denoised":False,"seconds":time.monotonic()-t,"exposure":args.exposure,"sun_energy":args.sun_energy,"world_strength":args.world_strength,"sun_elevation":args.sun_elevation,"sun_azimuth":args.sun_azimuth}
 (out/"physical-audit.json").write_text(json.dumps(audit,indent=2))
+if args.second_baths_view:
+    assert args.baths_context and args.render
+    scene.camera=bpy.data.objects[args.second_baths_view]
+    scene.render.filepath=str((out/(args.second_baths_view+".png")).resolve())
+    t=time.monotonic();bpy.ops.render.render(write_still=True)
+    audit["second_render"]=dict(audit["render"],view=args.second_baths_view,seconds=time.monotonic()-t)
+    (out/"physical-audit.json").write_text(json.dumps(audit,indent=2))
+    scene.camera=bpy.data.objects[args.view]
 if args.compare_context:
     # Only added context objects are excluded. All earlier geometry,
     # materials, camera, light, exposure and samples remain unchanged.
