@@ -1,0 +1,73 @@
+{
+  "archaeological_portico_and_wood_seats": true,
+  "exact_flavian_portico_shape_claim": false,
+  "portico_columns_over_bearing_piers": 80,
+  "modeled_timber_rows_hypothesis": 4,
+  "deck_z_m": 34.34,
+  "column_d_m": -8.71031712711808,
+  "column_height_m": 7.359999999999999,
+  "roof_front_back_z_m": [
+    42.410000000000004,
+    42.13
+  ],
+  "roof_depth_m": 7.0403171271180796,
+  "timber_width_m": 0.89,
+  "timber_rise_m": 0.37,
+  "timber_tier_start_end_d_m": [
+    -7.7103171271180795,
+    -4.150317127118079
+  ],
+  "explicitly_not_connected_public_route": true,
+  "mesh_stats": {
+    "summit_trim": {
+      "vertices": 28160,
+      "faces": 22720,
+      "triangles": 54400
+    },
+    "summit_shaft_0": {
+      "vertices": 3456,
+      "faces": 2646,
+      "triangles": 6804
+    },
+    "summit_shaft_1": {
+      "vertices": 3456,
+      "faces": 2646,
+      "triangles": 6804
+    },
+    "summit_shaft_2": {
+      "vertices": 3328,
+      "faces": 2548,
+      "triangles": 6552
+    },
+    "summit_architrave": {
+      "vertices": 1920,
+      "faces": 1440,
+      "triangles": 2880
+    },
+    "summit_roof": {
+      "vertices": 2560,
+      "faces": 1920,
+      "triangles": 3840
+    },
+    "summit_beam": {
+      "vertices": 11520,
+      "faces": 8640,
+      "triangles": 17280
+    },
+    "summit_board_0": {
+      "vertices": 3416,
+      "faces": 2562,
+      "triangles": 5124
+    },
+    "summit_board_1": {
+      "vertices": 3416,
+      "faces": 2562,
+      "triangles": 5124
+    },
+    "summit_board_2": {
+      "vertices": 3408,
+      "faces": 2556,
+      "triangles": 5112
+    }
+  }
+}

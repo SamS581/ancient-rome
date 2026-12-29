@@ -22,6 +22,7 @@ import cp16_stone as articulation
 import cp17_cavea as cavea
 import cp20_access as access20
 import cp21_finish as finish21
+import cp22_portico as portico22
 
 # Fixed view from the earlier CP4 material experiment, whose raw CP3
 # baseline is independently preserved on the rejected CP4 branch.
@@ -58,6 +59,7 @@ P.add_argument("--cavea-second-view",action="store_true")
 P.add_argument("--spectator-access",action="store_true",help="CP20 bounded source-informed spectator portals")
 P.add_argument("--spectator-view",action="store_true",help="Render additional new supported spectator eye viewpoint")
 P.add_argument("--finished-cavea",action="store_true",help="CP21 source-informed marble panel and circulation finish pilot")
+P.add_argument("--summit-portico",action="store_true",help="CP22 bounded inferred upper colonnade and timber gallery")
 P.add_argument("--out",default="out")
 P.add_argument("--samples",default=12,type=int)
 P.add_argument("--width",default=640,type=int)
@@ -79,6 +81,7 @@ if not args.spectator_access:
 assert not args.spectator_access or args.arena_cavea
 assert not args.spectator_view or (args.spectator_access and args.render)
 assert not args.finished_cavea or args.spectator_access
+assert not args.summit_portico or args.finished_cavea
 out=Path(args.out);out.mkdir(parents=True,exist_ok=True)
 assert not args.context or args.variant in ("cp2","cp5")
 assert not args.compare_context or (args.context and args.render)
@@ -161,6 +164,7 @@ if args.context:
         material_images[name]=im
 
 def stone_material(name):
+    if args.summit_portico and name.startswith("summit_"):return portico22.material(name,finish_imgs,material_images["meta-marble-color.jpg"])
     if args.finished_cavea and name.startswith(("cavea_marble_","cavea_plaster_")):return finish21.make_material(name,finish_imgs,material_images["meta-marble-color.jpg"])
     if name.startswith(("arena_","cavea_")):return cavea.make_material(name,cavea_imgs,material_images["meta-marble-color.jpg"])
     if name.startswith("articulated_"):return articulation.make_material(name,art_bundle)
@@ -333,6 +337,11 @@ if args.arena_cavea:
     audit["cavea_pilot"]=ca
     if args.spectator_access:ca["backing_cut_intervals"]=access20.backing_cut_intervals()
     del cb
+if args.summit_portico:
+    pb,pa=portico22.build()
+    for name,b in pb.items():model.mesh[name].indexed(b.v,b.f)
+    audit["summit_portico"]=pa
+    del pb
 if args.cp8_paving:
     cp8_batches,cp8_audit=paving8.build()
     assert set(cp8_batches)=={k for k in model.mesh if k.startswith("paving_")}
@@ -350,7 +359,7 @@ for name,batch in model.mesh.items():
     m.from_pydata(batch.v,[],batch.f)
     if m.validate():changed+=1
     m.update()
-    if name.startswith("travertine_shaft_"):
+    if name.startswith(("travertine_shaft_","summit_shaft_")):
         # Smooth the physically revolved cylindrical side surface; keep
         # near-horizontal end caps flat and the separate abacus block sharp.
         for face in m.polygons:
@@ -751,6 +760,29 @@ if args.spectator_access:
         views.append({"name":c["name"],"eye_height_m":z-loc.z})
     assert support==head==shoulder==len(access20.LEVELS)*cavea.AISLES*12 and upper_steps==40 and upper_aperture==20,(support,head,shoulder,upper_steps,upper_aperture,failures)
     q["spectator_access_physical_checks"]={"supported_floor":support,"head_clearance":head,"shoulder_clearance":shoulder,"upper_threshold_steps":upper_steps,"upper_apertures":upper_aperture,"camera_eye_heights":views,"connected_route_tested":False}
+if args.summit_portico:
+    z=portico22.DECK;d=portico22.D_COLUMN;checks={"pier_column_intersections":0,"clear_architrave_bays":0,"existing_deck_support":0,"timber_row_support":0,"roof_intersection":0}
+    fails=[]
+    for i in range(g.BAYS):
+        p=(i+.5)*g.PITCH;s=i*g.PITCH
+        hit,loc,n,ii,obj,_=ray(g.map_oval(p,d-1.1,z+3.),g.map_oval(p,d+1.1,z+3.))
+        if hit and obj.name.startswith("summit_shaft"):checks["pier_column_intersections"]+=1
+        else:fails.append(("column",i,obj.name if hit else None))
+        if not ray(g.map_oval(s,d-1.2,z+3.),g.map_oval(s,d+3.3,z+3.))[0]:checks["clear_architrave_bays"]+=1
+        else:fails.append(("bay",i))
+        hit,loc,n,ii,obj,_=ray(g.map_oval(s,d-1.15,z+.3),g.map_oval(s,d-1.15,z-.42))
+        if hit and obj.name.startswith("vault") and abs(loc.z-z)<.025:checks["existing_deck_support"]+=1
+        else:fails.append(("support",i,obj.name if hit else None,float(loc.z) if hit else None))
+        hit,loc,n,ii,obj,_=ray(g.map_oval(s,d+.15,g.HEIGHT),g.map_oval(s,d+.15,portico22.ENT_TOP-.3))
+        if hit and obj.name.startswith("summit_roof"):checks["roof_intersection"]+=1
+        else:fails.append(("roof",i,obj.name if hit else None))
+        for j in range(portico22.ROWS):
+            zz=z+(j+1)*portico22.RISE;dd=portico22.TIER_START+(j+.5)*portico22.ROW_WIDTH
+            hit,loc,n,ii,obj,_=ray(g.map_oval(s+.4*g.PITCH,dd,zz+.25),g.map_oval(s+.4*g.PITCH,dd,zz-.15))
+            if hit and obj.name.startswith("summit_board") and abs(loc.z-zz)<.025:checks["timber_row_support"]+=1
+            else:fails.append(("timber",i,j,obj.name if hit else None,float(loc.z) if hit else None))
+    audit["summit_portico"]["actual_physical_checks"]=checks
+    assert not fails and list(checks.values())==[80,80,80,320,80],(checks,fails)
 # Diagnose actual camera-visible bowl surfaces and direct sunlight,
 # independently of the visual selection. No shader/display changes.
 if args.arena_cavea:
