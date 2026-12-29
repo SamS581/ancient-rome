@@ -1,0 +1,173 @@
+{
+  "outer_dimensions_m": [
+    189.0,
+    156.0,
+    48.5
+  ],
+  "bay_pitch_m": 6.789562579795456,
+  "perimeter_m": 543.1650063836365,
+  "counts": {
+    "paving_blocks": 6374,
+    "outer_arches": 240,
+    "attic_windows": 40,
+    "inferred_bronze_roundels": 40,
+    "inner_arches": 320
+  },
+  "mesh_by_material": {
+    "bronze": {
+      "vertices": 2240,
+      "faces": 1200,
+      "triangles": 4320
+    },
+    "earth": {
+      "vertices": 5120,
+      "faces": 3840,
+      "triangles": 7680
+    },
+    "mortar": {
+      "vertices": 3840,
+      "faces": 2880,
+      "triangles": 5760
+    },
+    "paving_0": {
+      "vertices": 11560,
+      "faces": 8670,
+      "triangles": 17340
+    },
+    "paving_1": {
+      "vertices": 7192,
+      "faces": 5394,
+      "triangles": 10788
+    },
+    "paving_2": {
+      "vertices": 7320,
+      "faces": 5490,
+      "triangles": 10980
+    },
+    "paving_3": {
+      "vertices": 7040,
+      "faces": 5280,
+      "triangles": 10560
+    },
+    "paving_4": {
+      "vertices": 7392,
+      "faces": 5544,
+      "triangles": 11088
+    },
+    "paving_5": {
+      "vertices": 7152,
+      "faces": 5364,
+      "triangles": 10728
+    },
+    "paving_6": {
+      "vertices": 7176,
+      "faces": 5382,
+      "triangles": 10764
+    },
+    "travertine_0": {
+      "vertices": 63354,
+      "faces": 48520,
+      "triangles": 98188
+    },
+    "travertine_1": {
+      "vertices": 64074,
+      "faces": 48864,
+      "triangles": 98652
+    },
+    "travertine_2": {
+      "vertices": 65268,
+      "faces": 49686,
+      "triangles": 100212
+    },
+    "travertine_3": {
+      "vertices": 59692,
+      "faces": 45504,
+      "triangles": 91848
+    },
+    "travertine_4": {
+      "vertices": 62268,
+      "faces": 47632,
+      "triangles": 96328
+    },
+    "travertine_5": {
+      "vertices": 58514,
+      "faces": 44792,
+      "triangles": 90620
+    },
+    "travertine_6": {
+      "vertices": 63470,
+      "faces": 48362,
+      "triangles": 97592
+    },
+    "vault": {
+      "vertices": 23680,
+      "faces": 17760,
+      "triangles": 35520
+    }
+  },
+  "vertices": 526352,
+  "triangles": 808968,
+  "scope": "Complete schematic exterior; approximate two innermost ring outlines and paving. No measured survey or photorealism claim.",
+  "tested_walk_samples": 80,
+  "tests_passed": true,
+  "blender_meshes": 18,
+  "blender_meshes_requiring_validation_correction": 0,
+  "actual_blender_walk_ground_hits": 80,
+  "actual_blender_open_arch_rays": 80,
+  "actual_blender_pillar_rays": 80,
+  "camera_views": [
+    {
+      "name": "east-approach",
+      "position": [
+        95.0297814119023,
+        -44.10767935702418,
+        1.22
+      ],
+      "look_at": [
+        94.00420346936339,
+        -7.979488541310064,
+        17.2
+      ],
+      "fov": 72
+    },
+    {
+      "name": "north-east",
+      "position": [
+        64.67766203400849,
+        74.86752202791558,
+        1.22
+      ],
+      "look_at": [
+        37.30472491390828,
+        71.66520710349054,
+        22.0
+      ],
+      "fov": 74
+    },
+    {
+      "name": "close-portico",
+      "position": [
+        -38.90907190893175,
+        76.18915125871163,
+        1.22
+      ],
+      "look_at": [
+        -47.33609524076866,
+        67.50890353494906,
+        5.1
+      ],
+      "fov": 68
+    }
+  ],
+  "build_seconds": 6.44485285199994,
+  "render": {
+    "view": "east-approach",
+    "resolution": [
+      640,
+      480
+    ],
+    "samples": 12,
+    "denoised": false,
+    "seconds": 33.17399595699999
+  }
+}
