@@ -1,0 +1,3368 @@
+{
+  "schema": 1,
+  "chronology_ce": [
+    95,
+    96
+  ],
+  "isolated_local_scene": true,
+  "connected_route_claim": false,
+  "gate_source_span_m": 4.0,
+  "gate_source_height_m": 6.56,
+  "opening_height_interpretation": true,
+  "gate_depth_inferred_m": 2.4,
+  "aqueduct_generic_module_span_m": 7.75,
+  "aqueduct_generic_pier_m": [
+    2.3,
+    2.1
+  ],
+  "aqueduct_top_height_inferred_m": 15.65,
+  "aqueduct_demolished_configuration_inferred": true,
+  "tufa_course_source_m": 0.55,
+  "detail": true,
+  "counts": {
+    "physical_road_pavers": 938,
+    "cp42_retained_old_road_pavers": 538,
+    "cp42_new_road_pavers": 400,
+    "trav_blocks": 125,
+    "visible_stone_voussoirs": 34,
+    "tufa_blocks": 15,
+    "continuous_face_bricks": 31510,
+    "radial_face_bricks": 1304,
+    "radial_soffit_bricks": 5868,
+    "return_face_bricks": 12212,
+    "cp42_arcade_face_bricks": 37484,
+    "cp42_new_piers": 2,
+    "cp42_radial_bricks": 1304,
+    "cp42_radial_soffit_bricks": 5868,
+    "cp42_continuation_bays": 2
+  },
+  "mesh_by_material": {
+    "earth": {
+      "vertices": 1328,
+      "faces": 1324,
+      "triangles": 2648
+    },
+    "road_bedding": {
+      "vertices": 272,
+      "faces": 268,
+      "triangles": 536
+    },
+    "road_1": {
+      "vertices": 3648,
+      "faces": 2280,
+      "triangles": 6384
+    },
+    "road_0": {
+      "vertices": 4064,
+      "faces": 2540,
+      "triangles": 7112
+    },
+    "road_3": {
+      "vertices": 3600,
+      "faces": 2250,
+      "triangles": 6300
+    },
+    "road_2": {
+      "vertices": 3696,
+      "faces": 2310,
+      "triangles": 6468
+    },
+    "trav_2": {
+      "vertices": 688,
+      "faces": 644,
+      "triangles": 1288
+    },
+    "trav_3": {
+      "vertices": 720,
+      "faces": 540,
+      "triangles": 1080
+    },
+    "trav_5": {
+      "vertices": 208,
+      "faces": 156,
+      "triangles": 312
+    },
+    "trav_0": {
+      "vertices": 208,
+      "faces": 156,
+      "triangles": 312
+    },
+    "trav_6": {
+      "vertices": 200,
+      "faces": 150,
+      "triangles": 300
+    },
+    "trav_1": {
+      "vertices": 176,
+      "faces": 132,
+      "triangles": 264
+    },
+    "trav_4": {
+      "vertices": 184,
+      "faces": 138,
+      "triangles": 276
+    },
+    "tufa_3": {
+      "vertices": 32,
+      "faces": 24,
+      "triangles": 48
+    },
+    "tufa_0": {
+      "vertices": 32,
+      "faces": 24,
+      "triangles": 48
+    },
+    "tufa_1": {
+      "vertices": 32,
+      "faces": 24,
+      "triangles": 48
+    },
+    "tufa_2": {
+      "vertices": 24,
+      "faces": 18,
+      "triangles": 36
+    },
+    "brick_core": {
+      "vertices": 1064,
+      "faces": 798,
+      "triangles": 1596
+    },
+    "brick_2": {
+      "vertices": 57884,
+      "faces": 43414,
+      "triangles": 86824
+    },
+    "brick_3": {
+      "vertices": 59028,
+      "faces": 44260,
+      "triangles": 88564
+    },
+    "brick_6": {
+      "vertices": 58244,
+      "faces": 43682,
+      "triangles": 87368
+    },
+    "brick_1": {
+      "vertices": 58452,
+      "faces": 43832,
+      "triangles": 87692
+    },
+    "brick_4": {
+      "vertices": 57912,
+      "faces": 43430,
+      "triangles": 86876
+    },
+    "brick_5": {
+      "vertices": 57928,
+      "faces": 43442,
+      "triangles": 86900
+    },
+    "brick_0": {
+      "vertices": 57860,
+      "faces": 43388,
+      "triangles": 86804
+    },
+    "cp42_brick_core": {
+      "vertices": 1328,
+      "faces": 996,
+      "triangles": 1992
+    },
+    "cp42_brick_5": {
+      "vertices": 50916,
+      "faces": 38182,
+      "triangles": 76384
+    },
+    "cp42_brick_2": {
+      "vertices": 51744,
+      "faces": 38808,
+      "triangles": 77616
+    },
+    "cp42_brick_0": {
+      "vertices": 52384,
+      "faces": 39290,
+      "triangles": 78572
+    },
+    "cp42_brick_1": {
+      "vertices": 50548,
+      "faces": 37914,
+      "triangles": 75816
+    },
+    "cp42_brick_3": {
+      "vertices": 51588,
+      "faces": 38686,
+      "triangles": 77392
+    },
+    "cp42_brick_6": {
+      "vertices": 50196,
+      "faces": 37646,
+      "triangles": 75296
+    },
+    "cp42_brick_4": {
+      "vertices": 49956,
+      "faces": 37460,
+      "triangles": 74948
+    }
+  },
+  "continuous_source_masonry": true,
+  "source_analog_brick_height_m": 0.029,
+  "source_analog_bed_m": 0.011,
+  "source_analog_course_m": 0.04,
+  "modeled_ring_intrados_relief_m": 0.003,
+  "source_relative_road": true,
+  "road_cut_m": 13.555932637,
+  "road_end_m": 39.2,
+  "approximate_road_picks": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      3.62
+    ],
+    [
+      -0.4,
+      6.46
+    ],
+    [
+      -1.46,
+      9.5
+    ],
+    [
+      -3.12,
+      14.55
+    ],
+    [
+      -4.87,
+      19.35
+    ],
+    [
+      -6.85,
+      24.58
+    ],
+    [
+      -9.29,
+      31.16
+    ],
+    [
+      -11.58,
+      37.07
+    ],
+    [
+      -12.36,
+      39.2
+    ]
+  ],
+  "actual_inferred_model_pier_centers": [
+    [
+      4.9,
+      0.0
+    ],
+    [
+      4.852483827398581,
+      9.949886542737122
+    ],
+    [
+      2.2802709203245084,
+      19.665143655170205
+    ]
+  ],
+  "old_near_gates_preserved": true,
+  "source_qualifiers": true,
+  "cp43": {
+    "source_original_upper_plan_ft": [
+      100,
+      57
+    ],
+    "outer_wall_ft": 6,
+    "internal_wall_ft": 3,
+    "clear_room_length_ft": 21,
+    "clear_room_widths_ft": [
+      8,
+      16,
+      14,
+      13,
+      12.5,
+      9.5
+    ],
+    "roman_foot_assumption_m": 0.296,
+    "placement_bounds_m": [
+      -36.25,
+      -6.65,
+      -0.45,
+      16.422
+    ],
+    "inferred_lower_profile_m": [
+      0.08,
+      3.65,
+      0.59,
+      1.64,
+      2.1,
+      3.3
+    ],
+    "counts": {
+      "retic_stones": 29380,
+      "lower_rooms": 12
+    },
+    "lower_door_placement_inferred": true,
+    "source_location_uncertain": true,
+    "upper_unmodeled": true,
+    "hydraulic_use_claim": false,
+    "connected_route_claim": false,
+    "exact_previous_mesh_sha256": {
+      "earth": "0ace0055cd99a6b379bdb6330f921c02c542d00946734d1b019b70c441462d0f",
+      "road_bedding": "15fae78e0caff7adc1d59c2026159eab2c1f333ef33fb9d3c6db3f7a6b8be548",
+      "road_1": "deabca9a9eb91a65537e273d9ff320ed887eb90ce4abfb609b99894ab36713c6",
+      "road_0": "5550b99694c226b5e874084cba996604f726cdfc80392e02e9e47b8c3427dfab",
+      "road_3": "d3fdf6f077b4d9f3db5877d319b94f6a21535ac0930a96bf5882891f08836ff6",
+      "road_2": "d9d29ece84d736e363bbd77c528ab054073a4f875a6daa8cecae77abb105c2c2",
+      "trav_2": "3e11548539b08cbc9ebfe884f8a7445e5209dfc1960b42ca02120468408df4d9",
+      "trav_3": "4f0881074946eaddc8dce37c35f87a8aea3ec6d77433def50596dcc983c11c4a",
+      "trav_5": "3ec0982aeabe4b93f8a726f244fe6744a6bbddb1fb403fdaf72d6f9b4efd5758",
+      "trav_0": "230d8b1ed25a0fc90e7bf0e1e2e9c4878ca5c5a9373ceb735f6ecdbd9ca893ea",
+      "trav_6": "83c1384421c405c4a758efe81fd2b82e06cdd63b9981263f94facdde08f7d800",
+      "trav_1": "bf9cda02b4a02b4561de02745eef2b465c7ddc85213f9518879506a60c6c9bd8",
+      "trav_4": "7bdac7481aaf1bc198431ed4187c98ffe0d293048922ae9c9a22e097dbf13762",
+      "tufa_3": "d55ad45a0ae9dd25fc2ee1723932cfd451a6d06f7ddb75c8a4ee638912062854",
+      "tufa_0": "19758806d0034a268bcf7e85c5c383ec74a4115d3ebcbc9ed9f93ae461954e6f",
+      "tufa_1": "c8f4a8dae9e434284fb65b16878ddb74137780de39b27cd777570b7f3116faba",
+      "tufa_2": "010f258687c277abe23f2f23afb645a14320661d4dbc548ae2f282608a13cb4f",
+      "brick_core": "2e03dcebbadd112bf9b93d4ad0cb49d12119aad2ba68a812c31715118b31144d",
+      "brick_2": "6d7959905fec4985f8a4cbf6d509e4aa21ac484e5a8cf5974498ca3f8d15c3de",
+      "brick_3": "fa98406e4ebe4af15a3a3d56a7e3cefa7db36f25be752c39a551f07d06f09a8d",
+      "brick_6": "67adda573568bbfc3c0c2f1d71939502e01f67207d261551e722dd8cb2df98d8",
+      "brick_1": "be72dc0519e56601f319d5c7a23c620ec6f25bac0f7c4bed30f9cd2d183dfcea",
+      "brick_4": "adf0be73239c0d5e04e925529111ea3fce8b66f66f75a5cf69a7486a6e229976",
+      "brick_5": "4af50a4cd0d69d103e47616bb66ac7e2fcf3a2f2440e3a856e930499c24e0d41",
+      "brick_0": "c4f5b08ac7bfe47ab0a9eef05fc2908893cebe91d39bea5e00a7405fd6407b17",
+      "cp42_brick_core": "0b2c0fb2638508989ebe2c2ea9c8d0c05d6a0a9bfb47ff9d4d44ef35e55d7e94",
+      "cp42_brick_5": "62b2bdaf6409bf58b3c2db2daf5afedabd7eca3f566d0b65ab6a89b71e74f621",
+      "cp42_brick_2": "a30ebc1b733bdc22c7d1d946f03d4768dd330fcce338713e2a7db7df857b9534",
+      "cp42_brick_0": "14f14a64076ca52c66672a10a9894a5674a7462310070a5263f78f616899f2f0",
+      "cp42_brick_1": "3ef3dc521a90898f5cb2f69e44aeaf2122cae656bfb8769335fd39a7b9a49e80",
+      "cp42_brick_3": "604acd5ed806e72ddf4fc366ab239735c623f06d1b0b744a393b3f7f9f48f829",
+      "cp42_brick_6": "9b3264dad73876105cba85b69a9d35a8b5aa3701549db306e62d7ad807a5f652",
+      "cp42_brick_4": "25520b62806964b4ee363421c8c14d10d96d70ff9369546a8e0cbeffb7d70b28"
+    }
+  },
+  "old_exact_mesh_sha256": {
+    "trav_3": "4f0881074946eaddc8dce37c35f87a8aea3ec6d77433def50596dcc983c11c4a",
+    "trav_5": "3ec0982aeabe4b93f8a726f244fe6744a6bbddb1fb403fdaf72d6f9b4efd5758",
+    "trav_0": "230d8b1ed25a0fc90e7bf0e1e2e9c4878ca5c5a9373ceb735f6ecdbd9ca893ea",
+    "trav_6": "83c1384421c405c4a758efe81fd2b82e06cdd63b9981263f94facdde08f7d800",
+    "trav_1": "bf9cda02b4a02b4561de02745eef2b465c7ddc85213f9518879506a60c6c9bd8",
+    "trav_4": "7bdac7481aaf1bc198431ed4187c98ffe0d293048922ae9c9a22e097dbf13762",
+    "tufa_3": "d55ad45a0ae9dd25fc2ee1723932cfd451a6d06f7ddb75c8a4ee638912062854",
+    "tufa_0": "19758806d0034a268bcf7e85c5c383ec74a4115d3ebcbc9ed9f93ae461954e6f",
+    "tufa_1": "c8f4a8dae9e434284fb65b16878ddb74137780de39b27cd777570b7f3116faba",
+    "tufa_2": "010f258687c277abe23f2f23afb645a14320661d4dbc548ae2f282608a13cb4f",
+    "brick_core": "2e03dcebbadd112bf9b93d4ad0cb49d12119aad2ba68a812c31715118b31144d",
+    "brick_2": "6d7959905fec4985f8a4cbf6d509e4aa21ac484e5a8cf5974498ca3f8d15c3de",
+    "brick_3": "fa98406e4ebe4af15a3a3d56a7e3cefa7db36f25be752c39a551f07d06f09a8d",
+    "brick_6": "67adda573568bbfc3c0c2f1d71939502e01f67207d261551e722dd8cb2df98d8",
+    "brick_1": "be72dc0519e56601f319d5c7a23c620ec6f25bac0f7c4bed30f9cd2d183dfcea",
+    "brick_4": "adf0be73239c0d5e04e925529111ea3fce8b66f66f75a5cf69a7486a6e229976",
+    "brick_5": "4af50a4cd0d69d103e47616bb66ac7e2fcf3a2f2440e3a856e930499c24e0d41",
+    "brick_0": "c4f5b08ac7bfe47ab0a9eef05fc2908893cebe91d39bea5e00a7405fd6407b17"
+  },
+  "physical_checks": [
+    {
+      "kind": "body_and_opening",
+      "pass_": true,
+      "x": -1.74,
+      "z": 0.4,
+      "actual": null
+    },
+    {
+      "kind": "body_and_opening",
+      "pass_": true,
+      "x": -1.74,
+      "z": 1.65,
+      "actual": null
+    },
+    {
+      "kind": "body_and_opening",
+      "pass_": true,
+      "x": -1.74,
+      "z": 2.1,
+      "actual": null
+    },
+    {
+      "kind": "body_and_opening",
+      "pass_": true,
+      "x": -1.74,
+      "z": 4.25,
+      "actual": null
+    },
+    {
+      "kind": "body_and_opening",
+      "pass_": true,
+      "x": -1.2,
+      "z": 0.4,
+      "actual": null
+    },
+    {
+      "kind": "body_and_opening",
+      "pass_": true,
+      "x": -1.2,
+      "z": 1.65,
+      "actual": null
+    },
+    {
+      "kind": "body_and_opening",
+      "pass_": true,
+      "x": -1.2,
+      "z": 2.1,
+      "actual": null
+    },
+    {
+      "kind": "body_and_opening",
+      "pass_": true,
+      "x": -1.2,
+      "z": 4.25,
+      "actual": null
+    },
+    {
+      "kind": "body_and_opening",
+      "pass_": true,
+      "x": 0,
+      "z": 0.4,
+      "actual": null
+    },
+    {
+      "kind": "body_and_opening",
+      "pass_": true,
+      "x": 0,
+      "z": 1.65,
+      "actual": null
+    },
+    {
+      "kind": "body_and_opening",
+      "pass_": true,
+      "x": 0,
+      "z": 2.1,
+      "actual": null
+    },
+    {
+      "kind": "body_and_opening",
+      "pass_": true,
+      "x": 0,
+      "z": 4.25,
+      "actual": null
+    },
+    {
+      "kind": "body_and_opening",
+      "pass_": true,
+      "x": 1.2,
+      "z": 0.4,
+      "actual": null
+    },
+    {
+      "kind": "body_and_opening",
+      "pass_": true,
+      "x": 1.2,
+      "z": 1.65,
+      "actual": null
+    },
+    {
+      "kind": "body_and_opening",
+      "pass_": true,
+      "x": 1.2,
+      "z": 2.1,
+      "actual": null
+    },
+    {
+      "kind": "body_and_opening",
+      "pass_": true,
+      "x": 1.2,
+      "z": 4.25,
+      "actual": null
+    },
+    {
+      "kind": "body_and_opening",
+      "pass_": true,
+      "x": 1.74,
+      "z": 0.4,
+      "actual": null
+    },
+    {
+      "kind": "body_and_opening",
+      "pass_": true,
+      "x": 1.74,
+      "z": 1.65,
+      "actual": null
+    },
+    {
+      "kind": "body_and_opening",
+      "pass_": true,
+      "x": 1.74,
+      "z": 2.1,
+      "actual": null
+    },
+    {
+      "kind": "body_and_opening",
+      "pass_": true,
+      "x": 1.74,
+      "z": 4.25,
+      "actual": null
+    },
+    {
+      "kind": "gate_crown",
+      "pass_": true,
+      "x": -1.55,
+      "expected_m": 5.8239224659764535,
+      "actual": "dol40_trav_3",
+      "hit_m": 5.823324203491211,
+      "modeled_error_m": 0.0005982624852425289
+    },
+    {
+      "kind": "gate_crown",
+      "pass_": true,
+      "x": -1,
+      "expected_m": 6.292050807568877,
+      "actual": "dol40_trav_3",
+      "hit_m": 6.292050838470459,
+      "modeled_error_m": 3.090158173790769e-08
+    },
+    {
+      "kind": "gate_crown",
+      "pass_": true,
+      "x": -0.5,
+      "expected_m": 6.496491673103709,
+      "actual": "dol40_trav_3",
+      "hit_m": 6.4964919090271,
+      "modeled_error_m": 2.359233910453895e-07
+    },
+    {
+      "kind": "gate_crown",
+      "pass_": true,
+      "x": 0,
+      "expected_m": 6.56,
+      "actual": "dol40_trav_3",
+      "hit_m": 6.559999942779541,
+      "modeled_error_m": 5.7220458593576495e-08
+    },
+    {
+      "kind": "gate_crown",
+      "pass_": true,
+      "x": 0.5,
+      "expected_m": 6.496491673103709,
+      "actual": "dol40_trav_3",
+      "hit_m": 6.4964919090271,
+      "modeled_error_m": 2.359233910453895e-07
+    },
+    {
+      "kind": "gate_crown",
+      "pass_": true,
+      "x": 1,
+      "expected_m": 6.292050807568877,
+      "actual": "dol40_trav_3",
+      "hit_m": 6.292050838470459,
+      "modeled_error_m": 3.090158173790769e-08
+    },
+    {
+      "kind": "gate_crown",
+      "pass_": true,
+      "x": 1.55,
+      "expected_m": 5.8239224659764535,
+      "actual": "dol40_trav_3",
+      "hit_m": 5.823324203491211,
+      "modeled_error_m": 0.0005982624852425289
+    },
+    {
+      "kind": "aqueduct_crown",
+      "pass_": true,
+      "x": -3.2,
+      "expected_m": 11.68532034265002,
+      "actual": "dol40_brick_core",
+      "hit_m": 11.682703971862793,
+      "modeled_error_m": 0.0026163707872264297
+    },
+    {
+      "kind": "aqueduct_crown",
+      "pass_": true,
+      "x": -2,
+      "expected_m": 12.818979511837938,
+      "actual": "dol40_brick_6",
+      "hit_m": 12.815455436706543,
+      "modeled_error_m": 0.003524075131394966
+    },
+    {
+      "kind": "aqueduct_crown",
+      "pass_": true,
+      "x": -1,
+      "expected_m": 13.243744782967983,
+      "actual": "dol40_brick_core",
+      "hit_m": 13.243341445922852,
+      "modeled_error_m": 0.0004033370451317353
+    },
+    {
+      "kind": "aqueduct_crown",
+      "pass_": true,
+      "x": 0,
+      "expected_m": 13.375,
+      "actual": "dol40_brick_core",
+      "hit_m": 13.375,
+      "modeled_error_m": 0.0
+    },
+    {
+      "kind": "aqueduct_crown",
+      "pass_": true,
+      "x": 1,
+      "expected_m": 13.243744782967983,
+      "actual": "dol40_brick_core",
+      "hit_m": 13.243341445922852,
+      "modeled_error_m": 0.0004033370451317353
+    },
+    {
+      "kind": "aqueduct_crown",
+      "pass_": true,
+      "x": 2,
+      "expected_m": 12.818979511837938,
+      "actual": "dol40_brick_0",
+      "hit_m": 12.815455436706543,
+      "modeled_error_m": 0.003524075131394966
+    },
+    {
+      "kind": "aqueduct_crown",
+      "pass_": true,
+      "x": 3.2,
+      "expected_m": 11.68532034265002,
+      "actual": "dol40_brick_core",
+      "hit_m": 11.682703971862793,
+      "modeled_error_m": 0.0026163707872264297
+    },
+    {
+      "kind": "local_test_pad_support",
+      "pass_": true,
+      "x": -1.4,
+      "y": -12.2,
+      "actual": "dol40_road_1",
+      "hit_m": 0.0029885172843933105
+    },
+    {
+      "kind": "local_test_pad_support",
+      "pass_": true,
+      "x": 0,
+      "y": -12.2,
+      "actual": "dol40_road_3",
+      "hit_m": 0.009854733943939209
+    },
+    {
+      "kind": "local_test_pad_support",
+      "pass_": true,
+      "x": 1.4,
+      "y": -12.2,
+      "actual": "dol40_road_0",
+      "hit_m": 0.010684370994567871
+    },
+    {
+      "kind": "local_test_pad_support",
+      "pass_": true,
+      "x": -1.4,
+      "y": -8,
+      "actual": "dol40_road_3",
+      "hit_m": 0.005808413028717041
+    },
+    {
+      "kind": "local_test_pad_support",
+      "pass_": true,
+      "x": 0,
+      "y": -8,
+      "actual": "dol40_road_0",
+      "hit_m": 0.01007765531539917
+    },
+    {
+      "kind": "local_test_pad_support",
+      "pass_": true,
+      "x": 1.4,
+      "y": -8,
+      "actual": "dol40_road_1",
+      "hit_m": 0.010418474674224854
+    },
+    {
+      "kind": "local_test_pad_support",
+      "pass_": true,
+      "x": -1.4,
+      "y": -4,
+      "actual": "dol40_road_1",
+      "hit_m": 0.010369300842285156
+    },
+    {
+      "kind": "local_test_pad_support",
+      "pass_": true,
+      "x": 0,
+      "y": -4,
+      "actual": "dol40_road_2",
+      "hit_m": 0.007768034934997559
+    },
+    {
+      "kind": "local_test_pad_support",
+      "pass_": true,
+      "x": 1.4,
+      "y": -4,
+      "actual": "dol40_road_2",
+      "hit_m": 0.01332014799118042
+    },
+    {
+      "kind": "local_test_pad_support",
+      "pass_": true,
+      "x": -1.4,
+      "y": -1.4,
+      "actual": "dol40_road_bedding",
+      "hit_m": -0.00800013542175293
+    },
+    {
+      "kind": "local_test_pad_support",
+      "pass_": true,
+      "x": 0,
+      "y": -1.4,
+      "actual": "dol40_road_2",
+      "hit_m": 0.008289098739624023
+    },
+    {
+      "kind": "local_test_pad_support",
+      "pass_": true,
+      "x": 1.4,
+      "y": -1.4,
+      "actual": "dol40_road_3",
+      "hit_m": 0.008952975273132324
+    },
+    {
+      "kind": "local_test_pad_support",
+      "pass_": true,
+      "x": -1.4,
+      "y": 0,
+      "actual": "dol40_road_bedding",
+      "hit_m": -0.00800013542175293
+    },
+    {
+      "kind": "local_test_pad_support",
+      "pass_": true,
+      "x": 0,
+      "y": 0,
+      "actual": "dol40_road_bedding",
+      "hit_m": -0.00800013542175293
+    },
+    {
+      "kind": "local_test_pad_support",
+      "pass_": true,
+      "x": 1.4,
+      "y": 0,
+      "actual": "dol40_road_bedding",
+      "hit_m": -0.00800013542175293
+    },
+    {
+      "kind": "local_test_pad_support",
+      "pass_": true,
+      "x": -1.4,
+      "y": 1.4,
+      "actual": "dol40_road_0",
+      "hit_m": 0.0125388503074646
+    },
+    {
+      "kind": "local_test_pad_support",
+      "pass_": true,
+      "x": 0,
+      "y": 1.4,
+      "actual": "dol40_road_0",
+      "hit_m": 0.011742830276489258
+    },
+    {
+      "kind": "local_test_pad_support",
+      "pass_": true,
+      "x": 1.4,
+      "y": 1.4,
+      "actual": "dol40_road_2",
+      "hit_m": 0.004740357398986816
+    },
+    {
+      "kind": "local_test_pad_support",
+      "pass_": true,
+      "x": -1.4,
+      "y": 4,
+      "actual": "dol40_road_0",
+      "hit_m": 0.0077689290046691895
+    },
+    {
+      "kind": "local_test_pad_support",
+      "pass_": true,
+      "x": 0,
+      "y": 4,
+      "actual": "dol40_road_bedding",
+      "hit_m": -0.00800013542175293
+    },
+    {
+      "kind": "local_test_pad_support",
+      "pass_": true,
+      "x": 1.4,
+      "y": 4,
+      "actual": "dol40_road_1",
+      "hit_m": 0.0038322806358337402
+    },
+    {
+      "kind": "local_test_pad_support",
+      "pass_": true,
+      "x": -1.4,
+      "y": 8,
+      "actual": "dol40_road_0",
+      "hit_m": 0.0024976730346679688
+    },
+    {
+      "kind": "local_test_pad_support",
+      "pass_": true,
+      "x": 0,
+      "y": 8,
+      "actual": "dol40_road_3",
+      "hit_m": 0.008993208408355713
+    },
+    {
+      "kind": "local_test_pad_support",
+      "pass_": true,
+      "x": 1.4,
+      "y": 8,
+      "actual": "dol40_road_3",
+      "hit_m": 0.008470296859741211
+    },
+    {
+      "kind": "local_test_pad_support",
+      "pass_": true,
+      "x": -1.4,
+      "y": 12,
+      "actual": "dol40_road_2",
+      "hit_m": 0.009937644004821777
+    },
+    {
+      "kind": "local_test_pad_support",
+      "pass_": true,
+      "x": 0,
+      "y": 12,
+      "actual": "dol40_road_0",
+      "hit_m": 0.009773433208465576
+    },
+    {
+      "kind": "local_test_pad_support",
+      "pass_": true,
+      "x": 1.4,
+      "y": 12,
+      "actual": "dol40_road_0",
+      "hit_m": 0.009360313415527344
+    },
+    {
+      "kind": "pier_contact",
+      "pass_": true,
+      "x": -2.7,
+      "actual": "dol40_trav_5"
+    },
+    {
+      "kind": "pier_contact",
+      "pass_": true,
+      "x": 2.7,
+      "actual": "dol40_trav_2"
+    },
+    {
+      "kind": "pier_contact",
+      "pass_": true,
+      "x": -4.9,
+      "actual": "dol40_brick_3"
+    },
+    {
+      "kind": "pier_contact",
+      "pass_": true,
+      "x": 4.9,
+      "actual": "dol40_brick_2"
+    },
+    {
+      "kind": "pier_contact",
+      "pass_": true,
+      "x": 15.0,
+      "actual": "dol40_brick_5"
+    },
+    {
+      "kind": "observer_support",
+      "pass_": true,
+      "view": "dol40-east",
+      "actual": "dol40_road_2",
+      "eye_height_m": 1.647056484222412
+    },
+    {
+      "kind": "observer_support",
+      "pass_": true,
+      "view": "dol40-translated",
+      "actual": "dol40_road_3",
+      "eye_height_m": 1.6386016845703124
+    },
+    {
+      "kind": "observer_support",
+      "pass_": true,
+      "view": "dol40-through",
+      "actual": "dol40_road_1",
+      "eye_height_m": 1.640755796432495
+    },
+    {
+      "kind": "continuous_outer_face",
+      "pass_": true,
+      "origin": [
+        -5.5,
+        -2,
+        2
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "actual": "dol40_brick_core",
+      "modeled_error_m": 4.768371586472142e-08
+    },
+    {
+      "kind": "continuous_outer_face",
+      "pass_": true,
+      "origin": [
+        -4.5,
+        -2,
+        8
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "actual": "dol40_brick_core",
+      "modeled_error_m": 4.768371586472142e-08
+    },
+    {
+      "kind": "continuous_outer_face",
+      "pass_": true,
+      "origin": [
+        -5,
+        -2,
+        10.7
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "actual": "dol40_brick_3",
+      "modeled_error_m": 0.005999994277954057
+    },
+    {
+      "kind": "continuous_outer_face",
+      "pass_": true,
+      "origin": [
+        -4.9,
+        -2,
+        14.8
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "actual": "dol40_brick_core",
+      "modeled_error_m": 1.6689300541550267e-07
+    },
+    {
+      "kind": "continuous_outer_face",
+      "pass_": true,
+      "origin": [
+        -3.2,
+        -2,
+        14.7
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "actual": "dol40_brick_6",
+      "modeled_error_m": 0.005999994277954057
+    },
+    {
+      "kind": "continuous_outer_face",
+      "pass_": true,
+      "origin": [
+        0,
+        -2,
+        14.7
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "actual": "dol40_brick_5",
+      "modeled_error_m": 0.005999994277954057
+    },
+    {
+      "kind": "continuous_outer_face",
+      "pass_": true,
+      "origin": [
+        2.8,
+        -2,
+        14.7
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "actual": "dol40_brick_2",
+      "modeled_error_m": 0.005999994277954057
+    },
+    {
+      "kind": "continuous_outer_face",
+      "pass_": true,
+      "origin": [
+        4.7,
+        -2,
+        2
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "actual": "dol40_brick_core",
+      "modeled_error_m": 1.6689300541550267e-07
+    },
+    {
+      "kind": "continuous_outer_face",
+      "pass_": true,
+      "origin": [
+        5.5,
+        -2,
+        8
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "actual": "dol40_brick_core",
+      "modeled_error_m": 4.768371586472142e-08
+    },
+    {
+      "kind": "continuous_outer_face",
+      "pass_": true,
+      "origin": [
+        5.1,
+        -2,
+        12
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "actual": "dol40_brick_core",
+      "modeled_error_m": 1.6689300541550267e-07
+    },
+    {
+      "kind": "continuous_outer_face",
+      "pass_": true,
+      "origin": [
+        6.0,
+        -2,
+        14.8
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "actual": "dol40_brick_core",
+      "modeled_error_m": 4.768371586472142e-08
+    },
+    {
+      "kind": "continuous_outer_face",
+      "pass_": true,
+      "origin": [
+        10.05,
+        -2,
+        14.8
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "actual": "dol40_brick_core",
+      "modeled_error_m": 4.768371586472142e-08
+    },
+    {
+      "kind": "continuous_outer_face",
+      "pass_": true,
+      "origin": [
+        14.8,
+        -2,
+        2
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "actual": "dol40_brick_core",
+      "modeled_error_m": 7.152557368605983e-08
+    },
+    {
+      "kind": "continuous_outer_face",
+      "pass_": true,
+      "origin": [
+        15.5,
+        -2,
+        14.8
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "actual": "dol40_brick_core",
+      "modeled_error_m": 4.768371586472142e-08
+    },
+    {
+      "kind": "continuous_outer_face",
+      "pass_": true,
+      "origin": [
+        -5.5,
+        2,
+        2
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "actual": "dol40_brick_core",
+      "modeled_error_m": 4.768371586472142e-08
+    },
+    {
+      "kind": "continuous_outer_face",
+      "pass_": true,
+      "origin": [
+        -4.5,
+        2,
+        8
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "actual": "dol40_brick_core",
+      "modeled_error_m": 4.768371586472142e-08
+    },
+    {
+      "kind": "continuous_outer_face",
+      "pass_": true,
+      "origin": [
+        -5,
+        2,
+        10.7
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "actual": "dol40_brick_3",
+      "modeled_error_m": 0.005999994277954057
+    },
+    {
+      "kind": "continuous_outer_face",
+      "pass_": true,
+      "origin": [
+        -4.9,
+        2,
+        14.8
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "actual": "dol40_brick_core",
+      "modeled_error_m": 4.768371586472142e-08
+    },
+    {
+      "kind": "continuous_outer_face",
+      "pass_": true,
+      "origin": [
+        -3.2,
+        2,
+        14.7
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "actual": "dol40_brick_6",
+      "modeled_error_m": 0.005999994277954057
+    },
+    {
+      "kind": "continuous_outer_face",
+      "pass_": true,
+      "origin": [
+        0,
+        2,
+        14.7
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "actual": "dol40_brick_5",
+      "modeled_error_m": 0.005999994277954057
+    },
+    {
+      "kind": "continuous_outer_face",
+      "pass_": true,
+      "origin": [
+        2.8,
+        2,
+        14.7
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "actual": "dol40_brick_2",
+      "modeled_error_m": 0.005999994277954057
+    },
+    {
+      "kind": "continuous_outer_face",
+      "pass_": true,
+      "origin": [
+        4.7,
+        2,
+        2
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "actual": "dol40_brick_core",
+      "modeled_error_m": 4.768371586472142e-08
+    },
+    {
+      "kind": "continuous_outer_face",
+      "pass_": true,
+      "origin": [
+        5.5,
+        2,
+        8
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "actual": "dol40_brick_core",
+      "modeled_error_m": 4.768371586472142e-08
+    },
+    {
+      "kind": "continuous_outer_face",
+      "pass_": false,
+      "origin": [
+        5.1,
+        2,
+        12
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "actual": "dol40_cp42_brick_4",
+      "modeled_error_m": 0.9192301750183105
+    },
+    {
+      "kind": "continuous_outer_face",
+      "pass_": true,
+      "origin": [
+        6.0,
+        2,
+        14.8
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "actual": "dol40_brick_core",
+      "modeled_error_m": 4.768371586472142e-08
+    },
+    {
+      "kind": "continuous_outer_face",
+      "pass_": true,
+      "origin": [
+        10.05,
+        2,
+        14.8
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "actual": "dol40_brick_core",
+      "modeled_error_m": 4.768371586472142e-08
+    },
+    {
+      "kind": "continuous_outer_face",
+      "pass_": true,
+      "origin": [
+        14.8,
+        2,
+        2
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "actual": "dol40_brick_core",
+      "modeled_error_m": 7.152557368605983e-08
+    },
+    {
+      "kind": "continuous_outer_face",
+      "pass_": true,
+      "origin": [
+        15.5,
+        2,
+        14.8
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "actual": "dol40_brick_core",
+      "modeled_error_m": 4.768371586472142e-08
+    },
+    {
+      "kind": "continuous_return_face",
+      "pass_": true,
+      "origin": [
+        -6.575,
+        0,
+        2
+      ],
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "actual": "dol40_brick_core",
+      "modeled_error_m": 1.9073486345888568e-07
+    },
+    {
+      "kind": "continuous_return_face",
+      "pass_": true,
+      "origin": [
+        -6.575,
+        0.55,
+        11
+      ],
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "actual": "dol40_brick_core",
+      "modeled_error_m": 1.9073486345888568e-07
+    },
+    {
+      "kind": "continuous_return_face",
+      "pass_": true,
+      "origin": [
+        16.625,
+        0,
+        2
+      ],
+      "direction": [
+        -1,
+        0,
+        0
+      ],
+      "actual": "dol40_brick_core",
+      "modeled_error_m": 3.8146972514141453e-07
+    },
+    {
+      "kind": "continuous_return_face",
+      "pass_": true,
+      "origin": [
+        16.625,
+        -0.55,
+        11
+      ],
+      "direction": [
+        -1,
+        0,
+        0
+      ],
+      "actual": "dol40_brick_core",
+      "modeled_error_m": 3.8146972514141453e-07
+    },
+    {
+      "kind": "cp42_graded_support",
+      "pass_": true,
+      "u": -1.4,
+      "s": 13.675932636999999,
+      "actual": "dol40_road_3",
+      "modeled_error_m": 0.0029721366622924798
+    },
+    {
+      "kind": "cp42_graded_support",
+      "pass_": true,
+      "u": 0,
+      "s": 13.675932636999999,
+      "actual": "dol40_road_2",
+      "modeled_error_m": 0.009669433758544921
+    },
+    {
+      "kind": "cp42_graded_support",
+      "pass_": true,
+      "u": 1.4,
+      "s": 13.675932636999999,
+      "actual": "dol40_road_0",
+      "modeled_error_m": 0.0039020883300781243
+    },
+    {
+      "kind": "cp42_graded_support",
+      "pass_": true,
+      "u": -1.4,
+      "s": 15,
+      "actual": "dol40_road_1",
+      "modeled_error_m": 0.006411812171710655
+    },
+    {
+      "kind": "cp42_graded_support",
+      "pass_": true,
+      "u": 0,
+      "s": 15,
+      "actual": "dol40_road_0",
+      "modeled_error_m": 0.013319990501178429
+    },
+    {
+      "kind": "cp42_graded_support",
+      "pass_": true,
+      "u": 1.4,
+      "s": 15,
+      "actual": "dol40_road_1",
+      "modeled_error_m": 0.007419369086993858
+    },
+    {
+      "kind": "cp42_graded_support",
+      "pass_": true,
+      "u": -1.4,
+      "s": 18,
+      "actual": "dol40_road_2",
+      "modeled_error_m": 0.009794328654982427
+    },
+    {
+      "kind": "cp42_graded_support",
+      "pass_": true,
+      "u": 0,
+      "s": 18,
+      "actual": "dol40_road_0",
+      "modeled_error_m": 0.013442132915236334
+    },
+    {
+      "kind": "cp42_graded_support",
+      "pass_": true,
+      "u": 1.4,
+      "s": 18,
+      "actual": "dol40_road_3",
+      "modeled_error_m": 0.007125709499098638
+    },
+    {
+      "kind": "cp42_graded_support",
+      "pass_": true,
+      "u": -1.4,
+      "s": 21,
+      "actual": "dol40_road_2",
+      "modeled_error_m": 0.008700023616530286
+    },
+    {
+      "kind": "cp42_graded_support",
+      "pass_": true,
+      "u": 0,
+      "s": 21,
+      "actual": "dol40_road_2",
+      "modeled_error_m": 0.010347972835280286
+    },
+    {
+      "kind": "cp42_graded_support",
+      "pass_": true,
+      "u": 1.4,
+      "s": 21,
+      "actual": "dol40_road_1",
+      "modeled_error_m": 0.006321321452833997
+    },
+    {
+      "kind": "cp42_graded_support",
+      "pass_": true,
+      "u": -1.4,
+      "s": 24,
+      "actual": "dol40_road_3",
+      "modeled_error_m": 0.006173776591994168
+    },
+    {
+      "kind": "cp42_graded_support",
+      "pass_": true,
+      "u": 0,
+      "s": 24,
+      "actual": "dol40_road_3",
+      "modeled_error_m": 0.011280344928480984
+    },
+    {
+      "kind": "cp42_graded_support",
+      "pass_": true,
+      "u": 1.4,
+      "s": 24,
+      "actual": "dol40_road_2",
+      "modeled_error_m": 0.011432694400526883
+    },
+    {
+      "kind": "cp42_graded_support",
+      "pass_": true,
+      "u": -1.4,
+      "s": 28,
+      "actual": "dol40_road_3",
+      "modeled_error_m": 0.007602031673170917
+    },
+    {
+      "kind": "cp42_graded_support",
+      "pass_": true,
+      "u": 0,
+      "s": 28,
+      "actual": "dol40_road_3",
+      "modeled_error_m": 0.008874233211256854
+    },
+    {
+      "kind": "cp42_graded_support",
+      "pass_": true,
+      "u": 1.4,
+      "s": 28,
+      "actual": "dol40_road_1",
+      "modeled_error_m": 0.003173644984938495
+    },
+    {
+      "kind": "cp42_graded_support",
+      "pass_": true,
+      "u": -1.4,
+      "s": 32,
+      "actual": "dol40_road_1",
+      "modeled_error_m": 0.003495041812636268
+    },
+    {
+      "kind": "cp42_graded_support",
+      "pass_": true,
+      "u": 0,
+      "s": 32,
+      "actual": "dol40_road_3",
+      "modeled_error_m": 0.015010778392531288
+    },
+    {
+      "kind": "cp42_graded_support",
+      "pass_": true,
+      "u": 1.4,
+      "s": 32,
+      "actual": "dol40_road_2",
+      "modeled_error_m": 0.012301985706068885
+    },
+    {
+      "kind": "cp42_graded_support",
+      "pass_": true,
+      "u": -1.4,
+      "s": 36,
+      "actual": "dol40_road_0",
+      "modeled_error_m": 0.005824042285658748
+    },
+    {
+      "kind": "cp42_graded_support",
+      "pass_": true,
+      "u": 0,
+      "s": 36,
+      "actual": "dol40_road_1",
+      "modeled_error_m": 0.009244156802870662
+    },
+    {
+      "kind": "cp42_graded_support",
+      "pass_": true,
+      "u": 1.4,
+      "s": 36,
+      "actual": "dol40_road_2",
+      "modeled_error_m": 0.012108517612196834
+    },
+    {
+      "kind": "cp42_graded_support",
+      "pass_": true,
+      "u": -1.4,
+      "s": 38,
+      "actual": "dol40_road_0",
+      "modeled_error_m": 0.002039092029311129
+    },
+    {
+      "kind": "cp42_graded_support",
+      "pass_": true,
+      "u": 0,
+      "s": 38,
+      "actual": "dol40_road_1",
+      "modeled_error_m": 0.010615961993910739
+    },
+    {
+      "kind": "cp42_graded_support",
+      "pass_": true,
+      "u": 1.4,
+      "s": 38,
+      "actual": "dol40_road_0",
+      "modeled_error_m": 0.0020090512883443323
+    },
+    {
+      "kind": "cp42_vertical_body_clearance",
+      "pass_": true,
+      "u": -1.4,
+      "s": 13.675932636999999,
+      "actual": null
+    },
+    {
+      "kind": "cp42_vertical_body_clearance",
+      "pass_": true,
+      "u": 0,
+      "s": 13.675932636999999,
+      "actual": null
+    },
+    {
+      "kind": "cp42_vertical_body_clearance",
+      "pass_": true,
+      "u": 1.4,
+      "s": 13.675932636999999,
+      "actual": null
+    },
+    {
+      "kind": "cp42_vertical_body_clearance",
+      "pass_": true,
+      "u": -1.4,
+      "s": 15,
+      "actual": null
+    },
+    {
+      "kind": "cp42_vertical_body_clearance",
+      "pass_": true,
+      "u": 0,
+      "s": 15,
+      "actual": null
+    },
+    {
+      "kind": "cp42_vertical_body_clearance",
+      "pass_": true,
+      "u": 1.4,
+      "s": 15,
+      "actual": null
+    },
+    {
+      "kind": "cp42_vertical_body_clearance",
+      "pass_": true,
+      "u": -1.4,
+      "s": 18,
+      "actual": null
+    },
+    {
+      "kind": "cp42_vertical_body_clearance",
+      "pass_": true,
+      "u": 0,
+      "s": 18,
+      "actual": null
+    },
+    {
+      "kind": "cp42_vertical_body_clearance",
+      "pass_": true,
+      "u": 1.4,
+      "s": 18,
+      "actual": null
+    },
+    {
+      "kind": "cp42_vertical_body_clearance",
+      "pass_": true,
+      "u": -1.4,
+      "s": 21,
+      "actual": null
+    },
+    {
+      "kind": "cp42_vertical_body_clearance",
+      "pass_": true,
+      "u": 0,
+      "s": 21,
+      "actual": null
+    },
+    {
+      "kind": "cp42_vertical_body_clearance",
+      "pass_": true,
+      "u": 1.4,
+      "s": 21,
+      "actual": null
+    },
+    {
+      "kind": "cp42_vertical_body_clearance",
+      "pass_": true,
+      "u": -1.4,
+      "s": 24,
+      "actual": null
+    },
+    {
+      "kind": "cp42_vertical_body_clearance",
+      "pass_": true,
+      "u": 0,
+      "s": 24,
+      "actual": null
+    },
+    {
+      "kind": "cp42_vertical_body_clearance",
+      "pass_": true,
+      "u": 1.4,
+      "s": 24,
+      "actual": null
+    },
+    {
+      "kind": "cp42_vertical_body_clearance",
+      "pass_": true,
+      "u": -1.4,
+      "s": 28,
+      "actual": null
+    },
+    {
+      "kind": "cp42_vertical_body_clearance",
+      "pass_": true,
+      "u": 0,
+      "s": 28,
+      "actual": null
+    },
+    {
+      "kind": "cp42_vertical_body_clearance",
+      "pass_": true,
+      "u": 1.4,
+      "s": 28,
+      "actual": null
+    },
+    {
+      "kind": "cp42_vertical_body_clearance",
+      "pass_": true,
+      "u": -1.4,
+      "s": 32,
+      "actual": null
+    },
+    {
+      "kind": "cp42_vertical_body_clearance",
+      "pass_": true,
+      "u": 0,
+      "s": 32,
+      "actual": null
+    },
+    {
+      "kind": "cp42_vertical_body_clearance",
+      "pass_": true,
+      "u": 1.4,
+      "s": 32,
+      "actual": null
+    },
+    {
+      "kind": "cp42_vertical_body_clearance",
+      "pass_": true,
+      "u": -1.4,
+      "s": 36,
+      "actual": null
+    },
+    {
+      "kind": "cp42_vertical_body_clearance",
+      "pass_": true,
+      "u": 0,
+      "s": 36,
+      "actual": null
+    },
+    {
+      "kind": "cp42_vertical_body_clearance",
+      "pass_": true,
+      "u": 1.4,
+      "s": 36,
+      "actual": null
+    },
+    {
+      "kind": "cp42_vertical_body_clearance",
+      "pass_": true,
+      "u": -1.4,
+      "s": 38,
+      "actual": null
+    },
+    {
+      "kind": "cp42_vertical_body_clearance",
+      "pass_": true,
+      "u": 0,
+      "s": 38,
+      "actual": null
+    },
+    {
+      "kind": "cp42_vertical_body_clearance",
+      "pass_": true,
+      "u": 1.4,
+      "s": 38,
+      "actual": null
+    },
+    {
+      "kind": "cp42_longitudinal_virtual_clearance",
+      "pass_": true,
+      "u": -1.4,
+      "s0": 13.675932636999999,
+      "s1": 15,
+      "actual": null
+    },
+    {
+      "kind": "cp42_longitudinal_virtual_clearance",
+      "pass_": true,
+      "u": 0,
+      "s0": 13.675932636999999,
+      "s1": 15,
+      "actual": null
+    },
+    {
+      "kind": "cp42_longitudinal_virtual_clearance",
+      "pass_": true,
+      "u": 1.4,
+      "s0": 13.675932636999999,
+      "s1": 15,
+      "actual": null
+    },
+    {
+      "kind": "cp42_longitudinal_virtual_clearance",
+      "pass_": true,
+      "u": -1.4,
+      "s0": 15,
+      "s1": 18,
+      "actual": null
+    },
+    {
+      "kind": "cp42_longitudinal_virtual_clearance",
+      "pass_": true,
+      "u": 0,
+      "s0": 15,
+      "s1": 18,
+      "actual": null
+    },
+    {
+      "kind": "cp42_longitudinal_virtual_clearance",
+      "pass_": true,
+      "u": 1.4,
+      "s0": 15,
+      "s1": 18,
+      "actual": null
+    },
+    {
+      "kind": "cp42_longitudinal_virtual_clearance",
+      "pass_": true,
+      "u": -1.4,
+      "s0": 18,
+      "s1": 21,
+      "actual": null
+    },
+    {
+      "kind": "cp42_longitudinal_virtual_clearance",
+      "pass_": true,
+      "u": 0,
+      "s0": 18,
+      "s1": 21,
+      "actual": null
+    },
+    {
+      "kind": "cp42_longitudinal_virtual_clearance",
+      "pass_": true,
+      "u": 1.4,
+      "s0": 18,
+      "s1": 21,
+      "actual": null
+    },
+    {
+      "kind": "cp42_longitudinal_virtual_clearance",
+      "pass_": true,
+      "u": -1.4,
+      "s0": 21,
+      "s1": 24,
+      "actual": null
+    },
+    {
+      "kind": "cp42_longitudinal_virtual_clearance",
+      "pass_": true,
+      "u": 0,
+      "s0": 21,
+      "s1": 24,
+      "actual": null
+    },
+    {
+      "kind": "cp42_longitudinal_virtual_clearance",
+      "pass_": true,
+      "u": 1.4,
+      "s0": 21,
+      "s1": 24,
+      "actual": null
+    },
+    {
+      "kind": "cp42_longitudinal_virtual_clearance",
+      "pass_": true,
+      "u": -1.4,
+      "s0": 24,
+      "s1": 28,
+      "actual": null
+    },
+    {
+      "kind": "cp42_longitudinal_virtual_clearance",
+      "pass_": true,
+      "u": 0,
+      "s0": 24,
+      "s1": 28,
+      "actual": null
+    },
+    {
+      "kind": "cp42_longitudinal_virtual_clearance",
+      "pass_": true,
+      "u": 1.4,
+      "s0": 24,
+      "s1": 28,
+      "actual": null
+    },
+    {
+      "kind": "cp42_longitudinal_virtual_clearance",
+      "pass_": true,
+      "u": -1.4,
+      "s0": 28,
+      "s1": 32,
+      "actual": null
+    },
+    {
+      "kind": "cp42_longitudinal_virtual_clearance",
+      "pass_": true,
+      "u": 0,
+      "s0": 28,
+      "s1": 32,
+      "actual": null
+    },
+    {
+      "kind": "cp42_longitudinal_virtual_clearance",
+      "pass_": true,
+      "u": 1.4,
+      "s0": 28,
+      "s1": 32,
+      "actual": null
+    },
+    {
+      "kind": "cp42_longitudinal_virtual_clearance",
+      "pass_": true,
+      "u": -1.4,
+      "s0": 32,
+      "s1": 36,
+      "actual": null
+    },
+    {
+      "kind": "cp42_longitudinal_virtual_clearance",
+      "pass_": true,
+      "u": 0,
+      "s0": 32,
+      "s1": 36,
+      "actual": null
+    },
+    {
+      "kind": "cp42_longitudinal_virtual_clearance",
+      "pass_": true,
+      "u": 1.4,
+      "s0": 32,
+      "s1": 36,
+      "actual": null
+    },
+    {
+      "kind": "cp42_longitudinal_virtual_clearance",
+      "pass_": true,
+      "u": -1.4,
+      "s0": 36,
+      "s1": 38,
+      "actual": null
+    },
+    {
+      "kind": "cp42_longitudinal_virtual_clearance",
+      "pass_": true,
+      "u": 0,
+      "s0": 36,
+      "s1": 38,
+      "actual": null
+    },
+    {
+      "kind": "cp42_longitudinal_virtual_clearance",
+      "pass_": true,
+      "u": 1.4,
+      "s0": 36,
+      "s1": 38,
+      "actual": null
+    },
+    {
+      "kind": "cp42_crown",
+      "pass_": true,
+      "xy": [
+        4.876480688435981,
+        4.924943841505561
+      ],
+      "actual": "dol40_cp42_brick_core",
+      "modeled_error_m": 0.0
+    },
+    {
+      "kind": "cp42_crown",
+      "pass_": true,
+      "xy": [
+        3.5663773738615445,
+        14.807515098953662
+      ],
+      "actual": "dol40_cp42_brick_core",
+      "modeled_error_m": 0.0
+    },
+    {
+      "kind": "cp42_pier_top",
+      "pass_": true,
+      "xy": [
+        4.852483827398581,
+        9.949886542737122
+      ],
+      "actual": "dol40_cp42_brick_core",
+      "modeled_error_m": 3.8146972691777137e-07
+    },
+    {
+      "kind": "cp42_pier_top",
+      "pass_": true,
+      "xy": [
+        2.2802709203245084,
+        19.665143655170205
+      ],
+      "actual": "dol40_cp42_brick_core",
+      "modeled_error_m": 3.8146972691777137e-07
+    },
+    {
+      "kind": "cp42_pier_ground_contact",
+      "pass_": true,
+      "xy": [
+        4.852483827398581,
+        9.949886542737122
+      ],
+      "actual": "dol40_cp42_brick_1"
+    },
+    {
+      "kind": "cp42_pier_ground_contact",
+      "pass_": true,
+      "xy": [
+        2.2802709203245084,
+        19.665143655170205
+      ],
+      "actual": "dol40_cp42_brick_1"
+    },
+    {
+      "kind": "cp42_existing_pier_join",
+      "pass_": true,
+      "actual": "dol40_brick_core"
+    },
+    {
+      "kind": "cp42_intentional_outer_face_occlusion",
+      "pass_": true,
+      "origin": [
+        5.1,
+        2,
+        12
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "actual": "dol40_cp42_brick_4",
+      "expected": "dol40_cp42_brick_4",
+      "modeled_error_m": 3.1447469517331683e-07
+    },
+    {
+      "kind": "cp43_door_clear",
+      "pass_": true,
+      "origin": [
+        -33.290000000000006,
+        -0.7,
+        0.6
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "actual": null,
+      "expected": null,
+      "target_m": null,
+      "modeled_error_m": null
+    },
+    {
+      "kind": "cp43_door_clear",
+      "pass_": true,
+      "origin": [
+        -33.290000000000006,
+        -0.7,
+        1.65
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "actual": null,
+      "expected": null,
+      "target_m": null,
+      "modeled_error_m": null
+    },
+    {
+      "kind": "cp43_room_floor",
+      "pass_": true,
+      "origin": [
+        -33.290000000000006,
+        4.433999999999999,
+        1.5
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "actual": "dol40_cp43_floor",
+      "expected": "cp43_floor",
+      "target_m": 0.08,
+      "modeled_error_m": 4.2915344236615915e-08
+    },
+    {
+      "kind": "cp43_vault_crown",
+      "pass_": true,
+      "origin": [
+        -33.290000000000006,
+        4.433999999999999,
+        2.4
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "actual": "dol40_cp43_core",
+      "expected": "cp43_core",
+      "target_m": 3.3,
+      "modeled_error_m": 4.7683715642676816e-08
+    },
+    {
+      "kind": "cp43_room_partition",
+      "pass_": true,
+      "origin": [
+        -33.290000000000006,
+        4.433999999999999,
+        1.3
+      ],
+      "direction": [
+        -1,
+        0,
+        0
+      ],
+      "actual": "dol40_cp43_core",
+      "expected": "cp43_core",
+      "target_m": -34.474000000000004,
+      "modeled_error_m": 9.765625037516656e-07
+    },
+    {
+      "kind": "cp43_door_clear",
+      "pass_": true,
+      "origin": [
+        -33.290000000000006,
+        16.672,
+        0.6
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "actual": null,
+      "expected": null,
+      "target_m": null,
+      "modeled_error_m": null
+    },
+    {
+      "kind": "cp43_door_clear",
+      "pass_": true,
+      "origin": [
+        -33.290000000000006,
+        16.672,
+        1.65
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "actual": null,
+      "expected": null,
+      "target_m": null,
+      "modeled_error_m": null
+    },
+    {
+      "kind": "cp43_room_floor",
+      "pass_": true,
+      "origin": [
+        -33.290000000000006,
+        11.538,
+        1.5
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "actual": "dol40_cp43_floor",
+      "expected": "cp43_floor",
+      "target_m": 0.08,
+      "modeled_error_m": 7.629394531416533e-08
+    },
+    {
+      "kind": "cp43_vault_crown",
+      "pass_": true,
+      "origin": [
+        -33.290000000000006,
+        11.538,
+        2.4
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "actual": "dol40_cp43_core",
+      "expected": "cp43_core",
+      "target_m": 3.3,
+      "modeled_error_m": 4.7683715642676816e-08
+    },
+    {
+      "kind": "cp43_room_partition",
+      "pass_": true,
+      "origin": [
+        -33.290000000000006,
+        11.538,
+        1.3
+      ],
+      "direction": [
+        -1,
+        0,
+        0
+      ],
+      "actual": "dol40_cp43_core",
+      "expected": "cp43_core",
+      "target_m": -34.474000000000004,
+      "modeled_error_m": 9.765625037516656e-07
+    },
+    {
+      "kind": "cp43_door_clear",
+      "pass_": true,
+      "origin": [
+        -28.85,
+        -0.7,
+        0.6
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "actual": null,
+      "expected": null,
+      "target_m": null,
+      "modeled_error_m": null
+    },
+    {
+      "kind": "cp43_door_clear",
+      "pass_": true,
+      "origin": [
+        -28.85,
+        -0.7,
+        1.65
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "actual": null,
+      "expected": null,
+      "target_m": null,
+      "modeled_error_m": null
+    },
+    {
+      "kind": "cp43_room_floor",
+      "pass_": true,
+      "origin": [
+        -28.85,
+        4.433999999999999,
+        1.5
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "actual": "dol40_cp43_floor",
+      "expected": "cp43_floor",
+      "target_m": 0.08,
+      "modeled_error_m": 7.629394531416533e-08
+    },
+    {
+      "kind": "cp43_vault_crown",
+      "pass_": true,
+      "origin": [
+        -28.85,
+        4.433999999999999,
+        2.4
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "actual": "dol40_cp43_core",
+      "expected": "cp43_core",
+      "target_m": 3.3,
+      "modeled_error_m": 4.7683715642676816e-08
+    },
+    {
+      "kind": "cp43_room_partition",
+      "pass_": true,
+      "origin": [
+        -28.85,
+        4.433999999999999,
+        1.3
+      ],
+      "direction": [
+        -1,
+        0,
+        0
+      ],
+      "actual": "dol40_cp43_core",
+      "expected": "cp43_core",
+      "target_m": -31.218000000000004,
+      "modeled_error_m": 4.1198730116320803e-07
+    },
+    {
+      "kind": "cp43_door_clear",
+      "pass_": true,
+      "origin": [
+        -28.85,
+        16.672,
+        0.6
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "actual": null,
+      "expected": null,
+      "target_m": null,
+      "modeled_error_m": null
+    },
+    {
+      "kind": "cp43_door_clear",
+      "pass_": true,
+      "origin": [
+        -28.85,
+        16.672,
+        1.65
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "actual": null,
+      "expected": null,
+      "target_m": null,
+      "modeled_error_m": null
+    },
+    {
+      "kind": "cp43_room_floor",
+      "pass_": true,
+      "origin": [
+        -28.85,
+        11.538,
+        1.5
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "actual": "dol40_cp43_floor",
+      "expected": "cp43_floor",
+      "target_m": 0.08,
+      "modeled_error_m": 4.2915344236615915e-08
+    },
+    {
+      "kind": "cp43_vault_crown",
+      "pass_": true,
+      "origin": [
+        -28.85,
+        11.538,
+        2.4
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "actual": "dol40_cp43_core",
+      "expected": "cp43_core",
+      "target_m": 3.3,
+      "modeled_error_m": 4.7683715642676816e-08
+    },
+    {
+      "kind": "cp43_room_partition",
+      "pass_": true,
+      "origin": [
+        -28.85,
+        11.538,
+        1.3
+      ],
+      "direction": [
+        -1,
+        0,
+        0
+      ],
+      "actual": "dol40_cp43_core",
+      "expected": "cp43_core",
+      "target_m": -31.218000000000004,
+      "modeled_error_m": 4.1198730116320803e-07
+    },
+    {
+      "kind": "cp43_door_clear",
+      "pass_": true,
+      "origin": [
+        -23.522000000000006,
+        -0.7,
+        0.6
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "actual": null,
+      "expected": null,
+      "target_m": null,
+      "modeled_error_m": null
+    },
+    {
+      "kind": "cp43_door_clear",
+      "pass_": true,
+      "origin": [
+        -23.522000000000006,
+        -0.7,
+        1.65
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "actual": null,
+      "expected": null,
+      "target_m": null,
+      "modeled_error_m": null
+    },
+    {
+      "kind": "cp43_room_floor",
+      "pass_": true,
+      "origin": [
+        -23.522000000000006,
+        4.433999999999999,
+        1.5
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "actual": "dol40_cp43_floor",
+      "expected": "cp43_floor",
+      "target_m": 0.08,
+      "modeled_error_m": 7.629394531416533e-08
+    },
+    {
+      "kind": "cp43_vault_crown",
+      "pass_": true,
+      "origin": [
+        -23.522000000000006,
+        4.433999999999999,
+        2.4
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "actual": "dol40_cp43_core",
+      "expected": "cp43_core",
+      "target_m": 3.3,
+      "modeled_error_m": 4.7683715642676816e-08
+    },
+    {
+      "kind": "cp43_room_partition",
+      "pass_": true,
+      "origin": [
+        -23.522000000000006,
+        4.433999999999999,
+        1.3
+      ],
+      "direction": [
+        -1,
+        0,
+        0
+      ],
+      "actual": "dol40_cp43_core",
+      "expected": "cp43_core",
+      "target_m": -25.594000000000005,
+      "modeled_error_m": 1.3732910630892547e-07
+    },
+    {
+      "kind": "cp43_door_clear",
+      "pass_": true,
+      "origin": [
+        -23.522000000000006,
+        16.672,
+        0.6
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "actual": null,
+      "expected": null,
+      "target_m": null,
+      "modeled_error_m": null
+    },
+    {
+      "kind": "cp43_door_clear",
+      "pass_": true,
+      "origin": [
+        -23.522000000000006,
+        16.672,
+        1.65
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "actual": null,
+      "expected": null,
+      "target_m": null,
+      "modeled_error_m": null
+    },
+    {
+      "kind": "cp43_room_floor",
+      "pass_": true,
+      "origin": [
+        -23.522000000000006,
+        11.538,
+        1.5
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "actual": "dol40_cp43_floor",
+      "expected": "cp43_floor",
+      "target_m": 0.08,
+      "modeled_error_m": 4.2915344236615915e-08
+    },
+    {
+      "kind": "cp43_vault_crown",
+      "pass_": true,
+      "origin": [
+        -23.522000000000006,
+        11.538,
+        2.4
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "actual": "dol40_cp43_core",
+      "expected": "cp43_core",
+      "target_m": 3.3,
+      "modeled_error_m": 4.7683715642676816e-08
+    },
+    {
+      "kind": "cp43_room_partition",
+      "pass_": true,
+      "origin": [
+        -23.522000000000006,
+        11.538,
+        1.3
+      ],
+      "direction": [
+        -1,
+        0,
+        0
+      ],
+      "actual": "dol40_cp43_core",
+      "expected": "cp43_core",
+      "target_m": -25.594000000000005,
+      "modeled_error_m": 1.3732910630892547e-07
+    },
+    {
+      "kind": "cp43_door_clear",
+      "pass_": true,
+      "origin": [
+        -18.638000000000005,
+        -0.7,
+        0.6
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "actual": null,
+      "expected": null,
+      "target_m": null,
+      "modeled_error_m": null
+    },
+    {
+      "kind": "cp43_door_clear",
+      "pass_": true,
+      "origin": [
+        -18.638000000000005,
+        -0.7,
+        1.65
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "actual": null,
+      "expected": null,
+      "target_m": null,
+      "modeled_error_m": null
+    },
+    {
+      "kind": "cp43_room_floor",
+      "pass_": true,
+      "origin": [
+        -18.638000000000005,
+        4.433999999999999,
+        1.5
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "actual": "dol40_cp43_floor",
+      "expected": "cp43_floor",
+      "target_m": 0.08,
+      "modeled_error_m": 7.629394531416533e-08
+    },
+    {
+      "kind": "cp43_vault_crown",
+      "pass_": true,
+      "origin": [
+        -18.638000000000005,
+        4.433999999999999,
+        2.4
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "actual": "dol40_cp43_core",
+      "expected": "cp43_core",
+      "target_m": 3.3,
+      "modeled_error_m": 4.7683715642676816e-08
+    },
+    {
+      "kind": "cp43_room_partition",
+      "pass_": true,
+      "origin": [
+        -18.638000000000005,
+        4.433999999999999,
+        1.3
+      ],
+      "direction": [
+        -1,
+        0,
+        0
+      ],
+      "actual": "dol40_cp43_core",
+      "expected": "cp43_core",
+      "target_m": -20.562000000000005,
+      "modeled_error_m": 2.7465819840699623e-07
+    },
+    {
+      "kind": "cp43_door_clear",
+      "pass_": true,
+      "origin": [
+        -18.638000000000005,
+        16.672,
+        0.6
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "actual": null,
+      "expected": null,
+      "target_m": null,
+      "modeled_error_m": null
+    },
+    {
+      "kind": "cp43_door_clear",
+      "pass_": true,
+      "origin": [
+        -18.638000000000005,
+        16.672,
+        1.65
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "actual": null,
+      "expected": null,
+      "target_m": null,
+      "modeled_error_m": null
+    },
+    {
+      "kind": "cp43_room_floor",
+      "pass_": true,
+      "origin": [
+        -18.638000000000005,
+        11.538,
+        1.5
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "actual": "dol40_cp43_floor",
+      "expected": "cp43_floor",
+      "target_m": 0.08,
+      "modeled_error_m": 7.629394531416533e-08
+    },
+    {
+      "kind": "cp43_vault_crown",
+      "pass_": true,
+      "origin": [
+        -18.638000000000005,
+        11.538,
+        2.4
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "actual": "dol40_cp43_core",
+      "expected": "cp43_core",
+      "target_m": 3.3,
+      "modeled_error_m": 4.7683715642676816e-08
+    },
+    {
+      "kind": "cp43_room_partition",
+      "pass_": true,
+      "origin": [
+        -18.638000000000005,
+        11.538,
+        1.3
+      ],
+      "direction": [
+        -1,
+        0,
+        0
+      ],
+      "actual": "dol40_cp43_core",
+      "expected": "cp43_core",
+      "target_m": -20.562000000000005,
+      "modeled_error_m": 2.7465819840699623e-07
+    },
+    {
+      "kind": "cp43_door_clear",
+      "pass_": true,
+      "origin": [
+        -13.976000000000004,
+        -0.7,
+        0.6
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "actual": null,
+      "expected": null,
+      "target_m": null,
+      "modeled_error_m": null
+    },
+    {
+      "kind": "cp43_door_clear",
+      "pass_": true,
+      "origin": [
+        -13.976000000000004,
+        -0.7,
+        1.65
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "actual": null,
+      "expected": null,
+      "target_m": null,
+      "modeled_error_m": null
+    },
+    {
+      "kind": "cp43_room_floor",
+      "pass_": true,
+      "origin": [
+        -13.976000000000004,
+        4.433999999999999,
+        1.5
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "actual": "dol40_cp43_floor",
+      "expected": "cp43_floor",
+      "target_m": 0.08,
+      "modeled_error_m": 7.629394531416533e-08
+    },
+    {
+      "kind": "cp43_vault_crown",
+      "pass_": true,
+      "origin": [
+        -13.976000000000004,
+        4.433999999999999,
+        2.4
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "actual": "dol40_cp43_core",
+      "expected": "cp43_core",
+      "target_m": 3.3,
+      "modeled_error_m": 4.7683715642676816e-08
+    },
+    {
+      "kind": "cp43_room_partition",
+      "pass_": true,
+      "origin": [
+        -13.976000000000004,
+        4.433999999999999,
+        1.3
+      ],
+      "direction": [
+        -1,
+        0,
+        0
+      ],
+      "actual": "dol40_cp43_core",
+      "expected": "cp43_core",
+      "target_m": -15.826000000000004,
+      "modeled_error_m": 2.1362304281069555e-07
+    },
+    {
+      "kind": "cp43_door_clear",
+      "pass_": true,
+      "origin": [
+        -13.976000000000004,
+        16.672,
+        0.6
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "actual": null,
+      "expected": null,
+      "target_m": null,
+      "modeled_error_m": null
+    },
+    {
+      "kind": "cp43_door_clear",
+      "pass_": true,
+      "origin": [
+        -13.976000000000004,
+        16.672,
+        1.65
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "actual": null,
+      "expected": null,
+      "target_m": null,
+      "modeled_error_m": null
+    },
+    {
+      "kind": "cp43_room_floor",
+      "pass_": true,
+      "origin": [
+        -13.976000000000004,
+        11.538,
+        1.5
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "actual": "dol40_cp43_floor",
+      "expected": "cp43_floor",
+      "target_m": 0.08,
+      "modeled_error_m": 7.629394531416533e-08
+    },
+    {
+      "kind": "cp43_vault_crown",
+      "pass_": true,
+      "origin": [
+        -13.976000000000004,
+        11.538,
+        2.4
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "actual": "dol40_cp43_core",
+      "expected": "cp43_core",
+      "target_m": 3.3,
+      "modeled_error_m": 4.7683715642676816e-08
+    },
+    {
+      "kind": "cp43_room_partition",
+      "pass_": true,
+      "origin": [
+        -13.976000000000004,
+        11.538,
+        1.3
+      ],
+      "direction": [
+        -1,
+        0,
+        0
+      ],
+      "actual": "dol40_cp43_core",
+      "expected": "cp43_core",
+      "target_m": -15.826000000000004,
+      "modeled_error_m": 2.1362304281069555e-07
+    },
+    {
+      "kind": "cp43_door_clear",
+      "pass_": true,
+      "origin": [
+        -9.832000000000004,
+        -0.7,
+        0.6
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "actual": null,
+      "expected": null,
+      "target_m": null,
+      "modeled_error_m": null
+    },
+    {
+      "kind": "cp43_door_clear",
+      "pass_": true,
+      "origin": [
+        -9.832000000000004,
+        -0.7,
+        1.65
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "actual": null,
+      "expected": null,
+      "target_m": null,
+      "modeled_error_m": null
+    },
+    {
+      "kind": "cp43_room_floor",
+      "pass_": true,
+      "origin": [
+        -9.832000000000004,
+        4.433999999999999,
+        1.5
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "actual": "dol40_cp43_floor",
+      "expected": "cp43_floor",
+      "target_m": 0.08,
+      "modeled_error_m": 4.2915344236615915e-08
+    },
+    {
+      "kind": "cp43_vault_crown",
+      "pass_": true,
+      "origin": [
+        -9.832000000000004,
+        4.433999999999999,
+        2.4
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "actual": "dol40_cp43_core",
+      "expected": "cp43_core",
+      "target_m": 3.3,
+      "modeled_error_m": 4.7683715642676816e-08
+    },
+    {
+      "kind": "cp43_room_partition",
+      "pass_": true,
+      "origin": [
+        -9.832000000000004,
+        4.433999999999999,
+        1.3
+      ],
+      "direction": [
+        -1,
+        0,
+        0
+      ],
+      "actual": "dol40_cp43_core",
+      "expected": "cp43_core",
+      "target_m": -11.238000000000005,
+      "modeled_error_m": 8.392334471807317e-08
+    },
+    {
+      "kind": "cp43_door_clear",
+      "pass_": true,
+      "origin": [
+        -9.832000000000004,
+        16.672,
+        0.6
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "actual": null,
+      "expected": null,
+      "target_m": null,
+      "modeled_error_m": null
+    },
+    {
+      "kind": "cp43_door_clear",
+      "pass_": true,
+      "origin": [
+        -9.832000000000004,
+        16.672,
+        1.65
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "actual": null,
+      "expected": null,
+      "target_m": null,
+      "modeled_error_m": null
+    },
+    {
+      "kind": "cp43_room_floor",
+      "pass_": true,
+      "origin": [
+        -9.832000000000004,
+        11.538,
+        1.5
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "actual": "dol40_cp43_floor",
+      "expected": "cp43_floor",
+      "target_m": 0.08,
+      "modeled_error_m": 4.2915344236615915e-08
+    },
+    {
+      "kind": "cp43_vault_crown",
+      "pass_": true,
+      "origin": [
+        -9.832000000000004,
+        11.538,
+        2.4
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "actual": "dol40_cp43_core",
+      "expected": "cp43_core",
+      "target_m": 3.3,
+      "modeled_error_m": 4.7683715642676816e-08
+    },
+    {
+      "kind": "cp43_room_partition",
+      "pass_": true,
+      "origin": [
+        -9.832000000000004,
+        11.538,
+        1.3
+      ],
+      "direction": [
+        -1,
+        0,
+        0
+      ],
+      "actual": "dol40_cp43_core",
+      "expected": "cp43_core",
+      "target_m": -11.238000000000005,
+      "modeled_error_m": 8.392334471807317e-08
+    },
+    {
+      "kind": "cp43_side_wall",
+      "pass_": true,
+      "origin": [
+        -6.4,
+        0.04999999999999999,
+        0.2
+      ],
+      "direction": [
+        -1,
+        0,
+        0
+      ],
+      "actual": "dol40_cp43_retic_1",
+      "expected": "cp43_",
+      "target_m": -6.65,
+      "modeled_error_m": 0.007999801635742543
+    },
+    {
+      "kind": "cp43_side_wall",
+      "pass_": true,
+      "origin": [
+        -6.4,
+        7.986000000000001,
+        0.2
+      ],
+      "direction": [
+        -1,
+        0,
+        0
+      ],
+      "actual": "dol40_cp43_retic_2",
+      "expected": "cp43_",
+      "target_m": -6.65,
+      "modeled_error_m": 0.007999801635742543
+    },
+    {
+      "kind": "cp43_side_wall",
+      "pass_": true,
+      "origin": [
+        -6.4,
+        15.922,
+        0.2
+      ],
+      "direction": [
+        -1,
+        0,
+        0
+      ],
+      "actual": "dol40_cp43_retic_3",
+      "expected": "cp43_",
+      "target_m": -6.65,
+      "modeled_error_m": 0.007999801635742543
+    },
+    {
+      "kind": "cp43_foundation_support",
+      "pass_": true,
+      "origin": [
+        -36.45,
+        -0.65,
+        1.0
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "actual": "dol40_cp43_earth",
+      "expected": "cp43_earth",
+      "target_m": -0.028,
+      "modeled_error_m": 2.861022949801617e-09
+    },
+    {
+      "kind": "cp43_foundation_support",
+      "pass_": true,
+      "origin": [
+        -35.25,
+        -0.65,
+        1.0
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "actual": "dol40_cp43_earth",
+      "expected": "cp43_earth",
+      "target_m": -0.028,
+      "modeled_error_m": 1.1634826660097963e-07
+    },
+    {
+      "kind": "cp43_foundation_support",
+      "pass_": true,
+      "origin": [
+        -30.25,
+        -0.65,
+        1.0
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "actual": "dol40_cp43_earth",
+      "expected": "cp43_earth",
+      "target_m": -0.028,
+      "modeled_error_m": 2.861022949801617e-09
+    },
+    {
+      "kind": "cp43_foundation_support",
+      "pass_": true,
+      "origin": [
+        -18.3,
+        -0.65,
+        1.0
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "actual": "dol40_cp43_earth",
+      "expected": "cp43_earth",
+      "target_m": -0.028,
+      "modeled_error_m": 2.861022949801617e-09
+    }
+  ],
+  "passed": 253,
+  "total": 254,
+  "camera_views": {
+    "dol40-east": {
+      "position": [
+        1.45,
+        -14.5,
+        1.65
+      ],
+      "target": [
+        0,
+        0,
+        5.95
+      ],
+      "fov": 82
+    },
+    "dol40-translated": {
+      "position": [
+        -0.55,
+        -14.5,
+        1.65
+      ],
+      "target": [
+        0,
+        0,
+        5.95
+      ],
+      "fov": 82
+    },
+    "dol40-through": {
+      "position": [
+        0,
+        -0.75,
+        1.65
+      ],
+      "target": [
+        0,
+        6,
+        1.95
+      ],
+      "fov": 72
+    }
+  },
+  "legacy_gates_passed": 185,
+  "legacy_gates_total": 186,
+  "qualified_gates_passed": 253,
+  "qualified_gates_total": 253,
+  "qualified_source_occlusion_gate_passed": true,
+  "render": {
+    "view": "dol40-east",
+    "width": 640,
+    "height": 480,
+    "samples": 24,
+    "denoise": false,
+    "adaptive": false,
+    "threads": 1,
+    "exposure": -0.45,
+    "sun_energy": 2.8,
+    "sun_vector": [
+      -0.58,
+      0.56,
+      -0.6
+    ],
+    "world_strength": 0.24,
+    "bounces": [
+      5,
+      3
+    ],
+    "seconds": 45.539875511998616
+  }
+}
