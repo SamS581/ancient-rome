@@ -1,0 +1,46 @@
+{
+  "marliano": {
+    "url": "https://archive.org/download/romaetopographia00marl/page/n86.jpg",
+    "sha256": "aa66edf612f70511f0fe4a06854efcdd29909b61fcc797b90a5c59b7804dcdd2",
+    "printed_page": 71,
+    "original_dimensions_px": [
+      2236,
+      3293
+    ],
+    "rights": "1544 original public domain",
+    "printed_clear_room_widths_ft": [
+      8,
+      16,
+      14,
+      13,
+      12.5,
+      9.5
+    ],
+    "printed_outer_wall_ft": 6,
+    "printed_internal_wall_ft": 3,
+    "printed_clear_length_ft": 21
+  },
+  "ashby": {
+    "url": "https://zenodo.org/records/1538264/files/article.pdf?download=1",
+    "sha256": "24ed5a0d1dcb91c516738e240cbb467f52692b9fae27f5eb96f3d4bec074b949",
+    "printed_page": 187,
+    "pdf_page": 24,
+    "rights": "1919 publication, text reference only"
+  },
+  "arata": {
+    "url": "https://sovraintendenzaroma.it/sites/default/files/storage/original/application/af181e52b7ad8b8825c5c3527d94be18.pdf#page=6",
+    "use": "fig19/20 and archaeological chronology; reference only, no copied asset"
+  },
+  "parker": {
+    "url": "https://www.gutenberg.org/files/73752/73752-h/73752-h.htm",
+    "use": "pp67\u201368 first-century reticulatum nearby, possible association uncertain"
+  },
+  "middleton": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Ancient_Rome_in_1888_%28IA_ancientromein18800midd%29.pdf#page=70",
+    "use": "pp30\u201331 2\u20133inch early tufa reticulatum analogy, not measured specific wall"
+  },
+  "competing_interpretation": {
+    "url": "https://www.researchgate.net/publication/352275000_The_Distribution_of_Aqua_Claudia_and_Anio_Novus_in_Rome",
+    "use": "2020 pp94\u201395 alternative nearby source placement and earlier castellum association; not copied geometry"
+  }
+}

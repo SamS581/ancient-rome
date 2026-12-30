@@ -10,10 +10,11 @@ import cp11_gatti_materials as gm
 from math import sqrt,radians
 p=argparse.ArgumentParser()
 p.add_argument('--out',required=True);p.add_argument('--view',choices=q.CAMERAS,default='dol40-east')
-p.add_argument('--clivus-context',action='store_true');p.add_argument('--continuous-masonry',action='store_true');p.add_argument('--simplified',action='store_true');p.add_argument('--samples',type=int,default=24)
+p.add_argument('--lower-substructure',action='store_true');p.add_argument('--clivus-context',action='store_true');p.add_argument('--continuous-masonry',action='store_true');p.add_argument('--simplified',action='store_true');p.add_argument('--samples',type=int,default=24)
 p.add_argument('--width',type=int,default=640);p.add_argument('--height',type=int,default=480)
 p.add_argument('--threads',type=int,default=1);p.add_argument('--audit-only',action='store_true')
 a=p.parse_args(sys.argv[sys.argv.index('--')+1:]);out=Path(a.out);out.mkdir(parents=True,exist_ok=True)
+assert not a.lower_substructure or (a.clivus_context and a.continuous_masonry)
 bpy.ops.object.select_all(action='SELECT');bpy.ops.object.delete(use_global=False)
 if a.continuous_masonry:
  assert not a.simplified
@@ -21,7 +22,10 @@ if a.continuous_masonry:
  import cp33_clay as clay
  if a.clivus_context:
   import cp42_context as clivus
-  meshes,audit=clivus.build()
+  if a.lower_substructure:
+   import cp43_substructure as lower
+   meshes,audit=lower.build()
+  else:meshes,audit=clivus.build()
   occlusion_oracle=json.loads((Path(__file__).resolve().parent/'proof/cp42-candidate/occlusion-oracle.json').read_text())
   actual_old_hashes={k:clivus.exact_mesh_sha(meshes[k]) for k in occlusion_oracle['old_exact_mesh_sha256']}
   assert actual_old_hashes==occlusion_oracle['old_exact_mesh_sha256']
@@ -40,6 +44,16 @@ def grain(name,low,high,s=.045,rough=.82):
  fine=n.new('ShaderNodeTexNoise');fine.inputs['Scale'].default_value=85;fine.inputs['Detail'].default_value=2.5;l.new(v,fine.inputs['Vector'])
  b=n.new('ShaderNodeBump');b.inputs['Distance'].default_value=s;b.inputs['Strength'].default_value=.28;l.new(fine.outputs['Fac'],b.inputs['Height']);l.new(b.outputs[0],p.inputs['Normal']);return mat
 def mat(name):
+ if name.startswith('cp43_'):
+  k=name[len('cp43_'):]
+  if k=='earth':return mat('earth')
+  if k=='floor':return grain(name,(.14,.12,.085),(.36,.29,.20),.002)
+  if k=='core':return grain(name,(.22,.19,.145),(.43,.36,.27),.003)
+  if k=='quoin':return ms.make('paving_3',stone)
+  if k.startswith('retic_'):
+   f=1+(int(k[-1])-3)*.065
+   return grain(name,tuple(f*v for v in (.21,.165,.105)),tuple(f*v for v in (.45,.36,.23)),.0035)
+  raise ValueError(name)
  if name.startswith('cp42_'):return mat(name[len('cp42_'):])
  if a.continuous_masonry and name.startswith('brick_'):
   m=clay.make('claud31_brick' if name=='brick_core' else 'claud31_brick_relief_'+str(int(name[-1])%5),clay_bundle,None)
@@ -127,15 +141,24 @@ if a.clivus_context:
  check('cp42_intentional_outer_face_occlusion',bool(h==occlusion_oracle['expected_mesh_name'] and err<=occlusion_oracle['physical_tolerance_m']),
        origin=occlusion_oracle['origin'],direction=occlusion_oracle['direction'],actual=h,expected=occlusion_oracle['expected_mesh_name'],modeled_error_m=err)
  audit['old_exact_mesh_sha256']=actual_old_hashes
+ legacy_n=len(checks)-1
+ expected_occlusion=checks[-1]
+if a.lower_substructure:
+ for label,origin,direction,dist,expected,target in lower.probes():
+  h,l=ray(origin,direction,dist)
+  axis=max(range(3),key=lambda j:abs(direction[j]))
+  err=abs(l[axis]-target) if (l and target is not None) else None
+  passed=h is None if expected is None else bool(h and h.startswith('dol40_'+expected) and err is not None and err<=.035)
+  check('cp43_'+label,passed,origin=origin,direction=direction,actual=h,expected=expected,target_m=target,modeled_error_m=err)
 audit['physical_checks']=checks;audit['passed']=sum(t['pass_'] for t in checks);audit['total']=len(checks);audit['camera_views']=q.CAMERAS
 (out/'physical-audit.json').write_text(json.dumps(audit,indent=2))
 fail=[t for t in checks if not t['pass_']]
 if a.clivus_context:
  # Original 186 gates retained (185/186 legacy), plus separately qualified
  # modeled intentional occlusion classification. No tolerance change.
- audit['legacy_gates_passed']=sum(t['pass_'] for t in checks[:-1]);audit['legacy_gates_total']=len(checks)-1
+ audit['legacy_gates_passed']=sum(t['pass_'] for t in checks[:legacy_n]);audit['legacy_gates_total']=legacy_n
  audit['qualified_gates_passed']=audit['passed'];audit['qualified_gates_total']=audit['total']-1
- qualified=(len(fail)==1 and fail[0]['kind']=='continuous_outer_face' and list(fail[0]['origin'])==occlusion_oracle['origin'] and checks[-1]['pass_'])
+ qualified=(len(fail)==1 and fail[0]['kind']=='continuous_outer_face' and list(fail[0]['origin'])==occlusion_oracle['origin'] and expected_occlusion['pass_'])
  audit['qualified_source_occlusion_gate_passed']=bool(qualified)
  (out/'physical-audit.json').write_text(json.dumps(audit,indent=2))
  if not qualified:raise RuntimeError('physical gate fail '+str(fail))
