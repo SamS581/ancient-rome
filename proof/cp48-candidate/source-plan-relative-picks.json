@@ -1,0 +1,236 @@
+{
+  "source_sha256": "64387ee52a7b169ef09d200bd517339704b105f186bc5db4eaa8f9b1b31b9baa",
+  "source_path": "assets/cp46-source/nymphaeum-plan.png",
+  "source_crop_px": [
+    195,
+    170,
+    465,
+    830
+  ],
+  "source_magnification": 2,
+  "approx_endpoints_px": [
+    [
+      12,
+      17
+    ],
+    [
+      506,
+      1298
+    ]
+  ],
+  "scholarly_facade_approx_width_m": 167.0,
+  "scholarly_facade_height_lower_bound_m": 11.0,
+  "scale_px_per_m": 8.221269037356901,
+  "course_from_source_relative_only": true,
+  "geodetic_claim": false,
+  "field_survey_claim": false,
+  "approx_axis_t": [
+    0.3598086644402455,
+    0.9330261116355355
+  ],
+  "approx_normal_n": [
+    0.9330261116355355,
+    -0.3598086644402455
+  ],
+  "major_niches": [
+    {
+      "name": "north_round",
+      "shape": "semi",
+      "mouth_ends_source_px": [
+        [
+          76,
+          184
+        ],
+        [
+          105,
+          261
+        ]
+      ],
+      "rear_source_px": [
+        49,
+        232
+      ],
+      "center_m": 26.757650807932315,
+      "width_m": 10.007878527127627,
+      "back_depth_m": 5.1255792449537045,
+      "mouth_fit_normal_residual_m": [
+        -0.045537473003935354,
+        -0.12429781055354372
+      ],
+      "source_only": true,
+      "center_relative_to_central_m": -68.4095547632171
+    },
+    {
+      "name": "north_rectangular",
+      "shape": "rect",
+      "mouth_ends_source_px": [
+        [
+          137,
+          349
+        ],
+        [
+          163,
+          422
+        ]
+      ],
+      "rear_source_px": [
+        111,
+        390
+      ],
+      "center_m": 47.860459990121996,
+      "width_m": 9.422624545291058,
+      "back_depth_m": 4.62302804725949,
+      "mouth_fit_normal_residual_m": [
+        -0.34401168808226207,
+        -0.588177593916593
+      ],
+      "source_only": true,
+      "center_relative_to_central_m": -47.30674558102743
+    },
+    {
+      "name": "north_inner_round",
+      "shape": "semi",
+      "mouth_ends_source_px": [
+        [
+          207,
+          516
+        ],
+        [
+          237,
+          595
+        ]
+      ],
+      "rear_source_px": [
+        174,
+        557
+      ],
+      "center_m": 70.30476414551322,
+      "width_m": 10.278622724598478,
+      "back_depth_m": 5.513135034167163,
+      "mouth_fit_normal_residual_m": [
+        0.29138667064191853,
+        0.2385844645906646
+      ],
+      "source_only": true,
+      "center_relative_to_central_m": -24.862441425636206
+    },
+    {
+      "name": "center",
+      "shape": "rect_apse",
+      "mouth_ends_source_px": [
+        [
+          274,
+          690
+        ],
+        [
+          313,
+          804
+        ]
+      ],
+      "rear_source_px": [
+        229,
+        750
+      ],
+      "center_m": 95.16720557114942,
+      "width_m": 14.644638691732652,
+      "back_depth_m": 7.451356951761728,
+      "mouth_fit_normal_residual_m": [
+        0.279958005238209,
+        -0.2832359945400436
+      ],
+      "source_only": true,
+      "center_relative_to_central_m": 0.0
+    },
+    {
+      "name": "south_inner_round",
+      "shape": "semi",
+      "mouth_ends_source_px": [
+        [
+          345,
+          874
+        ],
+        [
+          378,
+          956
+        ]
+      ],
+      "rear_source_px": [
+        317,
+        922
+      ],
+      "center_m": 117.20946876838528,
+      "width_m": 10.750387401147051,
+      "back_depth_m": 5.356633193580678,
+      "mouth_fit_normal_residual_m": [
+        0.2848306920382424,
+        0.44119964116654414
+      ],
+      "source_only": true,
+      "center_relative_to_central_m": 22.042263197235854
+    },
+    {
+      "name": "south_rectangular",
+      "shape": "rect",
+      "mouth_ends_source_px": [
+        [
+          412,
+          1045
+        ],
+        [
+          439,
+          1123
+        ]
+      ],
+      "rear_source_px": [
+        369,
+        1085
+      ],
+      "center_m": 139.19015892332985,
+      "width_m": 10.033836658626,
+      "back_depth_m": 6.4559113356679045,
+      "mouth_fit_normal_residual_m": [
+        0.40469878731902614,
+        0.0551942522985521
+      ],
+      "source_only": true,
+      "center_relative_to_central_m": 44.02295335218042
+    },
+    {
+      "name": "south_round",
+      "shape": "semi",
+      "mouth_ends_source_px": [
+        [
+          471,
+          1208
+        ],
+        [
+          503,
+          1294
+        ]
+      ],
+      "rear_source_px": [
+        443,
+        1250
+      ],
+      "center_m": 160.83445650046127,
+      "width_m": 11.16057903540431,
+      "back_depth_m": 4.949763845778002,
+      "mouth_fit_normal_residual_m": [
+        -0.03322286454566955,
+        -0.16540556828471997
+      ],
+      "source_only": true,
+      "center_relative_to_central_m": 65.66725092931185
+    }
+  ],
+  "minor_gap_counts_visual_reading": [
+    5,
+    5,
+    5,
+    4,
+    5,
+    5
+  ],
+  "uncertainty": "Scale normalized to reported width; cartographic normalized relative picks, not metric survey. Source endpoints approximate, source seam near y1045; no precision claim. Ancient grade, height details, marble finish and water state unspecified.",
+  "phase": "Neronian with Vespasian modifications; 95\u201396 CE dry visual hypothesis, hydraulic operation not established at exact date."
+}
