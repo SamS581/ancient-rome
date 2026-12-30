@@ -1,0 +1,110 @@
+{
+  "map": {
+    "source": "https://commons.wikimedia.org/wiki/File:Forma_Urbis_Romae_Lanciani-36-UL.jpg",
+    "rights": "Public Domain Mark, historical mixed-period atlas",
+    "original_dimensions": [
+      2459,
+      1826
+    ],
+    "sha256_original": "452e490e2c8887ae81cdc3ed7c77768fdaa038c86e51cb6b11140be143c2b66b",
+    "crop_original_box": [
+      450,
+      660,
+      1100,
+      1200
+    ],
+    "crop_magnification": 2,
+    "road_trace_crop_px": [
+      [
+        757.5,
+        613
+      ],
+      [
+        735,
+        592
+      ],
+      [
+        715,
+        578
+      ],
+      [
+        690,
+        567
+      ],
+      [
+        649,
+        548
+      ],
+      [
+        609,
+        531
+      ],
+      [
+        565,
+        513
+      ],
+      [
+        510,
+        490
+      ],
+      [
+        460,
+        470
+      ]
+    ],
+    "pier_trace_crop_px": [
+      [
+        702,
+        542
+      ],
+      [
+        618,
+        497
+      ],
+      [
+        522,
+        449
+      ]
+    ],
+    "gate_axis_crop_px": [
+      [
+        735,
+        592
+      ],
+      [
+        780,
+        634
+      ]
+    ],
+    "gate_center_crop_px": [
+      757.5,
+      613
+    ],
+    "approx_scale_crop_px_per_m": 8.5,
+    "scale_caveat": "Nominal from visual aperture width ~34px and documented 4m; nearby later pier spacing gives different nominal scale. Use directions/relative bend, not geodetic or metric accuracy. The earlier route is broadly retained in this map but not measured ancient centerline. Exact original CP41 near-pad support retained through row y13.5559, then source relative bend shifted for continuity, no exact position claim.",
+    "lanciani-gate-crop.jpg_sha256": "317227dfa2070d701cbc514f745b746e95c4e7e3d268702f9aff5e255d1ac0d3",
+    "lanciani-source-trace.jpg_sha256": "5901d2e9e9af84844517410e4e1dddc63f0e9f6deba8a604b4ec58351e5b35e6"
+  },
+  "road_primary": {
+    "url": "https://www.digitalaugustanrome.org/records/clivus-scauri/",
+    "evidence": "Ancient route through Dolabella, preserved paving traces near S.Tommaso, generally retained modern axis but Colini notes possible deviations."
+  },
+  "road_direction": {
+    "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/Places/Europe/Italy/Lazio/Roma/Rome/_Texts/PLATOP%2A/Clivus_Scauri.html",
+    "evidence": "Road ascended east to summit, so westward path descends qualitatively. CP42 smooth 2.1% local grade and width are inferred, not observed ancient height or surviving pavement stones."
+  },
+  "primary_sovraintendenza": {
+    "url": "https://sovraintendenzaroma.it/sites/default/files/storage/original/application/af181e52b7ad8b8825c5c3527d94be18.pdf#page=5",
+    "evidence": "F.P. Arata direct archaeological analysis: map shows terminal arcade and actual path deviates west/north; most surviving piers are Severan except turn pier reveals earlier Neronian core. Arata p.6 n47 confirms Lanciani typical Neronian 7.75m clear,2.30x2.10m piers. Reconstruct only bounded early module along direction, not copy Severan shape or later extensive building."
+  },
+  "preceding_structures": {
+    "url": "https://www.researchgate.net/publication/352275000_The_Distribution_of_Aqua_Claudia_and_Anio_Novus_in_Rome",
+    "evidence": "Gautier di Confiengo/Santucci 2020 pp94\u201395 discuss two pre-Neronian castella forcing slight S-shaped aqueduct deviation; exact identification and chronology of later surviving reservoirs disputed. Neither cistern nor larger Severan structure added here."
+  },
+  "reticulatum_not_modeled": {
+    "url": "https://www.gutenberg.org/files/73752/73752-h/73752-h.htm",
+    "evidence": "Parker 1876 saw first-century reticulatum wall in garden near gate, but its precise position/extent and reservoir identity are not fixed by map. Excluded rather than assume exact visual wall."
+  },
+  "material": "CP41 licensed CP33 CC0 brick face grain/mortar, source-observed .029m ceramic plus .011m bedding, generic real-scale CC0 stone paver analogues. Original near stone/basalt texture unchanged. No ancient exact color or modern building images embedded.",
+  "model_limits": "2 inferred modules of documented Neronian span in source-relative turn direction, approximate modeled existing north pier contact and path curve. Road extension virtual supports only; no reconstructed exact entire historic route, grade, steps, structures or skyline. Current modern/mined archeological phases excluded."
+}

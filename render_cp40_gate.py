@@ -10,7 +10,7 @@ import cp11_gatti_materials as gm
 from math import sqrt,radians
 p=argparse.ArgumentParser()
 p.add_argument('--out',required=True);p.add_argument('--view',choices=q.CAMERAS,default='dol40-east')
-p.add_argument('--continuous-masonry',action='store_true');p.add_argument('--simplified',action='store_true');p.add_argument('--samples',type=int,default=24)
+p.add_argument('--clivus-context',action='store_true');p.add_argument('--continuous-masonry',action='store_true');p.add_argument('--simplified',action='store_true');p.add_argument('--samples',type=int,default=24)
 p.add_argument('--width',type=int,default=640);p.add_argument('--height',type=int,default=480)
 p.add_argument('--threads',type=int,default=1);p.add_argument('--audit-only',action='store_true')
 a=p.parse_args(sys.argv[sys.argv.index('--')+1:]);out=Path(a.out);out.mkdir(parents=True,exist_ok=True)
@@ -19,8 +19,14 @@ if a.continuous_masonry:
  assert not a.simplified
  import cp41_masonry as skin
  import cp33_clay as clay
- meshes,audit=skin.build();clay_bundle=clay.load()
-else:meshes,audit=q.build(not a.simplified)
+ if a.clivus_context:
+  import cp42_context as clivus
+  meshes,audit=clivus.build()
+ else:meshes,audit=skin.build()
+ clay_bundle=clay.load()
+else:
+ assert not a.clivus_context
+ meshes,audit=q.build(not a.simplified)
 stone=ms.load();road=gm.load()
 def grain(name,low,high,s=.045,rough=.82):
  mat=bpy.data.materials.new(name);mat.use_nodes=True;n=mat.node_tree.nodes;l=mat.node_tree.links;n.clear()
@@ -31,6 +37,7 @@ def grain(name,low,high,s=.045,rough=.82):
  fine=n.new('ShaderNodeTexNoise');fine.inputs['Scale'].default_value=85;fine.inputs['Detail'].default_value=2.5;l.new(v,fine.inputs['Vector'])
  b=n.new('ShaderNodeBump');b.inputs['Distance'].default_value=s;b.inputs['Strength'].default_value=.28;l.new(fine.outputs['Fac'],b.inputs['Height']);l.new(b.outputs[0],p.inputs['Normal']);return mat
 def mat(name):
+ if name.startswith('cp42_'):return mat(name[len('cp42_'):])
  if a.continuous_masonry and name.startswith('brick_'):
   m=clay.make('claud31_brick' if name=='brick_core' else 'claud31_brick_relief_'+str(int(name[-1])%5),clay_bundle,None)
   m.name='dol41_'+name;return m
@@ -86,6 +93,29 @@ if a.continuous_masonry:
   axis=1 if label=='outer_face' else 0
   err=abs(l[axis]-expected) if l else 100.
   check('continuous_'+label,bool(h and h.startswith('dol40_brick_') and err<=.025),origin=origin,direction=direction,actual=h,modeled_error_m=err)
+if a.clivus_context:
+ sup,clr,struct=clivus.new_checks()
+ for x,y,z,u,st in sup:
+  h,l=ray((x,y,z+1.65),(0,0,-1),2.4);err=abs(l[2]-z) if l else 100.
+  check('cp42_graded_support',bool(h and h.startswith('dol40_road') and err<=.04),u=u,s=st,actual=h,modeled_error_m=err)
+ for x,y,z,u,st in clr:
+  h,l=ray((x,y,z-1.0),(0,0,1),2.1)
+  check('cp42_vertical_body_clearance',h is None,u=u,s=st,actual=h)
+ for j in range(len(clr)-3):
+  x,y,z,u,st=clr[j];xx,yy,zz,uu,ss=clr[j+3];assert u==uu
+  direction=Vector((xx-x,yy-y,zz-z));dist=direction.length
+  h,l=ray((x,y,z),direction.normalized(),dist)
+  check('cp42_longitudinal_virtual_clearance',h is None,u=u,s0=st,s1=ss,actual=h)
+ for x,y,z,label in struct:
+  start=q.AQ_SPRING-.25 if label=='crown' else q.AQ_TOP+1.
+  direction=(0,0,1) if label=='crown' else (0,0,-1)
+  h,l=ray((x,y,start),direction,6.);err=abs(l[2]-z) if l else 100.
+  check('cp42_'+label,bool(h and h.startswith('dol40_cp42_brick_') and err<=.035),xy=(x,y),actual=h,modeled_error_m=err)
+ for x,y in clivus.P[1:]:
+  z=clivus.grade(y)+.10;h,l=ray((x+2.2,y,z),(-1,0,0),3.)
+  check('cp42_pier_ground_contact',bool(h and h.startswith('dol40_cp42_brick_')),xy=(x,y),actual=h)
+ h,l=ray((6.9,1.0,14.7),(-1,0,0),3.)
+ check('cp42_existing_pier_join',bool(h and h.startswith(('dol40_cp42_brick_','dol40_brick_'))),actual=h)
 audit['physical_checks']=checks;audit['passed']=sum(t['pass_'] for t in checks);audit['total']=len(checks);audit['camera_views']=q.CAMERAS
 (out/'physical-audit.json').write_text(json.dumps(audit,indent=2))
 if audit['passed']!=audit['total']:raise RuntimeError('physical gate fail '+str([t for t in checks if not t['pass_']]))
