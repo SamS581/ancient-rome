@@ -10,10 +10,10 @@ import cp11_gatti_materials as gm
 from math import sqrt,radians
 p=argparse.ArgumentParser()
 p.add_argument('--out',required=True);p.add_argument('--view',choices=q.CAMERAS,default='dol40-east')
-p.add_argument('--clivus-context',action='store_true');p.add_argument('--continuous-masonry',action='store_true');p.add_argument('--simplified',action='store_true');p.add_argument('--samples',type=int,default=24)
+p.add_argument('--neronian-clay-palette',action='store_true');p.add_argument('--clivus-context',action='store_true');p.add_argument('--continuous-masonry',action='store_true');p.add_argument('--simplified',action='store_true');p.add_argument('--samples',type=int,default=24)
 p.add_argument('--width',type=int,default=640);p.add_argument('--height',type=int,default=480)
 p.add_argument('--threads',type=int,default=1);p.add_argument('--audit-only',action='store_true')
-a=p.parse_args(sys.argv[sys.argv.index('--')+1:]);out=Path(a.out);out.mkdir(parents=True,exist_ok=True)
+a=p.parse_args(sys.argv[sys.argv.index('--')+1:]);assert not a.neronian_clay_palette or (a.continuous_masonry and a.clivus_context);out=Path(a.out);out.mkdir(parents=True,exist_ok=True)
 bpy.ops.object.select_all(action='SELECT');bpy.ops.object.delete(use_global=False)
 if a.continuous_masonry:
  assert not a.simplified
@@ -27,6 +27,12 @@ if a.continuous_masonry:
   assert actual_old_hashes==occlusion_oracle['old_exact_mesh_sha256']
  else:meshes,audit=skin.build()
  clay_bundle=clay.load()
+ if a.neronian_clay_palette:
+  import cp44_palette as palette
+  hashes=json.loads((Path(__file__).resolve().parent/'proof/cp44-candidate/prior-exact-meshes.json').read_text())
+  actual={k:clivus.exact_mesh_sha(v) for k,v in meshes.items()}
+  assert actual==hashes
+  audit['cp44_material_only']={'all_previous_mesh_sha256':actual,'palette':palette.PALETTES,'mortar':palette.MORTAR,'ancient_rgb_claim':False,'geometry_unchanged':True}
 else:
  assert not a.clivus_context
  meshes,audit=q.build(not a.simplified)
@@ -42,6 +48,7 @@ def grain(name,low,high,s=.045,rough=.82):
 def mat(name):
  if name.startswith('cp42_'):return mat(name[len('cp42_'):])
  if a.continuous_masonry and name.startswith('brick_'):
+  if a.neronian_clay_palette:return palette.make(name,clay_bundle)
   m=clay.make('claud31_brick' if name=='brick_core' else 'claud31_brick_relief_'+str(int(name[-1])%5),clay_bundle,None)
   m.name='dol41_'+name;return m
  if name.startswith('trav_'):return ms.make('paving_'+name[-1],stone)
