@@ -5,10 +5,11 @@ import bpy,bmesh
 from mathutils import Vector
 sys.path.insert(0,str(Path(__file__).parent))
 import cp48_nymphaeum as q
+import cp49_marble as cladding
 import cp44_palette as palette,cp33_clay as clay,cp8_material as stone,cp11_gatti_materials as ground
 p=argparse.ArgumentParser()
 p.add_argument('--out',required=True);p.add_argument('--view',choices=q.CAMERAS,default='nym48-primary')
-p.add_argument('--marble-interpretation',action='store_true');p.add_argument('--samples',type=int,default=24);p.add_argument('--width',type=int,default=640);p.add_argument('--height',type=int,default=480);p.add_argument('--threads',type=int,default=1);p.add_argument('--audit-only',action='store_true')
+p.add_argument('--marble-interpretation',action='store_true');p.add_argument('--full-marble-facing',action='store_true');p.add_argument('--samples',type=int,default=24);p.add_argument('--width',type=int,default=640);p.add_argument('--height',type=int,default=480);p.add_argument('--threads',type=int,default=1);p.add_argument('--audit-only',action='store_true')
 a=p.parse_args(sys.argv[sys.argv.index('--')+1:]);out=Path(a.out);out.mkdir(parents=True,exist_ok=True)
 bpy.ops.object.select_all(action='SELECT');bpy.ops.object.delete(use_global=False)
 meshes,audit=q.build();source=json.loads((Path(__file__).parent/'proof/cp48-candidate/preflight.json').read_text());assert source['passed']==source['total']
@@ -61,7 +62,7 @@ def tufa():
  small=n.new('ShaderNodeTexNoise');small.inputs['Scale'].default_value=90;small.inputs['Detail'].default_value=3;l.new(co.outputs['Object'],small.inputs['Vector'])
  b=n.new('ShaderNodeBump');b.inputs['Distance'].default_value=.005;b.inputs['Strength'].default_value=.65;l.new(small.outputs['Fac'],b.inputs['Height']);l.new(b.outputs['Normal'],p.inputs['Normal']);p.inputs['Roughness'].default_value=.85
  return mat
-materials={'brick':brick(),'marble':marble(),'tufa':tufa(),'ground':ground.make('gatti_shoulder',sdata,road,((1.,0.),(0.,1.)))}
+materials={'full_facing':cladding.make(bpy.data.materials.new('CP49 inferred neutral marble veneer panels'),images,mm) if a.full_marble_facing else None,'brick':brick(),'marble':marble(),'tufa':tufa(),'ground':ground.make('gatti_shoulder',sdata,road,((1.,0.),(0.,1.)))}
 def uv(niche,name,p,normal):
  x,y,z=p
  if niche and ('_wall' in name or '_lower' in name):
@@ -89,8 +90,13 @@ for name,b in meshes.items():
  elif name.endswith('_lower') and a.marble_interpretation:key='marble'
  else:key='brick'
  ob.data.materials.append(materials[key]);layer=m.uv_layers.new(name='physical_meters')
+ if a.full_marble_facing and (name=='brick_front' or name.endswith(('_lower','_wall'))):ob.data.materials.append(materials['full_facing'])
  ni=next((v for k,v in niches.items() if name.startswith(k+'_') and name.rsplit('_',1)[0]==k),None)
  for poly in m.polygons:
+  if a.full_marble_facing and len(ob.data.materials)==2:
+   # Treat only visible vertical front faces and actual niche cavity walls;
+   # preserve hidden core, top, vault and foundation material.
+   if (name=='brick_front' and abs(poly.center.y)<1e-5 and abs(poly.normal.y)>.8) or (name!='brick_front' and abs(poly.normal.z)<.25):poly.material_index=1
   for li in poly.loop_indices:
    v=m.vertices[m.loops[li].vertex_index].co
    layer.data[li].uv=uv(ni,name,v,poly.normal)
@@ -108,7 +114,7 @@ for kind,o,d,dist,expected,tol,tag in q.planned_checks():
   axis=1 if kind in ('recess_depth','front_pier') else 2;err=abs(l[axis]-expected) if l else 100.
   ok=bool(h and err<=tol and (h.startswith(tag) if kind in ('recess_depth','vault_crown') else h=='foundation' if kind=='niche_floor' else h==tag))
  checks.append(dict(kind=kind,origin=o,direction=d,expected=expected,expected_object=tag,actual=h,hit=l,modeled_error_m=err,pass_=bool(ok)))
-audit['checks']=checks;audit['passed']=sum(c['pass_'] for c in checks);audit['total']=len(checks);audit['camera_views']=q.CAMERAS;audit['marble_interpretation']=a.marble_interpretation;audit['exact_geometry_mesh_sha256']=source['mesh_sha256']
+audit['checks']=checks;audit['passed']=sum(c['pass_'] for c in checks);audit['total']=len(checks);audit['camera_views']=q.CAMERAS;audit['marble_interpretation']=a.marble_interpretation;audit['full_marble_facing']=a.full_marble_facing;audit['full_facing_face_counts']={o.name:sum(f.material_index==1 for f in o.data.polygons) for o in bpy.context.scene.objects if o.type=='MESH' and len(o.data.materials)==2};audit['exact_geometry_mesh_sha256']=source['mesh_sha256']
 (out/'physical-audit.json').write_text(json.dumps(audit,indent=2))
 assert all(c['pass_'] for c in checks),[c for c in checks if not c['pass_']]
 print('CP48 physical checks passed',audit['passed'],audit['total'],flush=True)
