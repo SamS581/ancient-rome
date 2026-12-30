@@ -1,0 +1,11 @@
+# CP31: bounded Claudianum west frontage candidate
+
+The optional `--claudianum-portico-pilot --claudianum-portico-detail` scene is an independent, small reconstruction study, not a connected walking route. Use alongside `--variant cp5 --context --cp8-paving --gatti-context`; no preceding selected options or existing default changed. Omitting detail produces a deliberately simplified comparator at identical scale, position, lighting and camera. It is not another historical hypothesis.
+
+Primary evidence: Alfonso Ippolito, *Modelling the wall surfaces of the Temple of Divine Claudius in Rome*, 2009, measured lower order 7.104m, span 3.552m and .592m module; Piranesi 1756 IV LIII-LV public-domain plan, section and relief (historical purpose misidentified; modern archaeological interpretation governs). Source ledger records hashes and exact original URLs, rights and source-relative pitch/depth estimates. Repeated original infill, upper details, grade, stone appearance, exact placement and rock profiles inferred; no exact ancient occupation or appearance claimed.
+
+Reproduce fixed eye-height render:
+```
+blender -b --factory-startup --threads 1 --python-exit-code 1 --python render_scene.py -- --render --variant cp5 --context --cp8-paving --gatti-context --claudianum-portico-pilot --claudianum-portico-detail --view claud31-eye --samples 8 --width 640 --height 480 --threads 1 --sun-azimuth -135 --sun-elevation 38 --sun-energy 2.8 --world-strength .31 --exposure -.45 --out out/cp31
+```
+For simplified comparison remove only `--claudianum-portico-detail`; translated candidate change only view to `claud31-translated`. Exact matched pair, 19 new physical probes (5 door paths, 5 window paths, 4 pier hits, 5 paving hits) and prior 480 exterior rays passed. Independent translated raw moves 2m and verifies same geometry/settings, 19 probes again; analytically 1.625m above local modeled slabs, not a new camera-specific Blender ray. No translated baseline rendered. All three actual raw Cycles 640×480, 8 maximum samples. Simplified 24.19s, articulated 25.90s, translated 22.91s. Scope: local physical apertures/steps, contrast, relief and material differentiation are more legible than open schematic comparator. Pale uniform blocks, repetition and low-sample noise remain; no lifelike or archaeological completeness claim.
