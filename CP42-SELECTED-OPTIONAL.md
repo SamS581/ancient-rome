@@ -1,0 +1,9 @@
+# CP42 scoped optional source-direction context selected
+
+Previous Colosseum, Claudianum, CP40 and CP41 standalone scenes remain reproducible and default flags unchanged. This optional separate source-qualified CP42 gate context selected only for genuine localized spatial continuity shown by matched wide and existing through-gate camera raw24 comparisons, not lifelike realism.
+
+`blender -b --factory-startup --threads 1 --python-exit-code 1 --python render_cp40_gate.py -- --continuous-masonry --clivus-context --view dol40-through --samples 24 --out out/cp42`
+
+Exact historical source atlas trace and published primary archaeology provide approximate bend and direction; two generic 7.75m clear Neronian modules with inferred pier orientation/grade, no claim precise late-Flavian or Severan geometry. Near CP41 original gate and 18 architecture meshes exact; 538 old pavers preserved, 400 continuation pavers modeled. The original isolated rear-face ray remains false in legacy185/186, separately predeclared exact triangle projection oracle qualified the intentionally new physical occlusion without geometry/tolerance tuning; all remaining original/new probes pass, 186/186 qualified. Both actuals independently verify exact same outcomes. Original fail retained in proof/cp42-failed-first.
+
+Wide comparison: proof/cp42-candidate/comparison.jpg. Through comparison: proof/cp42-through-candidate/comparison.jpg. These are real raw renders, not historical photo errors or a connected ancient route. The new bend and adjacent pier/arch depth are real geometry but broad bare surroundings and schematic materials persist. No precise ancient grade, absolute georeference or discovered new historical building asserted.
