@@ -1,0 +1,3590 @@
+{
+  "source_relative_major_deviations": [
+    {
+      "name": "north_inner_round",
+      "center_error_m": 0.03755857436379273,
+      "width_error_m": 0.02137727540152312,
+      "depth_error_m": 0.01313503416716344
+    },
+    {
+      "name": "center",
+      "center_error_m": 0.0,
+      "width_error_m": 0.04463869173265245,
+      "depth_error_m": 0.04864304823827226
+    },
+    {
+      "name": "south_inner_round",
+      "center_error_m": 0.04226319723585448,
+      "width_error_m": 0.04961259885294922,
+      "depth_error_m": 0.043366806419322224
+    }
+  ],
+  "niches": [
+    {
+      "name": "north_inner_round",
+      "c": -24.9,
+      "w": 10.3,
+      "depth": 5.5,
+      "spring": 5.75,
+      "rise": 4.7,
+      "throat": 0,
+      "major": true
+    },
+    {
+      "name": "north_inner_round_small_1",
+      "c": -17.675,
+      "w": 1.35,
+      "depth": 0.648,
+      "spring": 3.15,
+      "rise": 0.675,
+      "throat": 0,
+      "major": false
+    },
+    {
+      "name": "north_inner_round_small_2",
+      "c": -15.600000000000001,
+      "w": 1.35,
+      "depth": 0.648,
+      "spring": 3.15,
+      "rise": 0.675,
+      "throat": 0,
+      "major": false
+    },
+    {
+      "name": "north_inner_round_small_3",
+      "c": -13.525000000000002,
+      "w": 1.35,
+      "depth": 0.648,
+      "spring": 3.15,
+      "rise": 0.675,
+      "throat": 0,
+      "major": false
+    },
+    {
+      "name": "north_inner_round_small_4",
+      "c": -11.450000000000001,
+      "w": 1.35,
+      "depth": 0.648,
+      "spring": 3.15,
+      "rise": 0.675,
+      "throat": 0,
+      "major": false
+    },
+    {
+      "name": "north_inner_round_small_5",
+      "c": -9.375,
+      "w": 1.35,
+      "depth": 0.648,
+      "spring": 3.15,
+      "rise": 0.675,
+      "throat": 0,
+      "major": false
+    },
+    {
+      "name": "center",
+      "c": 0,
+      "w": 14.6,
+      "depth": 7.5,
+      "spring": 5.9,
+      "rise": 5.2,
+      "throat": 2.35,
+      "major": true
+    },
+    {
+      "name": "center_small_1",
+      "c": 9.16,
+      "w": 1.35,
+      "depth": 0.648,
+      "spring": 3.15,
+      "rise": 0.675,
+      "throat": 0,
+      "major": false
+    },
+    {
+      "name": "center_small_2",
+      "c": 11.02,
+      "w": 1.35,
+      "depth": 0.648,
+      "spring": 3.15,
+      "rise": 0.675,
+      "throat": 0,
+      "major": false
+    },
+    {
+      "name": "center_small_3",
+      "c": 12.879999999999999,
+      "w": 1.35,
+      "depth": 0.648,
+      "spring": 3.15,
+      "rise": 0.675,
+      "throat": 0,
+      "major": false
+    },
+    {
+      "name": "center_small_4",
+      "c": 14.74,
+      "w": 1.35,
+      "depth": 0.648,
+      "spring": 3.15,
+      "rise": 0.675,
+      "throat": 0,
+      "major": false
+    },
+    {
+      "name": "south_inner_round",
+      "c": 22.0,
+      "w": 10.8,
+      "depth": 5.4,
+      "spring": 5.75,
+      "rise": 4.7,
+      "throat": 0,
+      "major": true
+    }
+  ],
+  "estimated_local_scene_width_m": 74.0,
+  "source_facade_reported_approx_m": 167,
+  "modeled_height_m_inferred": 11.8,
+  "source_height_lower_bound_m": 11.0,
+  "foundation_exposed_height_inferred_m": 0.48,
+  "dry_only": true,
+  "no_temple_statues_or_portico": true,
+  "connected_route_claim": false,
+  "mesh_by_material": {
+    "ground": {
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    "foundation": {
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    "brick_front": {
+      "vertices": 1576,
+      "faces": 1182,
+      "triangles": 2364
+    },
+    "brick_backing": {
+      "vertices": 96,
+      "faces": 72,
+      "triangles": 144
+    },
+    "north_inner_round_lower": {
+      "vertices": 384,
+      "faces": 288,
+      "triangles": 576
+    },
+    "north_inner_round_wall": {
+      "vertices": 384,
+      "faces": 288,
+      "triangles": 576
+    },
+    "north_inner_round_vault": {
+      "vertices": 1472,
+      "faces": 1518,
+      "triangles": 2940
+    },
+    "north_inner_round_small_1_wall": {
+      "vertices": 144,
+      "faces": 108,
+      "triangles": 216
+    },
+    "north_inner_round_small_1_vault": {
+      "vertices": 344,
+      "faces": 360,
+      "triangles": 684
+    },
+    "north_inner_round_small_2_wall": {
+      "vertices": 144,
+      "faces": 108,
+      "triangles": 216
+    },
+    "north_inner_round_small_2_vault": {
+      "vertices": 344,
+      "faces": 360,
+      "triangles": 684
+    },
+    "north_inner_round_small_3_wall": {
+      "vertices": 144,
+      "faces": 108,
+      "triangles": 216
+    },
+    "north_inner_round_small_3_vault": {
+      "vertices": 344,
+      "faces": 360,
+      "triangles": 684
+    },
+    "north_inner_round_small_4_wall": {
+      "vertices": 144,
+      "faces": 108,
+      "triangles": 216
+    },
+    "north_inner_round_small_4_vault": {
+      "vertices": 344,
+      "faces": 360,
+      "triangles": 684
+    },
+    "north_inner_round_small_5_wall": {
+      "vertices": 144,
+      "faces": 108,
+      "triangles": 216
+    },
+    "north_inner_round_small_5_vault": {
+      "vertices": 344,
+      "faces": 360,
+      "triangles": 684
+    },
+    "center_lower": {
+      "vertices": 400,
+      "faces": 300,
+      "triangles": 600
+    },
+    "center_wall": {
+      "vertices": 400,
+      "faces": 300,
+      "triangles": 600
+    },
+    "center_vault": {
+      "vertices": 1856,
+      "faces": 1806,
+      "triangles": 3516
+    },
+    "center_small_1_wall": {
+      "vertices": 144,
+      "faces": 108,
+      "triangles": 216
+    },
+    "center_small_1_vault": {
+      "vertices": 344,
+      "faces": 360,
+      "triangles": 684
+    },
+    "center_small_2_wall": {
+      "vertices": 144,
+      "faces": 108,
+      "triangles": 216
+    },
+    "center_small_2_vault": {
+      "vertices": 344,
+      "faces": 360,
+      "triangles": 684
+    },
+    "center_small_3_wall": {
+      "vertices": 144,
+      "faces": 108,
+      "triangles": 216
+    },
+    "center_small_3_vault": {
+      "vertices": 344,
+      "faces": 360,
+      "triangles": 684
+    },
+    "center_small_4_wall": {
+      "vertices": 144,
+      "faces": 108,
+      "triangles": 216
+    },
+    "center_small_4_vault": {
+      "vertices": 344,
+      "faces": 360,
+      "triangles": 684
+    },
+    "south_inner_round_lower": {
+      "vertices": 384,
+      "faces": 288,
+      "triangles": 576
+    },
+    "south_inner_round_wall": {
+      "vertices": 384,
+      "faces": 288,
+      "triangles": 576
+    },
+    "south_inner_round_vault": {
+      "vertices": 1472,
+      "faces": 1518,
+      "triangles": 2940
+    },
+    "tufa_face": {
+      "vertices": 488,
+      "faces": 366,
+      "triangles": 732
+    }
+  },
+  "mesh_sha256": {
+    "ground": "57dddb189e790d0e1a1a3be605fa224a59f3b7afc79dde176a9a8fc0647efd68",
+    "foundation": "e41f88d62bd2c552fe3b6a7e2e68728eb1f79b6be846bcc82a33007e91575e49",
+    "brick_front": "a535af8cc953761e4dfa0800be8fe8e082334d4aea25b6809cef4967bd656687",
+    "brick_backing": "3e99b49b01cd123ed7cf6469b2bdd6d09ca1e126f5dd400c861c9a5ad28fe434",
+    "north_inner_round_lower": "0d64b7eca5a38b385c2dc5ea0e427b5a78c7af26a1712451ee594446da46afbe",
+    "north_inner_round_wall": "93852fe89a911a124ac42b5eb322e2de3ab502d8f70e49c8d6b73fe589693218",
+    "north_inner_round_vault": "dba476fbdc5803844392a218d1dc617cdf143f96f19bc8c074a4aae93d6b1d14",
+    "north_inner_round_small_1_wall": "8ff4b5f1998527a7d14d73fbf2706938ff3364162864ec6767b04ab93a41f8ab",
+    "north_inner_round_small_1_vault": "f32270699bab97452145bb6a47a7cafba3bd9b9d6078ecc9811ba663ff4ff230",
+    "north_inner_round_small_2_wall": "9ef0f1d1f6572f5db89424e449496182af760062003eb00b8fb5e5e255714344",
+    "north_inner_round_small_2_vault": "3b4c0f6ebcf8a10df7398850ca7e25e46e0b951ac5df9253d683c51cbb8730e2",
+    "north_inner_round_small_3_wall": "9ce81496b8992192e90a961d23264cfc91a3336b3112c2681a2a9b81cfd327cf",
+    "north_inner_round_small_3_vault": "ab72f60641d9626527162f5ec318c496f3c9fdf600fe4b583e47a5fe0af3e744",
+    "north_inner_round_small_4_wall": "31996b3bd0340928da899e37f9ea749c8055ab223eb07c769c2413b6a0ff0f4f",
+    "north_inner_round_small_4_vault": "b691d3fd8804b109cd6c6818a239f359c8e0172abcae96aa91765c3dd7fd9efa",
+    "north_inner_round_small_5_wall": "34d6fd525c352f85d391097c4b8877a2333cf6e397fba5c75c5c55665b9d98fa",
+    "north_inner_round_small_5_vault": "0212d2d8b83c16fe1b6e388681b5297e1fd665b7b43041e704010a392851afcd",
+    "center_lower": "cba0ae1b6f8b06ad7a167ddcaccf1484298777d0318f36e0d798ba5ca698958e",
+    "center_wall": "af2d4f7c72dee50fc51133b7091c86f7e266292454b55d98752360c5159f53f4",
+    "center_vault": "2a00e2b5914afeb48fff7b8e04cc48c10c69ed7b47fa0342d3afd711a6469a70",
+    "center_small_1_wall": "e98250d28100a3cc1d71f9f119a110dbeaf72d4ecf43d6048bb2f6ca3228a4cd",
+    "center_small_1_vault": "8b7f6bab548355bc1e7606f87ba34390d94ace0ded265957c8a8fc26bf8401ee",
+    "center_small_2_wall": "111362f326cbd18110f8bd1eca17bece1525658a02c2e3c577932eee678ad22b",
+    "center_small_2_vault": "bf80f85a7bceb3dba414ef74d738ae41a1507d64cba174c2637feed1ed61638e",
+    "center_small_3_wall": "69073c4ac5a1533f06ff17d9449ad86d01d8f6a1ede10dadd676a97113ab7746",
+    "center_small_3_vault": "20b425cbb8383094db3fff75f65bb931e4963eeed40d53ed3f3bbb9a23259e88",
+    "center_small_4_wall": "6239ce8377fa0729411e682e26e986916dc7976e265e2246761a8a8efac39022",
+    "center_small_4_vault": "9e423d12fe637918e20ec67230c7e2c936bebe02fe86d86d081ef06b3f71d50d",
+    "south_inner_round_lower": "faf8876715a3027e35b0e23eafd94558e4c25bd07a0c7a5ad3903c7b7a15af11",
+    "south_inner_round_wall": "8b2dafc4d1af3f4c6e14140e6acc359a6c7f5678097f9ba139d84738783eb7d9",
+    "south_inner_round_vault": "095230018ab5ef37710ff9ffe9d79865f2dc8c9306f47c396af8a8e5b60a8e60",
+    "tufa_face": "ed47430111b5f4cbe6201c69cdcad299e6b9f89a11630db08cdfb1a01cce68fe"
+  },
+  "triangle_count": 24264,
+  "min_triangle_double_area_m2": 0.002299105719676738,
+  "checks": [
+    {
+      "kind": "recess_depth",
+      "origin": [
+        -24.9,
+        -0.6,
+        0.6799999999999999
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "expected": 5.5,
+      "expected_object": "north_inner_round",
+      "actual": "north_inner_round_lower",
+      "hit": [
+        -24.9,
+        5.499999999999999,
+        0.6799999999999999
+      ],
+      "model_error_m": 8.881784197001252e-16,
+      "pass_": true
+    },
+    {
+      "kind": "recess_depth",
+      "origin": [
+        -24.9,
+        -0.6,
+        1.58
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "expected": 5.5,
+      "expected_object": "north_inner_round",
+      "actual": "north_inner_round_lower",
+      "hit": [
+        -24.9,
+        5.499999999999999,
+        1.58
+      ],
+      "model_error_m": 8.881784197001252e-16,
+      "pass_": true
+    },
+    {
+      "kind": "vault_crown",
+      "origin": [
+        -27.732499999999998,
+        0.06,
+        1.28
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected": 9.674938994103988,
+      "expected_object": "north_inner_round",
+      "actual": "north_inner_round_vault",
+      "hit": [
+        -27.732499999999998,
+        0.06,
+        9.66661858579408
+      ],
+      "model_error_m": 0.00832040830990799,
+      "pass_": true
+    },
+    {
+      "kind": "vault_crown",
+      "origin": [
+        -24.9,
+        0.06,
+        1.28
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected": 10.449720322257274,
+      "expected_object": "north_inner_round",
+      "actual": "north_inner_round_vault",
+      "hit": [
+        -24.9,
+        0.06,
+        10.44731291022585
+      ],
+      "model_error_m": 0.0024074120314239167,
+      "pass_": true
+    },
+    {
+      "kind": "vault_crown",
+      "origin": [
+        -22.0675,
+        0.06,
+        1.28
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected": 9.674938994103988,
+      "expected_object": "north_inner_round",
+      "actual": "north_inner_round_vault",
+      "hit": [
+        -22.0675,
+        0.06,
+        9.666618585794081
+      ],
+      "model_error_m": 0.008320408309906213,
+      "pass_": true
+    },
+    {
+      "kind": "niche_floor",
+      "origin": [
+        -24.9,
+        0.6,
+        1.65
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected": 0.48,
+      "expected_object": "north_inner_round",
+      "actual": "foundation",
+      "hit": [
+        -24.9,
+        0.6,
+        0.47999999999999976
+      ],
+      "model_error_m": 2.220446049250313e-16,
+      "pass_": true
+    },
+    {
+      "kind": "recess_depth",
+      "origin": [
+        -17.675,
+        -0.6,
+        0.6799999999999999
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "expected": 0.648,
+      "expected_object": "north_inner_round_small_1",
+      "actual": "north_inner_round_small_1_wall",
+      "hit": [
+        -17.675,
+        0.648,
+        0.6799999999999999
+      ],
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "recess_depth",
+      "origin": [
+        -17.675,
+        -0.6,
+        1.58
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "expected": 0.648,
+      "expected_object": "north_inner_round_small_1",
+      "actual": "north_inner_round_small_1_wall",
+      "hit": [
+        -17.675,
+        0.648,
+        1.58
+      ],
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "vault_crown",
+      "origin": [
+        -18.04625,
+        0.06,
+        1.28
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected": 3.710260820957525,
+      "expected_object": "north_inner_round_small_1",
+      "actual": "north_inner_round_small_1_vault",
+      "hit": [
+        -18.04625,
+        0.06,
+        3.707106379283122
+      ],
+      "model_error_m": 0.0031544416744031523,
+      "pass_": true
+    },
+    {
+      "kind": "vault_crown",
+      "origin": [
+        -17.675,
+        0.06,
+        1.28
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected": 3.8221002529385033,
+      "expected_object": "north_inner_round_small_1",
+      "actual": "north_inner_round_small_1_vault",
+      "hit": [
+        -17.675,
+        0.06,
+        3.8195319585296295
+      ],
+      "model_error_m": 0.00256829440887385,
+      "pass_": true
+    },
+    {
+      "kind": "vault_crown",
+      "origin": [
+        -17.30375,
+        0.06,
+        1.28
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected": 3.710260820957525,
+      "expected_object": "north_inner_round_small_1",
+      "actual": "north_inner_round_small_1_vault",
+      "hit": [
+        -17.30375,
+        0.06,
+        3.707106379283122
+      ],
+      "model_error_m": 0.0031544416744031523,
+      "pass_": true
+    },
+    {
+      "kind": "niche_floor",
+      "origin": [
+        -17.675,
+        0.1944,
+        1.65
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected": 0.48,
+      "expected_object": "north_inner_round_small_1",
+      "actual": "foundation",
+      "hit": [
+        -17.675,
+        0.1944,
+        0.47999999999999976
+      ],
+      "model_error_m": 2.220446049250313e-16,
+      "pass_": true
+    },
+    {
+      "kind": "recess_depth",
+      "origin": [
+        -15.600000000000001,
+        -0.6,
+        0.6799999999999999
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "expected": 0.648,
+      "expected_object": "north_inner_round_small_2",
+      "actual": "north_inner_round_small_2_wall",
+      "hit": [
+        -15.600000000000001,
+        0.648,
+        0.6799999999999999
+      ],
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "recess_depth",
+      "origin": [
+        -15.600000000000001,
+        -0.6,
+        1.58
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "expected": 0.648,
+      "expected_object": "north_inner_round_small_2",
+      "actual": "north_inner_round_small_2_wall",
+      "hit": [
+        -15.600000000000001,
+        0.648,
+        1.58
+      ],
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "vault_crown",
+      "origin": [
+        -15.971250000000001,
+        0.06,
+        1.28
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected": 3.710260820957525,
+      "expected_object": "north_inner_round_small_2",
+      "actual": "north_inner_round_small_2_vault",
+      "hit": [
+        -15.971250000000001,
+        0.06,
+        3.7071063792831227
+      ],
+      "model_error_m": 0.003154441674402264,
+      "pass_": true
+    },
+    {
+      "kind": "vault_crown",
+      "origin": [
+        -15.600000000000001,
+        0.06,
+        1.28
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected": 3.8221002529385033,
+      "expected_object": "north_inner_round_small_2",
+      "actual": "north_inner_round_small_2_vault",
+      "hit": [
+        -15.600000000000001,
+        0.06,
+        3.8195319585296295
+      ],
+      "model_error_m": 0.00256829440887385,
+      "pass_": true
+    },
+    {
+      "kind": "vault_crown",
+      "origin": [
+        -15.228750000000002,
+        0.06,
+        1.28
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected": 3.710260820957525,
+      "expected_object": "north_inner_round_small_2",
+      "actual": "north_inner_round_small_2_vault",
+      "hit": [
+        -15.228750000000002,
+        0.06,
+        3.7071063792831227
+      ],
+      "model_error_m": 0.003154441674402264,
+      "pass_": true
+    },
+    {
+      "kind": "niche_floor",
+      "origin": [
+        -15.600000000000001,
+        0.1944,
+        1.65
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected": 0.48,
+      "expected_object": "north_inner_round_small_2",
+      "actual": "foundation",
+      "hit": [
+        -15.600000000000001,
+        0.1944,
+        0.47999999999999976
+      ],
+      "model_error_m": 2.220446049250313e-16,
+      "pass_": true
+    },
+    {
+      "kind": "recess_depth",
+      "origin": [
+        -13.525000000000002,
+        -0.6,
+        0.6799999999999999
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "expected": 0.648,
+      "expected_object": "north_inner_round_small_3",
+      "actual": "north_inner_round_small_3_wall",
+      "hit": [
+        -13.525000000000002,
+        0.648,
+        0.6799999999999999
+      ],
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "recess_depth",
+      "origin": [
+        -13.525000000000002,
+        -0.6,
+        1.58
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "expected": 0.648,
+      "expected_object": "north_inner_round_small_3",
+      "actual": "north_inner_round_small_3_wall",
+      "hit": [
+        -13.525000000000002,
+        0.648,
+        1.58
+      ],
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "vault_crown",
+      "origin": [
+        -13.896250000000002,
+        0.06,
+        1.28
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected": 3.710260820957525,
+      "expected_object": "north_inner_round_small_3",
+      "actual": "north_inner_round_small_3_vault",
+      "hit": [
+        -13.896250000000002,
+        0.06,
+        3.7071063792831227
+      ],
+      "model_error_m": 0.003154441674402264,
+      "pass_": true
+    },
+    {
+      "kind": "vault_crown",
+      "origin": [
+        -13.525000000000002,
+        0.06,
+        1.28
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected": 3.8221002529385033,
+      "expected_object": "north_inner_round_small_3",
+      "actual": "north_inner_round_small_3_vault",
+      "hit": [
+        -13.525000000000002,
+        0.06,
+        3.8195319585296295
+      ],
+      "model_error_m": 0.00256829440887385,
+      "pass_": true
+    },
+    {
+      "kind": "vault_crown",
+      "origin": [
+        -13.153750000000002,
+        0.06,
+        1.28
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected": 3.710260820957525,
+      "expected_object": "north_inner_round_small_3",
+      "actual": "north_inner_round_small_3_vault",
+      "hit": [
+        -13.153750000000002,
+        0.06,
+        3.7071063792831227
+      ],
+      "model_error_m": 0.003154441674402264,
+      "pass_": true
+    },
+    {
+      "kind": "niche_floor",
+      "origin": [
+        -13.525000000000002,
+        0.1944,
+        1.65
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected": 0.48,
+      "expected_object": "north_inner_round_small_3",
+      "actual": "foundation",
+      "hit": [
+        -13.525000000000002,
+        0.1944,
+        0.47999999999999976
+      ],
+      "model_error_m": 2.220446049250313e-16,
+      "pass_": true
+    },
+    {
+      "kind": "recess_depth",
+      "origin": [
+        -11.450000000000001,
+        -0.6,
+        0.6799999999999999
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "expected": 0.648,
+      "expected_object": "north_inner_round_small_4",
+      "actual": "north_inner_round_small_4_wall",
+      "hit": [
+        -11.450000000000001,
+        0.648,
+        0.6799999999999999
+      ],
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "recess_depth",
+      "origin": [
+        -11.450000000000001,
+        -0.6,
+        1.58
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "expected": 0.648,
+      "expected_object": "north_inner_round_small_4",
+      "actual": "north_inner_round_small_4_wall",
+      "hit": [
+        -11.450000000000001,
+        0.648,
+        1.58
+      ],
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "vault_crown",
+      "origin": [
+        -11.821250000000001,
+        0.06,
+        1.28
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected": 3.710260820957525,
+      "expected_object": "north_inner_round_small_4",
+      "actual": "north_inner_round_small_4_vault",
+      "hit": [
+        -11.821250000000001,
+        0.06,
+        3.7071063792831227
+      ],
+      "model_error_m": 0.003154441674402264,
+      "pass_": true
+    },
+    {
+      "kind": "vault_crown",
+      "origin": [
+        -11.450000000000001,
+        0.06,
+        1.28
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected": 3.8221002529385033,
+      "expected_object": "north_inner_round_small_4",
+      "actual": "north_inner_round_small_4_vault",
+      "hit": [
+        -11.450000000000001,
+        0.06,
+        3.8195319585296295
+      ],
+      "model_error_m": 0.00256829440887385,
+      "pass_": true
+    },
+    {
+      "kind": "vault_crown",
+      "origin": [
+        -11.078750000000001,
+        0.06,
+        1.28
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected": 3.710260820957525,
+      "expected_object": "north_inner_round_small_4",
+      "actual": "north_inner_round_small_4_vault",
+      "hit": [
+        -11.078750000000001,
+        0.06,
+        3.7071063792831227
+      ],
+      "model_error_m": 0.003154441674402264,
+      "pass_": true
+    },
+    {
+      "kind": "niche_floor",
+      "origin": [
+        -11.450000000000001,
+        0.1944,
+        1.65
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected": 0.48,
+      "expected_object": "north_inner_round_small_4",
+      "actual": "foundation",
+      "hit": [
+        -11.450000000000001,
+        0.1944,
+        0.47999999999999976
+      ],
+      "model_error_m": 2.220446049250313e-16,
+      "pass_": true
+    },
+    {
+      "kind": "recess_depth",
+      "origin": [
+        -9.375,
+        -0.6,
+        0.6799999999999999
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "expected": 0.648,
+      "expected_object": "north_inner_round_small_5",
+      "actual": "north_inner_round_small_5_wall",
+      "hit": [
+        -9.375,
+        0.648,
+        0.6799999999999999
+      ],
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "recess_depth",
+      "origin": [
+        -9.375,
+        -0.6,
+        1.58
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "expected": 0.648,
+      "expected_object": "north_inner_round_small_5",
+      "actual": "north_inner_round_small_5_wall",
+      "hit": [
+        -9.375,
+        0.648,
+        1.58
+      ],
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "vault_crown",
+      "origin": [
+        -9.74625,
+        0.06,
+        1.28
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected": 3.710260820957525,
+      "expected_object": "north_inner_round_small_5",
+      "actual": "north_inner_round_small_5_vault",
+      "hit": [
+        -9.74625,
+        0.06,
+        3.7071063792831227
+      ],
+      "model_error_m": 0.003154441674402264,
+      "pass_": true
+    },
+    {
+      "kind": "vault_crown",
+      "origin": [
+        -9.375,
+        0.06,
+        1.28
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected": 3.8221002529385033,
+      "expected_object": "north_inner_round_small_5",
+      "actual": "north_inner_round_small_5_vault",
+      "hit": [
+        -9.375,
+        0.06,
+        3.8195319585296295
+      ],
+      "model_error_m": 0.00256829440887385,
+      "pass_": true
+    },
+    {
+      "kind": "vault_crown",
+      "origin": [
+        -9.00375,
+        0.06,
+        1.28
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected": 3.710260820957525,
+      "expected_object": "north_inner_round_small_5",
+      "actual": "north_inner_round_small_5_vault",
+      "hit": [
+        -9.00375,
+        0.06,
+        3.7071063792831227
+      ],
+      "model_error_m": 0.003154441674402264,
+      "pass_": true
+    },
+    {
+      "kind": "niche_floor",
+      "origin": [
+        -9.375,
+        0.1944,
+        1.65
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected": 0.48,
+      "expected_object": "north_inner_round_small_5",
+      "actual": "foundation",
+      "hit": [
+        -9.375,
+        0.1944,
+        0.47999999999999976
+      ],
+      "model_error_m": 2.220446049250313e-16,
+      "pass_": true
+    },
+    {
+      "kind": "recess_depth",
+      "origin": [
+        0.0,
+        -0.6,
+        0.6799999999999999
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "expected": 7.5,
+      "expected_object": "center",
+      "actual": "center_lower",
+      "hit": [
+        0.0,
+        7.500000000000002,
+        0.6799999999999999
+      ],
+      "model_error_m": 1.7763568394002505e-15,
+      "pass_": true
+    },
+    {
+      "kind": "recess_depth",
+      "origin": [
+        0.0,
+        -0.6,
+        1.58
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "expected": 7.5,
+      "expected_object": "center",
+      "actual": "center_lower",
+      "hit": [
+        0.0,
+        7.500000000000002,
+        1.58
+      ],
+      "model_error_m": 1.7763568394002505e-15,
+      "pass_": true
+    },
+    {
+      "kind": "vault_crown",
+      "origin": [
+        -4.015000000000001,
+        0.06,
+        1.28
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected": 10.242856203007417,
+      "expected_object": "center",
+      "actual": "center_vault",
+      "hit": [
+        -4.015000000000001,
+        0.06,
+        10.24165371006133
+      ],
+      "model_error_m": 0.001202492946086764,
+      "pass_": true
+    },
+    {
+      "kind": "vault_crown",
+      "origin": [
+        0.0,
+        0.06,
+        1.28
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected": 11.100000000000001,
+      "expected_object": "center",
+      "actual": "center_vault",
+      "hit": [
+        0.0,
+        0.06,
+        11.100000000000003
+      ],
+      "model_error_m": 1.7763568394002505e-15,
+      "pass_": true
+    },
+    {
+      "kind": "vault_crown",
+      "origin": [
+        4.015000000000001,
+        0.06,
+        1.28
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected": 10.242856203007417,
+      "expected_object": "center",
+      "actual": "center_vault",
+      "hit": [
+        4.015000000000001,
+        0.06,
+        10.241653710061332
+      ],
+      "model_error_m": 0.0012024929460849876,
+      "pass_": true
+    },
+    {
+      "kind": "niche_floor",
+      "origin": [
+        0.0,
+        0.6,
+        1.65
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected": 0.48,
+      "expected_object": "center",
+      "actual": "foundation",
+      "hit": [
+        0.0,
+        0.6,
+        0.47999999999999976
+      ],
+      "model_error_m": 2.220446049250313e-16,
+      "pass_": true
+    },
+    {
+      "kind": "recess_depth",
+      "origin": [
+        9.16,
+        -0.6,
+        0.6799999999999999
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "expected": 0.648,
+      "expected_object": "center_small_1",
+      "actual": "center_small_1_wall",
+      "hit": [
+        9.16,
+        0.648,
+        0.6799999999999999
+      ],
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "recess_depth",
+      "origin": [
+        9.16,
+        -0.6,
+        1.58
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "expected": 0.648,
+      "expected_object": "center_small_1",
+      "actual": "center_small_1_wall",
+      "hit": [
+        9.16,
+        0.648,
+        1.58
+      ],
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "vault_crown",
+      "origin": [
+        8.78875,
+        0.06,
+        1.28
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected": 3.710260820957525,
+      "expected_object": "center_small_1",
+      "actual": "center_small_1_vault",
+      "hit": [
+        8.78875,
+        0.06,
+        3.7071063792831227
+      ],
+      "model_error_m": 0.003154441674402264,
+      "pass_": true
+    },
+    {
+      "kind": "vault_crown",
+      "origin": [
+        9.16,
+        0.06,
+        1.28
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected": 3.8221002529385033,
+      "expected_object": "center_small_1",
+      "actual": "center_small_1_vault",
+      "hit": [
+        9.16,
+        0.06,
+        3.8195319585296295
+      ],
+      "model_error_m": 0.00256829440887385,
+      "pass_": true
+    },
+    {
+      "kind": "vault_crown",
+      "origin": [
+        9.53125,
+        0.06,
+        1.28
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected": 3.710260820957525,
+      "expected_object": "center_small_1",
+      "actual": "center_small_1_vault",
+      "hit": [
+        9.53125,
+        0.06,
+        3.7071063792831227
+      ],
+      "model_error_m": 0.003154441674402264,
+      "pass_": true
+    },
+    {
+      "kind": "niche_floor",
+      "origin": [
+        9.16,
+        0.1944,
+        1.65
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected": 0.48,
+      "expected_object": "center_small_1",
+      "actual": "foundation",
+      "hit": [
+        9.16,
+        0.1944,
+        0.47999999999999976
+      ],
+      "model_error_m": 2.220446049250313e-16,
+      "pass_": true
+    },
+    {
+      "kind": "recess_depth",
+      "origin": [
+        11.02,
+        -0.6,
+        0.6799999999999999
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "expected": 0.648,
+      "expected_object": "center_small_2",
+      "actual": "center_small_2_wall",
+      "hit": [
+        11.02,
+        0.648,
+        0.6799999999999999
+      ],
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "recess_depth",
+      "origin": [
+        11.02,
+        -0.6,
+        1.58
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "expected": 0.648,
+      "expected_object": "center_small_2",
+      "actual": "center_small_2_wall",
+      "hit": [
+        11.02,
+        0.648,
+        1.58
+      ],
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "vault_crown",
+      "origin": [
+        10.64875,
+        0.06,
+        1.28
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected": 3.710260820957525,
+      "expected_object": "center_small_2",
+      "actual": "center_small_2_vault",
+      "hit": [
+        10.64875,
+        0.06,
+        3.7071063792831227
+      ],
+      "model_error_m": 0.003154441674402264,
+      "pass_": true
+    },
+    {
+      "kind": "vault_crown",
+      "origin": [
+        11.02,
+        0.06,
+        1.28
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected": 3.8221002529385033,
+      "expected_object": "center_small_2",
+      "actual": "center_small_2_vault",
+      "hit": [
+        11.02,
+        0.06,
+        3.8195319585296295
+      ],
+      "model_error_m": 0.00256829440887385,
+      "pass_": true
+    },
+    {
+      "kind": "vault_crown",
+      "origin": [
+        11.39125,
+        0.06,
+        1.28
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected": 3.710260820957525,
+      "expected_object": "center_small_2",
+      "actual": "center_small_2_vault",
+      "hit": [
+        11.39125,
+        0.06,
+        3.7071063792831227
+      ],
+      "model_error_m": 0.003154441674402264,
+      "pass_": true
+    },
+    {
+      "kind": "niche_floor",
+      "origin": [
+        11.02,
+        0.1944,
+        1.65
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected": 0.48,
+      "expected_object": "center_small_2",
+      "actual": "foundation",
+      "hit": [
+        11.02,
+        0.1944,
+        0.47999999999999976
+      ],
+      "model_error_m": 2.220446049250313e-16,
+      "pass_": true
+    },
+    {
+      "kind": "recess_depth",
+      "origin": [
+        12.879999999999999,
+        -0.6,
+        0.6799999999999999
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "expected": 0.648,
+      "expected_object": "center_small_3",
+      "actual": "center_small_3_wall",
+      "hit": [
+        12.879999999999999,
+        0.648,
+        0.6799999999999999
+      ],
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "recess_depth",
+      "origin": [
+        12.879999999999999,
+        -0.6,
+        1.58
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "expected": 0.648,
+      "expected_object": "center_small_3",
+      "actual": "center_small_3_wall",
+      "hit": [
+        12.879999999999999,
+        0.648,
+        1.58
+      ],
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "vault_crown",
+      "origin": [
+        12.50875,
+        0.06,
+        1.28
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected": 3.710260820957525,
+      "expected_object": "center_small_3",
+      "actual": "center_small_3_vault",
+      "hit": [
+        12.50875,
+        0.06,
+        3.7071063792831227
+      ],
+      "model_error_m": 0.003154441674402264,
+      "pass_": true
+    },
+    {
+      "kind": "vault_crown",
+      "origin": [
+        12.879999999999999,
+        0.06,
+        1.28
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected": 3.8221002529385033,
+      "expected_object": "center_small_3",
+      "actual": "center_small_3_vault",
+      "hit": [
+        12.879999999999999,
+        0.06,
+        3.8195319585296295
+      ],
+      "model_error_m": 0.00256829440887385,
+      "pass_": true
+    },
+    {
+      "kind": "vault_crown",
+      "origin": [
+        13.251249999999999,
+        0.06,
+        1.28
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected": 3.710260820957525,
+      "expected_object": "center_small_3",
+      "actual": "center_small_3_vault",
+      "hit": [
+        13.251249999999999,
+        0.06,
+        3.7071063792831227
+      ],
+      "model_error_m": 0.003154441674402264,
+      "pass_": true
+    },
+    {
+      "kind": "niche_floor",
+      "origin": [
+        12.879999999999999,
+        0.1944,
+        1.65
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected": 0.48,
+      "expected_object": "center_small_3",
+      "actual": "foundation",
+      "hit": [
+        12.879999999999999,
+        0.1944,
+        0.47999999999999976
+      ],
+      "model_error_m": 2.220446049250313e-16,
+      "pass_": true
+    },
+    {
+      "kind": "recess_depth",
+      "origin": [
+        14.74,
+        -0.6,
+        0.6799999999999999
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "expected": 0.648,
+      "expected_object": "center_small_4",
+      "actual": "center_small_4_wall",
+      "hit": [
+        14.74,
+        0.648,
+        0.6799999999999999
+      ],
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "recess_depth",
+      "origin": [
+        14.74,
+        -0.6,
+        1.58
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "expected": 0.648,
+      "expected_object": "center_small_4",
+      "actual": "center_small_4_wall",
+      "hit": [
+        14.74,
+        0.648,
+        1.58
+      ],
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "vault_crown",
+      "origin": [
+        14.36875,
+        0.06,
+        1.28
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected": 3.710260820957525,
+      "expected_object": "center_small_4",
+      "actual": "center_small_4_vault",
+      "hit": [
+        14.36875,
+        0.06,
+        3.7071063792831227
+      ],
+      "model_error_m": 0.003154441674402264,
+      "pass_": true
+    },
+    {
+      "kind": "vault_crown",
+      "origin": [
+        14.74,
+        0.06,
+        1.28
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected": 3.8221002529385033,
+      "expected_object": "center_small_4",
+      "actual": "center_small_4_vault",
+      "hit": [
+        14.74,
+        0.06,
+        3.8195319585296295
+      ],
+      "model_error_m": 0.00256829440887385,
+      "pass_": true
+    },
+    {
+      "kind": "vault_crown",
+      "origin": [
+        15.11125,
+        0.06,
+        1.28
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected": 3.710260820957525,
+      "expected_object": "center_small_4",
+      "actual": "center_small_4_vault",
+      "hit": [
+        15.11125,
+        0.06,
+        3.7071063792831227
+      ],
+      "model_error_m": 0.003154441674402264,
+      "pass_": true
+    },
+    {
+      "kind": "niche_floor",
+      "origin": [
+        14.74,
+        0.1944,
+        1.65
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected": 0.48,
+      "expected_object": "center_small_4",
+      "actual": "foundation",
+      "hit": [
+        14.74,
+        0.1944,
+        0.47999999999999976
+      ],
+      "model_error_m": 2.220446049250313e-16,
+      "pass_": true
+    },
+    {
+      "kind": "recess_depth",
+      "origin": [
+        22.0,
+        -0.6,
+        0.6799999999999999
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "expected": 5.4,
+      "expected_object": "south_inner_round",
+      "actual": "south_inner_round_lower",
+      "hit": [
+        22.0,
+        5.4,
+        0.6799999999999999
+      ],
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "recess_depth",
+      "origin": [
+        22.0,
+        -0.6,
+        1.58
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "expected": 5.4,
+      "expected_object": "south_inner_round",
+      "actual": "south_inner_round_lower",
+      "hit": [
+        22.0,
+        5.4,
+        1.58
+      ],
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "vault_crown",
+      "origin": [
+        19.03,
+        0.06,
+        1.28
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected": 9.674926475681573,
+      "expected_object": "south_inner_round",
+      "actual": "south_inner_round_vault",
+      "hit": [
+        19.03,
+        0.06,
+        9.666598400097943
+      ],
+      "model_error_m": 0.008328075583630579,
+      "pass_": true
+    },
+    {
+      "kind": "vault_crown",
+      "origin": [
+        22.0,
+        0.06,
+        1.28
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected": 10.44970986758823,
+      "expected_object": "south_inner_round",
+      "actual": "south_inner_round_vault",
+      "hit": [
+        22.0,
+        0.06,
+        10.447263149304106
+      ],
+      "model_error_m": 0.0024467182841227952,
+      "pass_": true
+    },
+    {
+      "kind": "vault_crown",
+      "origin": [
+        24.97,
+        0.06,
+        1.28
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected": 9.674926475681573,
+      "expected_object": "south_inner_round",
+      "actual": "south_inner_round_vault",
+      "hit": [
+        24.97,
+        0.06,
+        9.666598400097943
+      ],
+      "model_error_m": 0.008328075583630579,
+      "pass_": true
+    },
+    {
+      "kind": "niche_floor",
+      "origin": [
+        22.0,
+        0.6,
+        1.65
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected": 0.48,
+      "expected_object": "south_inner_round",
+      "actual": "foundation",
+      "hit": [
+        22.0,
+        0.6,
+        0.47999999999999976
+      ],
+      "model_error_m": 2.220446049250313e-16,
+      "pass_": true
+    },
+    {
+      "kind": "front_pier",
+      "origin": [
+        -19.05,
+        -0.6,
+        1.65
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "expected": 0.0,
+      "expected_object": "brick_front",
+      "actual": "brick_front",
+      "hit": [
+        -19.05,
+        -1.1102230246251565e-16,
+        1.65
+      ],
+      "model_error_m": 1.1102230246251565e-16,
+      "pass_": true
+    },
+    {
+      "kind": "front_pier",
+      "origin": [
+        -16.637500000000003,
+        -0.6,
+        1.65
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "expected": 0.0,
+      "expected_object": "brick_front",
+      "actual": "brick_front",
+      "hit": [
+        -16.637500000000003,
+        0.0,
+        1.65
+      ],
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "front_pier",
+      "origin": [
+        -14.562500000000002,
+        -0.6,
+        1.65
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "expected": 0.0,
+      "expected_object": "brick_front",
+      "actual": "brick_front",
+      "hit": [
+        -14.562500000000002,
+        0.0,
+        1.65
+      ],
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "front_pier",
+      "origin": [
+        -12.4875,
+        -0.6,
+        1.65
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "expected": 0.0,
+      "expected_object": "brick_front",
+      "actual": "brick_front",
+      "hit": [
+        -12.4875,
+        0.0,
+        1.65
+      ],
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "front_pier",
+      "origin": [
+        -10.412500000000001,
+        -0.6,
+        1.65
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "expected": 0.0,
+      "expected_object": "brick_front",
+      "actual": "brick_front",
+      "hit": [
+        -10.412500000000001,
+        0.0,
+        1.65
+      ],
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "front_pier",
+      "origin": [
+        -8.0,
+        -0.6,
+        1.65
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "expected": 0.0,
+      "expected_object": "brick_front",
+      "actual": "brick_front",
+      "hit": [
+        -8.0,
+        0.0,
+        1.65
+      ],
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "front_pier",
+      "origin": [
+        7.8925,
+        -0.6,
+        1.65
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "expected": 0.0,
+      "expected_object": "brick_front",
+      "actual": "brick_front",
+      "hit": [
+        7.8925,
+        0.0,
+        1.65
+      ],
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "front_pier",
+      "origin": [
+        10.09,
+        -0.6,
+        1.65
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "expected": 0.0,
+      "expected_object": "brick_front",
+      "actual": "brick_front",
+      "hit": [
+        10.09,
+        -1.1102230246251565e-16,
+        1.65
+      ],
+      "model_error_m": 1.1102230246251565e-16,
+      "pass_": true
+    },
+    {
+      "kind": "front_pier",
+      "origin": [
+        11.95,
+        -0.6,
+        1.65
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "expected": 0.0,
+      "expected_object": "brick_front",
+      "actual": "brick_front",
+      "hit": [
+        11.95,
+        -1.1102230246251565e-16,
+        1.65
+      ],
+      "model_error_m": 1.1102230246251565e-16,
+      "pass_": true
+    },
+    {
+      "kind": "front_pier",
+      "origin": [
+        13.809999999999999,
+        -0.6,
+        1.65
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "expected": 0.0,
+      "expected_object": "brick_front",
+      "actual": "brick_front",
+      "hit": [
+        13.809999999999999,
+        0.0,
+        1.65
+      ],
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "front_pier",
+      "origin": [
+        16.0075,
+        -0.6,
+        1.65
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "expected": 0.0,
+      "expected_object": "brick_front",
+      "actual": "brick_front",
+      "hit": [
+        16.0075,
+        0.0,
+        1.65
+      ],
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "observer_center",
+      "origin": [
+        -5.0,
+        -24.0,
+        1.65
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected": 0.0,
+      "expected_object": "ground",
+      "actual": "ground",
+      "hit": [
+        -5.0,
+        -24.0,
+        -2.220446049250313e-16
+      ],
+      "model_error_m": 2.220446049250313e-16,
+      "pass_": true
+    },
+    {
+      "kind": "observer_foot",
+      "origin": [
+        -4.7,
+        -24.0,
+        1.65
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected": 0.0,
+      "expected_object": "ground",
+      "actual": "ground",
+      "hit": [
+        -4.7,
+        -24.0,
+        -2.220446049250313e-16
+      ],
+      "model_error_m": 2.220446049250313e-16,
+      "pass_": true
+    },
+    {
+      "kind": "observer_body",
+      "origin": [
+        -5.0,
+        -24.0,
+        0.4
+      ],
+      "direction": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "expected": null,
+      "expected_object": "clear",
+      "actual": null,
+      "hit": null,
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "observer_body",
+      "origin": [
+        -5.0,
+        -24.0,
+        1.65
+      ],
+      "direction": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "expected": null,
+      "expected_object": "clear",
+      "actual": null,
+      "hit": null,
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "observer_body",
+      "origin": [
+        -5.0,
+        -24.0,
+        2.0
+      ],
+      "direction": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "expected": null,
+      "expected_object": "clear",
+      "actual": null,
+      "hit": null,
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "observer_foot",
+      "origin": [
+        -4.787867965644036,
+        -23.787867965644036,
+        1.65
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected": 0.0,
+      "expected_object": "ground",
+      "actual": "ground",
+      "hit": [
+        -4.787867965644036,
+        -23.787867965644036,
+        -2.220446049250313e-16
+      ],
+      "model_error_m": 2.220446049250313e-16,
+      "pass_": true
+    },
+    {
+      "kind": "observer_body",
+      "origin": [
+        -5.0,
+        -24.0,
+        0.4
+      ],
+      "direction": [
+        0.7071067811865476,
+        0.7071067811865475,
+        0.0
+      ],
+      "expected": null,
+      "expected_object": "clear",
+      "actual": null,
+      "hit": null,
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "observer_body",
+      "origin": [
+        -5.0,
+        -24.0,
+        1.65
+      ],
+      "direction": [
+        0.7071067811865476,
+        0.7071067811865475,
+        0.0
+      ],
+      "expected": null,
+      "expected_object": "clear",
+      "actual": null,
+      "hit": null,
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "observer_body",
+      "origin": [
+        -5.0,
+        -24.0,
+        2.0
+      ],
+      "direction": [
+        0.7071067811865476,
+        0.7071067811865475,
+        0.0
+      ],
+      "expected": null,
+      "expected_object": "clear",
+      "actual": null,
+      "hit": null,
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "observer_foot",
+      "origin": [
+        -5.0,
+        -23.7,
+        1.65
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected": 0.0,
+      "expected_object": "ground",
+      "actual": "ground",
+      "hit": [
+        -5.0,
+        -23.7,
+        -2.220446049250313e-16
+      ],
+      "model_error_m": 2.220446049250313e-16,
+      "pass_": true
+    },
+    {
+      "kind": "observer_body",
+      "origin": [
+        -5.0,
+        -24.0,
+        0.4
+      ],
+      "direction": [
+        6.123233995736766e-17,
+        1.0,
+        0.0
+      ],
+      "expected": null,
+      "expected_object": "clear",
+      "actual": null,
+      "hit": null,
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "observer_body",
+      "origin": [
+        -5.0,
+        -24.0,
+        1.65
+      ],
+      "direction": [
+        6.123233995736766e-17,
+        1.0,
+        0.0
+      ],
+      "expected": null,
+      "expected_object": "clear",
+      "actual": null,
+      "hit": null,
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "observer_body",
+      "origin": [
+        -5.0,
+        -24.0,
+        2.0
+      ],
+      "direction": [
+        6.123233995736766e-17,
+        1.0,
+        0.0
+      ],
+      "expected": null,
+      "expected_object": "clear",
+      "actual": null,
+      "hit": null,
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "observer_foot",
+      "origin": [
+        -5.212132034355964,
+        -23.787867965644036,
+        1.65
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected": 0.0,
+      "expected_object": "ground",
+      "actual": "ground",
+      "hit": [
+        -5.212132034355964,
+        -23.787867965644036,
+        -2.220446049250313e-16
+      ],
+      "model_error_m": 2.220446049250313e-16,
+      "pass_": true
+    },
+    {
+      "kind": "observer_body",
+      "origin": [
+        -5.0,
+        -24.0,
+        0.4
+      ],
+      "direction": [
+        -0.7071067811865475,
+        0.7071067811865476,
+        0.0
+      ],
+      "expected": null,
+      "expected_object": "clear",
+      "actual": null,
+      "hit": null,
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "observer_body",
+      "origin": [
+        -5.0,
+        -24.0,
+        1.65
+      ],
+      "direction": [
+        -0.7071067811865475,
+        0.7071067811865476,
+        0.0
+      ],
+      "expected": null,
+      "expected_object": "clear",
+      "actual": null,
+      "hit": null,
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "observer_body",
+      "origin": [
+        -5.0,
+        -24.0,
+        2.0
+      ],
+      "direction": [
+        -0.7071067811865475,
+        0.7071067811865476,
+        0.0
+      ],
+      "expected": null,
+      "expected_object": "clear",
+      "actual": null,
+      "hit": null,
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "observer_foot",
+      "origin": [
+        -5.3,
+        -24.0,
+        1.65
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected": 0.0,
+      "expected_object": "ground",
+      "actual": "ground",
+      "hit": [
+        -5.3,
+        -24.0,
+        -2.220446049250313e-16
+      ],
+      "model_error_m": 2.220446049250313e-16,
+      "pass_": true
+    },
+    {
+      "kind": "observer_body",
+      "origin": [
+        -5.0,
+        -24.0,
+        0.4
+      ],
+      "direction": [
+        -1.0,
+        1.2246467991473532e-16,
+        0.0
+      ],
+      "expected": null,
+      "expected_object": "clear",
+      "actual": null,
+      "hit": null,
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "observer_body",
+      "origin": [
+        -5.0,
+        -24.0,
+        1.65
+      ],
+      "direction": [
+        -1.0,
+        1.2246467991473532e-16,
+        0.0
+      ],
+      "expected": null,
+      "expected_object": "clear",
+      "actual": null,
+      "hit": null,
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "observer_body",
+      "origin": [
+        -5.0,
+        -24.0,
+        2.0
+      ],
+      "direction": [
+        -1.0,
+        1.2246467991473532e-16,
+        0.0
+      ],
+      "expected": null,
+      "expected_object": "clear",
+      "actual": null,
+      "hit": null,
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "observer_foot",
+      "origin": [
+        -5.212132034355965,
+        -24.212132034355964,
+        1.65
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected": 0.0,
+      "expected_object": "ground",
+      "actual": "ground",
+      "hit": [
+        -5.212132034355965,
+        -24.212132034355964,
+        -2.220446049250313e-16
+      ],
+      "model_error_m": 2.220446049250313e-16,
+      "pass_": true
+    },
+    {
+      "kind": "observer_body",
+      "origin": [
+        -5.0,
+        -24.0,
+        0.4
+      ],
+      "direction": [
+        -0.7071067811865477,
+        -0.7071067811865475,
+        0.0
+      ],
+      "expected": null,
+      "expected_object": "clear",
+      "actual": null,
+      "hit": null,
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "observer_body",
+      "origin": [
+        -5.0,
+        -24.0,
+        1.65
+      ],
+      "direction": [
+        -0.7071067811865477,
+        -0.7071067811865475,
+        0.0
+      ],
+      "expected": null,
+      "expected_object": "clear",
+      "actual": null,
+      "hit": null,
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "observer_body",
+      "origin": [
+        -5.0,
+        -24.0,
+        2.0
+      ],
+      "direction": [
+        -0.7071067811865477,
+        -0.7071067811865475,
+        0.0
+      ],
+      "expected": null,
+      "expected_object": "clear",
+      "actual": null,
+      "hit": null,
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "observer_foot",
+      "origin": [
+        -5.0,
+        -24.3,
+        1.65
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected": 0.0,
+      "expected_object": "ground",
+      "actual": "ground",
+      "hit": [
+        -5.0,
+        -24.3,
+        -2.220446049250313e-16
+      ],
+      "model_error_m": 2.220446049250313e-16,
+      "pass_": true
+    },
+    {
+      "kind": "observer_body",
+      "origin": [
+        -5.0,
+        -24.0,
+        0.4
+      ],
+      "direction": [
+        -1.8369701987210297e-16,
+        -1.0,
+        0.0
+      ],
+      "expected": null,
+      "expected_object": "clear",
+      "actual": null,
+      "hit": null,
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "observer_body",
+      "origin": [
+        -5.0,
+        -24.0,
+        1.65
+      ],
+      "direction": [
+        -1.8369701987210297e-16,
+        -1.0,
+        0.0
+      ],
+      "expected": null,
+      "expected_object": "clear",
+      "actual": null,
+      "hit": null,
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "observer_body",
+      "origin": [
+        -5.0,
+        -24.0,
+        2.0
+      ],
+      "direction": [
+        -1.8369701987210297e-16,
+        -1.0,
+        0.0
+      ],
+      "expected": null,
+      "expected_object": "clear",
+      "actual": null,
+      "hit": null,
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "observer_foot",
+      "origin": [
+        -4.787867965644036,
+        -24.212132034355964,
+        1.65
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected": 0.0,
+      "expected_object": "ground",
+      "actual": "ground",
+      "hit": [
+        -4.787867965644036,
+        -24.212132034355964,
+        -2.220446049250313e-16
+      ],
+      "model_error_m": 2.220446049250313e-16,
+      "pass_": true
+    },
+    {
+      "kind": "observer_body",
+      "origin": [
+        -5.0,
+        -24.0,
+        0.4
+      ],
+      "direction": [
+        0.7071067811865474,
+        -0.7071067811865477,
+        0.0
+      ],
+      "expected": null,
+      "expected_object": "clear",
+      "actual": null,
+      "hit": null,
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "observer_body",
+      "origin": [
+        -5.0,
+        -24.0,
+        1.65
+      ],
+      "direction": [
+        0.7071067811865474,
+        -0.7071067811865477,
+        0.0
+      ],
+      "expected": null,
+      "expected_object": "clear",
+      "actual": null,
+      "hit": null,
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "observer_body",
+      "origin": [
+        -5.0,
+        -24.0,
+        2.0
+      ],
+      "direction": [
+        0.7071067811865474,
+        -0.7071067811865477,
+        0.0
+      ],
+      "expected": null,
+      "expected_object": "clear",
+      "actual": null,
+      "hit": null,
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "observer_center",
+      "origin": [
+        -3.0,
+        -24.0,
+        1.65
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected": 0.0,
+      "expected_object": "ground",
+      "actual": "ground",
+      "hit": [
+        -3.0,
+        -24.0,
+        -2.220446049250313e-16
+      ],
+      "model_error_m": 2.220446049250313e-16,
+      "pass_": true
+    },
+    {
+      "kind": "observer_foot",
+      "origin": [
+        -2.7,
+        -24.0,
+        1.65
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected": 0.0,
+      "expected_object": "ground",
+      "actual": "ground",
+      "hit": [
+        -2.7,
+        -24.0,
+        -2.220446049250313e-16
+      ],
+      "model_error_m": 2.220446049250313e-16,
+      "pass_": true
+    },
+    {
+      "kind": "observer_body",
+      "origin": [
+        -3.0,
+        -24.0,
+        0.4
+      ],
+      "direction": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "expected": null,
+      "expected_object": "clear",
+      "actual": null,
+      "hit": null,
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "observer_body",
+      "origin": [
+        -3.0,
+        -24.0,
+        1.65
+      ],
+      "direction": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "expected": null,
+      "expected_object": "clear",
+      "actual": null,
+      "hit": null,
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "observer_body",
+      "origin": [
+        -3.0,
+        -24.0,
+        2.0
+      ],
+      "direction": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "expected": null,
+      "expected_object": "clear",
+      "actual": null,
+      "hit": null,
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "observer_foot",
+      "origin": [
+        -2.7878679656440357,
+        -23.787867965644036,
+        1.65
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected": 0.0,
+      "expected_object": "ground",
+      "actual": "ground",
+      "hit": [
+        -2.7878679656440357,
+        -23.787867965644036,
+        -2.220446049250313e-16
+      ],
+      "model_error_m": 2.220446049250313e-16,
+      "pass_": true
+    },
+    {
+      "kind": "observer_body",
+      "origin": [
+        -3.0,
+        -24.0,
+        0.4
+      ],
+      "direction": [
+        0.7071067811865476,
+        0.7071067811865475,
+        0.0
+      ],
+      "expected": null,
+      "expected_object": "clear",
+      "actual": null,
+      "hit": null,
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "observer_body",
+      "origin": [
+        -3.0,
+        -24.0,
+        1.65
+      ],
+      "direction": [
+        0.7071067811865476,
+        0.7071067811865475,
+        0.0
+      ],
+      "expected": null,
+      "expected_object": "clear",
+      "actual": null,
+      "hit": null,
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "observer_body",
+      "origin": [
+        -3.0,
+        -24.0,
+        2.0
+      ],
+      "direction": [
+        0.7071067811865476,
+        0.7071067811865475,
+        0.0
+      ],
+      "expected": null,
+      "expected_object": "clear",
+      "actual": null,
+      "hit": null,
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "observer_foot",
+      "origin": [
+        -3.0,
+        -23.7,
+        1.65
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected": 0.0,
+      "expected_object": "ground",
+      "actual": "ground",
+      "hit": [
+        -3.0,
+        -23.7,
+        -2.220446049250313e-16
+      ],
+      "model_error_m": 2.220446049250313e-16,
+      "pass_": true
+    },
+    {
+      "kind": "observer_body",
+      "origin": [
+        -3.0,
+        -24.0,
+        0.4
+      ],
+      "direction": [
+        6.123233995736766e-17,
+        1.0,
+        0.0
+      ],
+      "expected": null,
+      "expected_object": "clear",
+      "actual": null,
+      "hit": null,
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "observer_body",
+      "origin": [
+        -3.0,
+        -24.0,
+        1.65
+      ],
+      "direction": [
+        6.123233995736766e-17,
+        1.0,
+        0.0
+      ],
+      "expected": null,
+      "expected_object": "clear",
+      "actual": null,
+      "hit": null,
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "observer_body",
+      "origin": [
+        -3.0,
+        -24.0,
+        2.0
+      ],
+      "direction": [
+        6.123233995736766e-17,
+        1.0,
+        0.0
+      ],
+      "expected": null,
+      "expected_object": "clear",
+      "actual": null,
+      "hit": null,
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "observer_foot",
+      "origin": [
+        -3.2121320343559643,
+        -23.787867965644036,
+        1.65
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected": 0.0,
+      "expected_object": "ground",
+      "actual": "ground",
+      "hit": [
+        -3.2121320343559643,
+        -23.787867965644036,
+        -2.220446049250313e-16
+      ],
+      "model_error_m": 2.220446049250313e-16,
+      "pass_": true
+    },
+    {
+      "kind": "observer_body",
+      "origin": [
+        -3.0,
+        -24.0,
+        0.4
+      ],
+      "direction": [
+        -0.7071067811865475,
+        0.7071067811865476,
+        0.0
+      ],
+      "expected": null,
+      "expected_object": "clear",
+      "actual": null,
+      "hit": null,
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "observer_body",
+      "origin": [
+        -3.0,
+        -24.0,
+        1.65
+      ],
+      "direction": [
+        -0.7071067811865475,
+        0.7071067811865476,
+        0.0
+      ],
+      "expected": null,
+      "expected_object": "clear",
+      "actual": null,
+      "hit": null,
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "observer_body",
+      "origin": [
+        -3.0,
+        -24.0,
+        2.0
+      ],
+      "direction": [
+        -0.7071067811865475,
+        0.7071067811865476,
+        0.0
+      ],
+      "expected": null,
+      "expected_object": "clear",
+      "actual": null,
+      "hit": null,
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "observer_foot",
+      "origin": [
+        -3.3,
+        -24.0,
+        1.65
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected": 0.0,
+      "expected_object": "ground",
+      "actual": "ground",
+      "hit": [
+        -3.3,
+        -24.0,
+        -2.220446049250313e-16
+      ],
+      "model_error_m": 2.220446049250313e-16,
+      "pass_": true
+    },
+    {
+      "kind": "observer_body",
+      "origin": [
+        -3.0,
+        -24.0,
+        0.4
+      ],
+      "direction": [
+        -1.0,
+        1.2246467991473532e-16,
+        0.0
+      ],
+      "expected": null,
+      "expected_object": "clear",
+      "actual": null,
+      "hit": null,
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "observer_body",
+      "origin": [
+        -3.0,
+        -24.0,
+        1.65
+      ],
+      "direction": [
+        -1.0,
+        1.2246467991473532e-16,
+        0.0
+      ],
+      "expected": null,
+      "expected_object": "clear",
+      "actual": null,
+      "hit": null,
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "observer_body",
+      "origin": [
+        -3.0,
+        -24.0,
+        2.0
+      ],
+      "direction": [
+        -1.0,
+        1.2246467991473532e-16,
+        0.0
+      ],
+      "expected": null,
+      "expected_object": "clear",
+      "actual": null,
+      "hit": null,
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "observer_foot",
+      "origin": [
+        -3.2121320343559643,
+        -24.212132034355964,
+        1.65
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected": 0.0,
+      "expected_object": "ground",
+      "actual": "ground",
+      "hit": [
+        -3.2121320343559643,
+        -24.212132034355964,
+        -2.220446049250313e-16
+      ],
+      "model_error_m": 2.220446049250313e-16,
+      "pass_": true
+    },
+    {
+      "kind": "observer_body",
+      "origin": [
+        -3.0,
+        -24.0,
+        0.4
+      ],
+      "direction": [
+        -0.7071067811865477,
+        -0.7071067811865475,
+        0.0
+      ],
+      "expected": null,
+      "expected_object": "clear",
+      "actual": null,
+      "hit": null,
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "observer_body",
+      "origin": [
+        -3.0,
+        -24.0,
+        1.65
+      ],
+      "direction": [
+        -0.7071067811865477,
+        -0.7071067811865475,
+        0.0
+      ],
+      "expected": null,
+      "expected_object": "clear",
+      "actual": null,
+      "hit": null,
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "observer_body",
+      "origin": [
+        -3.0,
+        -24.0,
+        2.0
+      ],
+      "direction": [
+        -0.7071067811865477,
+        -0.7071067811865475,
+        0.0
+      ],
+      "expected": null,
+      "expected_object": "clear",
+      "actual": null,
+      "hit": null,
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "observer_foot",
+      "origin": [
+        -3.0,
+        -24.3,
+        1.65
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected": 0.0,
+      "expected_object": "ground",
+      "actual": "ground",
+      "hit": [
+        -3.0,
+        -24.3,
+        -2.220446049250313e-16
+      ],
+      "model_error_m": 2.220446049250313e-16,
+      "pass_": true
+    },
+    {
+      "kind": "observer_body",
+      "origin": [
+        -3.0,
+        -24.0,
+        0.4
+      ],
+      "direction": [
+        -1.8369701987210297e-16,
+        -1.0,
+        0.0
+      ],
+      "expected": null,
+      "expected_object": "clear",
+      "actual": null,
+      "hit": null,
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "observer_body",
+      "origin": [
+        -3.0,
+        -24.0,
+        1.65
+      ],
+      "direction": [
+        -1.8369701987210297e-16,
+        -1.0,
+        0.0
+      ],
+      "expected": null,
+      "expected_object": "clear",
+      "actual": null,
+      "hit": null,
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "observer_body",
+      "origin": [
+        -3.0,
+        -24.0,
+        2.0
+      ],
+      "direction": [
+        -1.8369701987210297e-16,
+        -1.0,
+        0.0
+      ],
+      "expected": null,
+      "expected_object": "clear",
+      "actual": null,
+      "hit": null,
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "observer_foot",
+      "origin": [
+        -2.7878679656440357,
+        -24.212132034355964,
+        1.65
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected": 0.0,
+      "expected_object": "ground",
+      "actual": "ground",
+      "hit": [
+        -2.7878679656440357,
+        -24.212132034355964,
+        -2.220446049250313e-16
+      ],
+      "model_error_m": 2.220446049250313e-16,
+      "pass_": true
+    },
+    {
+      "kind": "observer_body",
+      "origin": [
+        -3.0,
+        -24.0,
+        0.4
+      ],
+      "direction": [
+        0.7071067811865474,
+        -0.7071067811865477,
+        0.0
+      ],
+      "expected": null,
+      "expected_object": "clear",
+      "actual": null,
+      "hit": null,
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "observer_body",
+      "origin": [
+        -3.0,
+        -24.0,
+        1.65
+      ],
+      "direction": [
+        0.7071067811865474,
+        -0.7071067811865477,
+        0.0
+      ],
+      "expected": null,
+      "expected_object": "clear",
+      "actual": null,
+      "hit": null,
+      "model_error_m": 0.0,
+      "pass_": true
+    },
+    {
+      "kind": "observer_body",
+      "origin": [
+        -3.0,
+        -24.0,
+        2.0
+      ],
+      "direction": [
+        0.7071067811865474,
+        -0.7071067811865477,
+        0.0
+      ],
+      "expected": null,
+      "expected_object": "clear",
+      "actual": null,
+      "hit": null,
+      "model_error_m": 0.0,
+      "pass_": true
+    }
+  ],
+  "passed": 149,
+  "total": 149,
+  "geometry_mesh_not_blender": true
+}

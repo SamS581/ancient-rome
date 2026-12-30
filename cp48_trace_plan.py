@@ -4,6 +4,15 @@ import json,hashlib,math
 from PIL import Image,ImageDraw
 ROOT=Path(__file__).parent
 SRC=ROOT/'assets/cp46-source/nymphaeum-plan.png'
+if not SRC.is_file():
+ # The original local stitched image was not persisted before cloud reset.
+ # Frozen annotated projection and picks are durable and their source plate
+ # correspondence was independently restored. Do not fabricate the lost file.
+ old=json.loads((ROOT/'proof/cp48-candidate/source-plan-relative-picks.json').read_text())
+ assert (ROOT/'assets/cp48-source/plan-picks.png').is_file()
+ assert (ROOT/'assets/cp48-source/source-recovery-correspondence.json').is_file()
+ print('Frozen source picks preserved; missing original composite not rewritten.',len(old['major_niches']))
+ raise SystemExit(0)
 im=Image.open(SRC);assert im.size==(800,945)
 crop=im.crop((195,170,465,830)).resize((540,1320))
 # Manually digitized from 2x source crop (original footprint remains unchanged).

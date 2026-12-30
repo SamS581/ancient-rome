@@ -1,0 +1,100 @@
+{
+  "recovered_correspondences": [
+    {
+      "annotated_crop_half_px": [
+        62,
+        12,
+        170,
+        111
+      ],
+      "normalized_cross_correlation": 0.5246481895446777,
+      "source_plate": "35-UR",
+      "source_scale": 1.05,
+      "source_top_left_px": [
+        0,
+        1074
+      ]
+    },
+    {
+      "annotated_crop_half_px": [
+        101,
+        103,
+        209,
+        203
+      ],
+      "normalized_cross_correlation": 0.388390451669693,
+      "source_plate": "35-UR",
+      "source_scale": 0.95,
+      "source_top_left_px": [
+        29,
+        1469
+      ]
+    },
+    {
+      "annotated_crop_half_px": [
+        103,
+        242,
+        211,
+        342
+      ],
+      "normalized_cross_correlation": 0.44932398200035095,
+      "source_plate": "36-UL",
+      "source_scale": 0.95,
+      "source_top_left_px": [
+        42,
+        38
+      ]
+    },
+    {
+      "annotated_crop_half_px": [
+        79,
+        360,
+        187,
+        460
+      ],
+      "normalized_cross_correlation": 0.44412949681282043,
+      "source_plate": "36-UL",
+      "source_scale": 0.95,
+      "source_top_left_px": [
+        2353,
+        1111
+      ]
+    },
+    {
+      "annotated_crop_half_px": [
+        112,
+        480,
+        220,
+        580
+      ],
+      "normalized_cross_correlation": 0.5486344695091248,
+      "source_plate": "36-UL",
+      "source_scale": 1.05,
+      "source_top_left_px": [
+        2345,
+        1071
+      ]
+    },
+    {
+      "annotated_crop_half_px": [
+        147,
+        550,
+        255,
+        650
+      ],
+      "normalized_cross_correlation": 0.6315522193908691,
+      "source_plate": "36-UL",
+      "source_scale": 1.05,
+      "source_top_left_px": [
+        456,
+        78
+      ]
+    }
+  ],
+  "source_original_sha1": {
+    "35-UR": "467e74524d6c0349e12683c8aef318e69415884e",
+    "36-UL": "bf57df7243df516dfb8888609ebd0aee3832aa55"
+  },
+  "original_exact_composite_not_recovered": true,
+  "note": "Frozen picked coordinates and annotated crop unchanged. Matching of archival plate texture is source restoration diagnostic, not ancient scale validation."
+}

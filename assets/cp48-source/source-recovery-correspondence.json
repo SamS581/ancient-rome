@@ -1,0 +1,158 @@
+{
+  "recovered_correspondences": [
+    {
+      "annotated_crop_half_px": [
+        150,
+        35,
+        250,
+        115
+      ],
+      "normalized_cross_correlation": 0.893642008304596,
+      "source_plate": "30-preview-crop",
+      "source_scale": 1.15,
+      "source_top_left_px": [
+        296,
+        102
+      ]
+    },
+    {
+      "annotated_crop_half_px": [
+        110,
+        105,
+        240,
+        192
+      ],
+      "normalized_cross_correlation": 0.7386540174484253,
+      "source_plate": "30-preview-crop",
+      "source_scale": 1.15,
+      "source_top_left_px": [
+        250,
+        181
+      ]
+    },
+    {
+      "annotated_crop_half_px": [
+        125,
+        230,
+        255,
+        315
+      ],
+      "normalized_cross_correlation": 0.7395724654197693,
+      "source_plate": "30-preview-crop",
+      "source_scale": 1.15,
+      "source_top_left_px": [
+        267,
+        323
+      ]
+    },
+    {
+      "annotated_crop_half_px": [
+        80,
+        330,
+        210,
+        415
+      ],
+      "normalized_cross_correlation": 0.8309890627861023,
+      "source_plate": "30-preview-crop",
+      "source_scale": 1.15,
+      "source_top_left_px": [
+        216,
+        437
+      ]
+    },
+    {
+      "annotated_crop_half_px": [
+        145,
+        440,
+        258,
+        510
+      ],
+      "normalized_cross_correlation": 0.8648791313171387,
+      "source_plate": "30-preview-crop",
+      "source_scale": 1.15,
+      "source_top_left_px": [
+        290,
+        562
+      ]
+    },
+    {
+      "annotated_crop_half_px": [
+        174,
+        555,
+        254,
+        645
+      ],
+      "normalized_cross_correlation": 0.7124921679496765,
+      "source_plate": "36UL-crop",
+      "source_scale": 1.15,
+      "source_top_left_px": [
+        78,
+        82
+      ]
+    }
+  ],
+  "source_crops_sha256": {
+    "30-preview-crop": "44d0ecae0779837e7b73fd0eb0e8fbef8aa55e52f936bc07cd0857d91fdc101c",
+    "36UL-crop": "cb18177fd76f6659d67ef184ee76506791ce784d7ce9747109fc48cf4d173513"
+  },
+  "original_exact_composite_not_recovered": true,
+  "note": "Frozen picked coordinates and annotated crop unchanged. Matching of archival plate texture is source restoration diagnostic, not ancient scale validation.",
+  "source_30_match_affine_px": [
+    [
+      1.14118110656942,
+      0.002853249979962137
+    ],
+    [
+      -0.0002958035377684798,
+      1.1364012004310151
+    ],
+    [
+      124.64334820514188,
+      61.552429804173045
+    ]
+  ],
+  "source_30_match_residual_px": [
+    0.31036921232454767,
+    0.23605811093748702,
+    0.35898764055273275,
+    0.2614241287511256,
+    0.023273430719182826
+  ],
+  "source_30_match_median_px": 0.2614241287511256,
+  "not_geodetic_or_metric_error": true,
+  "source_preview_manifest": [
+    {
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Rodolfo_Lanciani_-_Forma_Urbis_Romae_-_Tavola_30.jpg/3840px-Rodolfo_Lanciani_-_Forma_Urbis_Romae_-_Tavola_30.jpg",
+      "license": "PD-old / PD-ineligible",
+      "full_preview_sha256": "f79db283609c47e0a701cd3c971fe0d00a0c07e444d7259b5ce9d524ad8101a3",
+      "preview_resolution": [
+        3840,
+        2588
+      ],
+      "crop_px": [
+        300,
+        1800,
+        900,
+        2460
+      ],
+      "crop_artifact": "lanciani30-east-crop.png"
+    },
+    {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Forma_Urbis_Romae_Lanciani-36-UL.jpg",
+      "license": "PD-old / PD-mark",
+      "full_original_sha1": "bf57df7243df516dfb8888609ebd0aee3832aa55",
+      "full_original_sha256": "452e490e2c8887ae81cdc3ed7c77768fdaa038c86e51cb6b11140be143c2b66b",
+      "original_resolution": [
+        2459,
+        1826
+      ],
+      "crop_px": [
+        400,
+        0,
+        650,
+        230
+      ],
+      "crop_artifact": "lanciani36-east-crop.png"
+    }
+  ]
+}
