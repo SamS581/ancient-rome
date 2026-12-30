@@ -172,16 +172,20 @@ def vault_material(name):
     bump=n.new('ShaderNodeBump');bump.inputs['Distance'].default_value=.004;bump.inputs['Strength'].default_value=.48;bump.invert=True;l.new(q.outputs['Fac'],bump.inputs['Height']);l.new(bump.outputs[0],p.inputs['Normal'])
     p.inputs['Roughness'].default_value=.83
     return mat
-def build(detail,refined=False,rooms=False,frontage=False):
+def build(detail,refined=False,rooms=False,frontage=False,forecourt=False):
     assert not refined or detail
     assert not rooms or refined
     assert not frontage or rooms
+    assert not forecourt or frontage
     n=FULL_N if frontage else N
     b=Builder(); x0=-P/2;x1=(n-.5)*P
     b.box(x0-8,x1+8,-12,-.10,-18,D+3,'earth')
     b.box(x0-8,x1+8,-.1,0,-18,D+3,'floor')
     # Individually dimensioned stone surface, ancient paving evidenced but pattern inferred.
-    if not frontage:
+    if forecourt:
+        import cp38_forecourt as f38
+        forecourt_audit=f38.build(b,x0-8,x1+8)
+    elif not frontage:
         for i in range(34):
             for j in range(18):
                 u=x0-8+i*(x1-x0+16)/34;d=-18+j
@@ -257,9 +261,12 @@ def build(detail,refined=False,rooms=False,frontage=False):
                     b.box(u-w/2,u+w/2,z+5.92+dz,z+6.04+dz,-depth,-.05,'smooth')
             b.box(u-.56,u+.56,0,.35,-.34,0,'smooth')
     if rooms: room_geometry(b,n,frontage)
-    return b.mesh,dict(detail=detail,refined=refined,rooms=rooms,frontage=frontage,span=SP,pitch=P,lower_order=H,depth=D,bays=n,source='Piranesi IV LIII/LIV/LV + Ippolito 2009; all location/upper height/pigment/repeated infill inferred',meshes={k:v.stats() for k,v in b.mesh.items()})
+    return b.mesh,dict(detail=detail,refined=refined,rooms=rooms,frontage=frontage,forecourt=forecourt,forecourt_audit=forecourt_audit if forecourt else None,span=SP,pitch=P,lower_order=H,depth=D,bays=n,source='Piranesi IV LIII/LIV/LV + Ippolito 2009; all location/upper height/pigment/repeated infill inferred',meshes={k:v.stats() for k,v in b.mesh.items()})
 def material(name,cp8,gb):
     import cp11_gatti_materials as gm
+    if name.startswith('claud31_floor_'):
+        import cp38_forecourt as f38
+        return f38.material(name,cp8,gb)
     if name.startswith('claud31_rough_'):
         import cp8_material as cm
         return cm.make('paving_'+name[-1],cp8)

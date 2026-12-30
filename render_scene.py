@@ -26,6 +26,7 @@ import cp22_portico as portico22
 import cp27_guides as guide27
 import cp28_gallery_wrap as wrap28
 import cp31_portico as claud31
+import cp38_forecourt as fore38
 
 # Fixed view from the earlier CP4 material experiment, whose raw CP3
 # baseline is independently preserved on the rejected CP4 branch.
@@ -70,6 +71,7 @@ P.add_argument("--claudianum-portico-detail",action="store_true")
 P.add_argument("--claudianum-masonry",action="store_true",help="CP32 source-corrected lower lintel and masonry physical relief")
 P.add_argument("--claudianum-rooms",action="store_true",help="CP36 source-relative deep separate vaulted chambers and bounded upper communication")
 P.add_argument("--claudianum-frontage",action="store_true",help="CP37 bounded eight-bay archival frontage with individual source-relative aperture sizes and room depths")
+P.add_argument("--claudianum-forecourt",action="store_true",help="CP38 paved toe analogy: bounded physical lava lane, raised curb/chips apron and compacted ground")
 P.add_argument("--out",default="out")
 P.add_argument("--samples",default=12,type=int)
 P.add_argument("--width",default=640,type=int)
@@ -88,6 +90,7 @@ if not args.arena_cavea:
 if not args.spectator_access:
     assert args.view not in {q["name"] for q in access20.cameras()}
     CAMERAS=[q for q in CAMERAS if q["name"] not in {c["name"] for c in access20.cameras()}]
+assert not args.claudianum_forecourt or args.claudianum_frontage
 assert not args.claudianum_frontage or args.claudianum_rooms
 assert not args.view.startswith("claud37-") or args.claudianum_rooms
 assert not args.claudianum_rooms or args.claudianum_masonry
@@ -375,7 +378,7 @@ if args.cp8_paving:
 audit["material_map_names"]=sorted(material_images)
 # One batched mesh/material, not thousands of Blender objects.
 if args.claudianum_portico_pilot:
-    cb31,ca31=claud31.build(args.claudianum_portico_detail,args.claudianum_masonry,args.claudianum_rooms,args.claudianum_frontage)
+    cb31,ca31=claud31.build(args.claudianum_portico_detail,args.claudianum_masonry,args.claudianum_rooms,args.claudianum_frontage,args.claudianum_forecourt)
     for name,b in cb31.items():
         assert name not in model.mesh
         model.mesh[name].indexed(b.v,b.f)
@@ -902,6 +905,15 @@ if args.view.startswith("claud37-"):
     audit['cp37_wide_support']=support37
     (out/'cp37-wide-support.json').write_text(json.dumps(support37,indent=2))
     assert all(x['pass_'] for x in support37),support37
+if args.claudianum_forecourt:
+    probes38=[]
+    for u,d,expect,lo,hi in fore38.gates():
+        hit,loc,_,_,obj,_=ray(claud31.xyz(u,d,1.65),claud31.xyz(u,d,-.15))
+        z=loc.z-claud31.xyz(0,0,0)[2] if hit else None
+        probes38.append(dict(local_uv=[u,d],expected=expect,object=obj.name if hit else None,z_m=z,bounds_m=[lo,hi],pass_=bool(hit and obj.name.startswith(expect) and lo<=z<=hi)))
+    audit['claud31']['forecourt_ground_probes']=probes38
+    (out/'cp38-forecourt-audit.json').write_text(json.dumps(probes38,indent=2))
+    assert all(x['pass_'] for x in probes38),probes38
 audit["camera_views"]=CAMERAS
 audit["build_seconds"]=time.monotonic()-start
 scene.render.engine='CYCLES';scene.cycles.device='CPU'
