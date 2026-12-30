@@ -1,0 +1,90 @@
+{
+  "same_agx_roundtrip_mae": 0.4549251302083333,
+  "same_agx_roundtrip_max": 2.0,
+  "same_agx_pass": true,
+  "mask_pixels": 8323,
+  "only_masked_guides_changed": true,
+  "filter_mode": "official OIDN HDR-only, no albedo/normal guides supplied",
+  "guided_filter_refused": true,
+  "raw_hdr_unchanged": true,
+  "filter_changed_channels": 921600,
+  "filter_linear_mae": 0.04684026539325714,
+  "fixed_noise_proxy": {
+    "raw8": {
+      "brick": 0.033070742110177395,
+      "stone": 0.02809817669596574,
+      "shadow": 0.08499845347662874,
+      "pavement": 0.025598459054209915
+    },
+    "raw16": {
+      "brick": 0.023287934267040147,
+      "stone": 0.02149563143264969,
+      "shadow": 0.0549943954724747,
+      "pavement": 0.0165391771296754
+    },
+    "raw16_roundtrip": {
+      "brick": 0.02326235443510737,
+      "stone": 0.021380791075050712,
+      "shadow": 0.05497926522990148,
+      "pavement": 0.016466094908551655
+    },
+    "filtered16": {
+      "brick": 0.008858622969187671,
+      "stone": 0.01218094808804748,
+      "shadow": 0.0,
+      "pavement": 0.0021359706706211897
+    }
+  },
+  "fixed_edge": {
+    "raw8": {
+      "left_jamb": {
+        "x": 147.5,
+        "magnitude": 0.05414474028207755
+      },
+      "right_jamb": {
+        "x": 226.5,
+        "magnitude": 0.0978595940832474
+      }
+    },
+    "raw16": {
+      "left_jamb": {
+        "x": 148.5,
+        "magnitude": 0.05118211214310259
+      },
+      "right_jamb": {
+        "x": 225.5,
+        "magnitude": 0.09695742690058512
+      }
+    },
+    "raw16_roundtrip": {
+      "left_jamb": {
+        "x": 148.5,
+        "magnitude": 0.050674991400068925
+      },
+      "right_jamb": {
+        "x": 225.5,
+        "magnitude": 0.09699354661162718
+      }
+    },
+    "filtered16": {
+      "left_jamb": {
+        "x": 147.5,
+        "magnitude": 0.04880315101479138
+      },
+      "right_jamb": {
+        "x": 225.5,
+        "magnitude": 0.0932258548331612
+      }
+    }
+  },
+  "no_photo_accuracy_or_detail_restoration_claim": true,
+  "edge_translation_px": {
+    "left_jamb": 1.0,
+    "right_jamb": 0.0
+  },
+  "edge_ratio": {
+    "left_jamb": 0.9630618509532692,
+    "right_jamb": 0.961155232383117
+  },
+  "predeclared_edge_gate": true
+}

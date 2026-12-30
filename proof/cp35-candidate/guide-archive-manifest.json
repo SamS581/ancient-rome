@@ -1,0 +1,211 @@
+{
+  "archive_bytes": 27930526,
+  "sha256": "a02aca23fb87cffcd991083fee7f9669695b1a95ead69d57132807c942528cf4",
+  "parts": [
+    {
+      "name": "genuine-guide-000.part",
+      "bytes": 750000,
+      "sha256": "5c8f81dbae62080a64e6d1ed310b3e9f4f26451eb0ecfa5ed44879ce59ee931e"
+    },
+    {
+      "name": "genuine-guide-001.part",
+      "bytes": 750000,
+      "sha256": "ca82871a827352906d985e59ad8e6eaba919aee5c9e51040df5fe0a35421fb51"
+    },
+    {
+      "name": "genuine-guide-002.part",
+      "bytes": 750000,
+      "sha256": "9deb66126f0cdb512dacfe37a2215729598063eeeffc0e01fac60b6b2a95e839"
+    },
+    {
+      "name": "genuine-guide-003.part",
+      "bytes": 750000,
+      "sha256": "4eadeacea7ce376e7641a5de61c3117f59875d3da1734ad6299ce594695babf4"
+    },
+    {
+      "name": "genuine-guide-004.part",
+      "bytes": 750000,
+      "sha256": "3ef4ebef1d8b35a522b3722db141beaf498a5d3b7cb7e1b27fb6e1f1f5609923"
+    },
+    {
+      "name": "genuine-guide-005.part",
+      "bytes": 750000,
+      "sha256": "e9ec0b57c32611751845f28ce1788cea862a70d9bcc7bfde4252cfa82add98af"
+    },
+    {
+      "name": "genuine-guide-006.part",
+      "bytes": 750000,
+      "sha256": "1120e29e3ea339d87929759f32f3cea8d439f9abd6541ca6b19610f7dc0d8268"
+    },
+    {
+      "name": "genuine-guide-007.part",
+      "bytes": 750000,
+      "sha256": "73246e498087988140ea070d868c225c5a0dd8fe1e3dcc9dc0f8c11a228ffdb6"
+    },
+    {
+      "name": "genuine-guide-008.part",
+      "bytes": 750000,
+      "sha256": "06c70074e33a5983bab021993b5cfe3f4ba4412be42aebac6b6738036108bbfb"
+    },
+    {
+      "name": "genuine-guide-009.part",
+      "bytes": 750000,
+      "sha256": "3d985d3d4af9022a5ea5b3601fe9dcc37ac0171af360abc0fc49dbf01ea6d38f"
+    },
+    {
+      "name": "genuine-guide-010.part",
+      "bytes": 750000,
+      "sha256": "71efefced0a05510a897347aabd92d9c241fb9dc1401bdf38158baac0643f4be"
+    },
+    {
+      "name": "genuine-guide-011.part",
+      "bytes": 750000,
+      "sha256": "c4b1514d046be96e2f7ad734c6c2f2e36fee752e466bd4adc61beb38a4455fe4"
+    },
+    {
+      "name": "genuine-guide-012.part",
+      "bytes": 750000,
+      "sha256": "d6d3d210f37dcfa81f5b2748091b00c8f4cee27bdc2595f97719e5ca68cc16e6"
+    },
+    {
+      "name": "genuine-guide-013.part",
+      "bytes": 750000,
+      "sha256": "f15b037e960c0f274723bbc778111830ce6db66c5e1261b546e51ff60cc429f9"
+    },
+    {
+      "name": "genuine-guide-014.part",
+      "bytes": 750000,
+      "sha256": "b5afce0b2a9372d9acc1cc434d47c31f9e2d4dce0c7165a25d4a7dc0d2e7f158"
+    },
+    {
+      "name": "genuine-guide-015.part",
+      "bytes": 750000,
+      "sha256": "a91736c44dd334b3152a54cd4b294f5cdd8ea2e2ea43a1dc9555409887d4303c"
+    },
+    {
+      "name": "genuine-guide-016.part",
+      "bytes": 750000,
+      "sha256": "e914fe399e664ae57798405f1638f122209b90a27f3f7072b44b50b5f1bbb5b3"
+    },
+    {
+      "name": "genuine-guide-017.part",
+      "bytes": 750000,
+      "sha256": "93c732be603a000ff9c7076fb1ab45e02f73813326d355c73119e891b95dcd30"
+    },
+    {
+      "name": "genuine-guide-018.part",
+      "bytes": 750000,
+      "sha256": "7c000fe6d070efdb0ee18ce3f48d9dc2c33ae0e8b0ce3ed7f276d44b63e953b4"
+    },
+    {
+      "name": "genuine-guide-019.part",
+      "bytes": 750000,
+      "sha256": "bb25e1841de9d1783c692a2e9f2107e8db7ba64c2701b3c692cc716b9505064e"
+    },
+    {
+      "name": "genuine-guide-020.part",
+      "bytes": 750000,
+      "sha256": "bcf8cb6c2928a3b4040295e0ec1bf4e96db97aaaca78d2bfefc5125602ba1227"
+    },
+    {
+      "name": "genuine-guide-021.part",
+      "bytes": 750000,
+      "sha256": "8f20000f989239390ba4e0d91d86a8b3bf4839e1761e8c3558a47a2d36ba51b3"
+    },
+    {
+      "name": "genuine-guide-022.part",
+      "bytes": 750000,
+      "sha256": "4c5565c03d83c13101aab7596b7e0ac355f6a4c459d4e737bcbb0825876fb1f1"
+    },
+    {
+      "name": "genuine-guide-023.part",
+      "bytes": 750000,
+      "sha256": "869b5a4179d4f9cfc41d9c0bb9879f023c9bcf57afb5d27ed9139f59b59d4861"
+    },
+    {
+      "name": "genuine-guide-024.part",
+      "bytes": 750000,
+      "sha256": "9fe227b4ebb3143bd45d009cecd3b7b8d2e298b865599c6da4d4841fd26d0bbf"
+    },
+    {
+      "name": "genuine-guide-025.part",
+      "bytes": 750000,
+      "sha256": "45fd661daeea088ea9dffce6917a645b5ed2bfed053ff62ae92edb947e365da0"
+    },
+    {
+      "name": "genuine-guide-026.part",
+      "bytes": 750000,
+      "sha256": "acdd86af8447a021b2586234c51b52d1700805b21f7d69683935cabe6683d770"
+    },
+    {
+      "name": "genuine-guide-027.part",
+      "bytes": 750000,
+      "sha256": "ebaea7b9f512e80349532f1f0ff110602ddb5fa1a6e7a795f532902edf6111bd"
+    },
+    {
+      "name": "genuine-guide-028.part",
+      "bytes": 750000,
+      "sha256": "17d0a66c6e076c714f4392638e65193ffe8d5e5f3386100bbac58b6151048cdc"
+    },
+    {
+      "name": "genuine-guide-029.part",
+      "bytes": 750000,
+      "sha256": "c1601f7837682608d54d93b10ce514cba74d0579c370c34b9614b26f6c8d22a2"
+    },
+    {
+      "name": "genuine-guide-030.part",
+      "bytes": 750000,
+      "sha256": "3a370a13a88054dd1fc33efea20805a7e2e7bd231617a72a97f75640a50c6073"
+    },
+    {
+      "name": "genuine-guide-031.part",
+      "bytes": 750000,
+      "sha256": "d0323448ee51c2185e4073dd35c81e378f61430575cad3ca291c45ffe4a8b5df"
+    },
+    {
+      "name": "genuine-guide-032.part",
+      "bytes": 750000,
+      "sha256": "4efb1a93b42290da9741edaadfe2386b67e10c860ab1c625a8b243335f81c8db"
+    },
+    {
+      "name": "genuine-guide-033.part",
+      "bytes": 750000,
+      "sha256": "aced1e03969de0b50a96e2c10203ec68500d9122b233cfba3045893c4e269776"
+    },
+    {
+      "name": "genuine-guide-034.part",
+      "bytes": 750000,
+      "sha256": "35b82222b61c0f7ed2085fc99425382a6e1844052041fcafdcd38667f19ebf0a"
+    },
+    {
+      "name": "genuine-guide-035.part",
+      "bytes": 750000,
+      "sha256": "f05c5408bb0bf00764460aba77369dca1db801a42b13c32929c994c47655d186"
+    },
+    {
+      "name": "genuine-guide-036.part",
+      "bytes": 750000,
+      "sha256": "15495c6e8279ebbd3f47fc0df59022194e40be4af4da10f815f844f9db6ba012"
+    },
+    {
+      "name": "genuine-guide-037.part",
+      "bytes": 180526,
+      "sha256": "919a5c144ca74963ffb2684ede0ec99c02ce469fdc27e36850ec3b068a12b00c"
+    }
+  ],
+  "original_file_sha256": {
+    "albedo-original-0001.exr": "9400daf26ae3f78966a1c94de3d0714d83a30e0383850c8d288df62daa35f3dc",
+    "depth-original-0001.exr": "e6c27610144dd5a716de7eef1b803ed8a53b57886d93fa5f3683bd628d76e839",
+    "index-original-0001.exr": "fc8881e69d6fa74b00f254d5817019b8f9e8ca4a59561d7c27649d1bdb39492c",
+    "normal-original-0001.exr": "c1183504326e64672d707251d3cb4c77202d7328bc59ef95866ccec98e791a2a",
+    "raw-linear-0001.exr": "73882f1c16d7cbe3573be9108350fceba47637f6c2c730e80b973527bf718bde",
+    "albedo-original.pfm": "98a168688ebc4f62a2e85bd635d44203f2a5f7403a699e0b7def943ab1875e0f",
+    "depth-original.pfm": "c69e4d60ad93a9f8d78901161eb3690cd6dfc1d9e52f3a9e07f08d1669464415",
+    "index-original.pfm": "f99fee84274715ecd6148051565d4380a6fc7f25061a573f0f20458511cb9fde",
+    "normal-original.pfm": "ff95903bcb11c86c5196e9c8ce530d216caf58e129531f4c0788f55f70b4ad19",
+    "raw-linear.pfm": "7d858744f7e4fa59d7c67eb6f4d9f49932c131eee9e9cd658a11b2d4e58c4ff3",
+    "albedo-linear.pfm": "b80f0d9f3e4aa9143a3581c08bf9649b13921021befaf220baf8b4be2441267e",
+    "normal-linear.pfm": "ff95903bcb11c86c5196e9c8ce530d216caf58e129531f4c0788f55f70b4ad19",
+    "no-surface-mask.npy": "18f97885227db945ed08a1148484df8aa9f800945a487acec858d04da087a19d"
+  }
+}
