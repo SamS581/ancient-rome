@@ -1,0 +1,43 @@
+{
+  "selected": false,
+  "actual_first_view_exists": true,
+  "baseline_at_same_view_not_rendered": true,
+  "translated_actual_not_rendered": true,
+  "visual_observation": "Physical Claudianum platform fills previous empty direction, but raw image shows long generic repetitive brick strip and smooth bare slope. No convincing lifelike or scene-wide benefit from candidate; render evidence not a matched A/B.",
+  "actual_counts": {
+    "north_room_recess_back": 18,
+    "east_niche_recess_back": 5,
+    "west_double_arcade_recess": 16,
+    "platform_top_support": 15
+  },
+  "max_recess_or_support_ray_error_m": 1.4034313664978981e-05,
+  "terrain_count": 15,
+  "max_terrain_error_vs_inferred_model_m": 0.06716335154988673,
+  "path_count": 9,
+  "eye_height_range": [
+    1.6499609661102295,
+    1.651692123413086
+  ],
+  "raw_render": {
+    "view": "caelian-context-eye",
+    "resolution": [
+      640,
+      480
+    ],
+    "samples": 8,
+    "denoised": false,
+    "seconds": 24.247619241999928,
+    "exposure": -0.45,
+    "sun_energy": 2.8,
+    "world_strength": 0.31,
+    "sun_elevation": 37.0,
+    "sun_azimuth": -115.0,
+    "light_transport": {
+      "max_bounces": 4,
+      "diffuse_bounces": 2
+    },
+    "supplementary_denoised_preview": false
+  },
+  "no_photo_accuracy_claim": true,
+  "no_historical_position_precision_claim": true
+}

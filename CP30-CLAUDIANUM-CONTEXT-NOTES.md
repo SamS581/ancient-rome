@@ -124,3 +124,22 @@ adds all independent context mesh batches before mesh instantiation
 and registers the matching audit. Original failed invocation preserved.
 No ray coordinates, tolerance, source geometry or actual comparison
 settings changed. No corrected actual yet.
+
+## Actual result — experimental only
+
+Corrected actual physical gate passed all 54 original recess/top
+probes (maximum distance error 0.0000141m against **modeled**
+geometry, not archaeological error), 15 inferred terrain contacts
+(maximum interpolation deviation .0672m), 9 actual southern terrace
+support probes (eye clearance 1.64996–1.65169m) and straight eye
+path checks. All prior physical checks unchanged. First actual
+raw 640×480 8-max render completed in 24.25s. It fills the southern
+horizon with a physically grounded source-constrained platform.
+However the view still looks like a long generic brick strip with
+repetitive apertures and a smooth bare slope; not a convincing
+scene-wide realism improvement. Do not select this experimental
+candidate. No same-camera baseline or translated image was rendered
+because the first visual gate was insufficient; do not imply an
+actual paired visual comparison. The selected CP28 main remains
+unchanged. Retain this independently verified historical context
+geometry for subsequent more consequential physical reconstruction.
