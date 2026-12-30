@@ -26,6 +26,7 @@ import cp22_portico as portico22
 import cp27_guides as guide27
 import cp28_gallery_wrap as wrap28
 import cp31_portico as claud31
+import cp52_statue as statue52
 
 # Fixed view from the earlier CP4 material experiment, whose raw CP3
 # baseline is independently preserved on the rejected CP4 branch.
@@ -70,6 +71,7 @@ P.add_argument("--claudianum-portico-detail",action="store_true")
 P.add_argument("--claudianum-masonry",action="store_true",help="CP32 source-corrected lower lintel and masonry physical relief")
 P.add_argument("--claudianum-rooms",action="store_true",help="CP36 source-relative deep separate vaulted chambers and bounded upper communication")
 P.add_argument("--claudianum-frontage",action="store_true",help="CP37 bounded eight-bay archival frontage with individual source-relative aperture sizes and room depths")
+P.add_argument('--upper-arcade-statue',action='store_true',help='CP52 single source-analog local upper-arcade cast; no original identification')
 P.add_argument("--out",default="out")
 P.add_argument("--samples",default=12,type=int)
 P.add_argument("--width",default=640,type=int)
@@ -103,6 +105,7 @@ assert not args.gallery_wrap_plaster or args.articulated_arcade
 assert not args.export_denoise_guides or (args.render and args.articulated_arcade and not args.denoised_preview)
 out=Path(args.out);out.mkdir(parents=True,exist_ok=True)
 assert not args.context or args.variant in ("cp2","cp5")
+assert not args.upper_arcade_statue or (args.variant=='cp5' and args.context and not args.source_annular and not args.arena_cavea and not args.gatti_context)
 assert not args.compare_context or (args.context and args.render)
 
 bpy.ops.object.select_all(action='SELECT');bpy.ops.object.delete(use_global=False)
@@ -902,6 +905,8 @@ if args.view.startswith("claud37-"):
     audit['cp37_wide_support']=support37
     (out/'cp37-wide-support.json').write_text(json.dumps(support37,indent=2))
     assert all(x['pass_'] for x in support37),support37
+if args.upper_arcade_statue:
+    audit["cp52_single_source_statue"]=statue52.install(scene,coll,stone_material,ray,out)
 audit["camera_views"]=CAMERAS
 audit["build_seconds"]=time.monotonic()-start
 scene.render.engine='CYCLES';scene.cycles.device='CPU'
