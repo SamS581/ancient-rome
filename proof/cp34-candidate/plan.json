@@ -1,0 +1,26 @@
+{
+  "scope": "lighting-only, no geometry/material or historic hour claim",
+  "baseline_sha": "0ac444dc475651be738aa16f32f4e9f564bea9c5",
+  "baseline_actual": "proof/cp32-candidate/claud31-eye.png",
+  "baseline_translated": "proof/cp32-translated/claud31-translated.png",
+  "camera": "claud31-eye",
+  "geometry_flags": "--variant cp5 --context --cp8-paving --gatti-context --claudianum-portico-pilot --claudianum-portico-detail --claudianum-masonry",
+  "samples": 8,
+  "width": 640,
+  "height": 480,
+  "threads": 1,
+  "exposure": -0.45,
+  "sun_energy": 2.8,
+  "world_strength": 0.31,
+  "sun_elevation": 38,
+  "source_relative_outward": [
+    -0.76262865,
+    -0.64683656
+  ],
+  "normal_azimuth_degrees": -139.69648533824642,
+  "old_azimuth": -135,
+  "new_azimuth": -92,
+  "old_direct_projected_factor": 0.7853649375649809,
+  "new_direct_projected_factor": 0.5303768496073643,
+  "candidate_acceptance": "Visibly coherent stone relief and portal/brick depth, without harsh darkness or unrealistic contrast. All prior 39 local +480 exact geometry checks, same camera/exposure/bounces/samples. No historical specific date/time assertion. Main unchanged unless meaningful."
+}
