@@ -1,0 +1,138 @@
+{
+  "geometry": {
+    "detail": true,
+    "refined": true,
+    "span": 3.552,
+    "pitch": 4.637333333333333,
+    "lower_order": 7.104,
+    "depth": 6.45,
+    "bays": 5,
+    "source": "Piranesi IV LIII/LIV/LV + Ippolito 2009; all location/upper height/pigment/repeated infill inferred",
+    "meshes": {
+      "claud31_earth": {
+        "vertices": 8,
+        "faces": 6,
+        "triangles": 12
+      },
+      "claud31_floor": {
+        "vertices": 4984,
+        "faces": 3738,
+        "triangles": 7476
+      },
+      "claud31_stone": {
+        "vertices": 1664,
+        "faces": 1248,
+        "triangles": 2496
+      },
+      "claud31_rough_0": {
+        "vertices": 787,
+        "faces": 747,
+        "triangles": 1418
+      },
+      "claud31_rough_1": {
+        "vertices": 622,
+        "faces": 582,
+        "triangles": 1108
+      },
+      "claud31_rough_2": {
+        "vertices": 648,
+        "faces": 618,
+        "triangles": 1172
+      },
+      "claud31_rough_3": {
+        "vertices": 648,
+        "faces": 618,
+        "triangles": 1172
+      },
+      "claud31_rough_4": {
+        "vertices": 582,
+        "faces": 552,
+        "triangles": 1048
+      },
+      "claud31_rough_5": {
+        "vertices": 780,
+        "faces": 750,
+        "triangles": 1420
+      },
+      "claud31_rough_6": {
+        "vertices": 733,
+        "faces": 723,
+        "triangles": 1362
+      },
+      "claud31_smooth": {
+        "vertices": 848,
+        "faces": 636,
+        "triangles": 1272
+      },
+      "claud31_brick": {
+        "vertices": 6240,
+        "faces": 4680,
+        "triangles": 9360
+      },
+      "claud31_brick_relief_0": {
+        "vertices": 16320,
+        "faces": 12240,
+        "triangles": 24480
+      },
+      "claud31_brick_relief_1": {
+        "vertices": 16240,
+        "faces": 12180,
+        "triangles": 24360
+      },
+      "claud31_brick_relief_4": {
+        "vertices": 15696,
+        "faces": 11772,
+        "triangles": 23544
+      },
+      "claud31_brick_relief_3": {
+        "vertices": 16136,
+        "faces": 12102,
+        "triangles": 24204
+      },
+      "claud31_brick_relief_2": {
+        "vertices": 16128,
+        "faces": 12096,
+        "triangles": 24192
+      }
+    }
+  },
+  "previous": {
+    "detail": true,
+    "refined": false,
+    "span": 3.552,
+    "pitch": 4.637333333333333,
+    "lower_order": 7.104,
+    "depth": 6.45,
+    "bays": 5,
+    "source": "Piranesi IV LIII/LIV/LV + Ippolito 2009; all location/upper height/pigment/repeated infill inferred",
+    "meshes": {
+      "claud31_earth": {
+        "vertices": 8,
+        "faces": 6,
+        "triangles": 12
+      },
+      "claud31_floor": {
+        "vertices": 4984,
+        "faces": 3738,
+        "triangles": 7476
+      },
+      "claud31_stone": {
+        "vertices": 6224,
+        "faces": 4908,
+        "triangles": 9816
+      },
+      "claud31_brick": {
+        "vertices": 6240,
+        "faces": 4680,
+        "triangles": 9360
+      },
+      "claud31_smooth": {
+        "vertices": 528,
+        "faces": 396,
+        "triangles": 792
+      }
+    }
+  },
+  "actual_probe_plan": "Prior CP31 19 unchanged; 5x4 first-mesh identity: lower flat lintel coarse stone, two exposed brick jambs, upper smooth keystone. No ray count or tolerance tuning.",
+  "source": "Piranesi IV LIII 1756 at CP31 source.json; modern Ippolito lower order flat lintel/upper semicircular arch. In the 1900x1244 plate lower band y465-502, strong flat lintel over brick panels; upper broad rusticated voussoirs and clear keystone. Brick radial courses, rough boss faces directly visible; original surface and extent unknown. Physical bricks .29\u00d7.052m analog, actual ancient sizes not measured. Source width/height/depth unchanged."
+}

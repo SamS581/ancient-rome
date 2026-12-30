@@ -67,6 +67,7 @@ P.add_argument("--export-denoise-guides",action="store_true",help="CP27 export a
 P.add_argument("--gallery-wrap-plaster",action="store_true",help="CP28 source-qualified coherent red/ivory gallery finish wrapping actual architecture")
 P.add_argument("--claudianum-portico-pilot",action="store_true")
 P.add_argument("--claudianum-portico-detail",action="store_true")
+P.add_argument("--claudianum-masonry",action="store_true",help="CP32 source-corrected lower lintel and masonry physical relief")
 P.add_argument("--out",default="out")
 P.add_argument("--samples",default=12,type=int)
 P.add_argument("--width",default=640,type=int)
@@ -85,6 +86,7 @@ if not args.arena_cavea:
 if not args.spectator_access:
     assert args.view not in {q["name"] for q in access20.cameras()}
     CAMERAS=[q for q in CAMERAS if q["name"] not in {c["name"] for c in access20.cameras()}]
+assert not args.claudianum_masonry or args.claudianum_portico_detail
 assert not args.claudianum_portico_detail or args.claudianum_portico_pilot
 assert not args.claudianum_portico_pilot or (args.context and args.gatti_context and args.cp8_paving and args.variant=="cp5")
 assert args.claudianum_portico_pilot or not args.view.startswith("claud31-")
@@ -368,7 +370,7 @@ if args.cp8_paving:
 audit["material_map_names"]=sorted(material_images)
 # One batched mesh/material, not thousands of Blender objects.
 if args.claudianum_portico_pilot:
-    cb31,ca31=claud31.build(args.claudianum_portico_detail)
+    cb31,ca31=claud31.build(args.claudianum_portico_detail,args.claudianum_masonry)
     for name,b in cb31.items():
         assert name not in model.mesh
         model.mesh[name].indexed(b.v,b.f)
@@ -855,6 +857,17 @@ if args.claudianum_portico_pilot:
     audit["claud31"]["actual_probes"]=q
     (out/"cp31-physical-audit.json").write_text(json.dumps(q,indent=2))
     assert all(x["pass_"] for x in q),q
+if args.claudianum_masonry:
+    checks32=[]
+    for k in range(claud31.N):
+        u=k*claud31.P
+        for label,x,z,prefix in [('flat_lintel',u,6.58,'claud31_rough_'),('brick_panel_left',u-1.32,4.02,'claud31_brick'),('brick_panel_right',u+1.32,4.02,'claud31_brick'),('upper_keystone',u,claud31.H+4.70+claud31.SP/2+.10,'claud31_smooth')]:
+            a=claud31.xyz(x,-1,z);b=claud31.xyz(x,1.15,z)
+            hit,loc,_,_,obj,_=ray(a,b)
+            checks32.append(dict(bay=k,label=label,expected_prefix=prefix,object=obj.name if hit else None,pass_=bool(hit and obj.name.startswith(prefix))))
+    audit["claud31"]["source_correction_rays"]=checks32
+    (out/"cp32-masonry-audit.json").write_text(json.dumps(checks32,indent=2))
+    assert all(x["pass_"] for x in checks32),checks32
 audit["camera_views"]=CAMERAS
 audit["build_seconds"]=time.monotonic()-start
 scene.render.engine='CYCLES';scene.cycles.device='CPU'
