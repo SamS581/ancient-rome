@@ -1,0 +1,52 @@
+{
+  "guides_actual_linear": true,
+  "source_sockets": {
+    "raw-linear": "Image",
+    "albedo-linear": "Denoising Albedo",
+    "normal-linear": "Denoising Normal"
+  },
+  "width": 640,
+  "height": 480,
+  "files": {
+    "raw-linear": {
+      "exr_name": "raw-linear-0001.exr",
+      "exr_sha256": "a5a568696617f114b08e7f7334228a9a0a26bdf59f5d18bfd634231ff0eb05c2",
+      "pfm_name": "raw-linear.pfm",
+      "pfm_sha256": "bb1736055ba70c5806adfeb83e92f635f7deffa8d9ed3e0a8b807089f36f599a",
+      "pfm_bytes": 3686416,
+      "exr_loaded_colorspace": "Linear Rec.709",
+      "actual_min": 0.0,
+      "actual_max": 1.4759751558303833,
+      "actual_mean": 0.08893030881881714,
+      "actual_std": 0.11400320380926132,
+      "orientation": "Blender bottom-up rows, PFM bottom-up little-endian"
+    },
+    "albedo-linear": {
+      "exr_name": "albedo-linear-0001.exr",
+      "exr_sha256": "aa7edac388316f054334a403093308c44bad1e664939fce83bf770e1d8a4a875",
+      "pfm_name": "albedo-linear.pfm",
+      "pfm_sha256": "69979c46c317c1330da8f3d07db5c3bcde4399c4340a65e15357805c16280ebc",
+      "pfm_bytes": 3686416,
+      "exr_loaded_colorspace": "Linear Rec.709",
+      "actual_min": 0.05148469656705856,
+      "actual_max": 0.7380300164222717,
+      "actual_mean": 0.4412403106689453,
+      "actual_std": 0.16084249317646027,
+      "orientation": "Blender bottom-up rows, PFM bottom-up little-endian"
+    },
+    "normal-linear": {
+      "exr_name": "normal-linear-0001.exr",
+      "exr_sha256": "decc6f45fca93f9b01675f72010cbdf391a66d29d5687feb8faa2c8bd36b939c",
+      "pfm_name": "normal-linear.pfm",
+      "pfm_sha256": "52b3763e639a32d45c8b458f32b8f648450009ff86cd5c648bd2891aa8ee52b5",
+      "pfm_bytes": 3686416,
+      "exr_loaded_colorspace": "Linear Rec.709",
+      "actual_min": -0.9999598264694214,
+      "actual_max": 0.9973040223121643,
+      "actual_mean": -0.12533098459243774,
+      "actual_std": 0.5549682974815369,
+      "orientation": "Blender bottom-up rows, PFM bottom-up little-endian"
+    }
+  },
+  "OIDN_not_run_in_Blender": true
+}
