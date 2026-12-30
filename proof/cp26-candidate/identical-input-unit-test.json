@@ -1,0 +1,143 @@
+{
+  "method": "fixed-camera actual native compositor denoise; image-space proxy only",
+  "resolution": [
+    640,
+    480
+  ],
+  "source_hashes": {
+    "archived_8sample_raw": "cf50e9983cd55f10a7a36ceee5c2ed540a9ef4b849ed7d866b09ab5ed978feaa",
+    "new_16sample_raw": "cf50e9983cd55f10a7a36ceee5c2ed540a9ef4b849ed7d866b09ab5ed978feaa",
+    "native_denoised_same_16sample_render": "cf50e9983cd55f10a7a36ceee5c2ed540a9ef4b849ed7d866b09ab5ed978feaa"
+  },
+  "predeclared_flat_patch_boxes": {
+    "floor_patch": [
+      220,
+      425,
+      315,
+      470
+    ],
+    "ceiling_patch": [
+      220,
+      55,
+      285,
+      87
+    ],
+    "shadow_stone_patch": [
+      12,
+      227,
+      64,
+      285
+    ]
+  },
+  "predeclared_vertical_edge_boxes": {
+    "right_bright_pier_dark_boundary": [
+      430,
+      220,
+      475,
+      330
+    ],
+    "same_pier_open_side": [
+      355,
+      220,
+      408,
+      330
+    ]
+  },
+  "surface_highpass_proxy": {
+    "archived_8sample_raw": {
+      "floor_patch": {
+        "mean_absolute_highpass": 0.11241670964338953,
+        "rms_highpass": 0.1425397759958302,
+        "mean_luma": 0.361913739250086
+      },
+      "ceiling_patch": {
+        "mean_absolute_highpass": 0.10624802224736049,
+        "rms_highpass": 0.13349242721766308,
+        "mean_luma": 0.3383438080693816
+      },
+      "shadow_stone_patch": {
+        "mean_absolute_highpass": 0.12110370052530296,
+        "rms_highpass": 0.14931266838236593,
+        "mean_luma": 0.18625560695896393
+      }
+    },
+    "new_16sample_raw": {
+      "floor_patch": {
+        "mean_absolute_highpass": 0.11241670964338953,
+        "rms_highpass": 0.1425397759958302,
+        "mean_luma": 0.361913739250086
+      },
+      "ceiling_patch": {
+        "mean_absolute_highpass": 0.10624802224736049,
+        "rms_highpass": 0.13349242721766308,
+        "mean_luma": 0.3383438080693816
+      },
+      "shadow_stone_patch": {
+        "mean_absolute_highpass": 0.12110370052530296,
+        "rms_highpass": 0.14931266838236593,
+        "mean_luma": 0.18625560695896393
+      }
+    },
+    "native_denoised_same_16sample_render": {
+      "floor_patch": {
+        "mean_absolute_highpass": 0.11241670964338953,
+        "rms_highpass": 0.1425397759958302,
+        "mean_luma": 0.361913739250086
+      },
+      "ceiling_patch": {
+        "mean_absolute_highpass": 0.10624802224736049,
+        "rms_highpass": 0.13349242721766308,
+        "mean_luma": 0.3383438080693816
+      },
+      "shadow_stone_patch": {
+        "mean_absolute_highpass": 0.12110370052530296,
+        "rms_highpass": 0.14931266838236593,
+        "mean_luma": 0.18625560695896393
+      }
+    }
+  },
+  "edge_statistics": {
+    "archived_8sample_raw": {
+      "right_bright_pier_dark_boundary": {
+        "edge_x_px": 450.5,
+        "gradient_magnitude": 0.09523268449197891
+      },
+      "same_pier_open_side": {
+        "edge_x_px": 378.5,
+        "gradient_magnitude": 0.09827570766488408
+      }
+    },
+    "new_16sample_raw": {
+      "right_bright_pier_dark_boundary": {
+        "edge_x_px": 450.5,
+        "gradient_magnitude": 0.09523268449197891
+      },
+      "same_pier_open_side": {
+        "edge_x_px": 378.5,
+        "gradient_magnitude": 0.09827570766488408
+      }
+    },
+    "native_denoised_same_16sample_render": {
+      "right_bright_pier_dark_boundary": {
+        "edge_x_px": 450.5,
+        "gradient_magnitude": 0.09523268449197891
+      },
+      "same_pier_open_side": {
+        "edge_x_px": 378.5,
+        "gradient_magnitude": 0.09827570766488408
+      }
+    }
+  },
+  "no_photo_accuracy_claim": true,
+  "new_geometry_claim": false,
+  "same_render_edge_difference": {
+    "right_bright_pier_dark_boundary": {
+      "position_delta_px": 0.0,
+      "gradient_ratio": 1.0
+    },
+    "same_pier_open_side": {
+      "position_delta_px": 0.0,
+      "gradient_ratio": 1.0
+    }
+  }
+}
