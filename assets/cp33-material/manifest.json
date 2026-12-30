@@ -1,0 +1,221 @@
+{
+  "asset": "brick_wall_02",
+  "asset_url": "https://polyhaven.com/a/brick_wall_02",
+  "license": "CC0-1.0",
+  "creator": "Dimitrios Savva",
+  "dimensions_m": [
+    2,
+    2
+  ],
+  "modern_photo_reference": {
+    "file": "Domus_Augustana_wall.jpg",
+    "author": "Jensens",
+    "license": "PD-self",
+    "sha256": "88468efaab59c6360ba5d79f30ca5dffafce3f6a6b12d0657297f10f3122e730",
+    "use": "reference only, not pixel incorporation; modern surface aging and original paint unknown"
+  },
+  "method": "Interior brick face crops only: no joints. Mirrored tile in each axis, preserving source physical scale 2m/2048px. Derive restrained normalized color grain and displacement relative to broad source, not source soot/damage or exact quarry.",
+  "source_maps": {
+    "Diffuse": {
+      "sha256": "58c268fc076af4f8a6f645db037141ae12b6a8e045320ad4526e02e9840753ac",
+      "api_metadata": {
+        "size": 4009824,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brick_wall_02/brick_wall_02_diff_2k.jpg",
+        "md5": "f1d0eaf49c00c02b65fe04536708d4be"
+      }
+    },
+    "Displacement": {
+      "sha256": "451a0f6ef353172d20928b250df0620f365880de479cd8c4a770bb1a7c2f76b3",
+      "api_metadata": {
+        "size": 1321969,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brick_wall_02/brick_wall_02_disp_2k.jpg",
+        "md5": "1a191522deb3bc62e979ffdee2bcf907"
+      }
+    },
+    "Rough": {
+      "sha256": "1345da86696c75612ff4d76db9a6f2294376eb48c9a1579b008e43459046e97e",
+      "api_metadata": {
+        "size": 1642309,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brick_wall_02/brick_wall_02_rough_2k.jpg",
+        "md5": "978da4242e451ec5c4348b9ab901285e"
+      }
+    }
+  },
+  "crops": [
+    {
+      "crop_2048_px": [
+        796,
+        144,
+        956,
+        180
+      ],
+      "derived": {
+        "clay0-Diffuse.png": {
+          "size": [
+            320,
+            72
+          ],
+          "sha256": "6e65cef1cebaf0f76535d32dc22b8f836d66c476ea4e96fb5f138d625ca9ac2f"
+        },
+        "clay0-Displacement.png": {
+          "size": [
+            320,
+            72
+          ],
+          "sha256": "8a6503f34d919ba770bd86c61ab81d32cc0f137c3355ded016bf65bdc20f9ca9"
+        },
+        "clay0-Rough.png": {
+          "size": [
+            320,
+            72
+          ],
+          "sha256": "e3b9b4fa0ce18d49849801fd3f694ccd111300ff256c19c553a43411ffc173a4"
+        }
+      },
+      "physical_repeat_xy_m": [
+        0.3125,
+        0.0703125
+      ]
+    },
+    {
+      "crop_2048_px": [
+        1090,
+        338,
+        1266,
+        384
+      ],
+      "derived": {
+        "clay1-Diffuse.png": {
+          "size": [
+            352,
+            92
+          ],
+          "sha256": "726b9c850e357de3bb5b8cb804b7be468539339ae03c28c3a4575b6b182fa310"
+        },
+        "clay1-Displacement.png": {
+          "size": [
+            352,
+            92
+          ],
+          "sha256": "189ea10bfcb07e75472eda83597f2a47862e947a7b8bce5a3e3c53cdd1073b72"
+        },
+        "clay1-Rough.png": {
+          "size": [
+            352,
+            92
+          ],
+          "sha256": "a5852a59f987bc03d2640ea883b91acd46746eb24ca4c1ea2c56c549831f6523"
+        }
+      },
+      "physical_repeat_xy_m": [
+        0.34375,
+        0.08984375
+      ]
+    },
+    {
+      "crop_2048_px": [
+        322,
+        654,
+        486,
+        692
+      ],
+      "derived": {
+        "clay2-Diffuse.png": {
+          "size": [
+            328,
+            76
+          ],
+          "sha256": "652dd024b8883568bcd5d047c29656f46f2eb1d045dc8de3f8c056c932628c94"
+        },
+        "clay2-Displacement.png": {
+          "size": [
+            328,
+            76
+          ],
+          "sha256": "c02245d4f5ff53ee290e7f646451ec2920e7ffa44d959ffadd88632dde600fda"
+        },
+        "clay2-Rough.png": {
+          "size": [
+            328,
+            76
+          ],
+          "sha256": "3f830453d12d685edffb018ba6e8943cb650875d961810934e6eff0148dea1f9"
+        }
+      },
+      "physical_repeat_xy_m": [
+        0.3203125,
+        0.07421875
+      ]
+    },
+    {
+      "crop_2048_px": [
+        624,
+        778,
+        690,
+        808
+      ],
+      "derived": {
+        "clay3-Diffuse.png": {
+          "size": [
+            132,
+            60
+          ],
+          "sha256": "e7aa8a3d96bc66dabb73ba2163a3cf97cc2e59fa53465d4c5b6b234a2e5b3e5c"
+        },
+        "clay3-Displacement.png": {
+          "size": [
+            132,
+            60
+          ],
+          "sha256": "9acd0768208ab47728d21b23a4393b92f3f195b7a4ec6bf1e59d1bce880bf85d"
+        },
+        "clay3-Rough.png": {
+          "size": [
+            132,
+            60
+          ],
+          "sha256": "dba24f4851b8f0181945dd05285092613d71294736afa464409760d56dc2825b"
+        }
+      },
+      "physical_repeat_xy_m": [
+        0.12890625,
+        0.05859375
+      ]
+    },
+    {
+      "crop_2048_px": [
+        624,
+        140,
+        678,
+        178
+      ],
+      "derived": {
+        "clay4-Diffuse.png": {
+          "size": [
+            108,
+            76
+          ],
+          "sha256": "5df31ce92b91cd1329dd802f95614e8c52595871199713c8c687d9793ad78189"
+        },
+        "clay4-Displacement.png": {
+          "size": [
+            108,
+            76
+          ],
+          "sha256": "85020518e12d7e22daae03a4cc2a28d2011bfa4edb6510c2b7293a471ea28efb"
+        },
+        "clay4-Rough.png": {
+          "size": [
+            108,
+            76
+          ],
+          "sha256": "816d52957c5a1212d7c9f8f763953daae1ad3ca5112916aff43bff049f319379"
+        }
+      },
+      "physical_repeat_xy_m": [
+        0.10546875,
+        0.07421875
+      ]
+    }
+  ]
+}

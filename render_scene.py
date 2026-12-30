@@ -26,6 +26,7 @@ import cp22_portico as portico22
 import cp27_guides as guide27
 import cp28_gallery_wrap as wrap28
 import cp31_portico as claud31
+import cp33_clay as clay33
 
 # Fixed view from the earlier CP4 material experiment, whose raw CP3
 # baseline is independently preserved on the rejected CP4 branch.
@@ -68,6 +69,7 @@ P.add_argument("--gallery-wrap-plaster",action="store_true",help="CP28 source-qu
 P.add_argument("--claudianum-portico-pilot",action="store_true")
 P.add_argument("--claudianum-portico-detail",action="store_true")
 P.add_argument("--claudianum-masonry",action="store_true",help="CP32 source-corrected lower lintel and masonry physical relief")
+P.add_argument("--claudianum-clay",action="store_true",help="CP33 physical-scale photo-derived clay surface analogue")
 P.add_argument("--out",default="out")
 P.add_argument("--samples",default=12,type=int)
 P.add_argument("--width",default=640,type=int)
@@ -86,6 +88,7 @@ if not args.arena_cavea:
 if not args.spectator_access:
     assert args.view not in {q["name"] for q in access20.cameras()}
     CAMERAS=[q for q in CAMERAS if q["name"] not in {c["name"] for c in access20.cameras()}]
+assert not args.claudianum_clay or args.claudianum_masonry
 assert not args.claudianum_masonry or args.claudianum_portico_detail
 assert not args.claudianum_portico_detail or args.claudianum_portico_pilot
 assert not args.claudianum_portico_pilot or (args.context and args.gatti_context and args.cp8_paving and args.variant=="cp5")
@@ -155,6 +158,7 @@ finish_imgs=finish21.load_materials() if (args.finished_cavea or args.gallery_wr
 art_bundle=articulation.load_materials() if args.articulated_arcade else None
 cp8_bundle=mat8.load() if args.cp8_paving else None
 gatti_bundle=gmat.load() if args.gatti_context else None
+clay_bundle=clay33.load() if args.claudianum_clay else None
 material_images={}
 if args.variant in ("cp2","cp5"):
     root=Path(__file__).resolve().parent/'assets'
@@ -178,6 +182,7 @@ if args.context:
         material_images[name]=im
 
 def stone_material(name):
+    if args.claudianum_clay and clay33.selected(name):return clay33.make(name,clay_bundle,lambda:claud31.material(name,cp8_bundle,gatti_bundle))
     if name.startswith("claud31_"):return claud31.material(name,cp8_bundle,gatti_bundle)
     if args.gallery_wrap_plaster and name.startswith("articulated_cp28_"):return wrap28.material(name,finish_imgs)
     if args.summit_portico and name.startswith("summit_"):return portico22.material(name,finish_imgs,material_images["meta-marble-color.jpg"])
@@ -868,6 +873,10 @@ if args.claudianum_masonry:
     audit["claud31"]["source_correction_rays"]=checks32
     (out/"cp32-masonry-audit.json").write_text(json.dumps(checks32,indent=2))
     assert all(x["pass_"] for x in checks32),checks32
+if args.claudianum_clay:
+    q33=[dict(object=o.name,materials=[m.name for m in o.data.materials]) for o in bpy.data.objects if o.type=='MESH' and clay33.selected(o.name)]
+    assert len(q33)==13 and all('CP33' in x['materials'][0] for x in q33),q33
+    audit["cp33_surface_links"]=q33
 audit["camera_views"]=CAMERAS
 audit["build_seconds"]=time.monotonic()-start
 scene.render.engine='CYCLES';scene.cycles.device='CPU'
