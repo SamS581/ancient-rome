@@ -1,0 +1,506 @@
+[
+  {
+    "local_uv": [
+      1.25,
+      -16.1
+    ],
+    "expected": "claud31_floor_earth",
+    "object": "claud31_floor_earth",
+    "z_m": 0.02965705871582003,
+    "bounds_m": [
+      0.016,
+      0.034
+    ],
+    "pass_": true
+  },
+  {
+    "local_uv": [
+      1.25,
+      -7.35
+    ],
+    "expected": "claud31_floor_",
+    "object": "claud31_floor_chips",
+    "z_m": 0.0365654754638669,
+    "bounds_m": [
+      0.023,
+      0.061
+    ],
+    "pass_": true
+  },
+  {
+    "local_uv": [
+      1.25,
+      -5.1
+    ],
+    "expected": "claud31_floor_lava_",
+    "object": "claud31_floor_lava_0",
+    "z_m": 0.05044715881347628,
+    "bounds_m": [
+      0.01,
+      0.08
+    ],
+    "pass_": true
+  },
+  {
+    "local_uv": [
+      1.25,
+      -3.1
+    ],
+    "expected": "claud31_floor_lava_",
+    "object": "claud31_floor_lava_bedding",
+    "z_m": 0.024999313354491903,
+    "bounds_m": [
+      0.01,
+      0.08
+    ],
+    "pass_": true
+  },
+  {
+    "local_uv": [
+      1.25,
+      -1.35
+    ],
+    "expected": "claud31_floor",
+    "object": "claud31_floor",
+    "z_m": 0.02307479858398409,
+    "bounds_m": [
+      0.0,
+      0.032
+    ],
+    "pass_": true
+  },
+  {
+    "local_uv": [
+      1.25,
+      -6.4
+    ],
+    "expected": "claud31_floor_curb",
+    "object": "claud31_floor_curb",
+    "z_m": 0.09699981689453097,
+    "bounds_m": [
+      0.09,
+      0.1
+    ],
+    "pass_": true
+  },
+  {
+    "local_uv": [
+      7.25,
+      -16.1
+    ],
+    "expected": "claud31_floor_earth",
+    "object": "claud31_floor_earth",
+    "z_m": 0.022417716979980185,
+    "bounds_m": [
+      0.016,
+      0.034
+    ],
+    "pass_": true
+  },
+  {
+    "local_uv": [
+      7.25,
+      -7.35
+    ],
+    "expected": "claud31_floor_",
+    "object": "claud31_floor_chips",
+    "z_m": 0.03756492614746065,
+    "bounds_m": [
+      0.023,
+      0.061
+    ],
+    "pass_": true
+  },
+  {
+    "local_uv": [
+      7.25,
+      -5.1
+    ],
+    "expected": "claud31_floor_lava_",
+    "object": "claud31_floor_lava_2",
+    "z_m": 0.05061023712158175,
+    "bounds_m": [
+      0.01,
+      0.08
+    ],
+    "pass_": true
+  },
+  {
+    "local_uv": [
+      7.25,
+      -3.1
+    ],
+    "expected": "claud31_floor_lava_",
+    "object": "claud31_floor_lava_3",
+    "z_m": 0.04542606353759737,
+    "bounds_m": [
+      0.01,
+      0.08
+    ],
+    "pass_": true
+  },
+  {
+    "local_uv": [
+      7.25,
+      -1.35
+    ],
+    "expected": "claud31_floor",
+    "object": "claud31_floor",
+    "z_m": 0.026276283264159872,
+    "bounds_m": [
+      0.0,
+      0.032
+    ],
+    "pass_": true
+  },
+  {
+    "local_uv": [
+      7.25,
+      -6.4
+    ],
+    "expected": "claud31_floor_curb",
+    "object": "claud31_floor_curb",
+    "z_m": 0.09699981689453097,
+    "bounds_m": [
+      0.09,
+      0.1
+    ],
+    "pass_": true
+  },
+  {
+    "local_uv": [
+      13.5,
+      -16.1
+    ],
+    "expected": "claud31_floor_earth",
+    "object": "claud31_floor_earth",
+    "z_m": 0.024360351562499716,
+    "bounds_m": [
+      0.016,
+      0.034
+    ],
+    "pass_": true
+  },
+  {
+    "local_uv": [
+      13.5,
+      -7.35
+    ],
+    "expected": "claud31_floor_",
+    "object": "claud31_floor_chips",
+    "z_m": 0.03294055938720675,
+    "bounds_m": [
+      0.023,
+      0.061
+    ],
+    "pass_": true
+  },
+  {
+    "local_uv": [
+      13.5,
+      -5.1
+    ],
+    "expected": "claud31_floor_lava_",
+    "object": "claud31_floor_lava_0",
+    "z_m": 0.0524956512451169,
+    "bounds_m": [
+      0.01,
+      0.08
+    ],
+    "pass_": true
+  },
+  {
+    "local_uv": [
+      13.5,
+      -3.1
+    ],
+    "expected": "claud31_floor_lava_",
+    "object": "claud31_floor_lava_3",
+    "z_m": 0.04281013488769503,
+    "bounds_m": [
+      0.01,
+      0.08
+    ],
+    "pass_": true
+  },
+  {
+    "local_uv": [
+      13.5,
+      -1.35
+    ],
+    "expected": "claud31_floor",
+    "object": "claud31_floor",
+    "z_m": 0.02845161437988253,
+    "bounds_m": [
+      0.0,
+      0.032
+    ],
+    "pass_": true
+  },
+  {
+    "local_uv": [
+      13.5,
+      -6.4
+    ],
+    "expected": "claud31_floor_curb",
+    "object": "claud31_floor_curb",
+    "z_m": 0.09699981689453097,
+    "bounds_m": [
+      0.09,
+      0.1
+    ],
+    "pass_": true
+  },
+  {
+    "local_uv": [
+      19.25,
+      -16.1
+    ],
+    "expected": "claud31_floor_earth",
+    "object": "claud31_floor_earth",
+    "z_m": 0.027417831420898153,
+    "bounds_m": [
+      0.016,
+      0.034
+    ],
+    "pass_": true
+  },
+  {
+    "local_uv": [
+      19.25,
+      -7.35
+    ],
+    "expected": "claud31_floor_",
+    "object": "claud31_floor_chips",
+    "z_m": 0.03231399536132784,
+    "bounds_m": [
+      0.023,
+      0.061
+    ],
+    "pass_": true
+  },
+  {
+    "local_uv": [
+      19.25,
+      -5.1
+    ],
+    "expected": "claud31_floor_lava_",
+    "object": "claud31_floor_lava_3",
+    "z_m": 0.051940612792968466,
+    "bounds_m": [
+      0.01,
+      0.08
+    ],
+    "pass_": true
+  },
+  {
+    "local_uv": [
+      19.25,
+      -3.1
+    ],
+    "expected": "claud31_floor_lava_",
+    "object": "claud31_floor_lava_bedding",
+    "z_m": 0.024999313354491903,
+    "bounds_m": [
+      0.01,
+      0.08
+    ],
+    "pass_": true
+  },
+  {
+    "local_uv": [
+      19.25,
+      -1.35
+    ],
+    "expected": "claud31_floor",
+    "object": "claud31_floor",
+    "z_m": 0.024871520996093466,
+    "bounds_m": [
+      0.0,
+      0.032
+    ],
+    "pass_": true
+  },
+  {
+    "local_uv": [
+      19.25,
+      -6.4
+    ],
+    "expected": "claud31_floor_curb",
+    "object": "claud31_floor_curb",
+    "z_m": 0.09699981689453097,
+    "bounds_m": [
+      0.09,
+      0.1
+    ],
+    "pass_": true
+  },
+  {
+    "local_uv": [
+      27.5,
+      -16.1
+    ],
+    "expected": "claud31_floor_earth",
+    "object": "claud31_floor_earth",
+    "z_m": 0.026717834472655966,
+    "bounds_m": [
+      0.016,
+      0.034
+    ],
+    "pass_": true
+  },
+  {
+    "local_uv": [
+      27.5,
+      -7.35
+    ],
+    "expected": "claud31_floor_",
+    "object": "claud31_floor_chips",
+    "z_m": 0.03463619232177706,
+    "bounds_m": [
+      0.023,
+      0.061
+    ],
+    "pass_": true
+  },
+  {
+    "local_uv": [
+      27.5,
+      -5.1
+    ],
+    "expected": "claud31_floor_lava_",
+    "object": "claud31_floor_lava_2",
+    "z_m": 0.04943149566650362,
+    "bounds_m": [
+      0.01,
+      0.08
+    ],
+    "pass_": true
+  },
+  {
+    "local_uv": [
+      27.5,
+      -3.1
+    ],
+    "expected": "claud31_floor_lava_",
+    "object": "claud31_floor_lava_3",
+    "z_m": 0.04223220825195284,
+    "bounds_m": [
+      0.01,
+      0.08
+    ],
+    "pass_": true
+  },
+  {
+    "local_uv": [
+      27.5,
+      -1.35
+    ],
+    "expected": "claud31_floor",
+    "object": "claud31_floor",
+    "z_m": 0.028366737365722372,
+    "bounds_m": [
+      0.0,
+      0.032
+    ],
+    "pass_": true
+  },
+  {
+    "local_uv": [
+      27.5,
+      -6.4
+    ],
+    "expected": "claud31_floor_curb",
+    "object": "claud31_floor_curb",
+    "z_m": 0.09699981689453097,
+    "bounds_m": [
+      0.09,
+      0.1
+    ],
+    "pass_": true
+  },
+  {
+    "local_uv": [
+      33.0,
+      -16.1
+    ],
+    "expected": "claud31_floor_earth",
+    "object": "claud31_floor_earth",
+    "z_m": 0.02686183929443331,
+    "bounds_m": [
+      0.016,
+      0.034
+    ],
+    "pass_": true
+  },
+  {
+    "local_uv": [
+      33.0,
+      -7.35
+    ],
+    "expected": "claud31_floor_",
+    "object": "claud31_floor_chips",
+    "z_m": 0.032493286132812216,
+    "bounds_m": [
+      0.023,
+      0.061
+    ],
+    "pass_": true
+  },
+  {
+    "local_uv": [
+      33.0,
+      -5.1
+    ],
+    "expected": "claud31_floor_lava_",
+    "object": "claud31_floor_lava_0",
+    "z_m": 0.0526778030395505,
+    "bounds_m": [
+      0.01,
+      0.08
+    ],
+    "pass_": true
+  },
+  {
+    "local_uv": [
+      33.0,
+      -3.1
+    ],
+    "expected": "claud31_floor_lava_",
+    "object": "claud31_floor_lava_bedding",
+    "z_m": 0.02500026702880831,
+    "bounds_m": [
+      0.01,
+      0.08
+    ],
+    "pass_": true
+  },
+  {
+    "local_uv": [
+      33.0,
+      -1.35
+    ],
+    "expected": "claud31_floor",
+    "object": "claud31_floor",
+    "z_m": 0.022916488647460653,
+    "bounds_m": [
+      0.0,
+      0.032
+    ],
+    "pass_": true
+  },
+  {
+    "local_uv": [
+      33.0,
+      -6.4
+    ],
+    "expected": "claud31_floor_curb",
+    "object": "claud31_floor_curb",
+    "z_m": 0.09699981689453097,
+    "bounds_m": [
+      0.09,
+      0.1
+    ],
+    "pass_": true
+  }
+]
