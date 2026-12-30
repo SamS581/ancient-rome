@@ -1,0 +1,30 @@
+{
+  "source_analogue": true,
+  "nominal_pitch_m": 0.565,
+  "seed_jitter_m": 0.19,
+  "joint_m": 0.006,
+  "bevel_m": 0.005,
+  "unwarped_corridor_area_m2": 281.52,
+  "voronoi_partition_area_m2": 281.5200000000003,
+  "physical_plan_inset_area_m2": 274.9581642272231,
+  "physical_pavers": 1161,
+  "source_like_5_or_6_sides": 900,
+  "side_histogram": {
+    "3": 39,
+    "4": 73,
+    "5": 196,
+    "6": 704,
+    "7": 142,
+    "8": 7
+  },
+  "tiny_border_slivers_bedding_only": 1,
+  "nonbeveled_edge_cells": 29,
+  "median_unwarped_cell_area_m2": 0.25975342596839823,
+  "source_exact_local_pattern_claim": false,
+  "actual_route_claim": false,
+  "proposed_support_probes": 1107,
+  "proposed_cross_section_relative_steps": 984,
+  "vertices": 20925,
+  "faces": 20826,
+  "all_batches_closed_two_incidence": true
+}

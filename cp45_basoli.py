@@ -42,7 +42,7 @@ def cells():
   ss=S0+(j-2)*ROW;row=[]
   for i in range(ceil((U1-U0)/PITCH)+5):
    uu=U0+(i-2+.5*(j%2))*PITCH
-   row.append((uu+rng.uniform(-.085,.085),ss+rng.uniform(-.085,.085)))
+   row.append((uu+rng.uniform(-.19,.19),ss+rng.uniform(-.19,.19)))
   rows.append(row)
  for j,row in enumerate(rows):
   for i,(x,y) in enumerate(row):
@@ -93,7 +93,7 @@ def build_surface():
  target=(U1-U0)*(S1-S0)
  assert abs(recover-target)<1e-5,(recover,target)
  assert trim/target>.96
- audit={'source_analogue':True,'nominal_pitch_m':PITCH,'joint_m':2*JOINT,'bevel_m':BEVEL,
+ audit={'source_analogue':True,'nominal_pitch_m':PITCH,'seed_jitter_m':.19,'joint_m':2*JOINT,'bevel_m':BEVEL,
  'unwarped_corridor_area_m2':target,'voronoi_partition_area_m2':recover,'physical_plan_inset_area_m2':trim,
  'physical_pavers':len(sizes),'source_like_5_or_6_sides':sides[5]+sides[6],'side_histogram':dict(sides),
  'tiny_border_slivers_bedding_only':small,'nonbeveled_edge_cells':infill,

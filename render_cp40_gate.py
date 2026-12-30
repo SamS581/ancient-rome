@@ -10,10 +10,10 @@ import cp11_gatti_materials as gm
 from math import sqrt,radians
 p=argparse.ArgumentParser()
 p.add_argument('--out',required=True);p.add_argument('--view',choices=q.CAMERAS,default='dol40-east')
-p.add_argument('--neronian-clay-palette',action='store_true');p.add_argument('--clivus-context',action='store_true');p.add_argument('--continuous-masonry',action='store_true');p.add_argument('--simplified',action='store_true');p.add_argument('--samples',type=int,default=24)
+p.add_argument('--close-fit-basoli',action='store_true');p.add_argument('--neronian-clay-palette',action='store_true');p.add_argument('--clivus-context',action='store_true');p.add_argument('--continuous-masonry',action='store_true');p.add_argument('--simplified',action='store_true');p.add_argument('--samples',type=int,default=24)
 p.add_argument('--width',type=int,default=640);p.add_argument('--height',type=int,default=480)
 p.add_argument('--threads',type=int,default=1);p.add_argument('--audit-only',action='store_true')
-a=p.parse_args(sys.argv[sys.argv.index('--')+1:]);assert not a.neronian_clay_palette or (a.continuous_masonry and a.clivus_context);out=Path(a.out);out.mkdir(parents=True,exist_ok=True)
+a=p.parse_args(sys.argv[sys.argv.index('--')+1:]);assert not a.neronian_clay_palette or (a.continuous_masonry and a.clivus_context);assert not a.close_fit_basoli or (a.neronian_clay_palette and a.clivus_context);out=Path(a.out);out.mkdir(parents=True,exist_ok=True)
 bpy.ops.object.select_all(action='SELECT');bpy.ops.object.delete(use_global=False)
 if a.continuous_masonry:
  assert not a.simplified
@@ -32,7 +32,10 @@ if a.continuous_masonry:
   hashes=json.loads((Path(__file__).resolve().parent/'proof/cp44-candidate/prior-exact-meshes.json').read_text())
   actual={k:clivus.exact_mesh_sha(v) for k,v in meshes.items()}
   assert actual==hashes
-  audit['cp44_material_only']={'all_previous_mesh_sha256':actual,'palette':palette.PALETTES,'mortar':palette.MORTAR,'ancient_rgb_claim':False,'geometry_unchanged':True}
+  audit['cp44_material_only']={'all_previous_mesh_sha256':actual,'palette':palette.PALETTES,'mortar':palette.MORTAR,'ancient_rgb_claim':False,'geometry_unchanged':not a.close_fit_basoli}
+  if a.close_fit_basoli:
+   import cp45_basoli as basoli
+   meshes,audit=basoli.replace(meshes,audit,hashes)
 else:
  assert not a.clivus_context
  meshes,audit=q.build(not a.simplified)
@@ -134,15 +137,27 @@ if a.clivus_context:
  check('cp42_intentional_outer_face_occlusion',bool(h==occlusion_oracle['expected_mesh_name'] and err<=occlusion_oracle['physical_tolerance_m']),
        origin=occlusion_oracle['origin'],direction=occlusion_oracle['direction'],actual=h,expected=occlusion_oracle['expected_mesh_name'],modeled_error_m=err)
  audit['old_exact_mesh_sha256']=actual_old_hashes
+ legacy_n=len(checks)-1
+ expected_occlusion=checks[-1]
+if a.close_fit_basoli:
+ previous=None
+ for x,y,z,u,st in basoli.probes():
+  h,l=ray((x,y,z+1.65),(0,0,-1),2.4)
+  err=abs(l[2]-z) if l else 100.
+  check('cp45_dense_road_support',bool(h and h.startswith('dol40_road') and err<=.035),u=u,s=st,actual=h,modeled_error_m=err)
+  if previous and abs(previous[0]-st)<1e-9:
+   observed=abs((l[2]-z)-previous[1]) if l else 100.
+   check('cp45_cross_section_relative_step',observed<=.035,u=u,s=st,relative_modeled_step_m=observed)
+  previous=(st,l[2]-z) if l else None
 audit['physical_checks']=checks;audit['passed']=sum(t['pass_'] for t in checks);audit['total']=len(checks);audit['camera_views']=q.CAMERAS
 (out/'physical-audit.json').write_text(json.dumps(audit,indent=2))
 fail=[t for t in checks if not t['pass_']]
 if a.clivus_context:
  # Original 186 gates retained (185/186 legacy), plus separately qualified
  # modeled intentional occlusion classification. No tolerance change.
- audit['legacy_gates_passed']=sum(t['pass_'] for t in checks[:-1]);audit['legacy_gates_total']=len(checks)-1
+ audit['legacy_gates_passed']=sum(t['pass_'] for t in checks[:legacy_n]);audit['legacy_gates_total']=legacy_n
  audit['qualified_gates_passed']=audit['passed'];audit['qualified_gates_total']=audit['total']-1
- qualified=(len(fail)==1 and fail[0]['kind']=='continuous_outer_face' and list(fail[0]['origin'])==occlusion_oracle['origin'] and checks[-1]['pass_'])
+ qualified=(len(fail)==1 and fail[0]['kind']=='continuous_outer_face' and list(fail[0]['origin'])==occlusion_oracle['origin'] and expected_occlusion['pass_'])
  audit['qualified_source_occlusion_gate_passed']=bool(qualified)
  (out/'physical-audit.json').write_text(json.dumps(audit,indent=2))
  if not qualified:raise RuntimeError('physical gate fail '+str(fail))
