@@ -1,0 +1,77 @@
+{
+  "format": "concatenate part-* in order then unzip",
+  "zip_sha256": "760dea825e68564bbbc69f5b85b7050de5a7ca2784a407b7a45e9f2eafd5a5e4",
+  "zip_bytes": 10483543,
+  "parts": [
+    {
+      "name": "part-00",
+      "bytes": 750000,
+      "sha256": "73938cd921c54b99a5a8d968d6ef123545f2ab1f3e50cf695acee4518b431a02"
+    },
+    {
+      "name": "part-01",
+      "bytes": 750000,
+      "sha256": "bee809ee920d566b57bf29e3b619e5c3bccd5b9df324d19c80b23c494a8bf382"
+    },
+    {
+      "name": "part-02",
+      "bytes": 750000,
+      "sha256": "2c243b10c2434066e675f1efd21053e279ebadd9dbfcfd0a4e9e38e1d4877aa6"
+    },
+    {
+      "name": "part-03",
+      "bytes": 750000,
+      "sha256": "362f85dc90995466afa9a779625cd3fc34d82baa33c3fae5d3891a38337dff80"
+    },
+    {
+      "name": "part-04",
+      "bytes": 750000,
+      "sha256": "d4013f1601ffc9ebee09afd9575808a958c363c7568d7a0d9fc2b17b71bde47f"
+    },
+    {
+      "name": "part-05",
+      "bytes": 750000,
+      "sha256": "8bad54112fdce2b9b9913f28c3e1f85867b4f01e0644df92b357606a51610932"
+    },
+    {
+      "name": "part-06",
+      "bytes": 750000,
+      "sha256": "3665ad52b7b168b7cd6cc6509d230fb46a2208647741f5bc605f8ce5cb00b4a7"
+    },
+    {
+      "name": "part-07",
+      "bytes": 750000,
+      "sha256": "0bcbaf06a5033fb837ab71c0c2576c70b1aa1d98898e9844cfc3472d595dcc55"
+    },
+    {
+      "name": "part-08",
+      "bytes": 750000,
+      "sha256": "3dc7ade086ce43197867be8a7df7c1a9e9d03468c5c0ec6801fd56e960768182"
+    },
+    {
+      "name": "part-09",
+      "bytes": 750000,
+      "sha256": "8c4d3eb9fcec424ba82bffe1ecfcf58b2f0d6ad28405093b6f15394b94ea4548"
+    },
+    {
+      "name": "part-10",
+      "bytes": 750000,
+      "sha256": "1e771e875e54daa0217d41036e7ec226df99d1f6d5430b77135cdfeb73329910"
+    },
+    {
+      "name": "part-11",
+      "bytes": 750000,
+      "sha256": "a7962e071d9d73cf962214ca8b869d6629fda87299b2e55b0790146e6613b459"
+    },
+    {
+      "name": "part-12",
+      "bytes": 750000,
+      "sha256": "28a99d635e48669bbd905a3f04211fc298696084f701df3d1ba1ad69a0594fb1"
+    },
+    {
+      "name": "part-13",
+      "bytes": 733543,
+      "sha256": "d78600dc425e04a67fcf568ca0da0a2bd00382d2ced6b23e5d34cf668dbbc2a9"
+    }
+  ]
+}

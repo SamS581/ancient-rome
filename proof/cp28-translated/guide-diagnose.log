@@ -1,0 +1,61 @@
+{
+  "raw-linear": {
+    "exr_sha256": "553a688780d793afad13d4c2cbc883410e63cc2103b8b450d21021059f719d15",
+    "original_colorspace": "Linear Rec.709",
+    "sampled_as": "Non-Color",
+    "dimensions": [
+      640,
+      480
+    ],
+    "finite": true,
+    "min": 0.0,
+    "max": 2.0158309936523438
+  },
+  "albedo-linear": {
+    "exr_sha256": "87bb64b1d510af16f42565bf41d2bcb7e73388a12a7e7d85cf3ab2b00732e29e",
+    "original_colorspace": "Linear Rec.709",
+    "sampled_as": "Non-Color",
+    "dimensions": [
+      640,
+      480
+    ],
+    "finite": true,
+    "min": 0.05154857784509659,
+    "max": 2.0158309936523438,
+    "pixels_over_1_05": 16188,
+    "fraction": 0.0526953125,
+    "top_left_bbox": [
+      563,
+      1,
+      639,
+      291
+    ],
+    "invalid_max_per_channel": [
+      1.6348499059677124,
+      1.909580945968628,
+      2.0158309936523438
+    ],
+    "minimum_inside_guide": 0.05154857784509659,
+    "max_pixel_top_left_rgb": [
+      574,
+      234,
+      2
+    ],
+    "strict_gate_passed": false
+  },
+  "normal-linear": {
+    "exr_sha256": "ee959f32468c096928fdf13ed5c068bce64b93feacd70a8c2f4d69bf85f15e1a",
+    "original_colorspace": "Linear Rec.709",
+    "sampled_as": "Non-Color",
+    "dimensions": [
+      640,
+      480
+    ],
+    "finite": true,
+    "min": -0.9991878867149353,
+    "max": 0.9957054853439331
+  }
+}
+Blender 4.3.2
+
+Blender quit
