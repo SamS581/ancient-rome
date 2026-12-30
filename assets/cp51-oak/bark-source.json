@@ -1,0 +1,60 @@
+{
+  "provider": "Poly Haven",
+  "artist": "Charlotte Baglioni",
+  "asset": "jolcham_oak_bark_01",
+  "source": "https://polyhaven.com/a/jolcham_oak_bark_01",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "physical_extent_m": [
+    1.0,
+    2.0
+  ],
+  "analog_only": "Different oak species, not site specific holm-oak bark; no actual 95 CE tree claim",
+  "maps": {
+    "Diffuse": {
+      "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/jolcham_oak_bark_01/jolcham_oak_bark_01_diff_1k.jpg",
+      "original_sha256": "08c26b3ea38718dfc3902d0889ac06e2ce0ae9cddb31d8988723eee1780a71c8",
+      "original_md5": "a74acddb27c17674d94498c1be7f0495",
+      "original_size": [
+        1024,
+        2048
+      ],
+      "derived_size": [
+        512,
+        1024
+      ],
+      "derived_sha256": "0033cebc9a2c03919d70425bd8092c25adc989769a438608f0a68995e169d412",
+      "path": "Diffuse-half.jpg"
+    },
+    "Rough": {
+      "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/jolcham_oak_bark_01/jolcham_oak_bark_01_rough_1k.jpg",
+      "original_sha256": "070f859c0c86dbb9d75d53cb885e07e9c3d8a0385fe82ab1c3083032aff7f31a",
+      "original_md5": "24680673158b325898d67ded4116c5f5",
+      "original_size": [
+        1024,
+        2048
+      ],
+      "derived_size": [
+        512,
+        1024
+      ],
+      "derived_sha256": "0f0710c4f773d5d6c7e19d8a89bb7238579ed124871ec2383350886a7229b250",
+      "path": "Rough-half.jpg"
+    },
+    "Displacement": {
+      "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/jolcham_oak_bark_01/jolcham_oak_bark_01_disp_1k.jpg",
+      "original_sha256": "adea055f5164422197c73f98fb26ad5761d8e2eb9db67fb8210ec334cdc2f0cb",
+      "original_md5": "dc3a2b176ed98286cb8e603370632f68",
+      "original_size": [
+        1024,
+        2048
+      ],
+      "derived_size": [
+        512,
+        1024
+      ],
+      "derived_sha256": "12fa477176da026f70c35badcedf151bb5aaafb2fdb4a1950d8f420777e82e32",
+      "path": "Displacement-half.jpg"
+    }
+  }
+}

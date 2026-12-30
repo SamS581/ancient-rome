@@ -1,0 +1,16 @@
+{
+  "source": "https://commons.wikimedia.org/wiki/File:Quercus_ilex_(5).jpg",
+  "source_preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Quercus_ilex_(5).jpg/960px-Quercus_ilex_(5).jpg",
+  "author": "Homoarborea",
+  "date": "2025-06-13",
+  "license": "CC0-1.0",
+  "crop": [
+    438,
+    284,
+    488,
+    382
+  ],
+  "method": "Crop actual uninterrupted upper leaf interior, normalize low-frequency luminance, no photographic silhouette; uncalibrated natural surface analog only",
+  "source_sha256": "12d7d08f1eaf7c625b757540b730b3f844b298b39b0f77bdc9892812c6c7b63e",
+  "derived_sha256": "31d990c06079970105be65af90d0783b65abf901cc8f898949e179b301642100"
+}
