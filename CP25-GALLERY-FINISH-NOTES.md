@@ -58,3 +58,15 @@ CP16 raw `annular-north-eye` and, if first is meaningful,
 geometry beyond bounded finish. Baseline SHA256s archived. No
 actual CP25 rendered yet. CP22 optional arena and previous CP16
 flags remain unchanged.
+
+## First actual matched view
+All earlier CP16 physical audits and exact eye-height camera/render
+parameters match. All 48 lower finish, 48 upper finish and 48 retained
+exposed stone pilaster intersections pass. The 640×480 eight-sample
+raw candidate completed in 46.73s against the archived 61.97s exact
+CP16 raw. The darker red-white finish appears visibly, but in this
+view the individual fields read as abrupt isolated rectangular
+patches rather than a coherent ancient circulation finish. The overall
+scene remains very noisy and not convincingly more lifelike. The
+translated candidate has not been rendered; the actual first matched
+comparison is preserved without a claim of greater realism.

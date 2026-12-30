@@ -1,0 +1,55 @@
+{
+  "selected": false,
+  "matched_cp16_camera_render_and_previous_physical_checks": true,
+  "new_checks": {
+    "red_finish_hits": 48,
+    "ivory_finish_hits": 48,
+    "exposed_original_pilasters": 48
+  },
+  "actual_render": {
+    "view": "annular-north-eye",
+    "resolution": [
+      640,
+      480
+    ],
+    "samples": 8,
+    "denoised": false,
+    "seconds": 46.72784021100006,
+    "exposure": 0.65,
+    "sun_energy": 2.8,
+    "world_strength": 0.4,
+    "sun_elevation": 28.0,
+    "sun_azimuth": 65.0,
+    "light_transport": {
+      "max_bounces": 6,
+      "diffuse_bounces": 4
+    },
+    "supplementary_denoised_preview": false
+  },
+  "archived_cp16_baseline": {
+    "view": "annular-north-eye",
+    "resolution": [
+      640,
+      480
+    ],
+    "samples": 8,
+    "denoised": false,
+    "seconds": 61.97056352799973,
+    "exposure": 0.65,
+    "sun_energy": 2.8,
+    "world_strength": 0.4,
+    "sun_elevation": 28.0,
+    "sun_azimuth": 65.0,
+    "light_transport": {
+      "max_bounces": 6,
+      "diffuse_bounces": 4
+    },
+    "supplementary_denoised_preview": false
+  },
+  "raw_sha256": {
+    "out/cp25/annular-north-eye.png": "827656d257ca06675d9683b91684f3b69cb369523e947c6ca1d2f6284b49d39d",
+    "proof/cp16-candidate/annular-north-eye.png": "cf50e9983cd55f10a7a36ceee5c2ed540a9ef4b849ed7d866b09ab5ed978feaa"
+  },
+  "translated_actual_not_rendered": true,
+  "decision": "The source-informed broad material option adds red fields and ivory plaster over actual pier wall surfaces while preserving projecting stone pilasters. Actual view exposes discontinuous isolated rectangular fields and little broad realism gain; severe sample noise remains. No selection based on physically sound but aesthetically weak first view."
+}
