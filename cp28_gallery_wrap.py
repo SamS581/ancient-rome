@@ -31,16 +31,19 @@ def build():
     area+=(hi-lo)*(z1-z0)
    # Continue lower dado over actual projecting pilaster's face and
    # real side returns. Upper shaft and spring-level stone mouldings
-   # stay exposed; actual matching front projection preserved.
+   # stay exposed; actual matching front projection preserved. The
+   # CP15 core is ±.390m, wider than CP16 face courses ±.374m.
+   # Finish encloses the core edge and connects continuously with
+   # the front; earlier ±.378m treatment was buried in the core.
    pil=lambda u,z,t:g.map_oval(s+u,d+sign*(.14+t),z)
-   b.block(pil,-.378,.378,.269,DADO,BED,FINISH,'articulated_cp28_red',0.,0.)
+   b.block(pil,-.414,.414,.269,DADO,BED,FINISH,'articulated_cp28_red',0.,0.)
    b.count['wrapped_lower_pilaster_fronts']+=1
    for side in (-1,1):
-    cheek=lambda u,z,t:g.map_oval(s+side*(.374+t),d+sign*u,z)
-    b.block(cheek,FINISH-.005,.14+FINISH,.269,DADO,-.013,.004,'articulated_cp28_red',0.,0.)
+    cheek=lambda u,z,t:g.map_oval(s+side*(.390+t),d+sign*u,z)
+    b.block(cheek,FINISH-.005,.14+FINISH,.269,DADO,-.001,.023,'articulated_cp28_red',0.,0.)
     b.count['wrapped_lower_pilaster_cheeks']+=1
     add_probe('pilaster_cheek',s,d,.60,s+side*.56,d+sign*.132,s+side*.22,d+sign*.132,'articulated_cp28_red')
-   area+=(.756+2*.14)*(DADO-.269)
+   area+=(.828+2*.14)*(DADO-.269)
    for z,k in ((.60,'red'),(2.25,'ivory')):
     assert lo<.72<hi
     add_probe('background_'+k,s,d,z,s+.72,d+sign*.8,s+.72,d-sign*.04,'articulated_cp28_'+k)

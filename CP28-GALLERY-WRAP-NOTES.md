@@ -53,3 +53,6 @@ Evaluate matched raw and filtered proof, not a new photorealism
 or reconstructed detail claim. If first view is a meaningful
 visual result, independently translated actual only later after
 approval. No actual CP28 yet.
+
+## Physical correction before any image
+First actual run stopped before render: 324/420 hits passed; all 96 side cheeks were concealed by original CP15 core (survey_new_travertine_*). CP15 shaft is ±0.390m, CP16 face blocks only ±0.374m. Corrected side-coat interval is 0.389–0.413m, front widened to ±0.414m so overlay wraps the original stone rather than being buried. Side and front physically overlap at the face edge. No changes to predeclared probes, tolerances, other architecture, or pigment. Original failed invocation log archived. No corrected actual as yet.
