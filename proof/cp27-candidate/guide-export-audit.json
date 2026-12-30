@@ -1,0 +1,52 @@
+{
+  "guides_actual_linear": true,
+  "source_sockets": {
+    "raw-linear": "Image",
+    "albedo-linear": "Denoising Albedo",
+    "normal-linear": "Denoising Normal"
+  },
+  "width": 640,
+  "height": 480,
+  "files": {
+    "raw-linear": {
+      "exr_name": "raw-linear-0001.exr",
+      "exr_sha256": "268e60f5cf3feea4c20731e153350bc440e44d8b435904ce658e89e8b17fe6de",
+      "pfm_name": "raw-linear.pfm",
+      "pfm_sha256": "26acf637e78a74baab95ef34171fd00a2905269109e6bdd49a4a09066680d164",
+      "pfm_bytes": 3686416,
+      "exr_loaded_colorspace": "Linear Rec.709",
+      "actual_min": 0.0,
+      "actual_max": 1.5814661979675293,
+      "actual_mean": 0.11670240014791489,
+      "actual_std": 0.1449010968208313,
+      "orientation": "Blender bottom-up rows, PFM bottom-up little-endian"
+    },
+    "albedo-linear": {
+      "exr_name": "albedo-linear-0001.exr",
+      "exr_sha256": "c22f031044510d48131e81af8d9b84690a2c0b9824a81aed7a62e60f1661736a",
+      "pfm_name": "albedo-linear.pfm",
+      "pfm_sha256": "6b7fa712ad95504314067037462035bbd48a9dcf835b1b58656ee7ca58fe81a4",
+      "pfm_bytes": 3686416,
+      "exr_loaded_colorspace": "Linear Rec.709",
+      "actual_min": 0.06937596201896667,
+      "actual_max": 0.7495906949043274,
+      "actual_mean": 0.5021796226501465,
+      "actual_std": 0.10827771574258804,
+      "orientation": "Blender bottom-up rows, PFM bottom-up little-endian"
+    },
+    "normal-linear": {
+      "exr_name": "normal-linear-0001.exr",
+      "exr_sha256": "f84947284fdc12d1bd73c3ae6fbc507865f4a2b7f46380710a62d662aa5976b6",
+      "pfm_name": "normal-linear.pfm",
+      "pfm_sha256": "1fe67cd30121857ee65f7438c215aa9ffccec0ed358c8b9402cfb60bc1b05352",
+      "pfm_bytes": 3686416,
+      "exr_loaded_colorspace": "Linear Rec.709",
+      "actual_min": -0.9999598264694214,
+      "actual_max": 0.9973512291908264,
+      "actual_mean": -0.12131345272064209,
+      "actual_std": 0.5533477067947388,
+      "orientation": "Blender bottom-up rows, PFM bottom-up little-endian"
+    }
+  },
+  "OIDN_not_run_in_Blender": true
+}
