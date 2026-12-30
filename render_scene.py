@@ -23,6 +23,7 @@ import cp17_cavea as cavea
 import cp20_access as access20
 import cp21_finish as finish21
 import cp22_portico as portico22
+import cp24_stucco as stucco24
 
 # Fixed view from the earlier CP4 material experiment, whose raw CP3
 # baseline is independently preserved on the rejected CP4 branch.
@@ -30,7 +31,7 @@ CP5_NEAR={'name':'stone-terrace-detail','position':g.walk_point(44.70*g.PITCH,5.
           'look_at':g.map_oval(45.55*g.PITCH,0,3.4),'fov':76}
 CAMERAS=g.camera_targets()+ctx.cameras()+[CP5_NEAR,
     {'name':'cornice-upward','position':g.walk_point(45.0*g.PITCH,4.8),
-     'look_at':g.map_oval(45.50*g.PITCH,0,8.7),'fov':75}]+paving8.cameras()+gatti.cameras()+north.cameras()+survey.cameras()+cavea.cameras()+access20.cameras()
+     'look_at':g.map_oval(45.50*g.PITCH,0,8.7),'fov':75}]+paving8.cameras()+gatti.cameras()+north.cameras()+survey.cameras()+cavea.cameras()+access20.cameras()+stucco24.cameras()
 
 P=argparse.ArgumentParser()
 P.add_argument("--render",action="store_true")
@@ -60,6 +61,9 @@ P.add_argument("--spectator-access",action="store_true",help="CP20 bounded sourc
 P.add_argument("--spectator-view",action="store_true",help="Render additional new supported spectator eye viewpoint")
 P.add_argument("--finished-cavea",action="store_true",help="CP21 source-informed marble panel and circulation finish pilot")
 P.add_argument("--summit-portico",action="store_true",help="CP22 bounded inferred upper colonnade and timber gallery")
+P.add_argument("--source-stucco",action="store_true",help="CP24 source-informed physical relief in documented northern portal")
+P.add_argument("--compare-stucco",action="store_true",help="Hide only CP24 relief for exact matched actual baseline")
+P.add_argument("--stucco-second-view",action="store_true",help="Actual translated source-stucco eye view")
 P.add_argument("--out",default="out")
 P.add_argument("--samples",default=12,type=int)
 P.add_argument("--width",default=640,type=int)
@@ -82,6 +86,12 @@ assert not args.spectator_access or args.arena_cavea
 assert not args.spectator_view or (args.spectator_access and args.render)
 assert not args.finished_cavea or args.spectator_access
 assert not args.summit_portico or args.finished_cavea
+assert not args.source_stucco or args.articulated_arcade
+assert not args.compare_stucco or (args.source_stucco and args.render)
+assert not args.stucco_second_view or (args.source_stucco and args.render)
+if not args.source_stucco and args.view not in {q["name"] for q in stucco24.cameras()}:
+    CAMERAS=[q for q in CAMERAS if q["name"] not in {c["name"] for c in stucco24.cameras()}]
+if args.view in {q["name"] for q in stucco24.cameras()}:assert args.articulated_arcade
 out=Path(args.out);out.mkdir(parents=True,exist_ok=True)
 assert not args.context or args.variant in ("cp2","cp5")
 assert not args.compare_context or (args.context and args.render)
@@ -164,6 +174,7 @@ if args.context:
         material_images[name]=im
 
 def stone_material(name):
+    if args.source_stucco and name.startswith("cp24_"):return stucco24.material(name,cp8_bundle,material_images["meta-marble-color.jpg"])
     if args.summit_portico and name.startswith("summit_"):return portico22.material(name,finish_imgs,material_images["meta-marble-color.jpg"])
     if args.finished_cavea and name.startswith(("cavea_marble_","cavea_plaster_")):return finish21.make_material(name,finish_imgs,material_images["meta-marble-color.jpg"])
     if name.startswith(("arena_","cavea_")):return cavea.make_material(name,cavea_imgs,material_images["meta-marble-color.jpg"])
@@ -342,6 +353,11 @@ if args.summit_portico:
     for name,b in pb.items():model.mesh[name].indexed(b.v,b.f)
     audit["summit_portico"]=pa
     del pb
+if args.source_stucco:
+    tb,ta=stucco24.build()
+    for name,b in tb.items():model.mesh[name].indexed(b.v,b.f)
+    audit["source_stucco"]=ta
+    del tb
 if args.cp8_paving:
     cp8_batches,cp8_audit=paving8.build()
     assert set(cp8_batches)=={k for k in model.mesh if k.startswith("paving_")}
@@ -783,6 +799,22 @@ if args.summit_portico:
             else:fails.append(("timber",i,j,obj.name if hit else None,float(loc.z) if hit else None))
     audit["summit_portico"]["actual_physical_checks"]=checks
     assert not fails and list(checks.values())==[80,80,80,320,80],(checks,fails)
+if args.source_stucco:
+    q=audit["source_stucco"];hits=0;fails=[];eyes=[]
+    # Independently predeclared centers of true physical egg and boss
+    # domes; ray follows arch radial vector through actual relief.
+    for i,(t,d,pro) in enumerate(q["predeclared_actual_vault_probes"]):
+        def su(p):return g.map_oval(north.S+(stucco24.R-p)*math.cos(t),d,north.SPR+(stucco24.R-p)*math.sin(t))
+        hit,loc,_,_,obj,_=ray(su(pro+.20),su(-.04))
+        expected=Vector(su(pro))
+        if hit and obj.name.startswith("cp24_stucco") and (loc-expected).length<.025:hits+=1
+        else:fails.append((i,obj.name if hit else None,float((loc-expected).length) if hit else None))
+    assert hits==68 and not fails,(hits,fails)
+    for c in stucco24.cameras():
+        x,y,z=c["position"];hit,loc,*_=ray((x,y,z),(x,y,-.15))
+        assert hit and 1.60<=z-loc.z<=1.70,(c["name"],hit,z-loc.z if hit else None)
+        eyes.append({"name":c["name"],"eye_height_m":z-loc.z})
+    q.update(actual_vault_relief_hits=hits,actual_supported_eye_heights=eyes)
 # Diagnose actual camera-visible bowl surfaces and direct sunlight,
 # independently of the visual selection. No shader/display changes.
 if args.arena_cavea:
@@ -970,6 +1002,26 @@ if args.annular_second_view:
     scene.render.filepath=str((out/"annular-north-translated.png").resolve())
     t=time.monotonic();bpy.ops.render.render(write_still=True)
     audit["survey_translated_render"]=dict(audit["render"],view="annular-north-translated",seconds=time.monotonic()-t)
+    (out/"physical-audit.json").write_text(json.dumps(audit,indent=2))
+    scene.camera=bpy.data.objects[args.view]
+if args.compare_stucco:
+    hidden=[]
+    for ob in coll.objects:
+        if ob.name.startswith("cp24_"):ob.hide_render=True;hidden.append(ob.name)
+    assert len(hidden)==len(audit["source_stucco"]["mesh_stats"])
+    bpy.context.view_layer.update()
+    preview_name(args.view+"-cp16-baseline")
+    scene.render.filepath=str((out/(args.view+"-cp16-baseline.png")).resolve())
+    t=time.monotonic();bpy.ops.render.render(write_still=True)
+    (out/"stucco-baseline-audit.json").write_text(json.dumps({"camera":next(q for q in CAMERAS if q["name"]==args.view),"render":dict(audit["render"],seconds=time.monotonic()-t),"hidden_independent_relief_batches":hidden},indent=2))
+    for name in hidden:bpy.data.objects[name].hide_render=False
+    bpy.context.view_layer.update()
+if args.stucco_second_view:
+    scene.camera=bpy.data.objects["north-stucco-translated"]
+    preview_name("north-stucco-translated")
+    scene.render.filepath=str((out/"north-stucco-translated.png").resolve())
+    t=time.monotonic();bpy.ops.render.render(write_still=True)
+    audit["stucco_translated_render"]=dict(audit["render"],view="north-stucco-translated",seconds=time.monotonic()-t)
     (out/"physical-audit.json").write_text(json.dumps(audit,indent=2))
     scene.camera=bpy.data.objects[args.view]
 if args.compare_context:
