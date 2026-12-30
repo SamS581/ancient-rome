@@ -1,0 +1,22 @@
+{
+  "candidate_baseline_same_settings": true,
+  "translation_m": 1.9999999931534775,
+  "geometry_same": true,
+  "same_light_samples": true,
+  "19_physical_gates_both": true,
+  "camera_support_analytic": [
+    {
+      "u": 8.0,
+      "slab_top_m": 0.025,
+      "eye_clearance_m": 1.625
+    },
+    {
+      "u": 10.0,
+      "slab_top_m": 0.025,
+      "eye_clearance_m": 1.625
+    }
+  ],
+  "translated_baseline_rendered": false,
+  "translated_seconds": 22.91431203400134,
+  "scope": "optional source-informed isolated hero frontage, no connected route, original repeated infill and pigment unknown"
+}
