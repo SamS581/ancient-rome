@@ -1,0 +1,184 @@
+{
+  "method": "fixed-camera actual native compositor denoise; image-space proxy only",
+  "resolution": [
+    640,
+    480
+  ],
+  "source_hashes": {
+    "archived_8sample_raw": "cf50e9983cd55f10a7a36ceee5c2ed540a9ef4b849ed7d866b09ab5ed978feaa",
+    "new_16sample_raw": "c4b30937f966f2ff6fce8b53bfcdb7d860a1a9f869f3d0d2f0885996a45df18a",
+    "native_denoised_same_16sample_render": "6316ee6575caeae7c46de86acf09e4e5f18c00af356aa2cd90ab0059acea1059"
+  },
+  "predeclared_flat_patch_boxes": {
+    "floor_patch": [
+      220,
+      425,
+      315,
+      470
+    ],
+    "ceiling_patch": [
+      220,
+      55,
+      285,
+      87
+    ],
+    "shadow_stone_patch": [
+      12,
+      227,
+      64,
+      285
+    ]
+  },
+  "predeclared_vertical_edge_boxes": {
+    "right_bright_pier_dark_boundary": [
+      430,
+      220,
+      475,
+      330
+    ],
+    "same_pier_open_side": [
+      355,
+      220,
+      408,
+      330
+    ]
+  },
+  "surface_highpass_proxy": {
+    "archived_8sample_raw": {
+      "floor_patch": {
+        "mean_absolute_highpass": 0.11241670964338953,
+        "rms_highpass": 0.1425397759958302,
+        "mean_luma": 0.361913739250086
+      },
+      "ceiling_patch": {
+        "mean_absolute_highpass": 0.10624802224736049,
+        "rms_highpass": 0.13349242721766308,
+        "mean_luma": 0.3383438080693816
+      },
+      "shadow_stone_patch": {
+        "mean_absolute_highpass": 0.12110370052530296,
+        "rms_highpass": 0.14931266838236593,
+        "mean_luma": 0.18625560695896393
+      }
+    },
+    "new_16sample_raw": {
+      "floor_patch": {
+        "mean_absolute_highpass": 0.08027458098841875,
+        "rms_highpass": 0.09893210585055852,
+        "mean_luma": 0.3868960842105263
+      },
+      "ceiling_patch": {
+        "mean_absolute_highpass": 0.07316135859728506,
+        "rms_highpass": 0.09095920181698612,
+        "mean_luma": 0.35693357202111614
+      },
+      "shadow_stone_patch": {
+        "mean_absolute_highpass": 0.09789878010089978,
+        "rms_highpass": 0.12115185401008757,
+        "mean_luma": 0.20291649581317936
+      }
+    },
+    "native_denoised_same_16sample_render": {
+      "floor_patch": {
+        "mean_absolute_highpass": 0.08027458098841875,
+        "rms_highpass": 0.09893210585055852,
+        "mean_luma": 0.3868960842105263
+      },
+      "ceiling_patch": {
+        "mean_absolute_highpass": 0.07316135859728506,
+        "rms_highpass": 0.09095920181698612,
+        "mean_luma": 0.35693357202111614
+      },
+      "shadow_stone_patch": {
+        "mean_absolute_highpass": 0.09789878010089978,
+        "rms_highpass": 0.12115185401008757,
+        "mean_luma": 0.20291649581317936
+      }
+    }
+  },
+  "edge_statistics": {
+    "archived_8sample_raw": {
+      "right_bright_pier_dark_boundary": {
+        "edge_x_px": 450.5,
+        "gradient_magnitude": 0.09523268449197891
+      },
+      "same_pier_open_side": {
+        "edge_x_px": 378.5,
+        "gradient_magnitude": 0.09827570766488408
+      }
+    },
+    "new_16sample_raw": {
+      "right_bright_pier_dark_boundary": {
+        "edge_x_px": 450.5,
+        "gradient_magnitude": 0.09331904456327972
+      },
+      "same_pier_open_side": {
+        "edge_x_px": 378.5,
+        "gradient_magnitude": 0.08917658467023143
+      }
+    },
+    "native_denoised_same_16sample_render": {
+      "right_bright_pier_dark_boundary": {
+        "edge_x_px": 450.5,
+        "gradient_magnitude": 0.09331904456327972
+      },
+      "same_pier_open_side": {
+        "edge_x_px": 378.5,
+        "gradient_magnitude": 0.08917658467023143
+      }
+    }
+  },
+  "no_photo_accuracy_claim": true,
+  "new_geometry_claim": false,
+  "same_render_edge_difference": {
+    "right_bright_pier_dark_boundary": {
+      "position_delta_px": 0.0,
+      "gradient_ratio": 1.0
+    },
+    "same_pier_open_side": {
+      "position_delta_px": 0.0,
+      "gradient_ratio": 1.0
+    }
+  },
+  "actual_rgb_comparison": {
+    "different_channels": 0,
+    "mean_absolute_rgb_difference": 0.0,
+    "failed_native_compositor_denoise_passthrough": true
+  },
+  "native_denoise_capability": {
+    "cycles_denoiser_enum_empty": true,
+    "denoiser_current_blank": true,
+    "guide_sockets_enabled": [
+      "Denoising Normal",
+      "Denoising Albedo",
+      "Denoising Depth"
+    ],
+    "denoise_node_inputs": [
+      "Image",
+      "Normal",
+      "Albedo"
+    ],
+    "OpenImageDenoise_linked_or_installed": false
+  },
+  "actual_raw_render": {
+    "view": "annular-north-eye",
+    "resolution": [
+      640,
+      480
+    ],
+    "samples": 16,
+    "denoised": false,
+    "seconds": 85.75220553999952,
+    "exposure": 0.65,
+    "sun_energy": 2.8,
+    "world_strength": 0.4,
+    "sun_elevation": 28.0,
+    "sun_azimuth": 65.0,
+    "light_transport": {
+      "max_bounces": 6,
+      "diffuse_bounces": 4
+    },
+    "supplementary_denoised_preview": true
+  },
+  "decision": "Actual 16-sample raw reduces fixed surface high-pass residual but native denoise output is exactly RGB-identical, so failed. No denoising improvement or selected geometry/material change. Archive pass-through to preserve negative result."
+}

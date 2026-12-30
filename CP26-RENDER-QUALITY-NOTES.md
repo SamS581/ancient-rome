@@ -45,3 +45,24 @@ proof. 640×480 is the same prior raw resolution, not a claim that
 the full experience is high resolution. No actual CP26 yet. If the
 bounded full-frame test times out, do NOT claim completion; explicitly
 redeclare a smaller preliminary diagnostic rather than equating it.
+
+## Actual diagnostic and native compositor failure
+Actual fixed 16-max raw and separate output finished within cap;
+raw render 85.75 seconds. All old CP16 geometry and camera checks
+passed unchanged. The three fixed region high-pass proxies decreased
+from 0.1124→0.0803, 0.1062→0.0732, and 0.1211→0.0979
+respectively, about 19–31% lower; these are texture/noise residual
+proxies and not pure photon noise or photographic error.
+
+**The native compositor denoiser failed silently.** Both PNG files
+exist, but every decoded RGB channel is exactly identical (921,600
+values, MAE zero). Different file hashes reflect PNG metadata or
+encoding, not denoised visual content. The zero edge shifts and
+unit ratios therefore cannot be evidence of successful denoising.
+Lightweight capability inspection found enabled guide sockets and
+node inputs but no available Cycles denoiser enum or linked/installed
+OpenImageDenoise library. Preserve both actual outputs, naming the
+second a pass-through, with the explicit failure diagnostic. No
+geometry, material or scene default changes selected. A separate
+real official OIDN CPU pipeline is a possible later controlled
+experiment only with actual exported linear raw+guide buffers.

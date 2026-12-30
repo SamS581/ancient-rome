@@ -1,0 +1,12 @@
+Lightweight Blender 4.3.2 capability/API inspection with factory-startup
+and one thread, no scene generation or rendering:
+BUILD_FLAGS {'compositor_cpu': True, 'cycles': True, 'cycles_osl': False}
+DENOISER_ENUM []
+CURRENT  True
+GUIDES [('Denoising Normal', True), ('Denoising Albedo', True), ('Denoising Depth', True)]
+DENOISE_INPUTS [('Image', True), ('Normal', True), ('Albedo', True)]
+ldd /usr/bin/blender lists OpenImageIO 2.5; no OpenImageDenoise.
+ldconfig -p and command -v oidnDenoise have no OIDN result.
+The actual output images have different PNG hashes but decoded RGB
+arrays are identical in every 921,600 channel value, MAE=0.
+The available sockets do not establish backend availability.
