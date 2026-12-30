@@ -1,0 +1,1 @@
+CP34 diagnostic only: matched raw CP32 candidate camera/material/geometry/exposure/sampling; only natural sun azimuth -135 to -92. Physical 39+480 gates pass. 35.36s vs31.77s. Stronger modest shadows but insufficient perceptual advance, darker and still schematic. Preserve CP32 as selected; no translated test. No historical exact hour or geometry improvement claim.
