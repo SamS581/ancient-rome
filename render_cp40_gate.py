@@ -10,12 +10,17 @@ import cp11_gatti_materials as gm
 from math import sqrt,radians
 p=argparse.ArgumentParser()
 p.add_argument('--out',required=True);p.add_argument('--view',choices=q.CAMERAS,default='dol40-east')
-p.add_argument('--simplified',action='store_true');p.add_argument('--samples',type=int,default=24)
+p.add_argument('--continuous-masonry',action='store_true');p.add_argument('--simplified',action='store_true');p.add_argument('--samples',type=int,default=24)
 p.add_argument('--width',type=int,default=640);p.add_argument('--height',type=int,default=480)
 p.add_argument('--threads',type=int,default=1);p.add_argument('--audit-only',action='store_true')
 a=p.parse_args(sys.argv[sys.argv.index('--')+1:]);out=Path(a.out);out.mkdir(parents=True,exist_ok=True)
 bpy.ops.object.select_all(action='SELECT');bpy.ops.object.delete(use_global=False)
-meshes,audit=q.build(not a.simplified)
+if a.continuous_masonry:
+ assert not a.simplified
+ import cp41_masonry as skin
+ import cp33_clay as clay
+ meshes,audit=skin.build();clay_bundle=clay.load()
+else:meshes,audit=q.build(not a.simplified)
 stone=ms.load();road=gm.load()
 def grain(name,low,high,s=.045,rough=.82):
  mat=bpy.data.materials.new(name);mat.use_nodes=True;n=mat.node_tree.nodes;l=mat.node_tree.links;n.clear()
@@ -26,6 +31,9 @@ def grain(name,low,high,s=.045,rough=.82):
  fine=n.new('ShaderNodeTexNoise');fine.inputs['Scale'].default_value=85;fine.inputs['Detail'].default_value=2.5;l.new(v,fine.inputs['Vector'])
  b=n.new('ShaderNodeBump');b.inputs['Distance'].default_value=s;b.inputs['Strength'].default_value=.28;l.new(fine.outputs['Fac'],b.inputs['Height']);l.new(b.outputs[0],p.inputs['Normal']);return mat
 def mat(name):
+ if a.continuous_masonry and name.startswith('brick_'):
+  m=clay.make('claud31_brick' if name=='brick_core' else 'claud31_brick_relief_'+str(int(name[-1])%5),clay_bundle,None)
+  m.name='dol41_'+name;return m
  if name.startswith('trav_'):return ms.make('paving_'+name[-1],stone)
  if name.startswith('road_') and name!='road_bedding':return gm.make('gatti_road_'+name[-1],stone,road,((1.,0.),(0.,1.)))
  if name=='brick_core':return gm.make('gatti_brick',stone,road,((1.,0.),(0.,1.)))
@@ -71,6 +79,13 @@ for x in (-2.7,2.7,-4.9,4.9,15.0):
 for name,cam in q.CAMERAS.items():
  x,y,z=cam['position'];h,l=ray((x,y,z),(0,0,-1),2)
  check('observer_support',bool(h and h.startswith('dol40_road') and abs((z-l[2])-1.65)<.04),view=name,actual=h,eye_height_m=z-l[2] if l else None)
+if a.continuous_masonry:
+ for origin,direction,label,side in skin.extra_rays():
+  h,l=ray(origin,direction,3.)
+  expected=skin.D*side if label=='outer_face' else (skin.L if side<0 else skin.U)
+  axis=1 if label=='outer_face' else 0
+  err=abs(l[axis]-expected) if l else 100.
+  check('continuous_'+label,bool(h and h.startswith('dol40_brick_') and err<=.025),origin=origin,direction=direction,actual=h,modeled_error_m=err)
 audit['physical_checks']=checks;audit['passed']=sum(t['pass_'] for t in checks);audit['total']=len(checks);audit['camera_views']=q.CAMERAS
 (out/'physical-audit.json').write_text(json.dumps(audit,indent=2))
 if audit['passed']!=audit['total']:raise RuntimeError('physical gate fail '+str([t for t in checks if not t['pass_']]))

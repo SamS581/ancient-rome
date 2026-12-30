@@ -1,0 +1,12 @@
+{
+ "source":"J. Henry Middleton, Ancient Rome in 1888 p.34 (public-domain original archaeological measurements)",
+ "url":"https://upload.wikimedia.org/wikipedia/commons/3/34/Ancient_Rome_in_1888_%28IA_ancientromein18800midd%29.pdf#page=70",
+ "measured_nero_aqua_claudia_brick_thickness_m":[0.0254,0.03175],
+ "measured_nero_aqua_claudia_joint_thickness_m":[0.009525,0.0127],
+ "context":"Middleton also describes very neat exposed Neronian aqueduct joints, variation in apparent facing brick lengths, lime-and-pozzolana mortar; explicitly warns that sizes vary within the same reign and even same building. Measured values not specifically Dolabella.",
+ "source_modern_structural_phase":"https://archaeologydataservice.ac.uk/archives/collections/view/1008233/metadata.cfm",
+ "source_modern_context":"https://research.ncl.ac.uk/rometrans/methodology/3ddataintegration/",
+ "model":{"brick_height_m":0.029,"joint_m":0.011,"course_m":0.040,"visible_length_inferred_m":[0.185,0.305],"radial_joint_spacing_model":0.040,"max_face_relief_m":0.006,"max_intrados_relief_m":0.003,"wall":"Continuous front/rear/side masonry skin, real radial inner lining. Original CP40 core, travertine, tufa and local road are byte-equivalent geometry. No copied present damage or exact ancient color/grade/route claim."},
+ "visual_material":"Dimitrios Savva, Poly Haven brick_wall_02 CC0, licensed small interior brick grain crops (no source joints or wall damage), with exact derived file checksums, scale and source URLs in assets/cp33-material/manifest.json. Warm clay/pozzolana palette is interpreted, not recovered ancient reflectance.",
+ "comparisons":"Exact CP40 first raw24 same camera from cp40-candidate, no lighting/exposure change; CP41 new 32 physical coverage rays plus existing69. If promising, independent translated actual, not matched translated until baseline separately available."
+}
