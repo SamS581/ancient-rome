@@ -430,3 +430,35 @@ render flags depend on this optional workflow.
 - [Actual raw guide export audit](proof/cp27-candidate/guide-export-audit.json)
 - [Exact physical audit](proof/cp27-candidate/physical-audit.json)
 - [Actual OIDN and color-roundtrip verification](proof/cp27-candidate/oidn-verification.json)
+
+## CP28 — optional localized gallery finish
+
+Add `--gallery-wrap-plaster` to the existing CP16 gallery flags
+(`--variant cp5 --context --cp8-paving --gatti-context --north-portal
+--source-annular --articulated-arcade`) for an explicitly interpretive
+late-Flavian red/ivory plaster treatment on twelve ordinary gallery
+bays. It covers approximately 1,369 m² gross incl. real pier cheeks
+and radial returns while retaining projecting upper stone, vaults,
+mouldings, paving and the special axial entrance. Historical sources
+support red/white plaster in ordinary circulation; exact placement,
+paint colors and coverage are not measured. CC0 modern plaster maps
+provide physical grain only. All 420 actual predeclared coating
+intersection checks passed after correcting the real core enclosure;
+the original failure is retained. Existing scene options and default
+geometry remain unchanged.
+
+- [Exact first actual 16max raw/processed match vs CP27](proof/cp28-candidate/comparison.jpg)
+- [First actual physical and camera settings](proof/cp28-candidate/matched-settings.json)
+- [Independent 2.418m translated actual raw](proof/cp28-translated/annular-north-translated.png)
+- [Translated physical settings](proof/cp28-translated/translated-settings.json)
+- [Translated guide diagnostic](proof/cp28-translated/failed-guide-exr-diagnosis.json)
+- [Source and physical notes](CP28-GALLERY-WRAP-NOTES.md)
+
+The first actual guide filter passed the unchanged AgX equivalence
+gate; the translated view is raw only because the strict albedo-guide
+range check failed in the visible sky region. Original translated
+EXRs (losslessly sharded), failed invocation, and numerical range
+diagnosis are preserved, not clamped. The 16max translated viewpoint
+has no matched baseline at that position; it is independent physical
+persistence only. This is not a historically exact finish, continuous
+runtime walkthrough validation, or complete lifelike experience.
