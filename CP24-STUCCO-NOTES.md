@@ -47,3 +47,15 @@ same light/exposure/camera and raw sample count. Two actual
 eye-height upward views evaluate the documented ceiling rather
 than hiding defects in ordinary eye-level motion. No new candidate
 render yet. CP22 optional bowl and earlier flags remain unchanged.
+
+## Initial actual bounded render
+The physical gate passed all 68 independently predeclared relief
+center rays, actual two eye heights and unchanged CP16 geometry gates.
+The first upward eye-height actual raw 640×480, 12 samples, one thread,
+was completed and archived; it shows visible raised coffer trim and
+jamb bands but substantial raw noise. The hidden-only same-camera
+baseline did not finish at the 150-second total renderer cap (process
+exit 124); there is no baseline file or translated raw. A later exact
+baseline-only render is needed before any visual selection. The
+original 12 samples, lighting, camera and exposure remain frozen for
+comparison.
