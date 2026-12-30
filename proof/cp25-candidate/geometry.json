@@ -1,0 +1,1034 @@
+{
+  "scope": "12 adjacent bays on four interior-facing pier planes only",
+  "inferred_red_white_dado_height_m": 1.12,
+  "modeled_coat_thickness_m": 0.024,
+  "approx_gross_plaster_face_m2_before_occlusion_by_pilasters": 592.8827724507958,
+  "exact_ancient_color_placement_claim": false,
+  "source_travertine_architectural_trim_retained": true,
+  "counts": {
+    "continuous_plaster_red_panels": 48,
+    "continuous_plaster_ivory_panels": 48
+  },
+  "predeclared_probes": [
+    {
+      "s": 112.74778256662502,
+      "d": -2.7,
+      "sign": -1,
+      "z": 0.6,
+      "material": "articulated_cp25_red"
+    },
+    {
+      "s": 112.74778256662502,
+      "d": -2.7,
+      "sign": -1,
+      "z": 2.25,
+      "material": "articulated_cp25_ivory"
+    },
+    {
+      "s": 112.02778256662502,
+      "d": -2.7,
+      "sign": -1,
+      "z": 2.25,
+      "material": "articulated_stone"
+    },
+    {
+      "s": 119.53734514642048,
+      "d": -2.7,
+      "sign": -1,
+      "z": 0.6,
+      "material": "articulated_cp25_red"
+    },
+    {
+      "s": 119.53734514642048,
+      "d": -2.7,
+      "sign": -1,
+      "z": 2.25,
+      "material": "articulated_cp25_ivory"
+    },
+    {
+      "s": 118.81734514642048,
+      "d": -2.7,
+      "sign": -1,
+      "z": 2.25,
+      "material": "articulated_stone"
+    },
+    {
+      "s": 126.32690772621594,
+      "d": -2.7,
+      "sign": -1,
+      "z": 0.6,
+      "material": "articulated_cp25_red"
+    },
+    {
+      "s": 126.32690772621594,
+      "d": -2.7,
+      "sign": -1,
+      "z": 2.25,
+      "material": "articulated_cp25_ivory"
+    },
+    {
+      "s": 125.60690772621594,
+      "d": -2.7,
+      "sign": -1,
+      "z": 2.25,
+      "material": "articulated_stone"
+    },
+    {
+      "s": 133.1164703060114,
+      "d": -2.7,
+      "sign": -1,
+      "z": 0.6,
+      "material": "articulated_cp25_red"
+    },
+    {
+      "s": 133.1164703060114,
+      "d": -2.7,
+      "sign": -1,
+      "z": 2.25,
+      "material": "articulated_cp25_ivory"
+    },
+    {
+      "s": 132.3964703060114,
+      "d": -2.7,
+      "sign": -1,
+      "z": 2.25,
+      "material": "articulated_stone"
+    },
+    {
+      "s": 139.90603288580684,
+      "d": -2.7,
+      "sign": -1,
+      "z": 0.6,
+      "material": "articulated_cp25_red"
+    },
+    {
+      "s": 139.90603288580684,
+      "d": -2.7,
+      "sign": -1,
+      "z": 2.25,
+      "material": "articulated_cp25_ivory"
+    },
+    {
+      "s": 139.18603288580684,
+      "d": -2.7,
+      "sign": -1,
+      "z": 2.25,
+      "material": "articulated_stone"
+    },
+    {
+      "s": 146.6955954656023,
+      "d": -2.7,
+      "sign": -1,
+      "z": 0.6,
+      "material": "articulated_cp25_red"
+    },
+    {
+      "s": 146.6955954656023,
+      "d": -2.7,
+      "sign": -1,
+      "z": 2.25,
+      "material": "articulated_cp25_ivory"
+    },
+    {
+      "s": 145.9755954656023,
+      "d": -2.7,
+      "sign": -1,
+      "z": 2.25,
+      "material": "articulated_stone"
+    },
+    {
+      "s": 153.48515804539775,
+      "d": -2.7,
+      "sign": -1,
+      "z": 0.6,
+      "material": "articulated_cp25_red"
+    },
+    {
+      "s": 153.48515804539775,
+      "d": -2.7,
+      "sign": -1,
+      "z": 2.25,
+      "material": "articulated_cp25_ivory"
+    },
+    {
+      "s": 152.76515804539775,
+      "d": -2.7,
+      "sign": -1,
+      "z": 2.25,
+      "material": "articulated_stone"
+    },
+    {
+      "s": 160.27472062519323,
+      "d": -2.7,
+      "sign": -1,
+      "z": 0.6,
+      "material": "articulated_cp25_red"
+    },
+    {
+      "s": 160.27472062519323,
+      "d": -2.7,
+      "sign": -1,
+      "z": 2.25,
+      "material": "articulated_cp25_ivory"
+    },
+    {
+      "s": 159.55472062519323,
+      "d": -2.7,
+      "sign": -1,
+      "z": 2.25,
+      "material": "articulated_stone"
+    },
+    {
+      "s": 167.06428320498867,
+      "d": -2.7,
+      "sign": -1,
+      "z": 0.6,
+      "material": "articulated_cp25_red"
+    },
+    {
+      "s": 167.06428320498867,
+      "d": -2.7,
+      "sign": -1,
+      "z": 2.25,
+      "material": "articulated_cp25_ivory"
+    },
+    {
+      "s": 166.34428320498867,
+      "d": -2.7,
+      "sign": -1,
+      "z": 2.25,
+      "material": "articulated_stone"
+    },
+    {
+      "s": 173.85384578478414,
+      "d": -2.7,
+      "sign": -1,
+      "z": 0.6,
+      "material": "articulated_cp25_red"
+    },
+    {
+      "s": 173.85384578478414,
+      "d": -2.7,
+      "sign": -1,
+      "z": 2.25,
+      "material": "articulated_cp25_ivory"
+    },
+    {
+      "s": 173.13384578478414,
+      "d": -2.7,
+      "sign": -1,
+      "z": 2.25,
+      "material": "articulated_stone"
+    },
+    {
+      "s": 180.64340836457959,
+      "d": -2.7,
+      "sign": -1,
+      "z": 0.6,
+      "material": "articulated_cp25_red"
+    },
+    {
+      "s": 180.64340836457959,
+      "d": -2.7,
+      "sign": -1,
+      "z": 2.25,
+      "material": "articulated_cp25_ivory"
+    },
+    {
+      "s": 179.9234083645796,
+      "d": -2.7,
+      "sign": -1,
+      "z": 2.25,
+      "material": "articulated_stone"
+    },
+    {
+      "s": 187.43297094437506,
+      "d": -2.7,
+      "sign": -1,
+      "z": 0.6,
+      "material": "articulated_cp25_red"
+    },
+    {
+      "s": 187.43297094437506,
+      "d": -2.7,
+      "sign": -1,
+      "z": 2.25,
+      "material": "articulated_cp25_ivory"
+    },
+    {
+      "s": 186.71297094437506,
+      "d": -2.7,
+      "sign": -1,
+      "z": 2.25,
+      "material": "articulated_stone"
+    },
+    {
+      "s": 112.74778256662502,
+      "d": -7.73531712711808,
+      "sign": 1,
+      "z": 0.6,
+      "material": "articulated_cp25_red"
+    },
+    {
+      "s": 112.74778256662502,
+      "d": -7.73531712711808,
+      "sign": 1,
+      "z": 2.25,
+      "material": "articulated_cp25_ivory"
+    },
+    {
+      "s": 112.02778256662502,
+      "d": -7.73531712711808,
+      "sign": 1,
+      "z": 2.25,
+      "material": "articulated_stone"
+    },
+    {
+      "s": 119.53734514642048,
+      "d": -7.73531712711808,
+      "sign": 1,
+      "z": 0.6,
+      "material": "articulated_cp25_red"
+    },
+    {
+      "s": 119.53734514642048,
+      "d": -7.73531712711808,
+      "sign": 1,
+      "z": 2.25,
+      "material": "articulated_cp25_ivory"
+    },
+    {
+      "s": 118.81734514642048,
+      "d": -7.73531712711808,
+      "sign": 1,
+      "z": 2.25,
+      "material": "articulated_stone"
+    },
+    {
+      "s": 126.32690772621594,
+      "d": -7.73531712711808,
+      "sign": 1,
+      "z": 0.6,
+      "material": "articulated_cp25_red"
+    },
+    {
+      "s": 126.32690772621594,
+      "d": -7.73531712711808,
+      "sign": 1,
+      "z": 2.25,
+      "material": "articulated_cp25_ivory"
+    },
+    {
+      "s": 125.60690772621594,
+      "d": -7.73531712711808,
+      "sign": 1,
+      "z": 2.25,
+      "material": "articulated_stone"
+    },
+    {
+      "s": 133.1164703060114,
+      "d": -7.73531712711808,
+      "sign": 1,
+      "z": 0.6,
+      "material": "articulated_cp25_red"
+    },
+    {
+      "s": 133.1164703060114,
+      "d": -7.73531712711808,
+      "sign": 1,
+      "z": 2.25,
+      "material": "articulated_cp25_ivory"
+    },
+    {
+      "s": 132.3964703060114,
+      "d": -7.73531712711808,
+      "sign": 1,
+      "z": 2.25,
+      "material": "articulated_stone"
+    },
+    {
+      "s": 139.90603288580684,
+      "d": -7.73531712711808,
+      "sign": 1,
+      "z": 0.6,
+      "material": "articulated_cp25_red"
+    },
+    {
+      "s": 139.90603288580684,
+      "d": -7.73531712711808,
+      "sign": 1,
+      "z": 2.25,
+      "material": "articulated_cp25_ivory"
+    },
+    {
+      "s": 139.18603288580684,
+      "d": -7.73531712711808,
+      "sign": 1,
+      "z": 2.25,
+      "material": "articulated_stone"
+    },
+    {
+      "s": 146.6955954656023,
+      "d": -7.73531712711808,
+      "sign": 1,
+      "z": 0.6,
+      "material": "articulated_cp25_red"
+    },
+    {
+      "s": 146.6955954656023,
+      "d": -7.73531712711808,
+      "sign": 1,
+      "z": 2.25,
+      "material": "articulated_cp25_ivory"
+    },
+    {
+      "s": 145.9755954656023,
+      "d": -7.73531712711808,
+      "sign": 1,
+      "z": 2.25,
+      "material": "articulated_stone"
+    },
+    {
+      "s": 153.48515804539775,
+      "d": -7.73531712711808,
+      "sign": 1,
+      "z": 0.6,
+      "material": "articulated_cp25_red"
+    },
+    {
+      "s": 153.48515804539775,
+      "d": -7.73531712711808,
+      "sign": 1,
+      "z": 2.25,
+      "material": "articulated_cp25_ivory"
+    },
+    {
+      "s": 152.76515804539775,
+      "d": -7.73531712711808,
+      "sign": 1,
+      "z": 2.25,
+      "material": "articulated_stone"
+    },
+    {
+      "s": 160.27472062519323,
+      "d": -7.73531712711808,
+      "sign": 1,
+      "z": 0.6,
+      "material": "articulated_cp25_red"
+    },
+    {
+      "s": 160.27472062519323,
+      "d": -7.73531712711808,
+      "sign": 1,
+      "z": 2.25,
+      "material": "articulated_cp25_ivory"
+    },
+    {
+      "s": 159.55472062519323,
+      "d": -7.73531712711808,
+      "sign": 1,
+      "z": 2.25,
+      "material": "articulated_stone"
+    },
+    {
+      "s": 167.06428320498867,
+      "d": -7.73531712711808,
+      "sign": 1,
+      "z": 0.6,
+      "material": "articulated_cp25_red"
+    },
+    {
+      "s": 167.06428320498867,
+      "d": -7.73531712711808,
+      "sign": 1,
+      "z": 2.25,
+      "material": "articulated_cp25_ivory"
+    },
+    {
+      "s": 166.34428320498867,
+      "d": -7.73531712711808,
+      "sign": 1,
+      "z": 2.25,
+      "material": "articulated_stone"
+    },
+    {
+      "s": 173.85384578478414,
+      "d": -7.73531712711808,
+      "sign": 1,
+      "z": 0.6,
+      "material": "articulated_cp25_red"
+    },
+    {
+      "s": 173.85384578478414,
+      "d": -7.73531712711808,
+      "sign": 1,
+      "z": 2.25,
+      "material": "articulated_cp25_ivory"
+    },
+    {
+      "s": 173.13384578478414,
+      "d": -7.73531712711808,
+      "sign": 1,
+      "z": 2.25,
+      "material": "articulated_stone"
+    },
+    {
+      "s": 180.64340836457959,
+      "d": -7.73531712711808,
+      "sign": 1,
+      "z": 0.6,
+      "material": "articulated_cp25_red"
+    },
+    {
+      "s": 180.64340836457959,
+      "d": -7.73531712711808,
+      "sign": 1,
+      "z": 2.25,
+      "material": "articulated_cp25_ivory"
+    },
+    {
+      "s": 179.9234083645796,
+      "d": -7.73531712711808,
+      "sign": 1,
+      "z": 2.25,
+      "material": "articulated_stone"
+    },
+    {
+      "s": 187.43297094437506,
+      "d": -7.73531712711808,
+      "sign": 1,
+      "z": 0.6,
+      "material": "articulated_cp25_red"
+    },
+    {
+      "s": 187.43297094437506,
+      "d": -7.73531712711808,
+      "sign": 1,
+      "z": 2.25,
+      "material": "articulated_cp25_ivory"
+    },
+    {
+      "s": 186.71297094437506,
+      "d": -7.73531712711808,
+      "sign": 1,
+      "z": 2.25,
+      "material": "articulated_stone"
+    },
+    {
+      "s": 112.74778256662502,
+      "d": -9.68531712711808,
+      "sign": -1,
+      "z": 0.6,
+      "material": "articulated_cp25_red"
+    },
+    {
+      "s": 112.74778256662502,
+      "d": -9.68531712711808,
+      "sign": -1,
+      "z": 2.25,
+      "material": "articulated_cp25_ivory"
+    },
+    {
+      "s": 112.02778256662502,
+      "d": -9.68531712711808,
+      "sign": -1,
+      "z": 2.25,
+      "material": "articulated_stone"
+    },
+    {
+      "s": 119.53734514642048,
+      "d": -9.68531712711808,
+      "sign": -1,
+      "z": 0.6,
+      "material": "articulated_cp25_red"
+    },
+    {
+      "s": 119.53734514642048,
+      "d": -9.68531712711808,
+      "sign": -1,
+      "z": 2.25,
+      "material": "articulated_cp25_ivory"
+    },
+    {
+      "s": 118.81734514642048,
+      "d": -9.68531712711808,
+      "sign": -1,
+      "z": 2.25,
+      "material": "articulated_stone"
+    },
+    {
+      "s": 126.32690772621594,
+      "d": -9.68531712711808,
+      "sign": -1,
+      "z": 0.6,
+      "material": "articulated_cp25_red"
+    },
+    {
+      "s": 126.32690772621594,
+      "d": -9.68531712711808,
+      "sign": -1,
+      "z": 2.25,
+      "material": "articulated_cp25_ivory"
+    },
+    {
+      "s": 125.60690772621594,
+      "d": -9.68531712711808,
+      "sign": -1,
+      "z": 2.25,
+      "material": "articulated_stone"
+    },
+    {
+      "s": 133.1164703060114,
+      "d": -9.68531712711808,
+      "sign": -1,
+      "z": 0.6,
+      "material": "articulated_cp25_red"
+    },
+    {
+      "s": 133.1164703060114,
+      "d": -9.68531712711808,
+      "sign": -1,
+      "z": 2.25,
+      "material": "articulated_cp25_ivory"
+    },
+    {
+      "s": 132.3964703060114,
+      "d": -9.68531712711808,
+      "sign": -1,
+      "z": 2.25,
+      "material": "articulated_stone"
+    },
+    {
+      "s": 139.90603288580684,
+      "d": -9.68531712711808,
+      "sign": -1,
+      "z": 0.6,
+      "material": "articulated_cp25_red"
+    },
+    {
+      "s": 139.90603288580684,
+      "d": -9.68531712711808,
+      "sign": -1,
+      "z": 2.25,
+      "material": "articulated_cp25_ivory"
+    },
+    {
+      "s": 139.18603288580684,
+      "d": -9.68531712711808,
+      "sign": -1,
+      "z": 2.25,
+      "material": "articulated_stone"
+    },
+    {
+      "s": 146.6955954656023,
+      "d": -9.68531712711808,
+      "sign": -1,
+      "z": 0.6,
+      "material": "articulated_cp25_red"
+    },
+    {
+      "s": 146.6955954656023,
+      "d": -9.68531712711808,
+      "sign": -1,
+      "z": 2.25,
+      "material": "articulated_cp25_ivory"
+    },
+    {
+      "s": 145.9755954656023,
+      "d": -9.68531712711808,
+      "sign": -1,
+      "z": 2.25,
+      "material": "articulated_stone"
+    },
+    {
+      "s": 153.48515804539775,
+      "d": -9.68531712711808,
+      "sign": -1,
+      "z": 0.6,
+      "material": "articulated_cp25_red"
+    },
+    {
+      "s": 153.48515804539775,
+      "d": -9.68531712711808,
+      "sign": -1,
+      "z": 2.25,
+      "material": "articulated_cp25_ivory"
+    },
+    {
+      "s": 152.76515804539775,
+      "d": -9.68531712711808,
+      "sign": -1,
+      "z": 2.25,
+      "material": "articulated_stone"
+    },
+    {
+      "s": 160.27472062519323,
+      "d": -9.68531712711808,
+      "sign": -1,
+      "z": 0.6,
+      "material": "articulated_cp25_red"
+    },
+    {
+      "s": 160.27472062519323,
+      "d": -9.68531712711808,
+      "sign": -1,
+      "z": 2.25,
+      "material": "articulated_cp25_ivory"
+    },
+    {
+      "s": 159.55472062519323,
+      "d": -9.68531712711808,
+      "sign": -1,
+      "z": 2.25,
+      "material": "articulated_stone"
+    },
+    {
+      "s": 167.06428320498867,
+      "d": -9.68531712711808,
+      "sign": -1,
+      "z": 0.6,
+      "material": "articulated_cp25_red"
+    },
+    {
+      "s": 167.06428320498867,
+      "d": -9.68531712711808,
+      "sign": -1,
+      "z": 2.25,
+      "material": "articulated_cp25_ivory"
+    },
+    {
+      "s": 166.34428320498867,
+      "d": -9.68531712711808,
+      "sign": -1,
+      "z": 2.25,
+      "material": "articulated_stone"
+    },
+    {
+      "s": 173.85384578478414,
+      "d": -9.68531712711808,
+      "sign": -1,
+      "z": 0.6,
+      "material": "articulated_cp25_red"
+    },
+    {
+      "s": 173.85384578478414,
+      "d": -9.68531712711808,
+      "sign": -1,
+      "z": 2.25,
+      "material": "articulated_cp25_ivory"
+    },
+    {
+      "s": 173.13384578478414,
+      "d": -9.68531712711808,
+      "sign": -1,
+      "z": 2.25,
+      "material": "articulated_stone"
+    },
+    {
+      "s": 180.64340836457959,
+      "d": -9.68531712711808,
+      "sign": -1,
+      "z": 0.6,
+      "material": "articulated_cp25_red"
+    },
+    {
+      "s": 180.64340836457959,
+      "d": -9.68531712711808,
+      "sign": -1,
+      "z": 2.25,
+      "material": "articulated_cp25_ivory"
+    },
+    {
+      "s": 179.9234083645796,
+      "d": -9.68531712711808,
+      "sign": -1,
+      "z": 2.25,
+      "material": "articulated_stone"
+    },
+    {
+      "s": 187.43297094437506,
+      "d": -9.68531712711808,
+      "sign": -1,
+      "z": 0.6,
+      "material": "articulated_cp25_red"
+    },
+    {
+      "s": 187.43297094437506,
+      "d": -9.68531712711808,
+      "sign": -1,
+      "z": 2.25,
+      "material": "articulated_cp25_ivory"
+    },
+    {
+      "s": 186.71297094437506,
+      "d": -9.68531712711808,
+      "sign": -1,
+      "z": 2.25,
+      "material": "articulated_stone"
+    },
+    {
+      "s": 112.74778256662502,
+      "d": -13.99750200954475,
+      "sign": 1,
+      "z": 0.6,
+      "material": "articulated_cp25_red"
+    },
+    {
+      "s": 112.74778256662502,
+      "d": -13.99750200954475,
+      "sign": 1,
+      "z": 2.25,
+      "material": "articulated_cp25_ivory"
+    },
+    {
+      "s": 112.02778256662502,
+      "d": -13.99750200954475,
+      "sign": 1,
+      "z": 2.25,
+      "material": "articulated_stone"
+    },
+    {
+      "s": 119.53734514642048,
+      "d": -13.99750200954475,
+      "sign": 1,
+      "z": 0.6,
+      "material": "articulated_cp25_red"
+    },
+    {
+      "s": 119.53734514642048,
+      "d": -13.99750200954475,
+      "sign": 1,
+      "z": 2.25,
+      "material": "articulated_cp25_ivory"
+    },
+    {
+      "s": 118.81734514642048,
+      "d": -13.99750200954475,
+      "sign": 1,
+      "z": 2.25,
+      "material": "articulated_stone"
+    },
+    {
+      "s": 126.32690772621594,
+      "d": -13.99750200954475,
+      "sign": 1,
+      "z": 0.6,
+      "material": "articulated_cp25_red"
+    },
+    {
+      "s": 126.32690772621594,
+      "d": -13.99750200954475,
+      "sign": 1,
+      "z": 2.25,
+      "material": "articulated_cp25_ivory"
+    },
+    {
+      "s": 125.60690772621594,
+      "d": -13.99750200954475,
+      "sign": 1,
+      "z": 2.25,
+      "material": "articulated_stone"
+    },
+    {
+      "s": 133.1164703060114,
+      "d": -13.99750200954475,
+      "sign": 1,
+      "z": 0.6,
+      "material": "articulated_cp25_red"
+    },
+    {
+      "s": 133.1164703060114,
+      "d": -13.99750200954475,
+      "sign": 1,
+      "z": 2.25,
+      "material": "articulated_cp25_ivory"
+    },
+    {
+      "s": 132.3964703060114,
+      "d": -13.99750200954475,
+      "sign": 1,
+      "z": 2.25,
+      "material": "articulated_stone"
+    },
+    {
+      "s": 139.90603288580684,
+      "d": -13.99750200954475,
+      "sign": 1,
+      "z": 0.6,
+      "material": "articulated_cp25_red"
+    },
+    {
+      "s": 139.90603288580684,
+      "d": -13.99750200954475,
+      "sign": 1,
+      "z": 2.25,
+      "material": "articulated_cp25_ivory"
+    },
+    {
+      "s": 139.18603288580684,
+      "d": -13.99750200954475,
+      "sign": 1,
+      "z": 2.25,
+      "material": "articulated_stone"
+    },
+    {
+      "s": 146.6955954656023,
+      "d": -13.99750200954475,
+      "sign": 1,
+      "z": 0.6,
+      "material": "articulated_cp25_red"
+    },
+    {
+      "s": 146.6955954656023,
+      "d": -13.99750200954475,
+      "sign": 1,
+      "z": 2.25,
+      "material": "articulated_cp25_ivory"
+    },
+    {
+      "s": 145.9755954656023,
+      "d": -13.99750200954475,
+      "sign": 1,
+      "z": 2.25,
+      "material": "articulated_stone"
+    },
+    {
+      "s": 153.48515804539775,
+      "d": -13.99750200954475,
+      "sign": 1,
+      "z": 0.6,
+      "material": "articulated_cp25_red"
+    },
+    {
+      "s": 153.48515804539775,
+      "d": -13.99750200954475,
+      "sign": 1,
+      "z": 2.25,
+      "material": "articulated_cp25_ivory"
+    },
+    {
+      "s": 152.76515804539775,
+      "d": -13.99750200954475,
+      "sign": 1,
+      "z": 2.25,
+      "material": "articulated_stone"
+    },
+    {
+      "s": 160.27472062519323,
+      "d": -13.99750200954475,
+      "sign": 1,
+      "z": 0.6,
+      "material": "articulated_cp25_red"
+    },
+    {
+      "s": 160.27472062519323,
+      "d": -13.99750200954475,
+      "sign": 1,
+      "z": 2.25,
+      "material": "articulated_cp25_ivory"
+    },
+    {
+      "s": 159.55472062519323,
+      "d": -13.99750200954475,
+      "sign": 1,
+      "z": 2.25,
+      "material": "articulated_stone"
+    },
+    {
+      "s": 167.06428320498867,
+      "d": -13.99750200954475,
+      "sign": 1,
+      "z": 0.6,
+      "material": "articulated_cp25_red"
+    },
+    {
+      "s": 167.06428320498867,
+      "d": -13.99750200954475,
+      "sign": 1,
+      "z": 2.25,
+      "material": "articulated_cp25_ivory"
+    },
+    {
+      "s": 166.34428320498867,
+      "d": -13.99750200954475,
+      "sign": 1,
+      "z": 2.25,
+      "material": "articulated_stone"
+    },
+    {
+      "s": 173.85384578478414,
+      "d": -13.99750200954475,
+      "sign": 1,
+      "z": 0.6,
+      "material": "articulated_cp25_red"
+    },
+    {
+      "s": 173.85384578478414,
+      "d": -13.99750200954475,
+      "sign": 1,
+      "z": 2.25,
+      "material": "articulated_cp25_ivory"
+    },
+    {
+      "s": 173.13384578478414,
+      "d": -13.99750200954475,
+      "sign": 1,
+      "z": 2.25,
+      "material": "articulated_stone"
+    },
+    {
+      "s": 180.64340836457959,
+      "d": -13.99750200954475,
+      "sign": 1,
+      "z": 0.6,
+      "material": "articulated_cp25_red"
+    },
+    {
+      "s": 180.64340836457959,
+      "d": -13.99750200954475,
+      "sign": 1,
+      "z": 2.25,
+      "material": "articulated_cp25_ivory"
+    },
+    {
+      "s": 179.9234083645796,
+      "d": -13.99750200954475,
+      "sign": 1,
+      "z": 2.25,
+      "material": "articulated_stone"
+    },
+    {
+      "s": 187.43297094437506,
+      "d": -13.99750200954475,
+      "sign": 1,
+      "z": 0.6,
+      "material": "articulated_cp25_red"
+    },
+    {
+      "s": 187.43297094437506,
+      "d": -13.99750200954475,
+      "sign": 1,
+      "z": 2.25,
+      "material": "articulated_cp25_ivory"
+    },
+    {
+      "s": 186.71297094437506,
+      "d": -13.99750200954475,
+      "sign": 1,
+      "z": 2.25,
+      "material": "articulated_stone"
+    }
+  ],
+  "mesh_stats": {
+    "articulated_cp25_red": {
+      "vertices": 384,
+      "faces": 288,
+      "triangles": 576
+    },
+    "articulated_cp25_ivory": {
+      "vertices": 384,
+      "faces": 288,
+      "triangles": 576
+    }
+  }
+}

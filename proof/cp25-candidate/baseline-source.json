@@ -1,0 +1,10 @@
+{
+  "baseline_selected_cp16": "2c4b0262aa9b2ef0fb100165a3a0a56450848944",
+  "raws_and_audits": {
+    "annular-north-eye.png": "cf50e9983cd55f10a7a36ceee5c2ed540a9ef4b849ed7d866b09ab5ed978feaa",
+    "annular-north-translated.png": "31ab5e038e0aa48a8eff915006c043d6c0ea346e06aebc20387db48c78c56c53",
+    "physical-audit.json": "2c4404616bf7888e9c8fbdc412f1dda464870a1ceb2409769178784531603867",
+    "translated-physical-audit.json": "5f8fc02595592f77d5a082aed8e7651ecfa314c83eaf4b287a895bc3ae04da99"
+  },
+  "exact_frozen_geometry_and_light": true
+}

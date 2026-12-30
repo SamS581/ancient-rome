@@ -23,6 +23,7 @@ import cp17_cavea as cavea
 import cp20_access as access20
 import cp21_finish as finish21
 import cp22_portico as portico22
+import cp25_gallery_finish as finish25
 
 # Fixed view from the earlier CP4 material experiment, whose raw CP3
 # baseline is independently preserved on the rejected CP4 branch.
@@ -60,6 +61,7 @@ P.add_argument("--spectator-access",action="store_true",help="CP20 bounded sourc
 P.add_argument("--spectator-view",action="store_true",help="Render additional new supported spectator eye viewpoint")
 P.add_argument("--finished-cavea",action="store_true",help="CP21 source-informed marble panel and circulation finish pilot")
 P.add_argument("--summit-portico",action="store_true",help="CP22 bounded inferred upper colonnade and timber gallery")
+P.add_argument("--gallery-plaster",action="store_true",help="CP25 source-qualified bounded red/ivory physical gallery plaster")
 P.add_argument("--out",default="out")
 P.add_argument("--samples",default=12,type=int)
 P.add_argument("--width",default=640,type=int)
@@ -82,6 +84,7 @@ assert not args.spectator_access or args.arena_cavea
 assert not args.spectator_view or (args.spectator_access and args.render)
 assert not args.finished_cavea or args.spectator_access
 assert not args.summit_portico or args.finished_cavea
+assert not args.gallery_plaster or args.articulated_arcade
 out=Path(args.out);out.mkdir(parents=True,exist_ok=True)
 assert not args.context or args.variant in ("cp2","cp5")
 assert not args.compare_context or (args.context and args.render)
@@ -137,7 +140,7 @@ assert not args.denoised_preview or args.articulated_arcade
 assert not args.arena_cavea or (args.articulated_arcade and args.source_annular and not args.compare_annular and not args.compare_articulation)
 assert not args.cavea_second_view or (args.arena_cavea and args.render)
 cavea_imgs=cavea.load_materials() if args.arena_cavea else None
-finish_imgs=finish21.load_materials() if args.finished_cavea else None
+finish_imgs=finish21.load_materials() if (args.finished_cavea or args.gallery_plaster) else None
 art_bundle=articulation.load_materials() if args.articulated_arcade else None
 cp8_bundle=mat8.load() if args.cp8_paving else None
 gatti_bundle=gmat.load() if args.gatti_context else None
@@ -164,6 +167,7 @@ if args.context:
         material_images[name]=im
 
 def stone_material(name):
+    if args.gallery_plaster and name.startswith("articulated_cp25_"):return finish25.material(name,finish_imgs)
     if args.summit_portico and name.startswith("summit_"):return portico22.material(name,finish_imgs,material_images["meta-marble-color.jpg"])
     if args.finished_cavea and name.startswith(("cavea_marble_","cavea_plaster_")):return finish21.make_material(name,finish_imgs,material_images["meta-marble-color.jpg"])
     if name.startswith(("arena_","cavea_")):return cavea.make_material(name,cavea_imgs,material_images["meta-marble-color.jpg"])
@@ -342,6 +346,11 @@ if args.summit_portico:
     for name,b in pb.items():model.mesh[name].indexed(b.v,b.f)
     audit["summit_portico"]=pa
     del pb
+if args.gallery_plaster:
+    gb,ga=finish25.build()
+    for name,b in gb.items():model.mesh[name].indexed(b.v,b.f)
+    audit["gallery_plaster"]=ga
+    del gb
 if args.cp8_paving:
     cp8_batches,cp8_audit=paving8.build()
     assert set(cp8_batches)=={k for k in model.mesh if k.startswith("paving_")}
@@ -783,6 +792,22 @@ if args.summit_portico:
             else:fails.append(("timber",i,j,obj.name if hit else None,float(loc.z) if hit else None))
     audit["summit_portico"]["actual_physical_checks"]=checks
     assert not fails and list(checks.values())==[80,80,80,320,80],(checks,fails)
+if args.gallery_plaster:
+    q=audit["gallery_plaster"];checks={"red_finish_hits":0,"ivory_finish_hits":0,"exposed_original_pilasters":0};fails=[]
+    for i,r in enumerate(q["predeclared_probes"]):
+        ss,d,sg,z=r["s"],r["d"],r["sign"],r["z"]
+        hit,loc,_,_,obj,_=ray(g.map_oval(ss,d+sg*.8,z),g.map_oval(ss,d-sg*.04,z))
+        typ=r["material"]
+        if typ.startswith("articulated_cp25_"):
+            target=Vector(g.map_oval(ss,d+sg*finish25.FINISH,z))
+            ok=hit and obj.name==typ and (loc-target).length<.026
+            key="red_finish_hits" if typ.endswith("red") else "ivory_finish_hits"
+        else:
+            ok=hit and obj.name.startswith("articulated_stone");key="exposed_original_pilasters"
+        if ok:checks[key]+=1
+        else:fails.append((i,typ,obj.name if hit else None))
+    assert not fails and list(checks.values())==[48,48,48],(checks,fails)
+    q["actual_physical_checks"]=checks
 # Diagnose actual camera-visible bowl surfaces and direct sunlight,
 # independently of the visual selection. No shader/display changes.
 if args.arena_cavea:
