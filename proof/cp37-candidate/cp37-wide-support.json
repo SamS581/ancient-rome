@@ -1,0 +1,56 @@
+[
+  {
+    "camera": "claud37-wide",
+    "ground": "claud31_floor",
+    "eye_clearance_m": 1.624999732971192,
+    "pass_": true
+  },
+  {
+    "camera": "claud37-wide-translated",
+    "ground": "claud31_floor",
+    "eye_clearance_m": 1.624999732971192,
+    "pass_": true
+  },
+  {
+    "wide_local_segment": [
+      -16.35,
+      1.2
+    ],
+    "pass_": true
+  },
+  {
+    "wide_local_segment": [
+      -16.35,
+      1.65
+    ],
+    "pass_": true
+  },
+  {
+    "wide_local_segment": [
+      -16.1,
+      1.2
+    ],
+    "pass_": true
+  },
+  {
+    "wide_local_segment": [
+      -16.1,
+      1.65
+    ],
+    "pass_": true
+  },
+  {
+    "wide_local_segment": [
+      -15.85,
+      1.2
+    ],
+    "pass_": true
+  },
+  {
+    "wide_local_segment": [
+      -15.85,
+      1.65
+    ],
+    "pass_": true
+  }
+]
