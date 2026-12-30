@@ -62,3 +62,17 @@ the guard had individual face panels but lacked continuous physical
 backing. Add a continuous marble backing behind panels, closing the seam
 without changing the outer face or ray. Original gate and exact failed
 log preserved. All 71 predeclared new checks remain unchanged.
+
+## Actual corrected proof and decision
+The unchanged physical gates pass all 71 new checks and the previous
+CP21/CP22 checks. Exact matched CP22 arena-eye and independent close
+arena-podium-close (no matched close baseline) both rendered raw at
+640×480, 8 samples, one CPU thread, original light and exposure.
+Raw actuals took 25.32s and 31.40s, respectively. The loggia breaks the
+uniform arena ring, and roof and timber frame have real depth. However,
+it still resembles a large pale block and skeletal canopy from afar;
+closer, its tall blank wall makes this particularly apparent. This is
+not a meaningful overall realism gain. No selection or additional
+close baseline. CP22 remains selected; CP23 preserved on separate
+experimental branch with its initial physical failures, corrected
+gate, actual raw views and exact matched comparison.

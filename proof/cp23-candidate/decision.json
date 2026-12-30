@@ -1,0 +1,61 @@
+{
+  "selected": false,
+  "prior_main": "12af3ffaffb255bcbfb3b3cc7517bedab334a6ae",
+  "exact_cp22_arena_camera_settings_and_physical_gates": true,
+  "close_view_is_independent_not_matched": true,
+  "new_checks": {
+    "platform_support": 12,
+    "tread_support": 14,
+    "tread_head_clearance": 14,
+    "tread_shoulder_clearance": 14,
+    "front_guard": 5,
+    "four_post_support": 4,
+    "canopy_roof": 8
+  },
+  "raw_sha256": {
+    "proof/cp22-candidate/arena-eye.png": "3a5e472a6263f62269b5fc5386b7af29f3609f3ec1ac2c80a9a9764628330b54",
+    "out/cp23b/arena-eye.png": "b9fd92f2a4d8dde9f5a124282ce6aaa9f34ff9ee94991444ff5a103041409152",
+    "out/cp23close/arena-podium-close.png": "9fdb412bf3780a4ffc66f88d9ffcacec3d8385f570db4e51f8de97b672a6433f"
+  },
+  "arena_actual": {
+    "view": "arena-eye",
+    "resolution": [
+      640,
+      480
+    ],
+    "samples": 8,
+    "denoised": false,
+    "seconds": 25.321253152000054,
+    "exposure": -0.35,
+    "sun_energy": 2.8,
+    "world_strength": 0.4,
+    "sun_elevation": 55.53843321268785,
+    "sun_azimuth": 223.82815577351818,
+    "light_transport": {
+      "max_bounces": 6,
+      "diffuse_bounces": 4
+    },
+    "supplementary_denoised_preview": false
+  },
+  "close_actual": {
+    "view": "arena-podium-close",
+    "resolution": [
+      640,
+      480
+    ],
+    "samples": 8,
+    "denoised": false,
+    "seconds": 31.39752485000008,
+    "exposure": -0.35,
+    "sun_energy": 2.8,
+    "world_strength": 0.4,
+    "sun_elevation": 55.53843321268785,
+    "sun_azimuth": 223.82815577351818,
+    "light_transport": {
+      "max_bounces": 6,
+      "diffuse_bounces": 4
+    },
+    "supplementary_denoised_preview": false
+  },
+  "assessment": "New high-status viewing platform physically supported and source-dimensioned. It breaks the uniform ring but reads as a pale box and skeletal canopy in the actual arena view, with a blank tall wall in the close view. No convincing whole-scene visual realism gain. Preserve experimental branch only, no claimed exact ancient loggia or connected route."
+}
