@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/50e4f3f81e77/rome-experience-work/cp15-work/render_cp40_gate.py", line 121, in <module>
+    if audit['passed']!=audit['total']:raise RuntimeError('physical gate fail '+str([t for t in checks if not t['pass_']]))
+                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: physical gate fail [{'kind': 'continuous_outer_face', 'pass_': False, 'origin': (5.1, 2, 12), 'direction': (0, -1, 0), 'actual': 'dol40_cp42_brick_4', 'modeled_error_m': 0.9192301750183105}]
+
+Error: script failed, file: 'render_cp40_gate.py', exiting.
+Blender 4.3.2
+
+Blender quit
