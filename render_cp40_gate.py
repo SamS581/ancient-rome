@@ -8,12 +8,15 @@ import cp40_gate as q
 import cp8_material as ms
 import cp11_gatti_materials as gm
 from math import sqrt,radians
+DETAIL_VIEW='dol47-inscription-detail'
+DETAIL_CAMERA=dict(position=(0,-7.5,1.65),target=(0,0,6.6),fov=32)
 p=argparse.ArgumentParser()
-p.add_argument('--out',required=True);p.add_argument('--view',choices=q.CAMERAS,default='dol40-east')
+p.add_argument('--out',required=True);p.add_argument('--view',choices=(*q.CAMERAS,DETAIL_VIEW),default='dol40-east')
 p.add_argument('--source-east-gate-face',action='store_true');p.add_argument('--arcade-ground-continuity',action='store_true');p.add_argument('--further-source-arcade',action='store_true');p.add_argument('--close-fit-basoli',action='store_true');p.add_argument('--neronian-clay-palette',action='store_true');p.add_argument('--clivus-context',action='store_true');p.add_argument('--continuous-masonry',action='store_true');p.add_argument('--simplified',action='store_true');p.add_argument('--samples',type=int,default=24)
 p.add_argument('--width',type=int,default=640);p.add_argument('--height',type=int,default=480)
 p.add_argument('--threads',type=int,default=1);p.add_argument('--audit-only',action='store_true')
 a=p.parse_args(sys.argv[sys.argv.index('--')+1:]);assert not a.neronian_clay_palette or (a.continuous_masonry and a.clivus_context);assert not a.close_fit_basoli or (a.neronian_clay_palette and a.clivus_context);assert not a.further_source_arcade or a.close_fit_basoli;assert not a.arcade_ground_continuity or a.further_source_arcade;assert not a.source_east_gate_face or a.arcade_ground_continuity;out=Path(a.out);out.mkdir(parents=True,exist_ok=True)
+if a.view==DETAIL_VIEW:q.CAMERAS={**q.CAMERAS,DETAIL_VIEW:DETAIL_CAMERA}
 bpy.ops.object.select_all(action='SELECT');bpy.ops.object.delete(use_global=False)
 if a.continuous_masonry:
  assert not a.simplified
@@ -117,6 +120,16 @@ for x in (-2.7,2.7,-4.9,4.9,15.0):
 for name,cam in q.CAMERAS.items():
  x,y,z=cam['position'];h,l=ray((x,y,z),(0,0,-1),2)
  check('observer_support',bool(h and h.startswith('dol40_road') and abs((z-l[2])-1.65)<.04),view=name,actual=h,eye_height_m=z-l[2] if l else None)
+if a.view==DETAIL_VIEW:
+ from math import sin,cos,pi
+ x,y,z=DETAIL_CAMERA['position']
+ for j in range(8):
+  dx,dy=cos(j*pi/4),sin(j*pi/4)
+  h,l=ray((x+.25*dx,y+.25*dy,z),(0,0,-1),2.)
+  check('cp47_detail_observer_footprint_support',bool(h and h.startswith('dol40_road') and abs((z-l[2])-1.65)<.04),direction=[dx,dy],actual=h,eye_height_m=z-l[2] if l else None)
+  for ht in (.4,1.2,1.65,2.0):
+   h,l=ray((x,y,ht),(dx,dy,0),.35)
+   check('cp47_detail_observer_body_clearance',h is None,direction=[dx,dy],z=ht,actual=h)
 if a.continuous_masonry:
  for origin,direction,label,side in skin.extra_rays():
   h,l=ray(origin,direction,3.)
