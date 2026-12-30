@@ -351,3 +351,42 @@ ornament has been inserted.
 - [Actual raw spectator render](proof/cp21-candidate/spectator-landing-eye.png)
 - [Exact final physical audit](proof/cp21-candidate/physical-audit.json)
 - [Verified decision and raw hashes](proof/cp21-candidate/decision.json)
+
+## Checkpoint 22 — optional bounded summit portico
+
+Add `--summit-portico` to the complete CP21 flags for a source-informed
+upper gallery with 80 pier-centred stone columns, a physical roof and
+four modeled timber rows. The historical portico form and wooden
+seating are documented by official archaeology; the surviving
+capital fragments are mostly from the Severan rebuild and not evidence
+of exact late-Flavian dimensions. Roof, ornament-free profile,
+wood species, row count and precise placement are reconstruction
+hypotheses. No connected spectator route or access to the summit is
+claimed. Older flags without CP22 are unchanged.
+
+Both matched actual raw 640×480 arena and spectator renders use the
+exact CP21 settings: 8 undenoised samples, 1 CPU thread, exposure -.35,
+sun 2.8, sky .4, illustrative elevation 55.5384332127° and azimuth
+223.8281557735°. The new upper gallery visibly differentiates the
+formerly plain upper wall with colonnade shadow and coherent depth in
+both views. The rest of the bowl still reads flat, pale and noisy;
+this is a scoped optional structural gain, not lifelike realism.
+
+All previous CP21 physical gates remain identical. New gates pass:
+80 shaft intersections, 80 between-column clear apertures, 80 actual
+existing-deck supports, 320 timber-row supports, and 80 roof intersections.
+The original false deck classifier failed all 80 rays despite actual
+support at their exact expected elevation. Its original log is retained;
+only the exact source object identity was corrected, without changing
+the rays or tolerance. The first raw and audit were durably archived;
+the second raw was rerendered after workspace reset with identical
+settings, camera and unchanged physical gates.
+
+- [CP22 source and uncertainty](CP22-PORTICO-NOTES.md)
+- [Actual matched raw comparison](proof/cp22-candidate/comparison.jpg)
+- [Raw arena view](proof/cp22-candidate/arena-eye.png)
+- [Raw spectator view](proof/cp22-candidate/spectator-landing-eye.png)
+- [Arena physical audit](proof/cp22-candidate/arena-physical-audit.json)
+- [Spectator physical audit](proof/cp22-candidate/spectator-physical-audit.json)
+- [Initial failed classifier log](proof/cp22-candidate/initial-ray-gate.log)
+- [Exact selection decision](proof/cp22-candidate/decision.json)

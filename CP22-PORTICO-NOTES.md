@@ -51,3 +51,15 @@ All 80 identical physical rays hit that exact existing object at
 gate failure and exact ray identities are retained in the initial log.
 Corrected the exact source-annular object identity, not positions,
 geometry, material, or physical tolerance. No render yet.
+
+## Matched actual test and scoped selection
+The corrected source-vault identity gate passed all new and previous CP21
+checks. The first actual arena raw was persisted before workspace reset.
+The exact spectator camera was independently rerendered from the archived
+candidate after the reset. Both raw views use identical settings to CP21
+and visibly add continuous upper gallery depth/shadow where the previous
+high wall was bare. Remaining pale, flat geometry, empty bowl, noise and
+unknown precise summit form are limitations. Selected only as optional
+`--summit-portico` in the scoped CP21 bowl; CP16/default and CP21 without
+the flag remain unchanged. This is not a full reconstruction or historical
+time claim.

@@ -1,0 +1,65 @@
+{
+  "scope": "optional upper gallery structural improvement only, no connected summit route or exact ancient appearance",
+  "match_settings_except_elapsed": true,
+  "same_all_camera_views": true,
+  "physical_gates": {
+    "pier_column_intersections": 80,
+    "clear_architrave_bays": 80,
+    "existing_deck_support": 80,
+    "timber_row_support": 320,
+    "roof_intersection": 80
+  },
+  "old_cavea_physical_gate_match": true,
+  "baseline_commit": "8f6e91c206b6e41ab9cf41b21c94d851eff1a47f",
+  "physical_candidate_commit": "42c509bbdea7f1e17a3f114d8f4197e9bf5a260c",
+  "arena_archived_commit": "1d05377944efcea3474beb1d217898354b2664f6",
+  "spectator_recovery_commit": "52740a7e06b5501a7aa861368ac0bd117019139b",
+  "first_run_classifier_failure_preserved": true,
+  "raw_sha256": {
+    "proof/cp21-candidate/arena-eye.png": "5903af94f7a6933662b023f2c10f208cddb20724af46d43690d97b67a0290b18",
+    "proof/cp21-candidate/spectator-landing-eye.png": "dc52ed298e55db79895fb50703986f330a97203f26314abf9964d0f2761490c5",
+    "proof/cp22-candidate/arena-eye.png": "3a5e472a6263f62269b5fc5386b7af29f3609f3ec1ac2c80a9a9764628330b54",
+    "out/cp22-recovered/spectator-landing-eye.png": "be215195ef73bc1a6102562bec33441c8e396389feaeea0e2dfdc844b43d4ba5"
+  },
+  "arena_retained_original_render": {
+    "view": "arena-eye",
+    "resolution": [
+      640,
+      480
+    ],
+    "samples": 8,
+    "denoised": false,
+    "seconds": 31.355890082999395,
+    "exposure": -0.35,
+    "sun_energy": 2.8,
+    "world_strength": 0.4,
+    "sun_elevation": 55.53843321268785,
+    "sun_azimuth": 223.82815577351818,
+    "light_transport": {
+      "max_bounces": 6,
+      "diffuse_bounces": 4
+    },
+    "supplementary_denoised_preview": false
+  },
+  "spectator_exact_rerender_after_reset": {
+    "view": "spectator-landing-eye",
+    "resolution": [
+      640,
+      480
+    ],
+    "samples": 8,
+    "denoised": false,
+    "seconds": 27.158507251999936,
+    "exposure": -0.35,
+    "sun_energy": 2.8,
+    "world_strength": 0.4,
+    "sun_elevation": 55.53843321268785,
+    "sun_azimuth": 223.82815577351818,
+    "light_transport": {
+      "max_bounces": 6,
+      "diffuse_bounces": 4
+    },
+    "supplementary_denoised_preview": false
+  },
+  "visual_assessment": "Visible continuous physical colonnade and occlusion where bare wall previously visible in both camera views. Empty pale bowl remains flat, noisy and not lifelike. Exact first-century dimensions and order unknown."
+}
