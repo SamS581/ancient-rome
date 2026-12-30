@@ -59,3 +59,17 @@ exit 124); there is no baseline file or translated raw. A later exact
 baseline-only render is needed before any visual selection. The
 original 12 samples, lighting, camera and exposure remain frozen for
 comparison.
+
+## Exact matched baseline and unselected decision
+Independent baseline-only CP16 render subsequently completed in 56.46s
+(versus candidate 67.77s). All physical camera/view parameters,
+exposure, sun, environment, light transport, 640×480 resolution,
+12 raw samples and unchanged north/annular/arcade physical audits
+match. The source-specific geometric trim and jamb panels are
+visible but the whole vault remains pale, noisy and very similar
+without the undocumented figurative relief centers. A genuine source
+detail improvement is not enough perceptual realism gain to select;
+keep CP24 on its experimental branch. No translated raw has been
+rendered, and no further translated-only test is warranted for this
+limited gain. CP22 main and original CP16 entrance remain selected
+without this flag.

@@ -1,0 +1,62 @@
+{
+  "selected": false,
+  "baseline_same_camera_settings_verified": true,
+  "previous_geometry_and_physical_checks_identical": true,
+  "actual_relief_rays": 68,
+  "eye_support": [
+    {
+      "name": "north-stucco-eye",
+      "eye_height_m": 1.649999864578247
+    },
+    {
+      "name": "north-stucco-translated",
+      "eye_height_m": 1.6480600652694701
+    }
+  ],
+  "actual_candidate": {
+    "view": "north-stucco-eye",
+    "resolution": [
+      640,
+      480
+    ],
+    "samples": 12,
+    "denoised": false,
+    "seconds": 67.76783822299967,
+    "exposure": -0.1,
+    "sun_energy": 3.1,
+    "world_strength": 0.55,
+    "sun_elevation": 42.0,
+    "sun_azimuth": -40.0,
+    "light_transport": {
+      "max_bounces": 6,
+      "diffuse_bounces": 4
+    },
+    "supplementary_denoised_preview": false
+  },
+  "actual_baseline": {
+    "view": "north-stucco-eye",
+    "resolution": [
+      640,
+      480
+    ],
+    "samples": 12,
+    "denoised": false,
+    "seconds": 56.464270183999815,
+    "exposure": -0.1,
+    "sun_energy": 3.1,
+    "world_strength": 0.55,
+    "sun_elevation": 42.0,
+    "sun_azimuth": -40.0,
+    "light_transport": {
+      "max_bounces": 6,
+      "diffuse_bounces": 4
+    },
+    "supplementary_denoised_preview": false
+  },
+  "raw_sha256": {
+    "out/cp24/north-stucco-eye.png": "dc9b4c316bbb8c22c3fd401b8a76d01a52af596427a2f888346e7d522b7d6e05",
+    "out/cp24base/north-stucco-eye.png": "bc2fb815d25b73d016a2e420a8738c887d31182bc72e51ae5aa7754b9db6c47b"
+  },
+  "translated_actual_not_rendered": true,
+  "decision": "The actual candidate adds genuine relief in source-observed borders and richer jamb bands but the complete image remains similar/flat/noisy, figurative scenes unresolved. Local historical detail alone is insufficient visual benefit; retain only experimental branch."
+}
