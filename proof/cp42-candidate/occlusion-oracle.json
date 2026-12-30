@@ -1,0 +1,44 @@
+{
+  "origin": [
+    5.1,
+    2,
+    12
+  ],
+  "direction": [
+    0,
+    -1,
+    0
+  ],
+  "expected_mesh_name": "dol40_cp42_brick_4",
+  "expected_y_m": 1.9692298605436154,
+  "prior_face_expected_y_m": 1.05,
+  "physical_tolerance_m": 0.025,
+  "method": "Pure Python independent exact mesh polygon triangulation, barycentric x/z projection and nearest y along -Y. No Blender results supplied to oracle. Geometry unchanged; old face is intentionally occluded by newly attached modeled radial arch. Exact old structural vertices/face connectivity hashes computed independently from CP41 baseline.",
+  "old_exact_mesh_sha256": {
+    "trav_3": "4f0881074946eaddc8dce37c35f87a8aea3ec6d77433def50596dcc983c11c4a",
+    "trav_5": "3ec0982aeabe4b93f8a726f244fe6744a6bbddb1fb403fdaf72d6f9b4efd5758",
+    "trav_0": "230d8b1ed25a0fc90e7bf0e1e2e9c4878ca5c5a9373ceb735f6ecdbd9ca893ea",
+    "trav_6": "83c1384421c405c4a758efe81fd2b82e06cdd63b9981263f94facdde08f7d800",
+    "trav_1": "bf9cda02b4a02b4561de02745eef2b465c7ddc85213f9518879506a60c6c9bd8",
+    "trav_4": "7bdac7481aaf1bc198431ed4187c98ffe0d293048922ae9c9a22e097dbf13762",
+    "tufa_3": "d55ad45a0ae9dd25fc2ee1723932cfd451a6d06f7ddb75c8a4ee638912062854",
+    "tufa_0": "19758806d0034a268bcf7e85c5c383ec74a4115d3ebcbc9ed9f93ae461954e6f",
+    "tufa_1": "c8f4a8dae9e434284fb65b16878ddb74137780de39b27cd777570b7f3116faba",
+    "tufa_2": "010f258687c277abe23f2f23afb645a14320661d4dbc548ae2f282608a13cb4f",
+    "brick_core": "2e03dcebbadd112bf9b93d4ad0cb49d12119aad2ba68a812c31715118b31144d",
+    "brick_2": "6d7959905fec4985f8a4cbf6d509e4aa21ac484e5a8cf5974498ca3f8d15c3de",
+    "brick_3": "fa98406e4ebe4af15a3a3d56a7e3cefa7db36f25be752c39a551f07d06f09a8d",
+    "brick_6": "67adda573568bbfc3c0c2f1d71939502e01f67207d261551e722dd8cb2df98d8",
+    "brick_1": "be72dc0519e56601f319d5c7a23c620ec6f25bac0f7c4bed30f9cd2d183dfcea",
+    "brick_4": "adf0be73239c0d5e04e925529111ea3fce8b66f66f75a5cf69a7486a6e229976",
+    "brick_5": "4af50a4cd0d69d103e47616bb66ac7e2fcf3a2f2440e3a856e930499c24e0d41",
+    "brick_0": "c4f5b08ac7bfe47ab0a9eef05fc2908893cebe91d39bea5e00a7405fd6407b17"
+  },
+  "legacy_first_result": {
+    "passed": 185,
+    "total": 186,
+    "old_probe_remains_false": true
+  },
+  "expected_qualified_gates": 186,
+  "expected_legacy_preserved_total": 187
+}

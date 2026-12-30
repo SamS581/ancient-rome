@@ -231,3 +231,30 @@ def new_checks():
   structure.append((x,y,q.AQ_CROWN,'crown'))
  for x,y in P[1:]:structure.append((x,y,q.AQ_TOP,'pier_top'))
  return support,clear,structure
+
+def exact_mesh_sha(batch):
+ import hashlib,struct
+ h=hashlib.sha256()
+ for v in batch.v:h.update(struct.pack('<3d',*v))
+ for f in batch.f:h.update(struct.pack('<I',len(f)));h.update(struct.pack('<'+'I'*len(f),*f))
+ return h.hexdigest()
+
+def predicted_occluding_ray(meshes):
+ """Independent triangle-projection oracle for the one intentionally occluded
+ legacy ray. All inputs pure modeled vertices, no Blender hit used."""
+ x,z,ys=5.1,12.,2.;hits=[]
+ for name,b in meshes.items():
+  if not name.startswith('cp42_brick_'):continue
+  for f in b.f:
+   v=[b.v[i] for i in f]
+   if not (min(t[0] for t in v)-1e-9<=x<=max(t[0] for t in v)+1e-9 and min(t[2] for t in v)-1e-9<=z<=max(t[2] for t in v)+1e-9):continue
+   A=v[0]
+   for B,C in zip(v[1:-1],v[2:]):
+    ux,uz=B[0]-A[0],B[2]-A[2];vx,vz=C[0]-A[0],C[2]-A[2];wx,wz=x-A[0],z-A[2]
+    den=ux*vz-uz*vx
+    if abs(den)<1e-12:continue
+    s=(wx*vz-wz*vx)/den;t=(ux*wz-uz*wx)/den
+    if s>=-1e-9 and t>=-1e-9 and s+t<=1+1e-9:
+     y=A[1]+s*(B[1]-A[1])+t*(C[1]-A[1])
+     if ys-3<=y<=ys+1e-9:hits.append((y,name))
+ return max(hits)
