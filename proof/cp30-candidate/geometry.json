@@ -1,0 +1,973 @@
+{
+  "model_scope": "ca.95\u201396 CE Claudianum substructure context only, no upper temple, exact elevations/room shape/hedges inferred",
+  "platform_nominal_dimensions_m": [
+    200.0,
+    180.0
+  ],
+  "model_top_m": 26.57,
+  "model_toe_m": 11.57,
+  "source_west_measured_module_m": 0.592,
+  "source_west_measured_clear_span_m": 3.5519999999999996,
+  "source_west_measured_lower_order_m": 7.103999999999999,
+  "west_exact_location_inferred": true,
+  "north_opening_shapes_inferred": true,
+  "east_niche_width_and_elevation_inferred": true,
+  "active_fountain_not_modeled": true,
+  "minimum_architecture_ellipse_norm_expanded": 1.5667054354991812,
+  "counts": {
+    "terrain_grid_vertices": 8184,
+    "source_relative_north_chamber_centres": 18,
+    "source_relative_east_round_niches": 3,
+    "source_relative_east_rect_niches": 2,
+    "west_arcade_lower_or_upper_openings": 16,
+    "inferred_hedge_cluster_solids": 288
+  },
+  "predeclared_probes": [
+    {
+      "kind": "north_room_recess_back",
+      "start": [
+        131.2331107988632,
+        -102.9361461874372,
+        13.77
+      ],
+      "end": [
+        135.50223211022768,
+        -107.9694952940315,
+        13.77
+      ],
+      "object": "claudianum_north_brick",
+      "expected_local_t": 2.6,
+      "tol_m": 0.08
+    },
+    {
+      "kind": "north_room_recess_back",
+      "start": [
+        125.73802115553109,
+        -107.59690064881022,
+        13.77
+      ],
+      "end": [
+        130.00714246689554,
+        -112.63024975540452,
+        13.77
+      ],
+      "object": "claudianum_north_brick",
+      "expected_local_t": 2.6,
+      "tol_m": 0.08
+    },
+    {
+      "kind": "north_room_recess_back",
+      "start": [
+        120.17865081286502,
+        -112.31217588703069,
+        13.77
+      ],
+      "end": [
+        124.44777212422949,
+        -117.34552499362499,
+        13.77
+      ],
+      "object": "claudianum_north_brick",
+      "expected_local_t": 2.6,
+      "tol_m": 0.08
+    },
+    {
+      "kind": "north_room_recess_back",
+      "start": [
+        114.59509759774329,
+        -117.04796224299486,
+        13.77
+      ],
+      "end": [
+        118.86421890910776,
+        -122.08131134958916,
+        13.77
+      ],
+      "object": "claudianum_north_brick",
+      "expected_local_t": 2.6,
+      "tol_m": 0.08
+    },
+    {
+      "kind": "north_room_recess_back",
+      "start": [
+        109.01154438262157,
+        -121.78374859895901,
+        13.77
+      ],
+      "end": [
+        113.28066569398604,
+        -126.81709770555331,
+        13.77
+      ],
+      "object": "claudianum_north_brick",
+      "expected_local_t": 2.6,
+      "tol_m": 0.08
+    },
+    {
+      "kind": "north_room_recess_back",
+      "start": [
+        103.42799116749984,
+        -126.51953495492316,
+        13.77
+      ],
+      "end": [
+        107.69711247886431,
+        -131.55288406151746,
+        13.77
+      ],
+      "object": "claudianum_north_brick",
+      "expected_local_t": 2.6,
+      "tol_m": 0.08
+    },
+    {
+      "kind": "north_room_recess_back",
+      "start": [
+        97.78637288467532,
+        -131.30457019323705,
+        13.77
+      ],
+      "end": [
+        102.05549419603979,
+        -136.33791929983136,
+        13.77
+      ],
+      "object": "claudianum_north_brick",
+      "expected_local_t": 2.6,
+      "tol_m": 0.08
+    },
+    {
+      "kind": "north_room_recess_back",
+      "start": [
+        92.14475460185079,
+        -136.08960543155095,
+        13.77
+      ],
+      "end": [
+        96.41387591321526,
+        -141.12295453814525,
+        13.77
+      ],
+      "object": "claudianum_north_brick",
+      "expected_local_t": 2.6,
+      "tol_m": 0.08
+    },
+    {
+      "kind": "north_room_recess_back",
+      "start": [
+        86.56120138672907,
+        -140.82539178751512,
+        13.77
+      ],
+      "end": [
+        90.83032269809354,
+        -145.85874089410942,
+        13.77
+      ],
+      "object": "claudianum_north_brick",
+      "expected_local_t": 2.6,
+      "tol_m": 0.08
+    },
+    {
+      "kind": "north_room_recess_back",
+      "start": [
+        80.97764817160734,
+        -145.56117814347928,
+        13.77
+      ],
+      "end": [
+        85.24676948297181,
+        -150.59452725007358,
+        13.77
+      ],
+      "object": "claudianum_north_brick",
+      "expected_local_t": 2.6,
+      "tol_m": 0.08
+    },
+    {
+      "kind": "north_room_recess_back",
+      "start": [
+        75.39409495648562,
+        -150.29696449944345,
+        13.77
+      ],
+      "end": [
+        79.66321626785009,
+        -155.33031360603775,
+        13.77
+      ],
+      "object": "claudianum_north_brick",
+      "expected_local_t": 2.6,
+      "tol_m": 0.08
+    },
+    {
+      "kind": "north_room_recess_back",
+      "start": [
+        69.75247667366109,
+        -155.08199973775731,
+        13.77
+      ],
+      "end": [
+        74.02159798502556,
+        -160.11534884435162,
+        13.77
+      ],
+      "object": "claudianum_north_brick",
+      "expected_local_t": 2.6,
+      "tol_m": 0.08
+    },
+    {
+      "kind": "north_room_recess_back",
+      "start": [
+        64.11085839083658,
+        -159.86703497607124,
+        13.77
+      ],
+      "end": [
+        68.37997970220106,
+        -164.90038408266554,
+        13.77
+      ],
+      "object": "claudianum_north_brick",
+      "expected_local_t": 2.6,
+      "tol_m": 0.08
+    },
+    {
+      "kind": "north_room_recess_back",
+      "start": [
+        58.527305175714865,
+        -164.60282133203538,
+        13.77
+      ],
+      "end": [
+        62.79642648707932,
+        -169.63617043862968,
+        13.77
+      ],
+      "object": "claudianum_north_brick",
+      "expected_local_t": 2.6,
+      "tol_m": 0.08
+    },
+    {
+      "kind": "north_room_recess_back",
+      "start": [
+        52.88568689289034,
+        -169.3878565703493,
+        13.77
+      ],
+      "end": [
+        57.1548082042548,
+        -174.4212056769436,
+        13.77
+      ],
+      "object": "claudianum_north_brick",
+      "expected_local_t": 2.6,
+      "tol_m": 0.08
+    },
+    {
+      "kind": "north_room_recess_back",
+      "start": [
+        47.24406861006582,
+        -174.17289180866317,
+        13.77
+      ],
+      "end": [
+        51.513189921430275,
+        -179.20624091525747,
+        13.77
+      ],
+      "object": "claudianum_north_brick",
+      "expected_local_t": 2.6,
+      "tol_m": 0.08
+    },
+    {
+      "kind": "north_room_recess_back",
+      "start": [
+        41.66051539494408,
+        -178.90867816462736,
+        13.77
+      ],
+      "end": [
+        45.929636706308536,
+        -183.94202727122166,
+        13.77
+      ],
+      "object": "claudianum_north_brick",
+      "expected_local_t": 2.6,
+      "tol_m": 0.08
+    },
+    {
+      "kind": "north_room_recess_back",
+      "start": [
+        36.05899493899782,
+        -183.6597037438375,
+        13.77
+      ],
+      "end": [
+        40.32811625036228,
+        -188.6930528504318,
+        13.77
+      ],
+      "object": "claudianum_north_brick",
+      "expected_local_t": 2.6,
+      "tol_m": 0.08
+    },
+    {
+      "kind": "east_niche_recess_back",
+      "start": [
+        159.02837665666485,
+        -122.39005427002348,
+        14.57
+      ],
+      "end": [
+        155.82533631610485,
+        -125.10676783180087,
+        14.57
+      ],
+      "object": "claudianum_east_brick",
+      "expected_local_s": 2.26,
+      "tol_m": 0.1
+    },
+    {
+      "kind": "east_niche_recess_back",
+      "start": [
+        174.59013548858738,
+        -140.73756871173862,
+        14.57
+      ],
+      "end": [
+        171.38709514802738,
+        -143.45428227351601,
+        14.57
+      ],
+      "object": "claudianum_east_brick",
+      "expected_local_s": 2.26,
+      "tol_m": 0.1
+    },
+    {
+      "kind": "east_niche_recess_back",
+      "start": [
+        189.47886326133823,
+        -158.29157085119755,
+        14.57
+      ],
+      "end": [
+        186.27582292077824,
+        -161.00828441297492,
+        14.57
+      ],
+      "object": "claudianum_east_brick",
+      "expected_local_s": 2.26,
+      "tol_m": 0.1
+    },
+    {
+      "kind": "east_niche_recess_back",
+      "start": [
+        203.62874680001863,
+        -174.97446610606846,
+        14.57
+      ],
+      "end": [
+        200.42570645945864,
+        -177.69117966784586,
+        14.57
+      ],
+      "object": "claudianum_east_brick",
+      "expected_local_s": 2.26,
+      "tol_m": 0.1
+    },
+    {
+      "kind": "east_niche_recess_back",
+      "start": [
+        219.9947190456129,
+        -194.27015853851913,
+        14.57
+      ],
+      "end": [
+        216.7916787050529,
+        -196.98687210029652,
+        14.57
+      ],
+      "object": "claudianum_east_brick",
+      "expected_local_s": 2.26,
+      "tol_m": 0.1
+    },
+    {
+      "kind": "west_double_arcade_recess",
+      "start": [
+        62.54577696804735,
+        -320.9249122041745,
+        13.57
+      ],
+      "end": [
+        65.90134303911024,
+        -318.0788313299315,
+        13.57
+      ],
+      "object": "claudianum_west_stone",
+      "expected_local_s": 197.1,
+      "tol_m": 0.1
+    },
+    {
+      "kind": "west_double_arcade_recess",
+      "start": [
+        62.54577696804735,
+        -320.9249122041745,
+        20.674
+      ],
+      "end": [
+        65.90134303911024,
+        -318.0788313299315,
+        20.674
+      ],
+      "object": "claudianum_west_stone",
+      "expected_local_s": 197.1,
+      "tol_m": 0.1
+    },
+    {
+      "kind": "west_double_arcade_recess",
+      "start": [
+        65.79936487655694,
+        -324.7609343263214,
+        13.57
+      ],
+      "end": [
+        69.15493094761983,
+        -321.9148534520784,
+        13.57
+      ],
+      "object": "claudianum_west_stone",
+      "expected_local_s": 197.1,
+      "tol_m": 0.1
+    },
+    {
+      "kind": "west_double_arcade_recess",
+      "start": [
+        65.79936487655694,
+        -324.7609343263214,
+        20.674
+      ],
+      "end": [
+        69.15493094761983,
+        -321.9148534520784,
+        20.674
+      ],
+      "object": "claudianum_west_stone",
+      "expected_local_s": 197.1,
+      "tol_m": 0.1
+    },
+    {
+      "kind": "west_double_arcade_recess",
+      "start": [
+        69.05295278506651,
+        -328.5969564484683,
+        13.57
+      ],
+      "end": [
+        72.4085188561294,
+        -325.75087557422523,
+        13.57
+      ],
+      "object": "claudianum_west_stone",
+      "expected_local_s": 197.1,
+      "tol_m": 0.1
+    },
+    {
+      "kind": "west_double_arcade_recess",
+      "start": [
+        69.05295278506651,
+        -328.5969564484683,
+        20.674
+      ],
+      "end": [
+        72.4085188561294,
+        -325.75087557422523,
+        20.674
+      ],
+      "object": "claudianum_west_stone",
+      "expected_local_s": 197.1,
+      "tol_m": 0.1
+    },
+    {
+      "kind": "west_double_arcade_recess",
+      "start": [
+        72.30654069357611,
+        -332.43297857061515,
+        13.57
+      ],
+      "end": [
+        75.662106764639,
+        -329.58689769637215,
+        13.57
+      ],
+      "object": "claudianum_west_stone",
+      "expected_local_s": 197.1,
+      "tol_m": 0.1
+    },
+    {
+      "kind": "west_double_arcade_recess",
+      "start": [
+        72.30654069357611,
+        -332.43297857061515,
+        20.674
+      ],
+      "end": [
+        75.662106764639,
+        -329.58689769637215,
+        20.674
+      ],
+      "object": "claudianum_west_stone",
+      "expected_local_s": 197.1,
+      "tol_m": 0.1
+    },
+    {
+      "kind": "west_double_arcade_recess",
+      "start": [
+        75.56012860208568,
+        -336.269000692762,
+        13.57
+      ],
+      "end": [
+        78.91569467314858,
+        -333.422919818519,
+        13.57
+      ],
+      "object": "claudianum_west_stone",
+      "expected_local_s": 197.1,
+      "tol_m": 0.1
+    },
+    {
+      "kind": "west_double_arcade_recess",
+      "start": [
+        75.56012860208568,
+        -336.269000692762,
+        20.674
+      ],
+      "end": [
+        78.91569467314858,
+        -333.422919818519,
+        20.674
+      ],
+      "object": "claudianum_west_stone",
+      "expected_local_s": 197.1,
+      "tol_m": 0.1
+    },
+    {
+      "kind": "west_double_arcade_recess",
+      "start": [
+        78.81371651059528,
+        -340.1050228149089,
+        13.57
+      ],
+      "end": [
+        82.16928258165818,
+        -337.2589419406659,
+        13.57
+      ],
+      "object": "claudianum_west_stone",
+      "expected_local_s": 197.1,
+      "tol_m": 0.1
+    },
+    {
+      "kind": "west_double_arcade_recess",
+      "start": [
+        78.81371651059528,
+        -340.1050228149089,
+        20.674
+      ],
+      "end": [
+        82.16928258165818,
+        -337.2589419406659,
+        20.674
+      ],
+      "object": "claudianum_west_stone",
+      "expected_local_s": 197.1,
+      "tol_m": 0.1
+    },
+    {
+      "kind": "west_double_arcade_recess",
+      "start": [
+        82.06730441910484,
+        -343.9410449370558,
+        13.57
+      ],
+      "end": [
+        85.42287049016774,
+        -341.0949640628128,
+        13.57
+      ],
+      "object": "claudianum_west_stone",
+      "expected_local_s": 197.1,
+      "tol_m": 0.1
+    },
+    {
+      "kind": "west_double_arcade_recess",
+      "start": [
+        82.06730441910484,
+        -343.9410449370558,
+        20.674
+      ],
+      "end": [
+        85.42287049016774,
+        -341.0949640628128,
+        20.674
+      ],
+      "object": "claudianum_west_stone",
+      "expected_local_s": 197.1,
+      "tol_m": 0.1
+    },
+    {
+      "kind": "west_double_arcade_recess",
+      "start": [
+        85.32089232761446,
+        -347.77706705920264,
+        13.57
+      ],
+      "end": [
+        88.67645839867735,
+        -344.9309861849597,
+        13.57
+      ],
+      "object": "claudianum_west_stone",
+      "expected_local_s": 197.1,
+      "tol_m": 0.1
+    },
+    {
+      "kind": "west_double_arcade_recess",
+      "start": [
+        85.32089232761446,
+        -347.77706705920264,
+        20.674
+      ],
+      "end": [
+        88.67645839867735,
+        -344.9309861849597,
+        20.674
+      ],
+      "object": "claudianum_west_stone",
+      "expected_local_s": 197.1,
+      "tol_m": 0.1
+    },
+    {
+      "kind": "platform_top_support",
+      "start": [
+        153.0293731935946,
+        -147.7828490332277,
+        28.57
+      ],
+      "end": [
+        153.0293731935946,
+        -147.7828490332277,
+        26.17
+      ],
+      "object": "claudianum_top",
+      "expected_z": 26.57,
+      "tol_m": 0.025
+    },
+    {
+      "kind": "platform_top_support",
+      "start": [
+        182.13701849835232,
+        -182.10113839637074,
+        28.57
+      ],
+      "end": [
+        182.13701849835232,
+        -182.10113839637074,
+        26.17
+      ],
+      "object": "claudianum_top",
+      "expected_z": 26.57,
+      "tol_m": 0.025
+    },
+    {
+      "kind": "platform_top_support",
+      "start": [
+        211.24466380311003,
+        -216.41942775951378,
+        28.57
+      ],
+      "end": [
+        211.24466380311003,
+        -216.41942775951378,
+        26.17
+      ],
+      "object": "claudianum_top",
+      "expected_z": 26.57,
+      "tol_m": 0.025
+    },
+    {
+      "kind": "platform_top_support",
+      "start": [
+        118.71108383045159,
+        -176.89049433798544,
+        28.57
+      ],
+      "end": [
+        118.71108383045159,
+        -176.89049433798544,
+        26.17
+      ],
+      "object": "claudianum_top",
+      "expected_z": 26.57,
+      "tol_m": 0.025
+    },
+    {
+      "kind": "platform_top_support",
+      "start": [
+        147.81872913520928,
+        -211.20878370112848,
+        28.57
+      ],
+      "end": [
+        147.81872913520928,
+        -211.20878370112848,
+        26.17
+      ],
+      "object": "claudianum_top",
+      "expected_z": 26.57,
+      "tol_m": 0.025
+    },
+    {
+      "kind": "platform_top_support",
+      "start": [
+        176.926374439967,
+        -245.52707306427152,
+        28.57
+      ],
+      "end": [
+        176.926374439967,
+        -245.52707306427152,
+        26.17
+      ],
+      "object": "claudianum_top",
+      "expected_z": 26.57,
+      "tol_m": 0.025
+    },
+    {
+      "kind": "platform_top_support",
+      "start": [
+        84.39279446730855,
+        -205.99813964274313,
+        28.57
+      ],
+      "end": [
+        84.39279446730855,
+        -205.99813964274313,
+        26.17
+      ],
+      "object": "claudianum_top",
+      "expected_z": 26.57,
+      "tol_m": 0.025
+    },
+    {
+      "kind": "platform_top_support",
+      "start": [
+        113.50043977206624,
+        -240.31642900588616,
+        28.57
+      ],
+      "end": [
+        113.50043977206624,
+        -240.31642900588616,
+        26.17
+      ],
+      "object": "claudianum_top",
+      "expected_z": 26.57,
+      "tol_m": 0.025
+    },
+    {
+      "kind": "platform_top_support",
+      "start": [
+        142.60808507682395,
+        -274.6347183690292,
+        28.57
+      ],
+      "end": [
+        142.60808507682395,
+        -274.6347183690292,
+        26.17
+      ],
+      "object": "claudianum_top",
+      "expected_z": 26.57,
+      "tol_m": 0.025
+    },
+    {
+      "kind": "platform_top_support",
+      "start": [
+        50.07450510416551,
+        -235.10578494750087,
+        28.57
+      ],
+      "end": [
+        50.07450510416551,
+        -235.10578494750087,
+        26.17
+      ],
+      "object": "claudianum_top",
+      "expected_z": 26.57,
+      "tol_m": 0.025
+    },
+    {
+      "kind": "platform_top_support",
+      "start": [
+        79.1821504089232,
+        -269.4240743106439,
+        28.57
+      ],
+      "end": [
+        79.1821504089232,
+        -269.4240743106439,
+        26.17
+      ],
+      "object": "claudianum_top",
+      "expected_z": 26.57,
+      "tol_m": 0.025
+    },
+    {
+      "kind": "platform_top_support",
+      "start": [
+        108.28979571368092,
+        -303.74236367378694,
+        28.57
+      ],
+      "end": [
+        108.28979571368092,
+        -303.74236367378694,
+        26.17
+      ],
+      "object": "claudianum_top",
+      "expected_z": 26.57,
+      "tol_m": 0.025
+    },
+    {
+      "kind": "platform_top_support",
+      "start": [
+        23.38250226616537,
+        -257.7450646289791,
+        28.57
+      ],
+      "end": [
+        23.38250226616537,
+        -257.7450646289791,
+        26.17
+      ],
+      "object": "claudianum_top",
+      "expected_z": 26.57,
+      "tol_m": 0.025
+    },
+    {
+      "kind": "platform_top_support",
+      "start": [
+        52.49014757092308,
+        -292.0633539921221,
+        28.57
+      ],
+      "end": [
+        52.49014757092308,
+        -292.0633539921221,
+        26.17
+      ],
+      "object": "claudianum_top",
+      "expected_z": 26.57,
+      "tol_m": 0.025
+    },
+    {
+      "kind": "platform_top_support",
+      "start": [
+        81.59779287568078,
+        -326.38164335526517,
+        28.57
+      ],
+      "end": [
+        81.59779287568078,
+        -326.38164335526517,
+        26.17
+      ],
+      "object": "claudianum_top",
+      "expected_z": 26.57,
+      "tol_m": 0.025
+    }
+  ],
+  "mesh_stats": {
+    "claudianum_terrain": {
+      "vertices": 8542,
+      "faces": 8362,
+      "triangles": 16724
+    },
+    "claudianum_north_brick": {
+      "vertices": 7952,
+      "faces": 5964,
+      "triangles": 11928
+    },
+    "claudianum_stone": {
+      "vertices": 616,
+      "faces": 462,
+      "triangles": 924
+    },
+    "claudianum_east_brick": {
+      "vertices": 672,
+      "faces": 504,
+      "triangles": 1008
+    },
+    "claudianum_west_stone": {
+      "vertices": 7072,
+      "faces": 5304,
+      "triangles": 10608
+    },
+    "claudianum_core": {
+      "vertices": 16,
+      "faces": 12,
+      "triangles": 24
+    },
+    "claudianum_top": {
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    "claudianum_hedge_0": {
+      "vertices": 920,
+      "faces": 1472,
+      "triangles": 1472
+    },
+    "claudianum_hedge_2": {
+      "vertices": 970,
+      "faces": 1552,
+      "triangles": 1552
+    },
+    "claudianum_hedge_1": {
+      "vertices": 990,
+      "faces": 1584,
+      "triangles": 1584
+    }
+  },
+  "camera_views": [
+    {
+      "name": "caelian-context-eye",
+      "position": [
+        -59.125112454669996,
+        -77.75962806498131,
+        1.22
+      ],
+      "look_at": [
+        -8.130000453496685,
+        -98.36299070285648,
+        8.5
+      ],
+      "fov": 94
+    },
+    {
+      "name": "caelian-context-translated",
+      "position": [
+        -57.10138718792632,
+        -78.8391208296811,
+        1.22
+      ],
+      "look_at": [
+        -8.130000453496685,
+        -98.36299070285648,
+        8.5
+      ],
+      "fov": 94
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "format": "concatenate part-* in order then unzip in assets/cp30-source",
+  "zip_sha256": "2ede67bc18d6341b883254f206c00ba3e9bd52fa2aa700812285f8ed1a080908",
+  "zip_bytes": 4977736,
+  "parts": [
+    {
+      "name": "part-00",
+      "bytes": 750000,
+      "sha256": "3fa88733cb1dc508310fecfd1c750cb0c2594618d971f25f15a388b78ae523a7"
+    },
+    {
+      "name": "part-01",
+      "bytes": 750000,
+      "sha256": "ec57003eab046d5eb2b224356d60141931fdb29a91add90ff44d35615caf20ea"
+    },
+    {
+      "name": "part-02",
+      "bytes": 750000,
+      "sha256": "16bef7c5d6b01b3f7e5ba406a9dfc016284b5259217a9ad3d452dd28e57ea48c"
+    },
+    {
+      "name": "part-03",
+      "bytes": 750000,
+      "sha256": "c66b57db7614d6d0d0f622d1f382c8882e292c905592d689cd84f6ef6846a7fe"
+    },
+    {
+      "name": "part-04",
+      "bytes": 750000,
+      "sha256": "8fc2a46bc657c32fdd665495a7869fa7765fe7be17eb495a24d9a0a72f54b246"
+    },
+    {
+      "name": "part-05",
+      "bytes": 750000,
+      "sha256": "f9af169a5de464a76ec84a081ccffe371c4dab9a5e285af966bb7a5c25cf7c75"
+    },
+    {
+      "name": "part-06",
+      "bytes": 477736,
+      "sha256": "acdb42502e9e4cc6ed72d60254a0051e377dc3439707a4232f3ab75980af2ec5"
+    }
+  ],
+  "source_files": {
+    "lanciani-colosseum-1893.jpg": {
+      "sha256": "e37b3cc4cbc095ea8618b9a0ba2c73db944edd279d1395ee4b967a2a898abb35",
+      "publisher_sha1": "73c2f3656926f5faa303993e05e7573e8eabeb77",
+      "source": "https://commons.wikimedia.org/wiki/File:Rodolfo_Lanciani_-_Forma_Urbis_Romae_-_Colosseum.jpg",
+      "license": "Public Domain Mark; historical atlas, not ancient survey"
+    },
+    "lanciani-caelian-1901.jpg": {
+      "sha256": "452e490e2c8887ae81cdc3ed7c77768fdaa038c86e51cb6b11140be143c2b66b",
+      "publisher_sha1": "bf57df7243df516dfb8888609ebd0aee3832aa55",
+      "source": "https://commons.wikimedia.org/wiki/File:Forma_Urbis_Romae_Lanciani-36-UL.jpg",
+      "license": "Public Domain Mark; historical atlas, not ancient survey"
+    },
+    "lanciani-caelian-35UR.jpg": {
+      "sha256": "c5b76bfd62817ce03eca2db00f9e2f8ce32747a87c2779d156d94166d2f36a8f",
+      "publisher_sha1": "467e74524d6c0349e12683c8aef318e69415884e",
+      "source": "https://commons.wikimedia.org/wiki/File:Forma_Urbis_Romae_Lanciani-35-UR.jpg",
+      "license": "Public Domain Mark; historical atlas, not ancient survey"
+    }
+  }
+}

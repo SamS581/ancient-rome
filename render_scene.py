@@ -25,6 +25,7 @@ import cp21_finish as finish21
 import cp22_portico as portico22
 import cp27_guides as guide27
 import cp28_gallery_wrap as wrap28
+import cp30_claudianum as claud30
 
 # Fixed view from the earlier CP4 material experiment, whose raw CP3
 # baseline is independently preserved on the rejected CP4 branch.
@@ -32,7 +33,7 @@ CP5_NEAR={'name':'stone-terrace-detail','position':g.walk_point(44.70*g.PITCH,5.
           'look_at':g.map_oval(45.55*g.PITCH,0,3.4),'fov':76}
 CAMERAS=g.camera_targets()+ctx.cameras()+[CP5_NEAR,
     {'name':'cornice-upward','position':g.walk_point(45.0*g.PITCH,4.8),
-     'look_at':g.map_oval(45.50*g.PITCH,0,8.7),'fov':75}]+paving8.cameras()+gatti.cameras()+north.cameras()+survey.cameras()+cavea.cameras()+access20.cameras()
+     'look_at':g.map_oval(45.50*g.PITCH,0,8.7),'fov':75}]+paving8.cameras()+gatti.cameras()+north.cameras()+survey.cameras()+cavea.cameras()+access20.cameras()+claud30.cameras()
 
 P=argparse.ArgumentParser()
 P.add_argument("--render",action="store_true")
@@ -64,6 +65,7 @@ P.add_argument("--finished-cavea",action="store_true",help="CP21 source-informed
 P.add_argument("--summit-portico",action="store_true",help="CP22 bounded inferred upper colonnade and timber gallery")
 P.add_argument("--export-denoise-guides",action="store_true",help="CP27 export actual linear EXR/PFM beauty, albedo, normal; no image filtering")
 P.add_argument("--gallery-wrap-plaster",action="store_true",help="CP28 source-qualified coherent red/ivory gallery finish wrapping actual architecture")
+P.add_argument("--claudianum-context",action="store_true",help="CP30 source-constrained optional late-Flavian Claudianum platform and terrain context")
 P.add_argument("--out",default="out")
 P.add_argument("--samples",default=12,type=int)
 P.add_argument("--width",default=640,type=int)
@@ -124,6 +126,7 @@ else:
     direction=(-math.cos(azimuth)*math.cos(elevation),-math.sin(azimuth)*math.cos(elevation),-math.sin(elevation))
     sunob.rotation_euler=Vector(direction).to_track_quat('-Z','Y').to_euler()
 
+assert not args.claudianum_context or (args.gatti_context and args.context and args.variant=="cp5")
 assert not args.cp8_paving or args.variant=="cp5"
 assert not args.compare_cp8 or (args.cp8_paving and args.render)
 assert not args.cp8_second_view or (args.cp8_paving and args.render)
@@ -170,6 +173,7 @@ if args.context:
         material_images[name]=im
 
 def stone_material(name):
+    if name.startswith("claudianum_"):return claud30.material(name,cp8_bundle,gatti_bundle)
     if args.gallery_wrap_plaster and name.startswith("articulated_cp28_"):return wrap28.material(name,finish_imgs)
     if args.summit_portico and name.startswith("summit_"):return portico22.material(name,finish_imgs,material_images["meta-marble-color.jpg"])
     if args.finished_cavea and name.startswith(("cavea_marble_","cavea_plaster_")):return finish21.make_material(name,finish_imgs,material_images["meta-marble-color.jpg"])
@@ -831,6 +835,37 @@ if args.arena_cavea:
                 surf.append({"pixel_cell":[x,y],"object":name,"position_m":list(l),"normal":list(n)})
         vis[camera_name]={"grid":[20,15],"first_surface_counts":stats,"hits":surf}
     audit["arena_first_visible_surface_diagnostic"]=vis
+if args.claudianum_context:
+    q=audit["claudianum_context"];counts30={};failed30=[];actual30=[]
+    for i,r in enumerate(q["predeclared_probes"]):
+        hit,loc,_,_,obj,_=ray(r["start"],r["end"]);name=obj.name if hit else None
+        pp=claud30.local(loc) if hit else (0.,0.)
+        actual_z=float(loc.z) if hit else None
+        val=pp[0] if "expected_local_s" in r else pp[1] if "expected_local_t" in r else actual_z
+        expected=r.get("expected_local_s",r.get("expected_local_t",r.get("expected_z")))
+        ok=bool(hit and name==r["object"] and abs(val-expected)<=r["tol_m"])
+        actual30.append({"index":i,"kind":r["kind"],"actual_object":name,"actual_m":val,"expected_m":expected,"passed":ok})
+        if ok:counts30[r["kind"]]=counts30.get(r["kind"],0)+1
+        else:failed30.append(actual30[-1])
+    q["actual_probes"]=actual30
+    assert not failed30 and counts30=={"north_room_recess_back":18,"east_niche_recess_back":5,"west_double_arcade_recess":16,"platform_top_support":15},(counts30,failed30)
+    q["actual_counts"]=counts30
+    terrain=[]
+    for ss in (20.,60.,100.,140.,180.):
+        for tt in (-6.,-25.,-50.):
+            xyz=claud30.point(ss,tt,0);exp=claud30.grade(ss,tt)
+            hit,loc,_,_,obj,_=ray((xyz[0],xyz[1],claud30.TOP+2),(xyz[0],xyz[1],-1.))
+            assert hit and obj.name=="claudianum_terrain" and abs(loc.z-exp)<.15,(ss,tt,loc,obj.name if hit else None,exp)
+            terrain.append({"local_st":[ss,tt],"z":float(loc.z),"expected_z":exp})
+    q["terrain_contacts"]=terrain
+    path30=[]
+    for j in range(9):
+        pp=g.walk_point(52*g.PITCH+2.*j/8,14.5)
+        hit,loc,_,_,obj,_=ray(pp,(pp[0],pp[1],-1.))
+        assert hit and -.54<=loc.z<=-.39,(j,loc,obj.name if hit else None)
+        path30.append({"position":list(pp),"support_object":obj.name,"eye_clearance":float(pp[2]-loc.z)})
+    assert all(not ray(a["position"],b["position"])[0] for a,b in zip(path30,path30[1:]))
+    q["terrace_camera_path_ground_hits"]=path30
 audit["camera_views"]=CAMERAS
 audit["build_seconds"]=time.monotonic()-start
 scene.render.engine='CYCLES';scene.cycles.device='CPU'

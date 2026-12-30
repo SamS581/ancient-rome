@@ -1,0 +1,418 @@
+{
+  "source_files": {
+    "lanciani-colosseum-1893.jpg": {
+      "sha256": "e37b3cc4cbc095ea8618b9a0ba2c73db944edd279d1395ee4b967a2a898abb35",
+      "publisher_sha1": "73c2f3656926f5faa303993e05e7573e8eabeb77",
+      "source": "https://commons.wikimedia.org/wiki/File:Rodolfo_Lanciani_-_Forma_Urbis_Romae_-_Colosseum.jpg",
+      "license": "Public Domain Mark; historical atlas, not ancient survey"
+    },
+    "lanciani-caelian-1901.jpg": {
+      "sha256": "452e490e2c8887ae81cdc3ed7c77768fdaa038c86e51cb6b11140be143c2b66b",
+      "publisher_sha1": "bf57df7243df516dfb8888609ebd0aee3832aa55",
+      "source": "https://commons.wikimedia.org/wiki/File:Forma_Urbis_Romae_Lanciani-36-UL.jpg",
+      "license": "Public Domain Mark; historical atlas, not ancient survey"
+    },
+    "lanciani-caelian-35UR.jpg": {
+      "sha256": "c5b76bfd62817ce03eca2db00f9e2f8ce32747a87c2779d156d94166d2f36a8f",
+      "publisher_sha1": "467e74524d6c0349e12683c8aef318e69415884e",
+      "source": "https://commons.wikimedia.org/wiki/File:Forma_Urbis_Romae_Lanciani-35-UR.jpg",
+      "license": "Public Domain Mark; historical atlas, not ancient survey"
+    }
+  },
+  "fit_center_px": [
+    994.7046231901868,
+    785.492052657799
+  ],
+  "scale_px_per_nominal_m": 3.0311333190894216,
+  "angle_rad": 0.3087979576709777,
+  "training_trace_px": [
+    [
+      790.0,
+      603.0
+    ],
+    [
+      870.0,
+      557.0
+    ],
+    [
+      990.0,
+      544.0
+    ],
+    [
+      1070.0,
+      563.0
+    ],
+    [
+      1157.0,
+      605.0
+    ],
+    [
+      1234.0,
+      681.0
+    ],
+    [
+      1276.0,
+      773.0
+    ],
+    [
+      1269.0,
+      868.0
+    ],
+    [
+      1214.0,
+      952.0
+    ],
+    [
+      1125.0,
+      1008.0
+    ],
+    [
+      1030.0,
+      1030.0
+    ],
+    [
+      950.0,
+      1021.0
+    ],
+    [
+      830.0,
+      965.0
+    ],
+    [
+      757.0,
+      887.0
+    ],
+    [
+      715.0,
+      787.0
+    ],
+    [
+      721.0,
+      696.0
+    ]
+  ],
+  "reserved_trace_px": [
+    [
+      830.0,
+      580.0
+    ],
+    [
+      910.0,
+      547.0
+    ],
+    [
+      1030.0,
+      553.0
+    ],
+    [
+      1113.0,
+      580.0
+    ],
+    [
+      1204.0,
+      640.0
+    ],
+    [
+      1260.0,
+      726.0
+    ],
+    [
+      1278.0,
+      827.0
+    ],
+    [
+      1246.0,
+      911.0
+    ],
+    [
+      1169.0,
+      985.0
+    ],
+    [
+      1070.0,
+      1031.0
+    ],
+    [
+      990.0,
+      1031.0
+    ],
+    [
+      910.0,
+      1010.0
+    ],
+    [
+      790.0,
+      928.0
+    ],
+    [
+      730.0,
+      837.0
+    ],
+    [
+      711.0,
+      746.0
+    ],
+    [
+      750.0,
+      647.0
+    ]
+  ],
+  "train": {
+    "count": 16,
+    "median_px": 1.4813719259762963,
+    "max_px": 3.597534336803868,
+    "median_nominal_m": 0.48871882891027474
+  },
+  "reserve": {
+    "count": 16,
+    "median_px": 2.3834375992944663,
+    "max_px": 7.3146142869226605,
+    "median_nominal_m": 0.7863189600682002
+  },
+  "meta_sudans_crosscheck_old_m": [
+    -116.1772837911845,
+    -54.12439967102323
+  ],
+  "meta_sudans_this_m": [
+    -118.35695741382457,
+    -46.58930836761668
+  ],
+  "meta_sudans_cartographic_disagreement_m": 7.844015429096624,
+  "old_fountain_not_moved": true,
+  "source_ne_corner_px": [
+    1304.0,
+    1204.0
+  ],
+  "source_north_trace_picks_px": [
+    [
+      1304.0,
+      1204.0
+    ],
+    [
+      1214.0,
+      1241.0
+    ],
+    [
+      1180.0,
+      1255.0
+    ],
+    [
+      1145.0,
+      1270.0
+    ],
+    [
+      1080.0,
+      1297.0
+    ],
+    [
+      1010.0,
+      1326.0
+    ],
+    [
+      940.0,
+      1356.0
+    ],
+    [
+      885.0,
+      1379.0
+    ]
+  ],
+  "source_east_trace_px": [
+    [
+      1325,
+      1250
+    ],
+    [
+      1346,
+      1305
+    ],
+    [
+      1374,
+      1374
+    ],
+    [
+      1401,
+      1444
+    ],
+    [
+      1425,
+      1508
+    ]
+  ],
+  "north_line_median_nominal_m": 0.12889880028974574,
+  "east_line_median_nominal_m": 0.5609770283130409,
+  "approx_ne_corner_m": [
+    139.1743009391227,
+    -100.5278284235257
+  ],
+  "toward_west_unit": [
+    -0.7626286525142897,
+    -0.6468365623279491
+  ],
+  "toward_south_unit": [
+    0.6468365623279491,
+    -0.7626286525142897
+  ],
+  "literature_width_depth_m": [
+    200.0,
+    180.0
+  ],
+  "approx_corners_m": [
+    [
+      139.1743009391227,
+      -100.5278284235257
+    ],
+    [
+      -13.351429563735223,
+      -229.8951408891155
+    ],
+    [
+      103.0791516552956,
+      -367.16829834168766
+    ],
+    [
+      255.60488215815354,
+      -237.80098587609785
+    ]
+  ],
+  "north_room_picks_px": [
+    [
+      1291,
+      1233
+    ],
+    [
+      1271,
+      1241
+    ],
+    [
+      1250,
+      1249
+    ],
+    [
+      1230,
+      1258
+    ],
+    [
+      1209,
+      1266
+    ],
+    [
+      1189,
+      1275
+    ],
+    [
+      1168,
+      1283
+    ],
+    [
+      1147,
+      1292
+    ],
+    [
+      1127,
+      1300
+    ],
+    [
+      1106,
+      1309
+    ],
+    [
+      1086,
+      1317
+    ],
+    [
+      1065,
+      1326
+    ],
+    [
+      1044,
+      1334
+    ],
+    [
+      1024,
+      1343
+    ],
+    [
+      1003,
+      1351
+    ],
+    [
+      982,
+      1360
+    ],
+    [
+      962,
+      1368
+    ],
+    [
+      941,
+      1377
+    ]
+  ],
+  "north_room_approx_width_axis_centres_m": [
+    7.637526738864095,
+    14.74328826111854,
+    22.153602031764763,
+    29.3862031233217,
+    36.796516893967905,
+    44.02911798552485,
+    51.43943175617105,
+    58.97658509611973,
+    66.0823466183742,
+    73.61949995832288,
+    80.72526148057733,
+    88.26241482052602,
+    95.67272859117222,
+    102.90532968272916,
+    110.31564345337539,
+    117.85279679332402,
+    124.95855831557853,
+    132.4957116555272
+  ],
+  "east_near_niche_picks": [
+    {
+      "center_depth_m": 29.515101923611457,
+      "form": "round",
+      "source_pick_px": [
+        1323,
+        1293
+      ]
+    },
+    {
+      "center_depth_m": 53.57335672590051,
+      "form": "rect",
+      "source_pick_px": [
+        1347,
+        1362
+      ]
+    },
+    {
+      "center_depth_m": 76.59111521371186,
+      "form": "round",
+      "source_pick_px": [
+        1370,
+        1428
+      ]
+    },
+    {
+      "center_depth_m": 98.46663116747196,
+      "form": "rect",
+      "source_pick_px": [
+        1396,
+        1489
+      ]
+    },
+    {
+      "center_depth_m": 123.76818831305681,
+      "form": "round",
+      "source_pick_px": [
+        1425,
+        1560
+      ]
+    }
+  ],
+  "top_grade": "Claudianum platform near 50m ASL; ancient piazza ~23m ASL. Model upper +26.57m relative to zero at 23.43m, toe +11.57m, approximate source 15m high exposed walls. Inferred surrounding grade, no survey.",
+  "upper_temple_orientation_disputed": "Sapienza and Roma north, Stanford west; excluded temple upper building.",
+  "absolute_accuracy_claim": false,
+  "mixed_period_map_only_traced_selected_evidenced_structures": true
+}
