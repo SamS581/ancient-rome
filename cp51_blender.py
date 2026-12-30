@@ -38,7 +38,11 @@ def add(scene,old_ray):
  refs=json.loads((Path(__file__).parent/'proof/cp51-candidate/preflight.json').read_text());images=load();bmat=barkmat(images);lmat=leafmat(images);result=[]
  for i,(x,y,h,seed) in enumerate(oak.TREES):
   w,l,a=oak.build(h,seed)
-  for k in ('counts','geometry_bounds_m','leaf_bounds_m','wood_vertices','leaf_vertices','leaf_triangles','max_parametric_attachment_residual_m'):assert a[k]==refs[i][k],k
+  for k in ('counts','geometry_bounds_m','leaf_bounds_m','wood_vertices','leaf_vertices','leaf_triangles'):assert a[k]==refs[i][k],k
+  # Independent model source gate was <1e-10m; exact float diagnostic value
+  # varies with interpreter/BLAS arithmetic, not tree geometry. Both tested
+  # against original unchanged bound, record exact two residuals separately.
+  a['preflight_reference_residual_m']=refs[i]['max_parametric_attachment_residual_m'];assert a['max_parametric_attachment_residual_m']<1e-10 and a['preflight_reference_residual_m']<1e-10
   roots=[];radius=a['root_extent_m'];points=[(x,y)]+[(x+.85*radius*math.cos(j*math.pi/4),y+.85*radius*math.sin(j*math.pi/4)) for j in range(8)]
   for xx,yy in points:
    hit,p=old_ray((xx,yy,1.7),(0,0,-1),4);assert hit in ('dol40_earth','dol40_cp42_earth','dol40_cp46_earth','dol40_cp46_ground_wings'),('root actual soil',i,hit,p);roots.append(dict(x=xx,y=yy,z=p[2],object=hit))
