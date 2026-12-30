@@ -1,0 +1,7 @@
+# CP41 scoped optional independent Dolabella gateway pilot selected
+
+The previous Colosseum and Claudianum scenes and default flags remain unchanged. CP40 standalone gate/aqueduct source hypothesis with CP41 continuous source-scale masonry is now available as an explicitly optional separate rendering cell, not a connected historical walk or exact reconstruction. Run `blender -b --factory-startup --threads 1 --python-exit-code 1 --python render_cp40_gate.py -- --continuous-masonry --view dol40-east --samples 24 --out out/cp41`.
+
+Selected only for visible elimination of conspicuous rectangular brick-facing discontinuities in the exact CP40/CP41 same-camera raw24 pair, supported by independent +2m translated actual with no matched translated CP40 baseline. All101 physical probes passed in each actual, same load-bearing core/gate/road. Blank surroundings and uniform dark clay/pale stone remain schematic, not near-lifelike. Original 10 CE source aperture interpretation, 95–96 CE inferred enveloping arcade and generic Neronian measured module explicitly qualified in source ledger; later damage omitted. No historical-grade/route, exact color or original placement claimed.
+
+Raw pair: proof/cp41-candidate/comparison.jpg; translated: proof/cp41-translated/dol40-translated.png; original CP40: proof/cp40-candidate/dol40-east.png. All raw/no post beautification.
