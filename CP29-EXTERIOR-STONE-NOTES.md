@@ -83,4 +83,7 @@ translated old baseline exists; persistence only. Do not compare
 processed against raw as material effect. If separate OIDN test,
 both sides require exact same renderer settings and valid HDR input.
 Open sky can exceed OIDN albedo guide range; no clamp or false
-guide success (see CP28). Candidate not yet actually rendered.
+guide success (see CP28). Candidate actual results below.
+
+## Actual result — experimental, not selected
+Actual raw candidate completed 36.70s, archived CP5 raw baseline 36.31s, peak 1,007MB. Exact camera/light/exposure/sample maximum, original source 4/2 transport settings, all material-index mesh statistics/counts equal, all 480 existing exterior rays and 15 actual shader-material mappings passed, plus 9 actual support hits along the 2.15m translated camera path with ~1.65m eye clearance (not a rendered translated image or continuous runtime navigation). The direct actual 8max raw comparison looks only slightly cooler and less yellow; it is not convincingly richer or more lifelike. The finite-sample noise obscures subtle physical bump effects. Do not claim exact stone measurements, photo accuracy or recovered historic material detail. Preserve prior CP28 selected main without this candidate, no translated render claimed.
