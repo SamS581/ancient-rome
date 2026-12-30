@@ -12,7 +12,7 @@ DETAIL_VIEW='dol47-inscription-detail'
 DETAIL_CAMERA=dict(position=(0,-7.5,1.65),target=(0,0,6.6),fov=32)
 p=argparse.ArgumentParser()
 p.add_argument('--out',required=True);p.add_argument('--view',choices=(*q.CAMERAS,DETAIL_VIEW),default='dol40-east')
-p.add_argument('--source-east-gate-face',action='store_true');p.add_argument('--arcade-ground-continuity',action='store_true');p.add_argument('--further-source-arcade',action='store_true');p.add_argument('--close-fit-basoli',action='store_true');p.add_argument('--neronian-clay-palette',action='store_true');p.add_argument('--clivus-context',action='store_true');p.add_argument('--continuous-masonry',action='store_true');p.add_argument('--simplified',action='store_true');p.add_argument('--samples',type=int,default=24)
+p.add_argument('--anonymous-visitors',action='store_true');p.add_argument('--source-east-gate-face',action='store_true');p.add_argument('--arcade-ground-continuity',action='store_true');p.add_argument('--further-source-arcade',action='store_true');p.add_argument('--close-fit-basoli',action='store_true');p.add_argument('--neronian-clay-palette',action='store_true');p.add_argument('--clivus-context',action='store_true');p.add_argument('--continuous-masonry',action='store_true');p.add_argument('--simplified',action='store_true');p.add_argument('--samples',type=int,default=24)
 p.add_argument('--width',type=int,default=640);p.add_argument('--height',type=int,default=480)
 p.add_argument('--threads',type=int,default=1);p.add_argument('--audit-only',action='store_true')
 a=p.parse_args(sys.argv[sys.argv.index('--')+1:]);assert not a.neronian_clay_palette or (a.continuous_masonry and a.clivus_context);assert not a.close_fit_basoli or (a.neronian_clay_palette and a.clivus_context);assert not a.further_source_arcade or a.close_fit_basoli;assert not a.arcade_ground_continuity or a.further_source_arcade;assert not a.source_east_gate_face or a.arcade_ground_continuity;out=Path(a.out);out.mkdir(parents=True,exist_ok=True)
@@ -95,6 +95,11 @@ scene=bpy.context.scene;deps=bpy.context.evaluated_depsgraph_get()
 def ray(o,d,dist):
  hit,loc,n,idx,ob,m=scene.ray_cast(deps,Vector(o),Vector(d),distance=dist)
  return (ob.name,list(loc)) if hit else (None,None)
+if a.anonymous_visitors:
+ assert a.source_east_gate_face and a.arcade_ground_continuity and a.further_source_arcade
+ import cp50_blender as visitors
+ audit['cp50_visitors']=visitors.add(scene,ray)
+ bpy.context.view_layer.update();deps=bpy.context.evaluated_depsgraph_get()
 checks=[]
 def check(k,ok,**kw):checks.append(dict(kind=k,pass_=bool(ok),**kw))
 # Gate opening at multiple shoulder/body heights across width and passage.
@@ -221,6 +226,16 @@ if a.source_east_gate_face:
   h,l=ray((x,-1.50,z),(0,1,0),.50)
   err=abs(l[1]-expected) if l else 100.
   check('cp47_spandrel_actual_surface',h=='dol40_'+k and err<=.001,x=x,z=z,actual=h,modeled_error_m=err)
+if a.anonymous_visitors:
+ for person in audit['cp50_visitors']:
+  i=person['index'];z=person['ground_z_m'];x,y=person['base_xy']
+  for xx,yy in person['sole_points']:
+   h,l=ray((xx,yy,z+.08),(0,0,-1),.13)
+   check('cp50_actual_sole_presence',bool(h and h.startswith(f'dol40_cp50_{i}_') and l[2]>=z-.025),visitor=i,actual=h,hit=l)
+  for ht in (.3,.8,1.25):
+   for dx,dy in ((-1,0),(1,0),(0,-1),(0,1)):
+    h,l=ray((x+.45*dx,y+.45*dy,z+ht),(dx,dy,0),.20)
+    check('cp50_scene_clearance',h is None,visitor=i,height=ht,direction=[dx,dy],actual=h)
 audit['physical_checks']=checks;audit['passed']=sum(t['pass_'] for t in checks);audit['total']=len(checks);audit['camera_views']=q.CAMERAS
 (out/'physical-audit.json').write_text(json.dumps(audit,indent=2))
 fail=[t for t in checks if not t['pass_']]

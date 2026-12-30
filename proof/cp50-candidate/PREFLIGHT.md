@@ -1,0 +1,7 @@
+# CP50 post-restart preflight
+
+Reacquired all five exact original source files, SHA256 matches pinned manifest. Recreated independently authored FK and garment code, exact licensed original assets archived losslessly in deterministic gzip (decompress and verify manifest), license files unmodified. The earlier host's prototype failure count was observed at 3–6 missed central anatomical section points after partial clearance correction; its local diagnostic file was not available after host reset, so no reconstructed raw failure record is claimed.
+
+Restored corrected drape around lower midbody, predeclared central torso point-in-section envelope (approximate due small cloth irregularities), passed all 4,293 selected central source-anatomical points (1461 + 1440 + 1392) with zero misses. Does not establish total garment/body collision freedom or cloth simulation. Source mesh FK pose, original garment and sole geometry; head/limb visible skin only, covered anatomy omitted. No historical identity, exact dress/colors or demographic claim.
+
+Actual Blender ground qualification not run yet: 72 perimeter sole-ground rays per visitor, maximum two-foot gap <25mm, 10 inset actual sole-presence rays and 12 adjacent body clearance rays each. Visitors outside prior walking strip, all CP47 gates preserved (known classification legacy failures explicitly qualified by older independent oracle). Optional --anonymous-visitors after all selected CP47 flags. First exact wide raw24 only when authorized; no claim of lifelike humans or actual support/render yet.

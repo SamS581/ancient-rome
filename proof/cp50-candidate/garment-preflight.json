@@ -1,0 +1,104 @@
+[
+  {
+    "i": 0,
+    "coverage": {
+      "central_anatomical_probes": 1461,
+      "not_enclosed": 0,
+      "misses": []
+    },
+    "mesh_counts": {
+      "skin": {
+        "vertices": 10472,
+        "faces": 10284
+      },
+      "eye": {
+        "vertices": 144,
+        "faces": 140
+      },
+      "cloth": {
+        "vertices": 2112,
+        "faces": 1728
+      },
+      "belt": {
+        "vertices": 288,
+        "faces": 192
+      },
+      "hair": {
+        "vertices": 134,
+        "faces": 108
+      },
+      "leather": {
+        "vertices": 288,
+        "faces": 144
+      }
+    }
+  },
+  {
+    "i": 1,
+    "coverage": {
+      "central_anatomical_probes": 1440,
+      "not_enclosed": 0,
+      "misses": []
+    },
+    "mesh_counts": {
+      "skin": {
+        "vertices": 10472,
+        "faces": 10284
+      },
+      "eye": {
+        "vertices": 144,
+        "faces": 140
+      },
+      "cloth": {
+        "vertices": 2112,
+        "faces": 1728
+      },
+      "belt": {
+        "vertices": 288,
+        "faces": 192
+      },
+      "hair": {
+        "vertices": 136,
+        "faces": 110
+      },
+      "leather": {
+        "vertices": 288,
+        "faces": 144
+      }
+    }
+  },
+  {
+    "i": 2,
+    "coverage": {
+      "central_anatomical_probes": 1392,
+      "not_enclosed": 0,
+      "misses": []
+    },
+    "mesh_counts": {
+      "skin": {
+        "vertices": 10468,
+        "faces": 10280
+      },
+      "eye": {
+        "vertices": 144,
+        "faces": 140
+      },
+      "cloth": {
+        "vertices": 2112,
+        "faces": 1728
+      },
+      "belt": {
+        "vertices": 288,
+        "faces": 192
+      },
+      "hair": {
+        "vertices": 134,
+        "faces": 108
+      },
+      "leather": {
+        "vertices": 288,
+        "faces": 144
+      }
+    }
+  }
+]
