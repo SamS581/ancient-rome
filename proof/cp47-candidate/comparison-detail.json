@@ -1,0 +1,21 @@
+{
+  "raw_baseline_sha256": "47cddfd030099a4036fd1c0fb190418d544623ba2f43f54a529b42eb858f9bcb",
+  "raw_candidate_sha256": "8026272e506928b963677ff48cf370ba80ef057e9b9611b22f1129bb4133fcca",
+  "exact_camera_render_parameters_matched": true,
+  "new_view_is_architectural_inspection_not_gameplay_fov": true,
+  "physical_gate_before": [
+    2567,
+    2567
+  ],
+  "physical_gate_after": [
+    2593,
+    2593
+  ],
+  "exact_unchanged_body_support_checks": true,
+  "legacy_three_failures_retained": true,
+  "whole_absolute_rgb_difference_mean_255": 1.0667903645833334,
+  "projected_inscription_rectangle_difference_mean_255": 1.5212479270315091,
+  "spandrel_rect_difference_mean_255": 3.9018784153005464,
+  "difference_not_photographic_error": true,
+  "visual_judgment": "Radial stone arch ring and horizontal ashlar joints distinctly articulated. Upper center incised letter strata very faint; not reliably legible even at narrow 640px inspection view. No whole-scene realism claim."
+}

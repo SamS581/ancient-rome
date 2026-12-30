@@ -462,3 +462,31 @@ diagnosis are preserved, not clamped. The 16max translated viewpoint
 has no matched baseline at that position; it is independent physical
 persistence only. This is not a historically exact finish, continuous
 runtime walkthrough validation, or complete lifelike experience.
+
+## CP47 — optional east gate masonry/epigraphy
+
+For the isolated CP46B Dolabella gate/Clivus source-direction hypothesis,
+add `--source-east-gate-face` to the existing `render_cp40_gate.py`
+options (`--continuous-masonry --clivus-context --neronian-clay-palette
+--close-fit-basoli --further-source-arcade --arcade-ground-continuity`).
+This preserves the old structural opening and source-relative surroundings,
+adds 22 physical east-face spandrel stones, and replaces the exterior skins
+of two existing attic stones with original physical Roman-capital relief
+based on Ficoroni's 1709 print of CIL VI 1384. The printed relative line
+arrangement is documented; exact ancient letter height, groove profile,
+stone courses and age-wear are inferred rather than surveyed. No modern
+photographic texture or damage is copied. The incision remains very faint
+and not reliably legible in the actual 640px views. The old default and all
+preceding scene flags remain reproducible.
+
+- [Exact matched wide actuals](proof/cp47-candidate/comparison-wide.jpg)
+- [Exact matched 1.65m eye architectural inspection actuals](proof/cp47-candidate/comparison-detail.jpg)
+- [Matched physical and camera audit](proof/cp47-candidate/comparison-detail.json)
+- [Source, license and limitations](CP47-EAST-GATE-SOURCE-NOTES.md)
+- [Original public-domain source print](assets/cp47-source/ficoroni-p30.jpg)
+
+All 2,552 qualified wide and 2,593 qualified inspection actual ray checks
+passed; the three previously qualified legacy false classifications remain
+explicit. The narrow FOV32° inspection is a special source-detail camera
+on the existing supported pad, not a new travel route or gameplay FOV.
+No overall lifelike realism or exact historical appearance claim.
