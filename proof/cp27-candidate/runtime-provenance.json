@@ -1,0 +1,20 @@
+{
+  "provider": "RenderKit official GitHub release",
+  "release_tag": "v2.5.1",
+  "published_at": "2026-08-18T17:04:22Z",
+  "license": "Apache-2.0",
+  "license_document": "https://github.com/RenderKit/oidn/blob/master/LICENSE.txt",
+  "official_docs": "https://www.openimagedenoise.org/documentation.html",
+  "github_release_url": "https://github.com/RenderKit/oidn/releases/tag/v2.5.1",
+  "asset": {
+    "id": 519734843,
+    "name": "oidn-2.5.1.x86_64.linux.tar.gz",
+    "size": 66613458,
+    "digest": "sha256:743c3e2aff8c220d5d70fe6cb970fb3d36f2702d2693c61d1d148e404cf37cd6",
+    "browser_download_url": "https://github.com/RenderKit/oidn/releases/download/v2.5.1/oidn-2.5.1.x86_64.linux.tar.gz"
+  },
+  "actual_sha256_verification": "743c3e2aff8c220d5d70fe6cb970fb3d36f2702d2693c61d1d148e404cf37cd6",
+  "actual_size_verification": 66613458,
+  "runtime_fixture": "64x64 synthetic gradient only; CPU device AVX512, one-thread, changed 12288 channels, finite output; no project output claim",
+  "binary_not_committed": true
+}

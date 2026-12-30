@@ -23,6 +23,7 @@ import cp17_cavea as cavea
 import cp20_access as access20
 import cp21_finish as finish21
 import cp22_portico as portico22
+import cp27_guides as guide27
 
 # Fixed view from the earlier CP4 material experiment, whose raw CP3
 # baseline is independently preserved on the rejected CP4 branch.
@@ -60,6 +61,7 @@ P.add_argument("--spectator-access",action="store_true",help="CP20 bounded sourc
 P.add_argument("--spectator-view",action="store_true",help="Render additional new supported spectator eye viewpoint")
 P.add_argument("--finished-cavea",action="store_true",help="CP21 source-informed marble panel and circulation finish pilot")
 P.add_argument("--summit-portico",action="store_true",help="CP22 bounded inferred upper colonnade and timber gallery")
+P.add_argument("--export-denoise-guides",action="store_true",help="CP27 export actual linear EXR/PFM beauty, albedo, normal; no image filtering")
 P.add_argument("--out",default="out")
 P.add_argument("--samples",default=12,type=int)
 P.add_argument("--width",default=640,type=int)
@@ -82,6 +84,7 @@ assert not args.spectator_access or args.arena_cavea
 assert not args.spectator_view or (args.spectator_access and args.render)
 assert not args.finished_cavea or args.spectator_access
 assert not args.summit_portico or args.finished_cavea
+assert not args.export_denoise_guides or (args.render and args.articulated_arcade and not args.denoised_preview)
 out=Path(args.out);out.mkdir(parents=True,exist_ok=True)
 assert not args.context or args.variant in ("cp2","cp5")
 assert not args.compare_context or (args.context and args.render)
@@ -824,6 +827,7 @@ scene.view_settings.exposure=args.exposure
 scene.render.image_settings.file_format='PNG'
 scene.render.image_settings.color_mode='RGB'
 preview_slot=None
+guide_links=guide27.configure(scene,out) if args.export_denoise_guides else None
 if args.denoised_preview:
     scene.view_layers[0].cycles.denoising_store_passes=True
     scene.use_nodes=True
@@ -849,6 +853,9 @@ if args.render:
     t=time.monotonic();bpy.ops.render.render(write_still=True)
     audit["render"]={"view":args.view,"resolution":[args.width,args.height],"samples":args.samples,"denoised":False,"seconds":time.monotonic()-t,"exposure":args.exposure,"sun_energy":args.sun_energy,"world_strength":args.world_strength,"sun_elevation":args.sun_elevation,"sun_azimuth":args.sun_azimuth,"light_transport":{"max_bounces":scene.cycles.max_bounces,"diffuse_bounces":scene.cycles.diffuse_bounces},"supplementary_denoised_preview":bool(args.denoised_preview)}
 (out/"physical-audit.json").write_text(json.dumps(audit,indent=2))
+if args.export_denoise_guides:
+    audit["actual_denoise_guide_exports"]=guide27.export_pfm(out,guide_links,scene)
+    (out/"physical-audit.json").write_text(json.dumps(audit,indent=2))
 if args.compare_cp8:
     cp8_replacements={ob.name:ob.data for ob in coll.objects if ob.name in cp8_originals}
     for ob in coll.objects:
