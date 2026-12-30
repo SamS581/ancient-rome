@@ -3,6 +3,9 @@
   "precise_imperial_position_contested": true,
   "platform_width_m": 10.5,
   "platform_depth_m": 4.1,
+  "rear_edge_y_m": 29.69119551527565,
+  "modeled_ellipse_boundary_y_at_box_width_m": 29.72619551527565,
+  "construction_gap_m": 0.035,
   "gross_platform_m2": 43.05,
   "usable_platform_m2_approx": 39.950399999999995,
   "source_14_step_proposal": 14,
@@ -28,9 +31,9 @@
       "triangles": 480
     },
     "loggia_marble_1": {
-      "vertices": 312,
-      "faces": 234,
-      "triangles": 468
+      "vertices": 320,
+      "faces": 240,
+      "triangles": 480
     },
     "loggia_marble_2": {
       "vertices": 280,

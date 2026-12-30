@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/50e4f3f81e77/rome-experience-work/cp15-work/render_scene.py", line 831, in <module>
+    assert not failures and list(check.values())==[12,14,14,14,5,4,8],(check,failures)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ({'platform_support': 12, 'tread_support': 13, 'tread_head_clearance': 14, 'tread_shoulder_clearance': 14, 'front_guard': 4, 'four_post_support': 4, 'canopy_roof': 8}, [('tread', 0, 'cavea_marble_seat_3', 5.255087375640869), ('guard', 2.1, None)])
+
+Error: script failed, file: 'render_scene.py', exiting.
+Blender 4.3.2
+
+Blender quit

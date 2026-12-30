@@ -47,3 +47,18 @@ deck supports and 8 closed roof intersections. Actual CP22 arena-eye
 raw is valid same-camera baseline with identical raw lighting/camera/
 sample settings. Close or translated views require new matched actuals
 if selected. No actual CP23 render yet.
+
+## Initial actual gate and physical correction
+The run stopped before rendering. All earlier gates and 12/12 platform,
+14/14 head and shoulder, 4/4 post floor and 8/8 canopy roof passed.
+The first tread ray hit existing marble seat geometry (5.255087m)
+rather than the intended tread; rectangular rear edge at the minor-axis
+tangent crossed the actual curved seat beyond the center. Fit the full-width
+rectangular platform rear edge to the ellipse boundary at maximum x=±5.25m,
+with 0.035m separation, retaining exact 10.5×4.10m footprint and tread
+rise/length. This is an independent actual-geometry fit, not a changed
+test tolerance. The other failed ray was exactly at x=2.1 (panel joint):
+the guard had individual face panels but lacked continuous physical
+backing. Add a continuous marble backing behind panels, closing the seam
+without changing the outer face or ray. Original gate and exact failed
+log preserved. All 71 predeclared new checks remain unchanged.

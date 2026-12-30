@@ -8,8 +8,13 @@ from collections import defaultdict
 import cp17_cavea as c
 import geometry as g
 WIDTH=10.5;DEPTH=4.10
-Y0=c.B+c.PODIUM_WALL;Y1=Y0+DEPTH
 X0=-WIDTH/2;X1=WIDTH/2
+# Fit the exact rectangular footprint inside the actual ellipse edge at
+# its maximum absolute x, with a small construction separation. This
+# prevents the rear stair from physically crossing the existing first
+# marble seat, without changing either old seating or source dimensions.
+EDGE_Y=(c.B+c.PODIUM_WIDTH)*math.sqrt(1-(X1/(c.A+c.PODIUM_WIDTH))**2)
+Y1=EDGE_Y-.035;Y0=Y1-DEPTH
 # Existing top terrace level is a local modeling datum, not surveyed
 # ancient stair start. A bounded fourteen-step vertical transition.
 LOW=c.ARENA_Z+c.PODIUM_HEIGHT+c.PODIUM_RISE
@@ -54,6 +59,9 @@ def build():
  box('loggia_trim',X0-.035,X1+.035,Y0-.065,Y0+.065,Z-.16,Z-.045)
  # Low frontal guard, plane panel system inferred (no sculpture/signs).
  box('loggia_trim',X0,X1,Y_FRONT,Y_FRONT+.18,Z,Z+.16)
+ # Panels are surface articulation. A continuous physical stone backing
+ # supports them and closes all joints, rather than leaving guard holes.
+ box('loggia_marble_1',X0,X1,Y_FRONT+.06,Y_FRONT+.18,Z+.16,Z+PARAPET-.09)
  for i in range(10):
   xa=X0+WIDTH*i/10;xb=X0+WIDTH*(i+1)/10
   box('loggia_marble_'+str(i%3),xa+.009,xb-.009,Y_FRONT+.01,Y_FRONT+.16,Z+.16,Z+PARAPET-.09)
@@ -102,7 +110,7 @@ def build():
  assert abs(WIDTH*DEPTH-N*TREAD*STAIR_W-39.9504)<.001
  assert len(POSTS)==4 and Y1<=c.B+c.PODIUM_WIDTH+1e-8
  assert all(math.isfinite(v) for b in m.values() for p in b.v for v in p)
- return m,{'minor_axis_north_hypothesis':True,'precise_imperial_position_contested':True,'platform_width_m':WIDTH,'platform_depth_m':DEPTH,'gross_platform_m2':WIDTH*DEPTH,'usable_platform_m2_approx':WIDTH*DEPTH-N*TREAD*STAIR_W,'source_14_step_proposal':N,'inferred_stair_rise_m':RISE,'inferred_stair_tread_m':TREAD,'inferred_platform_z_m':Z,'inferred_canopy':'bounded cloth over four posts; archaeological roof possible not proven','no_connected_route_claim':True,'mesh_stats':stats}
+ return m,{'minor_axis_north_hypothesis':True,'precise_imperial_position_contested':True,'platform_width_m':WIDTH,'platform_depth_m':DEPTH,'rear_edge_y_m':Y1,'modeled_ellipse_boundary_y_at_box_width_m':EDGE_Y,'construction_gap_m':.035,'gross_platform_m2':WIDTH*DEPTH,'usable_platform_m2_approx':WIDTH*DEPTH-N*TREAD*STAIR_W,'source_14_step_proposal':N,'inferred_stair_rise_m':RISE,'inferred_stair_tread_m':TREAD,'inferred_platform_z_m':Z,'inferred_canopy':'bounded cloth over four posts; archaeological roof possible not proven','no_connected_route_claim':True,'mesh_stats':stats}
 
 def material(name,finishimgs,oldmarble):
  import bpy
