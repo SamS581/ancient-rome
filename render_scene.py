@@ -68,6 +68,7 @@ P.add_argument("--gallery-wrap-plaster",action="store_true",help="CP28 source-qu
 P.add_argument("--claudianum-portico-pilot",action="store_true")
 P.add_argument("--claudianum-portico-detail",action="store_true")
 P.add_argument("--claudianum-masonry",action="store_true",help="CP32 source-corrected lower lintel and masonry physical relief")
+P.add_argument("--claudianum-rooms",action="store_true",help="CP36 source-relative deep separate vaulted chambers and bounded upper communication")
 P.add_argument("--out",default="out")
 P.add_argument("--samples",default=12,type=int)
 P.add_argument("--width",default=640,type=int)
@@ -86,6 +87,7 @@ if not args.arena_cavea:
 if not args.spectator_access:
     assert args.view not in {q["name"] for q in access20.cameras()}
     CAMERAS=[q for q in CAMERAS if q["name"] not in {c["name"] for c in access20.cameras()}]
+assert not args.claudianum_rooms or args.claudianum_masonry
 assert not args.claudianum_masonry or args.claudianum_portico_detail
 assert not args.claudianum_portico_detail or args.claudianum_portico_pilot
 assert not args.claudianum_portico_pilot or (args.context and args.gatti_context and args.cp8_paving and args.variant=="cp5")
@@ -370,7 +372,7 @@ if args.cp8_paving:
 audit["material_map_names"]=sorted(material_images)
 # One batched mesh/material, not thousands of Blender objects.
 if args.claudianum_portico_pilot:
-    cb31,ca31=claud31.build(args.claudianum_portico_detail,args.claudianum_masonry)
+    cb31,ca31=claud31.build(args.claudianum_portico_detail,args.claudianum_masonry,args.claudianum_rooms)
     for name,b in cb31.items():
         assert name not in model.mesh
         model.mesh[name].indexed(b.v,b.f)
@@ -868,6 +870,20 @@ if args.claudianum_masonry:
     audit["claud31"]["source_correction_rays"]=checks32
     (out/"cp32-masonry-audit.json").write_text(json.dumps(checks32,indent=2))
     assert all(x["pass_"] for x in checks32),checks32
+if args.claudianum_rooms:
+    probes36=[]
+    for label,a,b,name,target in claud31.room_gates():
+        hit,loc,_,_,obj,_=ray(a,b)
+        actual=None;err=None
+        if hit:
+            o=claud31.xyz(0,0,0);vx=loc.x-o[0];vy=loc.y-o[1]
+            actual=(vx*(-claud31.U[0])+vy*(-claud31.U[1])) if label.startswith('back_') else (loc.z-o[2]) if label.startswith('vault_') else vx*claud31.V[0]+vy*claud31.V[1]
+            if target is not None:err=abs(actual-target)
+        good=not hit if name is None else bool(hit and obj.name.startswith(name) and err is not None and err<=.025)
+        probes36.append(dict(label=label,origin=a,end=b,expect=name,source_relative_target_m=target,actual_local_m=actual,error_m=err,object=obj.name if hit else None,pass_=good))
+    audit['claud31']['room_probes']=probes36
+    (out/'cp36-room-audit.json').write_text(json.dumps(probes36,indent=2))
+    assert all(x['pass_'] for x in probes36),probes36
 audit["camera_views"]=CAMERAS
 audit["build_seconds"]=time.monotonic()-start
 scene.render.engine='CYCLES';scene.cycles.device='CPU'

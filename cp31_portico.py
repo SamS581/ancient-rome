@@ -94,8 +94,75 @@ def brick_skin(b,u,z0,z1,op):
                     b.box(aa,cc,z+gap/2,z+bh-gap/2,.284+rng.uniform(-.006,.006),.321,'brick_relief_'+str(rng.randrange(5)))
                 x+=bw
         z+=bh;row+=1
-def build(detail,refined=False):
+# Section-relative vault reconstruction, only forward 5 bays.
+ROOM_SPRING=H-.32-SP/2
+ROOM_FACE_DEPTH=1.10
+ROOM_VAULT_THICK=.26
+UPPER_PASS_D=(1.45,2.55)
+def side_ext(b,profile,u0,u1,m):
+    k=len(profile);v=[xyz(u,d,z) for u in (u0,u1) for d,z in profile]
+    b.mesh['claud31_'+m].indexed(v,[tuple(range(k-1,-1,-1)),tuple(range(k,2*k))]+[(i,(i+1)%k,(i+1)%k+k,i+k) for i in range(k)])
+def room_geometry(b):
+    for tier in range(2):
+        z=tier*H
+        # Backward wall is actual brick-faced masonry in section, adjacent
+        # unknown cut-through mountain remains excluded. Preserve closed rear.
+        b.box(-P/2,(N-.5)*P,z+.48,z+H-.25,D-.14,D,'room_wall')
+        for k in range(N):
+            u=k*P
+            # The visible chamber roof is a closed thick barrel vault rather
+            # than CP32's thin flat beam passing through entire room.
+            b.arch(u,SP/2,z+ROOM_SPRING,ROOM_VAULT_THICK,ROOM_FACE_DEPTH,D-.14,'room_vault')
+        for k in range(1,N):
+            u=(k-.5)*P; a=u-(P-SP)/2; c=u+(P-SP)/2
+            # Supported loadbearing separation below actual crown.
+            if tier==0:
+                b.box(a,c,z+.48,z+H-.25,ROOM_FACE_DEPTH,D-.14,'room_wall')
+            else:
+                d0,d1=UPPER_PASS_D;dc=(d0+d1)/2;rh=(d1-d0)/2
+                spring=z+1.80
+                b.box(a,c,z+.48,z+H-.25,ROOM_FACE_DEPTH,d0,'room_wall')
+                b.box(a,c,z+.48,z+H-.25,d1,D-.14,'room_wall')
+                for i in range(24):
+                    d=d0+(d1-d0)*i/24; e=d0+(d1-d0)*(i+1)/24
+                    zf=lambda x:spring+rh*math.sqrt(max(0.,1-((x-dc)/rh)**2))
+                    side_ext(b,[(d,zf(d)),(e,zf(e)),(e,z+H-.25),(d,z+H-.25)],a,c,'room_wall')
+        # Outer support walls already exist; brick facing along inside cheeks.
+        for u,sgn in [(-P/2,1),((N-.5)*P,-1)]:
+            # Retain inferred side room narrower at outer ends; thin masonry behind outer piers only.
+            x=u+sgn*(P-SP)/2
+            b.box(min(u,x),max(u,x),z+.48,z+H-.25,ROOM_FACE_DEPTH,D-.14,'room_wall')
+def room_gates():
+    checks=[]
+    for t in range(2):
+        z=t*H
+        for k in range(N):
+            u=k*P
+            checks.append((f'back_{t}_{k}',xyz(u,2.8,z+1.35),xyz(u,D+.3,z+1.35),'claud31_room_wall',D-.14))
+            checks.append((f'vault_{t}_{k}',xyz(u,3.0,z+3.0),xyz(u,3.0,z+H-.04),'claud31_room_vault',z+ROOM_SPRING+SP/2))
+        for k in range(1,N):
+            u=(k-.5)*P
+            checks.append((f'partition_{t}_{k}',xyz(u-1.05,4.4,z+1.40),xyz(u+1.05,4.4,z+1.40),'claud31_room_wall',u-(P-SP)/2))
+            if t:
+                checks.append((f'upper_pass_{k}',xyz(u-1.05,2.0,z+1.4),xyz(u+1.05,2.0,z+1.4),None,None))
+    return checks
+def vault_material(name):
+    import bpy
+    mat=bpy.data.materials.new(name);mat.use_nodes=True;n=mat.node_tree.nodes;l=mat.node_tree.links;n.clear()
+    p=n.new('ShaderNodeBsdfPrincipled');o=n.new('ShaderNodeOutputMaterial');l.new(p.outputs[0],o.inputs[0])
+    co=n.new('ShaderNodeTexCoord')
+    def dot(v):
+        q=n.new('ShaderNodeVectorMath');q.operation='DOT_PRODUCT';q.inputs[1].default_value=(*v,0.);l.new(co.outputs['Object'],q.inputs[0]);return q.outputs['Value']
+    vec=n.new('ShaderNodeCombineXYZ');l.new(dot(V),vec.inputs['X']);l.new(dot((-U[0],-U[1])),vec.inputs['Y'])
+    q=n.new('ShaderNodeTexBrick');q.inputs['Scale'].default_value=1.;q.inputs['Brick Width'].default_value=.29;q.inputs['Row Height'].default_value=.052;q.inputs['Mortar Size'].default_value=.004;q.inputs['Mortar Smooth'].default_value=.003
+    q.inputs['Color1'].default_value=(.26,.13,.067,1);q.inputs['Color2'].default_value=(.40,.21,.10,1);q.inputs['Mortar'].default_value=(.37,.29,.20,1)
+    l.new(vec.outputs[0],q.inputs['Vector']);l.new(q.outputs['Color'],p.inputs['Base Color'])
+    bump=n.new('ShaderNodeBump');bump.inputs['Distance'].default_value=.004;bump.inputs['Strength'].default_value=.48;bump.invert=True;l.new(q.outputs['Fac'],bump.inputs['Height']);l.new(bump.outputs[0],p.inputs['Normal'])
+    p.inputs['Roughness'].default_value=.83
+    return mat
+def build(detail,refined=False,rooms=False):
     assert not refined or detail
+    assert not rooms or refined
     b=Builder(); x0=-P/2;x1=(N-.5)*P
     b.box(x0-8,x1+8,-12,-.10,-18,D+3,'earth')
     b.box(x0-8,x1+8,-.1,0,-18,D+3,'floor')
@@ -117,15 +184,15 @@ def build(detail,refined=False):
                 # not semicircular white arch. Fixed source-scale lower order.
                 b.box(l,u-SP/2,z+.48,z+6.37,0,1.1,'stone')
                 b.box(u+SP/2,r,z+.48,z+6.37,0,1.1,'stone')
-                b.box(l,r,z+6.37,z+H-.26,0,D,'stone')
+                b.box(l,r,z+6.37,z+H-.26,0,1.10 if rooms else D,'stone')
                 flat_lintel(b,u,z+6.37,z+H-.26)
-                b.box(l,r,z+H-.26,z+H,-.19,D,'smooth')
+                b.box(l,r,z+H-.26,z+H,-.19,1.10 if rooms else D,'smooth')
             else:
                 b.opening(u,SP,z+.48,z+4.70,SP/2,z+H-.45,l,r,0,1.1,'stone')
                 if refined:
                     rough_arch(b,u,SP/2,z+4.70,.42)
                 else:b.arch(u,SP/2,z+4.70,.24,-.10,.03,'stone')
-                b.box(l,r,z+H-.45,z+H,-.16,D,'stone')
+                b.box(l,r,z+H-.45,z+H,-.16,1.10 if rooms else D,'stone')
             if refined:
                 for zz,w in ((z+H-.27,.24),(z+H-.16,.33),(z+H-.07,.27)):
                     b.box(l,r,zz,zz+.075,-w,-.02,'smooth')
@@ -164,7 +231,8 @@ def build(detail,refined=False):
                 for dz,w,depth in [(0,.66,.22),(.18,.78,.30),(.33,.92,.36),(.49,.92,.39)]:
                     b.box(u-w/2,u+w/2,z+5.92+dz,z+6.04+dz,-depth,-.05,'smooth')
             b.box(u-.56,u+.56,0,.35,-.34,0,'smooth')
-    return b.mesh,dict(detail=detail,refined=refined,span=SP,pitch=P,lower_order=H,depth=D,bays=N,source='Piranesi IV LIII/LIV/LV + Ippolito 2009; all location/upper height/pigment/repeated infill inferred',meshes={k:v.stats() for k,v in b.mesh.items()})
+    if rooms: room_geometry(b)
+    return b.mesh,dict(detail=detail,refined=refined,rooms=rooms,span=SP,pitch=P,lower_order=H,depth=D,bays=N,source='Piranesi IV LIII/LIV/LV + Ippolito 2009; all location/upper height/pigment/repeated infill inferred',meshes={k:v.stats() for k,v in b.mesh.items()})
 def material(name,cp8,gb):
     import cp11_gatti_materials as gm
     if name.startswith('claud31_rough_'):
@@ -180,7 +248,8 @@ def material(name,cp8,gb):
         i=int(name[-1]);t=1+(.045*(i-2))
         node.inputs['Base Color'].default_value=(.36*t,.17*t,.092*t,1)
         return mat
-    key={'stone':'gatti_travertine','smooth':'gatti_travertine','brick':'gatti_brick','floor':'gatti_footpath_stone','earth':'gatti_shoulder'}[name[8:]]
+    if name=='claud31_room_vault':return vault_material(name)
+    key={'room_wall':'gatti_brick','stone':'gatti_travertine','smooth':'gatti_travertine','brick':'gatti_brick','floor':'gatti_footpath_stone','earth':'gatti_shoulder'}[name[8:]]
     return gm.make(key,cp8,gb,(V,(-U[0],-U[1])))
 def gate_plan(detail):
     return [(f'door_{k}',xyz(k*P,-1,1.35),xyz(k*P,1.15,1.35),'clear') for k in range(N)]+[(f'window_{k}',xyz(k*P,-1,4.0),xyz(k*P,1.15,4.0),'clear') for k in range(N)]+[(f'pier_{k}',xyz((k-.5)*P,-1,2.8),xyz((k-.5)*P,1.15,2.8),'hit') for k in range(1,N)]+[(f'ground_{k}',xyz(k*P,-5,1.65),xyz(k*P,-5,-.15),'hit') for k in range(N)]
