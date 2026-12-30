@@ -1,0 +1,404 @@
+[
+  {
+    "schema": 1,
+    "chronology_ce": [
+      95,
+      96
+    ],
+    "isolated_local_scene": true,
+    "connected_route_claim": false,
+    "gate_source_span_m": 4.0,
+    "gate_source_height_m": 6.56,
+    "opening_height_interpretation": true,
+    "gate_depth_inferred_m": 2.4,
+    "aqueduct_generic_module_span_m": 7.75,
+    "aqueduct_generic_pier_m": [
+      2.3,
+      2.1
+    ],
+    "aqueduct_top_height_inferred_m": 15.65,
+    "aqueduct_demolished_configuration_inferred": true,
+    "tufa_course_source_m": 0.55,
+    "detail": false,
+    "counts": {
+      "physical_road_pavers": 659,
+      "tufa_blocks": 15
+    },
+    "mesh_by_material": {
+      "earth": {
+        "vertices": 8,
+        "faces": 6,
+        "triangles": 12
+      },
+      "road_bedding": {
+        "vertices": 8,
+        "faces": 6,
+        "triangles": 12
+      },
+      "road_1": {
+        "vertices": 2528,
+        "faces": 1580,
+        "triangles": 4424
+      },
+      "road_0": {
+        "vertices": 2816,
+        "faces": 1760,
+        "triangles": 4928
+      },
+      "road_3": {
+        "vertices": 2672,
+        "faces": 1670,
+        "triangles": 4676
+      },
+      "road_2": {
+        "vertices": 2528,
+        "faces": 1580,
+        "triangles": 4424
+      },
+      "trav_2": {
+        "vertices": 16,
+        "faces": 12,
+        "triangles": 24
+      },
+      "trav_3": {
+        "vertices": 528,
+        "faces": 396,
+        "triangles": 792
+      },
+      "trav_4": {
+        "vertices": 24,
+        "faces": 18,
+        "triangles": 36
+      },
+      "trav_5": {
+        "vertices": 24,
+        "faces": 18,
+        "triangles": 36
+      },
+      "tufa_3": {
+        "vertices": 32,
+        "faces": 24,
+        "triangles": 48
+      },
+      "tufa_0": {
+        "vertices": 32,
+        "faces": 24,
+        "triangles": 48
+      },
+      "tufa_1": {
+        "vertices": 32,
+        "faces": 24,
+        "triangles": 48
+      },
+      "tufa_2": {
+        "vertices": 24,
+        "faces": 18,
+        "triangles": 36
+      },
+      "brick_core": {
+        "vertices": 1064,
+        "faces": 798,
+        "triangles": 1596
+      },
+      "brick_2": {
+        "vertices": 16,
+        "faces": 12,
+        "triangles": 24
+      },
+      "brick_3": {
+        "vertices": 8,
+        "faces": 6,
+        "triangles": 12
+      }
+    },
+    "all_mesh_edges_twice": {
+      "earth": 12,
+      "road_bedding": 12,
+      "road_1": 3792,
+      "road_0": 4224,
+      "road_3": 4008,
+      "road_2": 3792,
+      "trav_2": 24,
+      "trav_3": 792,
+      "trav_4": 36,
+      "trav_5": 36,
+      "tufa_3": 48,
+      "tufa_0": 48,
+      "tufa_1": 48,
+      "tufa_2": 36,
+      "brick_core": 1596,
+      "brick_2": 24,
+      "brick_3": 12
+    },
+    "cameras": {
+      "dol40-east": {
+        "position": [
+          1.45,
+          -14.5,
+          1.65
+        ],
+        "target": [
+          0,
+          0,
+          5.95
+        ],
+        "fov": 82
+      },
+      "dol40-translated": {
+        "position": [
+          -0.55,
+          -14.5,
+          1.65
+        ],
+        "target": [
+          0,
+          0,
+          5.95
+        ],
+        "fov": 82
+      },
+      "dol40-through": {
+        "position": [
+          0,
+          -0.75,
+          1.65
+        ],
+        "target": [
+          0,
+          6,
+          1.95
+        ],
+        "fov": 72
+      }
+    },
+    "vertices": 12360,
+    "faces": 7952
+  },
+  {
+    "schema": 1,
+    "chronology_ce": [
+      95,
+      96
+    ],
+    "isolated_local_scene": true,
+    "connected_route_claim": false,
+    "gate_source_span_m": 4.0,
+    "gate_source_height_m": 6.56,
+    "opening_height_interpretation": true,
+    "gate_depth_inferred_m": 2.4,
+    "aqueduct_generic_module_span_m": 7.75,
+    "aqueduct_generic_pier_m": [
+      2.3,
+      2.1
+    ],
+    "aqueduct_top_height_inferred_m": 15.65,
+    "aqueduct_demolished_configuration_inferred": true,
+    "tufa_course_source_m": 0.55,
+    "detail": true,
+    "counts": {
+      "physical_road_pavers": 659,
+      "trav_blocks": 125,
+      "visible_stone_voussoirs": 34,
+      "tufa_blocks": 15,
+      "brick_blocks": 7759,
+      "visible_brick_voussoirs": 524
+    },
+    "mesh_by_material": {
+      "earth": {
+        "vertices": 8,
+        "faces": 6,
+        "triangles": 12
+      },
+      "road_bedding": {
+        "vertices": 8,
+        "faces": 6,
+        "triangles": 12
+      },
+      "road_1": {
+        "vertices": 2528,
+        "faces": 1580,
+        "triangles": 4424
+      },
+      "road_0": {
+        "vertices": 2816,
+        "faces": 1760,
+        "triangles": 4928
+      },
+      "road_3": {
+        "vertices": 2672,
+        "faces": 1670,
+        "triangles": 4676
+      },
+      "road_2": {
+        "vertices": 2528,
+        "faces": 1580,
+        "triangles": 4424
+      },
+      "trav_2": {
+        "vertices": 160,
+        "faces": 120,
+        "triangles": 240
+      },
+      "trav_3": {
+        "vertices": 720,
+        "faces": 540,
+        "triangles": 1080
+      },
+      "trav_5": {
+        "vertices": 208,
+        "faces": 156,
+        "triangles": 312
+      },
+      "trav_0": {
+        "vertices": 208,
+        "faces": 156,
+        "triangles": 312
+      },
+      "trav_6": {
+        "vertices": 200,
+        "faces": 150,
+        "triangles": 300
+      },
+      "trav_1": {
+        "vertices": 176,
+        "faces": 132,
+        "triangles": 264
+      },
+      "trav_4": {
+        "vertices": 184,
+        "faces": 138,
+        "triangles": 276
+      },
+      "tufa_3": {
+        "vertices": 32,
+        "faces": 24,
+        "triangles": 48
+      },
+      "tufa_0": {
+        "vertices": 32,
+        "faces": 24,
+        "triangles": 48
+      },
+      "tufa_1": {
+        "vertices": 32,
+        "faces": 24,
+        "triangles": 48
+      },
+      "tufa_2": {
+        "vertices": 24,
+        "faces": 18,
+        "triangles": 36
+      },
+      "brick_core": {
+        "vertices": 1064,
+        "faces": 798,
+        "triangles": 1596
+      },
+      "brick_3": {
+        "vertices": 9336,
+        "faces": 7002,
+        "triangles": 14004
+      },
+      "brick_5": {
+        "vertices": 9104,
+        "faces": 6828,
+        "triangles": 13656
+      },
+      "brick_1": {
+        "vertices": 9344,
+        "faces": 7008,
+        "triangles": 14016
+      },
+      "brick_2": {
+        "vertices": 9672,
+        "faces": 7254,
+        "triangles": 14508
+      },
+      "brick_6": {
+        "vertices": 9408,
+        "faces": 7056,
+        "triangles": 14112
+      },
+      "brick_4": {
+        "vertices": 9920,
+        "faces": 7440,
+        "triangles": 14880
+      },
+      "brick_0": {
+        "vertices": 9400,
+        "faces": 7050,
+        "triangles": 14100
+      }
+    },
+    "all_mesh_edges_twice": {
+      "earth": 12,
+      "road_bedding": 12,
+      "road_1": 3792,
+      "road_0": 4224,
+      "road_3": 4008,
+      "road_2": 3792,
+      "trav_2": 240,
+      "trav_3": 1080,
+      "trav_5": 312,
+      "trav_0": 312,
+      "trav_6": 300,
+      "trav_1": 264,
+      "trav_4": 276,
+      "tufa_3": 48,
+      "tufa_0": 48,
+      "tufa_1": 48,
+      "tufa_2": 36,
+      "brick_core": 1596,
+      "brick_3": 14004,
+      "brick_5": 13656,
+      "brick_1": 14016,
+      "brick_2": 14508,
+      "brick_6": 14112,
+      "brick_4": 14880,
+      "brick_0": 14100
+    },
+    "cameras": {
+      "dol40-east": {
+        "position": [
+          1.45,
+          -14.5,
+          1.65
+        ],
+        "target": [
+          0,
+          0,
+          5.95
+        ],
+        "fov": 82
+      },
+      "dol40-translated": {
+        "position": [
+          -0.55,
+          -14.5,
+          1.65
+        ],
+        "target": [
+          0,
+          0,
+          5.95
+        ],
+        "fov": 82
+      },
+      "dol40-through": {
+        "position": [
+          0,
+          -0.75,
+          1.65
+        ],
+        "target": [
+          0,
+          6,
+          1.95
+        ],
+        "fov": 72
+      }
+    },
+    "vertices": 79784,
+    "faces": 58520
+  }
+]

@@ -1,0 +1,95 @@
+"""Standalone physical CP40 hypothesis. No previous Rome scene modified."""
+import argparse,sys,time,json
+from pathlib import Path
+import bpy,bmesh
+from mathutils import Vector
+sys.path.insert(0,str(Path(__file__).resolve().parent))
+import cp40_gate as q
+import cp8_material as ms
+import cp11_gatti_materials as gm
+from math import sqrt,radians
+p=argparse.ArgumentParser()
+p.add_argument('--out',required=True);p.add_argument('--view',choices=q.CAMERAS,default='dol40-east')
+p.add_argument('--simplified',action='store_true');p.add_argument('--samples',type=int,default=24)
+p.add_argument('--width',type=int,default=640);p.add_argument('--height',type=int,default=480)
+p.add_argument('--threads',type=int,default=1);p.add_argument('--audit-only',action='store_true')
+a=p.parse_args(sys.argv[sys.argv.index('--')+1:]);out=Path(a.out);out.mkdir(parents=True,exist_ok=True)
+bpy.ops.object.select_all(action='SELECT');bpy.ops.object.delete(use_global=False)
+meshes,audit=q.build(not a.simplified)
+stone=ms.load();road=gm.load()
+def grain(name,low,high,s=.045,rough=.82):
+ mat=bpy.data.materials.new(name);mat.use_nodes=True;n=mat.node_tree.nodes;l=mat.node_tree.links;n.clear()
+ p=n.new('ShaderNodeBsdfPrincipled');o=n.new('ShaderNodeOutputMaterial');l.new(p.outputs[0],o.inputs[0]);p.inputs['Roughness'].default_value=rough
+ co=n.new('ShaderNodeTexCoord');v=co.outputs['Object']
+ tex=n.new('ShaderNodeTexNoise');tex.inputs['Scale'].default_value=3.4;tex.inputs['Detail'].default_value=3.;l.new(v,tex.inputs['Vector'])
+ ramp=n.new('ShaderNodeValToRGB');ramp.color_ramp.elements[0].color=(*low,1);ramp.color_ramp.elements[1].color=(*high,1);l.new(tex.outputs['Fac'],ramp.inputs[0]);l.new(ramp.outputs[0],p.inputs['Base Color'])
+ fine=n.new('ShaderNodeTexNoise');fine.inputs['Scale'].default_value=85;fine.inputs['Detail'].default_value=2.5;l.new(v,fine.inputs['Vector'])
+ b=n.new('ShaderNodeBump');b.inputs['Distance'].default_value=s;b.inputs['Strength'].default_value=.28;l.new(fine.outputs['Fac'],b.inputs['Height']);l.new(b.outputs[0],p.inputs['Normal']);return mat
+def mat(name):
+ if name.startswith('trav_'):return ms.make('paving_'+name[-1],stone)
+ if name.startswith('road_') and name!='road_bedding':return gm.make('gatti_road_'+name[-1],stone,road,((1.,0.),(0.,1.)))
+ if name=='brick_core':return gm.make('gatti_brick',stone,road,((1.,0.),(0.,1.)))
+ if name.startswith('brick_'):
+  k=1+(int(name[-1])-3)*.035
+  return grain(name,tuple(k*i for i in (.19,.074,.035)),tuple(k*i for i in (.48,.225,.105)),.0025)
+ if name.startswith('tufa_'):
+  k=1+(int(name[-1])-1.5)*.08
+  return grain(name,tuple(k*i for i in (.27,.20,.108)),tuple(k*i for i in (.49,.39,.23)),.005)
+ if name=='earth':return gm.make('gatti_shoulder',stone,road,((1.,0.),(0.,1.)))
+ return grain(name,(.09,.08,.063),(.19,.16,.12),.003)
+for name,b in meshes.items():
+ m=bpy.data.meshes.new('dol40_'+name);m.from_pydata(b.v,[],b.f);m.validate(clean_customdata=False)
+ bm=bmesh.new();bm.from_mesh(m);bmesh.ops.recalc_face_normals(bm,faces=list(bm.faces));bm.to_mesh(m);bm.free();m.update()
+ ob=bpy.data.objects.new('dol40_'+name,m);bpy.context.collection.objects.link(ob);ob.data.materials.append(mat(name))
+bpy.context.view_layer.update()
+scene=bpy.context.scene;deps=bpy.context.evaluated_depsgraph_get()
+def ray(o,d,dist):
+ hit,loc,n,idx,ob,m=scene.ray_cast(deps,Vector(o),Vector(d),distance=dist)
+ return (ob.name,list(loc)) if hit else (None,None)
+checks=[]
+def check(k,ok,**kw):checks.append(dict(kind=k,pass_=bool(ok),**kw))
+# Gate opening at multiple shoulder/body heights across width and passage.
+for x in (-1.74,-1.2,0,1.2,1.74):
+ for z in (.40,1.65,2.10,4.25):
+  h,l=ray((x,-3,z),(0,1,0),6)
+  check('body_and_opening',h is None,x=x,z=z,actual=h)
+# Crown of both arch profiles independently from actual internal volume.
+for label,r,s,xx,start in [('gate',q.R,q.SPRING,[-1.55,-1,-.5,0,.5,1,1.55],4.0),
+                           ('aqueduct',q.AQ_R,q.AQ_SPRING,[-3.2,-2,-1,0,1,2,3.2],8.55)]:
+ for x in xx:
+  expected=s+sqrt(r*r-x*x);h,l=ray((x,0,start),(0,0,1),8)
+  err=abs(l[2]-expected) if l else 100
+  check(label+'_crown',bool(h and err<=.034 and h.startswith('dol40_'+('trav_' if label=='gate' else 'brick_'))),x=x,expected_m=expected,actual=h,hit_m=l[2] if l else None,modeled_error_m=err)
+# Contact and travel support directly tested, not inferred route.
+for y in (-12.2,-8,-4,-1.4,0,1.4,4,8,12):
+ for x in (-1.4,0,1.4):
+  h,l=ray((x,y,1.0),(0,0,-1),2.0)
+  check('local_test_pad_support',bool(h and h.startswith('dol40_road') and abs(l[2])<.04),x=x,y=y,actual=h,hit_m=l[2] if l else None)
+for x in (-2.7,2.7,-4.9,4.9,15.0):
+ h,l=ray((x,-3,.25),(0,1,0),6)
+ check('pier_contact',bool(h and h.startswith(('dol40_trav_','dol40_brick_'))),x=x,actual=h)
+for name,cam in q.CAMERAS.items():
+ x,y,z=cam['position'];h,l=ray((x,y,z),(0,0,-1),2)
+ check('observer_support',bool(h and h.startswith('dol40_road') and abs((z-l[2])-1.65)<.04),view=name,actual=h,eye_height_m=z-l[2] if l else None)
+audit['physical_checks']=checks;audit['passed']=sum(t['pass_'] for t in checks);audit['total']=len(checks);audit['camera_views']=q.CAMERAS
+(out/'physical-audit.json').write_text(json.dumps(audit,indent=2))
+if audit['passed']!=audit['total']:raise RuntimeError('physical gate fail '+str([t for t in checks if not t['pass_']]))
+print('CP40 gate passed',audit['passed'],audit['total'])
+if a.audit_only:sys.exit(0)
+c=bpy.data.cameras.new('CP40 source-relative camera');ob=bpy.data.objects.new('CP40 camera',c);bpy.context.collection.objects.link(ob)
+cam=q.CAMERAS[a.view];ob.location=cam['position'];ob.rotation_euler=(Vector(cam['target'])-ob.location).to_track_quat('-Z','Y').to_euler();c.angle=radians(cam['fov']);c.clip_end=160;scene.camera=ob
+# Coherent illustrative southeast daytime sun, no exact ancient hour.
+light=bpy.data.lights.new('Daylight','SUN');light.energy=2.8;light.angle=radians(1.2);sun=bpy.data.objects.new('Daylight',light);bpy.context.collection.objects.link(sun)
+sun.rotation_euler=Vector((-.58,.56,-.60)).to_track_quat('-Z','Y').to_euler()
+world=bpy.data.worlds.new('Illustrative daylight');world.use_nodes=True;scene.world=world
+bg=world.node_tree.nodes.get('Background');sky=world.node_tree.nodes.new('ShaderNodeTexSky');sky.sky_type='NISHITA';sky.sun_disc=False;sky.sun_elevation=radians(37);sky.sun_rotation=radians(-45);world.node_tree.links.new(sky.outputs[0],bg.inputs[0]);bg.inputs['Strength'].default_value=.24
+scene.render.engine='CYCLES';scene.cycles.device='CPU';scene.cycles.samples=a.samples;scene.cycles.use_denoising=False;scene.cycles.use_adaptive_sampling=False
+scene.cycles.max_bounces=5;scene.cycles.diffuse_bounces=3
+scene.render.resolution_x=a.width;scene.render.resolution_y=a.height;scene.render.resolution_percentage=100
+scene.render.threads_mode='FIXED';scene.render.threads=a.threads
+scene.view_settings.view_transform='AgX';scene.view_settings.exposure=-.45
+scene.render.image_settings.file_format='PNG';scene.render.filepath=str((out/(a.view+'.png')).resolve())
+t=time.monotonic();bpy.ops.render.render(write_still=True)
+audit['render']={'view':a.view,'width':a.width,'height':a.height,'samples':a.samples,'denoise':False,'adaptive':False,'threads':a.threads,'exposure':-.45,'sun_energy':2.8,'sun_vector':[-.58,.56,-.60],'world_strength':.24,'bounces':[5,3],'seconds':time.monotonic()-t}
+(out/'physical-audit.json').write_text(json.dumps(audit,indent=2))
+print('CP40 completed',audit['render'])

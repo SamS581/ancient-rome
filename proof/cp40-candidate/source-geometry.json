@@ -1,0 +1,82 @@
+{
+  "phase": "c.95\u201396 CE hypothetical late-Flavian pilot",
+  "location": "Caelian summit, Arch of Dolabella and Silanus; independent local frame, no route or actual geodetic anchor",
+  "sources": [
+    {
+      "url": "https://www.digitalaugustanrome.org/records/arcus-dolabellae-et-silani/",
+      "evidence": "Archaeological synthesis, CIL VI 1384 dates documented stone arch to consuls of 10 CE; W4m H6.56m, two plain cornices, north pier connected to earlier Grotta Oscura tufa, incorporated under Nero in Aqua Claudia. Road identification Porta Caelimontana widely accepted but not certain. Inscription not modeled because exact historic visibility and line placement cannot be established."
+    },
+    {
+      "url": "https://www.turismoroma.it/en/places/arch-dolabella-and-silano",
+      "evidence": "Municipal authority confirms reported 4m and 6.56m measurements, partly buried surviving arch, original tufa and later aqueduct use. Measurements do not explicitly distinguish clear opening vs full monument; pilot interprets as original clear aperture, not surveyed result."
+    },
+    {
+      "url": "https://cris.unibo.it/retrieve/handle/11585/961127/fd9046a3-1c94-40ad-b859-2aae36c92ff5/Carbotti%2C%20Gangale%20Risoleo%2C%20Iacopini%2C%20Pizzimenti%2C%20Raimondo%202023%20-%20Landscape%203.pdf#page=163",
+      "evidence": "Vagnuzzi archaeological synthesis pp157\u2013159: .55m tufa block heights; current gate probably Augustan monumentalization, original road association; late 15th century demolition exposed gate originally incorporated into an aqueduct arcade. Therefore present exposed gate and later Christian structures are not copied as Flavian."
+    },
+    {
+      "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/Places/Europe/Italy/Lazio/Roma/Rome/_Texts/PLATOP%2A/Arcus_Neroniani.html",
+      "evidence": "Platner/Ashby 1929 survey summary, Neronian branch typical 7.75m spans, 2.30m longitudinal and 2.10m thick piers, max 16m height. Generic module used in hypothesis; NOT measured individually at Dolabella. Later Severan interventions explicitly not assumed Flavian."
+    },
+    {
+      "url": "https://storymaps.arcgis.com/stories/a56897fa83474a03b4b87e019e62b9d1",
+      "evidence": "Archaeological site interpretation: documented aqueduct piers/brick arches with many Flavian and Severan restorations; route toward Caelian documented but precise CP40 original geometry is unresolved."
+    },
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/398175",
+      "evidence": "Piranesi 1756 Roman Antiquities plate XXV figure1, post-antique ruins and adjacent aqueduct continuation; original print public domain. Visual reference, not a calibrated survey. No copied texture."
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Piranesi-1043.jpg",
+      "license": "Public Domain Mark 1.0 (Wikimedia Piranesi-1043.jpg original 1756 work, 1835\u201339 edition scan)",
+      "sha256_original": "354cf2c9ff8841ee5493e93f838d3e6bc69738e1f3078189203d0f6a7139e6e0",
+      "original_dimensions": [
+        6400,
+        4500
+      ],
+      "archived_derivative": "proof/cp40-candidate/piranesi-reference.jpg",
+      "evidence": "Actual original source inspected; depicts high enclosing brick arcade and stone gate, continuation, later damage/vegetation excluded.",
+      "sha256_archived_derivative": "db986de896850ed127a2da28e14463a7cd3b393391153a535daf4a055f28b8b0"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/RomaClivusScauri.JPG",
+      "license": "Public domain dedication MM May 2006; Commons RomaClivusScauri.JPG",
+      "sha256_original": "500397b50d7bef5a574be221622b3b3169a594d398d2fb4bc5e80c91afee0d19",
+      "original_dimensions": [
+        1536,
+        2048
+      ],
+      "archived_derivative": "proof/cp40-candidate/gate-existing-reference.jpg",
+      "evidence": "Surviving underside curvature and radial stone joints, plain spring cornice and passage depth in perspective. Only source for visual interpretation, not projected texture or calibrated measurement.",
+      "sha256_archived_derivative": "8f5e997c54b3690cfd3c5c43bffb3051444026414a2a3c297bf4fbd0eacda75b"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:L06_656_Porta_Caelimontana.jpg",
+      "license": "Falk2 CC BY-SA 4.0; viewed as reference only, no embedded asset or downloaded derivative",
+      "evidence": "Modern post-antique exposed gate and overlying aqueduct remnants, not copied as historic phase."
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Osservazioni_di_Francesco_d%C3%A9_Ficoroni_sopra_l%27antichita_di_Roma%2C_descritte_nel_diario_italico%2C_publicato_in_Parigi_l%27anno_1702_dal_M._rev._Padre_D._Bernardo_de_Montfaucon_.._%28IA_osservazionidifr00fico%29.pdf#page=36",
+      "evidence": "Ficoroni 1709 p30 historical inscription transcription differs from modern scholarly reconstruction in line breaks/abbreviation. Text not visually inserted pending verification of exact visibility and lettering."
+    }
+  ],
+  "model_parameters": {
+    "gate_aperture": [
+      4,
+      6.56
+    ],
+    "gate_depth_inferred": 2.4,
+    "pier_outer_inferred": 3.45,
+    "attic_top_inferred": 8.02,
+    "upper_arcade_span_generic": 7.75,
+    "upper_pier_generic": [
+      2.3,
+      2.1
+    ],
+    "arcade_top_inferred": 15.65,
+    "adjacent_bay_count_inferred": 1,
+    "tufa_course": 0.55
+  },
+  "material": "Existing source-hash verified generic CC0 dressed/walk stone maps via cp8_material and cp11_gatti_materials, original procedural brick mineral/tufa grain, no imported historical imagery/pigment claim. Physical bounded road stone and earth analogous, not claimed original here.",
+  "uncertainties": "Current Roman fabric did not retain complete late-Flavian enclosing arcade; placement/orientation/section, exact inscription visibility, depth, grade, adjoining continuation are hypotheses. No medieval walls, buildings, modern paving or ruin damage copied. No ancient connected route or history-accurate time claim."
+}

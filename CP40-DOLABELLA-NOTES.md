@@ -1,0 +1,7 @@
+# CP40 independent Dolabella gateway and Neronian context pilot
+
+The main CP37 and earlier optional scenes remain unmodified. This is a separate model-space metre cell with its own entry point and local supported observers. See the dated archaeological evidence, rights, exact source hashes and explicit inference ledger in proof/cp40-candidate/source-geometry.json. The modern exposed gate, medieval room and surviving restored brick silhouette are not exact late-Flavian evidence. The enclosing late-Flavian arcade is a bounded reconstruction hypothesis; the typical Neronian span and piers are used as a source-specific analogue, not measured at this gate. The 4m and 6.56m archaeological aperture-size interpretation is explicit. No connected historic route, absolute site georeference or exact historic inscription visibility claimed.
+
+\`blender -b --factory-startup --threads 1 --python-exit-code 1 --python render_cp40_gate.py -- --view dol40-east --samples 24 --out out/cp40-first\`
+
+The same renderer supports \`--simplified\` for the exact same camera and load-bearing geometry without physical surface articulation; this is a matched internal ablation, not a historic reference or comparison against the unrelated Claudianum. \`--view dol40-translated\` is an independent 2m translation. Before rendering all 69 source-relative physical and camera support checks must pass. Both output and physical audit are genuine Blender outputs; no denoise or generated visual reference. The primary quality gate remains actual visual coherence.
