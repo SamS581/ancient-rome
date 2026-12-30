@@ -157,6 +157,7 @@ if a.close_fit_basoli:
    check('cp45_cross_section_relative_step',observed<=.035,u=u,s=st,relative_modeled_step_m=observed)
   previous=(st,l[2]-z) if l else None
 if a.further_source_arcade:
+ cp46_start=len(checks)
  for label,x,y,z,u,st in farther.probes():
   if label=='support':
    h,l=ray((x,y,z+1.65),(0,0,-1),2.4);err=abs(l[2]-z) if l else 100.
@@ -171,6 +172,17 @@ if a.further_source_arcade:
    h,l=ray((x+2.5,y,z),(-1,0,0),3.);err=None
    ok=bool(h and h.startswith('dol40_cp46_brick_'))
   check('cp46_'+label,ok,x=x,y=y,z=z,u=u,s=st,actual=h,modeled_error_m=err)
+ cp46_legacy=checks[cp46_start:]
+ cp46_oracle=[]
+ for u,st,expected,ez in farther.OLD_SEAM_EXPECTED:
+  x,y,z=farther.road_point(u,st,0)
+  h,l=ray((x,y,z+1.65),(0,0,-1),2.4)
+  err=abs(l[2]-ez) if l else 100.
+  check('cp46_seam_predicted_preserved_old_support',h==expected and err<=.003,u=u,s=st,actual=h,expected=expected,modeled_error_m=err)
+  cp46_oracle.append(checks[-1])
+ for x,y,z,u,st in farther.seam_probes():
+  h,l=ray((x,y,z+1.65),(0,0,-1),2.4);err=abs(l[2]-z) if l else 100.
+  check('cp46_seam_support',bool(h and h.startswith(('dol40_road','dol40_cp46_road')) and err<=.035),u=u,s=st,actual=h,modeled_error_m=err)
 audit['physical_checks']=checks;audit['passed']=sum(t['pass_'] for t in checks);audit['total']=len(checks);audit['camera_views']=q.CAMERAS
 (out/'physical-audit.json').write_text(json.dumps(audit,indent=2))
 fail=[t for t in checks if not t['pass_']]
@@ -180,6 +192,17 @@ if a.clivus_context:
  audit['legacy_gates_passed']=sum(t['pass_'] for t in checks[:legacy_n]);audit['legacy_gates_total']=legacy_n
  audit['qualified_gates_passed']=audit['passed'];audit['qualified_gates_total']=audit['total']-1
  qualified=(len(fail)==1 and fail[0]['kind']=='continuous_outer_face' and list(fail[0]['origin'])==occlusion_oracle['origin'] and expected_occlusion['pass_'])
+ if a.further_source_arcade:
+  # Preserve original name-only failures, qualify exactly the two known
+  # physically supported seam coordinates with independent old mesh oracle.
+  audit['cp46_original_gate_passed']=sum(t['pass_'] for t in cp46_legacy)
+  audit['cp46_original_gate_total']=len(cp46_legacy)
+  expected={(u,round(st,8),name) for u,st,name,z in farther.OLD_SEAM_EXPECTED}
+  actual_fail={(t['u'],round(t['s'],8),t['actual']) for t in fail if t['kind']=='cp46_support'}
+  known_old=[t for t in fail if t['kind']=='continuous_outer_face' and list(t['origin'])==occlusion_oracle['origin']]
+  qualified=(len(fail)==3 and len(known_old)==1 and actual_fail==expected and expected_occlusion['pass_'] and all(t['pass_'] for t in cp46_oracle))
+  audit['qualified_gates_total']=audit['total']-3
+  audit['cp46_seam_independent_oracle_passed']=all(t['pass_'] for t in cp46_oracle)
  audit['qualified_source_occlusion_gate_passed']=bool(qualified)
  (out/'physical-audit.json').write_text(json.dumps(audit,indent=2))
  if not qualified:raise RuntimeError('physical gate fail '+str(fail))

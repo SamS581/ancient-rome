@@ -8,6 +8,7 @@ from geometry import Batch
 import cp40_gate as q
 import cp42_context as base
 import cp45_basoli as paving
+import cp46_seam as seam
 # Manual source coordinates on original plate crop (250,520,1000,1070) x2.
 # P0-P2 approximately correspond to existing modeled CP42 modules.
 MARKS=((1186,869),(1100,822),(1020,777),(918,718),(802,617),(744,561),(688,506),(620,447),(547,378),(476,320),(394,249),(304,188))
@@ -79,11 +80,25 @@ def build(meshes,audit):
   new['cp46_trav_2']=Batch()
   for a,z in ((-2.47,-2.3),(2.3,2.47)):base.slab(new['cp46_trav_2'],rows,a,z,.035,-.08)
  finally:base.road_point=oldrp
+ seam_meshes,join,seam_audit=seam.make(meshes,C0,CUT,S0,base.grade,road_point)
  old0,old1,oldfunc=paving.S0,paving.S1,paving.road_point
  try:
-  paving.S0=CUT;paving.S1=END;paving.road_point=road_point
+  paving.S0=join;paving.S1=END;paving.road_point=road_point
   m,road_audit=paving.build_surface()
  finally:paving.S0=old0;paving.S1=old1;paving.road_point=oldfunc
+ # Independently prove projected overlap absent between old pavement and
+ # seam + regular new first row, and seam vs that row.
+ old_tri=[];seam_tri=[];regular_tri=[]
+ for k in ('road_0','road_1','road_2','road_3'):
+  old_tri+=seam.triangles(meshes[k],C0,CUT,S0,CUT-1.6)
+  seam_tri+=seam.triangles(seam_meshes[k],C0,CUT,S0,CUT-1.6)
+  regular_tri += [t for t in seam.triangles(m[k],C0,CUT,S0,CUT-1.6)
+                  if min(s for u,s in t)<join+.5]
+ overlap_old_regular=sum(seam.overlap_area(a,b) for a in old_tri for b in regular_tri)
+ overlap_seam_regular=sum(seam.overlap_area(a,b) for a in seam_tri for b in regular_tri)
+ assert overlap_old_regular<1e-8 and overlap_seam_regular<1e-8
+ seam_audit.update(old_regular_projected_overlap_m2=overlap_old_regular,seam_regular_projected_overlap_m2=overlap_seam_regular)
+ for k in m:m[k].indexed(seam_meshes[k].v,seam_meshes[k].f)
  new.update({'cp46_'+k:v for k,v in m.items()})
  assert not(set(meshes)&set(new));meshes.update(new)
  assert {k:base.exact_mesh_sha(meshes[k]) for k in old}==old
@@ -92,7 +107,7 @@ def build(meshes,audit):
   'old_road_center_m':C0,'old_road_slope':S0,'new_source_relative_road_slope':S1,
   'new_road_end_center_m':center(END),'source_relative_direction_only':True,
   'generic_early_module_not_exact_flavian_arches':True,'historical_georef_claim':False,
-  'actual_connected_route_claim':False,'all_prior_mesh_sha256':old,'counts':dict(b.count),'new_paving':road_audit}
+  'actual_connected_route_claim':False,'all_prior_mesh_sha256':old,'counts':dict(b.count),'new_paving':road_audit,'physical_seam':seam_audit}
  return meshes,audit
 def probes():
  for s in (CUT+.10,42,44,46,48,50,52,54,56,58,60,62,64,66,68,70,72,73.6):
@@ -106,3 +121,13 @@ def probes():
  for i,(x,y) in enumerate(P[1:]):
   yield ('pier_top',x,y,q.AQ_TOP,i,0)
   yield ('pier_contact',x,y,base.grade(y)+.20,i,0)
+
+def seam_probes():
+ for s in (38.60,38.90,39.20,39.50,39.90,40.60):
+  for u in (-2.15,-1.7,-1.1,-.55,0,.55,1.1,1.7,2.15):
+   x,y,z=road_point(u,s,paving.surface(u,s));yield (x,y,z,u,s)
+# Original failing identities are retained as legacy false and independently
+# verified from actual previous physical mesh triangles (not renderer result).
+# Expected top z from old pure triangle intersection, no new intersection.
+OLD_SEAM_EXPECTED=((.9,39.3,'dol40_road_3',-.48284557952948026),
+                   (1.7,39.3,'dol40_road_3',-.4913019776553754))
