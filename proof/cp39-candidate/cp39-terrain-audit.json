@@ -1,0 +1,282 @@
+[
+  {
+    "u": 0.0,
+    "d": 8.5,
+    "expected": 14.765717722272655,
+    "prefix": "claud39_core",
+    "object": "claud39_core",
+    "actual": 14.768607788085937,
+    "modeled_error_m": 0.0028900658132826607,
+    "pass_": true
+  },
+  {
+    "u": 0.0,
+    "d": 16.0,
+    "expected": 14.72498874204604,
+    "prefix": "claud39_core",
+    "object": "claud39_core",
+    "actual": 14.72457664489746,
+    "modeled_error_m": 0.00041209714857970425,
+    "pass_": true
+  },
+  {
+    "u": 4.637333333333333,
+    "d": 8.5,
+    "expected": 14.758541349249848,
+    "prefix": "claud39_core",
+    "object": "claud39_core",
+    "actual": 14.761680297851562,
+    "modeled_error_m": 0.0031389486017143753,
+    "pass_": true
+  },
+  {
+    "u": 4.637333333333333,
+    "d": 16.0,
+    "expected": 14.809522647260154,
+    "prefix": "claud39_core",
+    "object": "claud39_core",
+    "actual": 14.801231079101562,
+    "modeled_error_m": 0.008291568158592,
+    "pass_": true
+  },
+  {
+    "u": 9.274666666666667,
+    "d": 8.5,
+    "expected": 14.851232007012134,
+    "prefix": "claud39_core",
+    "object": "claud39_core",
+    "actual": 14.854814224243164,
+    "modeled_error_m": 0.003582217231029361,
+    "pass_": true
+  },
+  {
+    "u": 9.274666666666667,
+    "d": 16.0,
+    "expected": 14.747122716530551,
+    "prefix": "claud39_core",
+    "object": "claud39_core",
+    "actual": 14.744207077026367,
+    "modeled_error_m": 0.0029156395041844974,
+    "pass_": true
+  },
+  {
+    "u": 13.911999999999999,
+    "d": 8.5,
+    "expected": 14.832244223288889,
+    "prefix": "claud39_core",
+    "object": "claud39_core",
+    "actual": 14.830588989257812,
+    "modeled_error_m": 0.0016552340310767022,
+    "pass_": true
+  },
+  {
+    "u": 13.911999999999999,
+    "d": 16.0,
+    "expected": 14.822378756028185,
+    "prefix": "claud39_core",
+    "object": "claud39_core",
+    "actual": 14.821742706298828,
+    "modeled_error_m": 0.0006360497293567136,
+    "pass_": true
+  },
+  {
+    "u": 18.549333333333333,
+    "d": 8.5,
+    "expected": 14.884425983473836,
+    "prefix": "claud39_core",
+    "object": "claud39_core",
+    "actual": 14.881910018920898,
+    "modeled_error_m": 0.0025159645529377883,
+    "pass_": true
+  },
+  {
+    "u": 18.549333333333333,
+    "d": 16.0,
+    "expected": 14.802234389860905,
+    "prefix": "claud39_core",
+    "object": "claud39_core",
+    "actual": 14.806712799072265,
+    "modeled_error_m": 0.004478409211360557,
+    "pass_": true
+  },
+  {
+    "u": 23.186666666666667,
+    "d": 8.5,
+    "expected": 14.85671686548673,
+    "prefix": "claud39_core",
+    "object": "claud39_core",
+    "actual": 14.85447280883789,
+    "modeled_error_m": 0.002244056648839532,
+    "pass_": true
+  },
+  {
+    "u": 23.186666666666667,
+    "d": 16.0,
+    "expected": 14.687888399173406,
+    "prefix": "claud39_core",
+    "object": "claud39_core",
+    "actual": 14.692310028076172,
+    "modeled_error_m": 0.004421628902765207,
+    "pass_": true
+  },
+  {
+    "u": 27.823999999999998,
+    "d": 8.5,
+    "expected": 14.641503940690672,
+    "prefix": "claud39_core",
+    "object": "claud39_core",
+    "actual": 14.648984603881836,
+    "modeled_error_m": 0.0074806631911634724,
+    "pass_": true
+  },
+  {
+    "u": 27.823999999999998,
+    "d": 16.0,
+    "expected": 14.712009849528746,
+    "prefix": "claud39_core",
+    "object": "claud39_core",
+    "actual": 14.709994964599609,
+    "modeled_error_m": 0.0020148849291370396,
+    "pass_": true
+  },
+  {
+    "u": 32.461333333333336,
+    "d": 8.5,
+    "expected": 14.64201639731295,
+    "prefix": "claud39_core",
+    "object": "claud39_core",
+    "actual": 14.64524429321289,
+    "modeled_error_m": 0.003227895899939881,
+    "pass_": true
+  },
+  {
+    "u": 32.461333333333336,
+    "d": 16.0,
+    "expected": 14.644803015655402,
+    "prefix": "claud39_core",
+    "object": "claud39_core",
+    "actual": 14.639529876708984,
+    "modeled_error_m": 0.005273138946417788,
+    "pass_": true
+  },
+  {
+    "u": -7.318666666666667,
+    "d": 3.0,
+    "expected": 3.9214688179070247,
+    "prefix": "claud39_west_wing",
+    "object": "claud39_west_wing",
+    "actual": 3.930923156738281,
+    "modeled_error_m": 0.009454338831256237,
+    "pass_": true
+  },
+  {
+    "u": -7.318666666666667,
+    "d": 8.5,
+    "expected": 12.382047094613382,
+    "prefix": "claud39_west_wing",
+    "object": "claud39_west_wing",
+    "actual": 12.375320129394531,
+    "modeled_error_m": 0.0067269652188510776,
+    "pass_": true
+  },
+  {
+    "u": -7.318666666666667,
+    "d": 18.0,
+    "expected": 12.301319061022873,
+    "prefix": "claud39_west_wing",
+    "object": "claud39_west_wing",
+    "actual": 12.299745254516601,
+    "modeled_error_m": 0.0015738065062720352,
+    "pass_": true
+  },
+  {
+    "u": -14.318666666666667,
+    "d": 3.0,
+    "expected": 1.6156326979664761,
+    "prefix": "claud39_west_wing",
+    "object": "claud39_west_wing",
+    "actual": 1.6245304870605466,
+    "modeled_error_m": 0.008897789094070463,
+    "pass_": true
+  },
+  {
+    "u": -14.318666666666667,
+    "d": 8.5,
+    "expected": 5.157395053887466,
+    "prefix": "claud39_west_wing",
+    "object": "claud39_west_wing",
+    "actual": 5.1551815795898435,
+    "modeled_error_m": 0.002213474297622753,
+    "pass_": true
+  },
+  {
+    "u": -14.318666666666667,
+    "d": 18.0,
+    "expected": 5.101176755517329,
+    "prefix": "claud39_west_wing",
+    "object": "claud39_west_wing",
+    "actual": 5.104026489257812,
+    "modeled_error_m": 0.002849733740482918,
+    "pass_": true
+  },
+  {
+    "u": 40.78,
+    "d": 3.0,
+    "expected": 4.023089741084495,
+    "prefix": "claud39_east_wing",
+    "object": "claud39_east_wing",
+    "actual": 4.032178573608398,
+    "modeled_error_m": 0.009088832523903356,
+    "pass_": true
+  },
+  {
+    "u": 40.78,
+    "d": 8.5,
+    "expected": 12.726475237572002,
+    "prefix": "claud39_east_wing",
+    "object": "claud39_east_wing",
+    "actual": 12.727435760498047,
+    "modeled_error_m": 0.0009605229260447601,
+    "pass_": true
+  },
+  {
+    "u": 40.78,
+    "d": 18.0,
+    "expected": 12.868113777114353,
+    "prefix": "claud39_east_wing",
+    "object": "claud39_east_wing",
+    "actual": 12.867711715698242,
+    "modeled_error_m": 0.00040206141611065505,
+    "pass_": true
+  },
+  {
+    "u": 50.78,
+    "d": 3.0,
+    "expected": 1.6700443793289628,
+    "prefix": "claud39_east_wing",
+    "object": "claud39_east_wing",
+    "actual": 1.6687714385986325,
+    "modeled_error_m": 0.001272940730330241,
+    "pass_": true
+  },
+  {
+    "u": 50.78,
+    "d": 8.5,
+    "expected": 5.295727061858963,
+    "prefix": "claud39_east_wing",
+    "object": "claud39_east_wing",
+    "actual": 5.299779586791992,
+    "modeled_error_m": 0.004052524933029211,
+    "pass_": true
+  },
+  {
+    "u": 50.78,
+    "d": 18.0,
+    "expected": 5.27504756143412,
+    "prefix": "claud39_east_wing",
+    "object": "claud39_east_wing",
+    "actual": 5.279700927734375,
+    "modeled_error_m": 0.004653366300254369,
+    "pass_": true
+  }
+]
