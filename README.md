@@ -390,3 +390,43 @@ settings, camera and unchanged physical gates.
 - [Spectator physical audit](proof/cp22-candidate/spectator-physical-audit.json)
 - [Initial failed classifier log](proof/cp22-candidate/initial-ray-gate.log)
 - [Exact selection decision](proof/cp22-candidate/decision.json)
+
+## Checkpoint 27 — optional actual guided render-quality workflow
+
+The previously attempted Blender-native compositor denoising in CP26
+was RGB-identical pass-through on this cloud Blender build. CP27
+proves a working optional external **official OIDN** CPU filter using
+actual same-render linear Cycles beauty, albedo and normal buffers,
+not generated guide images or geometric/detail reconstruction.
+
+Actual CP16 eye-height sample maximum 16, one CPU thread and exact
+640×480 camera/light/exposure settings, all old physical checks
+unchanged. The official digest-verified OIDN v2.5.1 CPU high-quality
+RT filter completed in 1.219s; AgX raw roundtrip mean/max difference
+0.452/2 8-bit code passed the frozen .5/3 tolerance. Two fixed stone
+edge locations remained exactly unchanged, with approximately 4–10%
+edge gradient attenuation. The filtered result is dramatically
+less speckled, although materials, architectural completeness,
+historical uncertainty and final visual realism remain unfinished.
+Noise filtering does not create measured detail or establish
+historical accuracy.
+
+Use `--export-denoise-guides` on the original scene flags to export
+actual raw PNG, 32-bit EXRs and exact equivalent PFMs. Follow
+[CP27 notes and reproducible filter procedure](CP27-OIDN-NOTES.md),
+the checksum-verified official [runtime provenance](proof/cp27-candidate/runtime-provenance.json),
+and the original matching CP16 camera/lighting parameters. The
+tool's official binary is not included. Actual same-render guide
+and filtered HDR data are recoverable from their respective
+[guide manifest](proof/cp27-candidate/guide-shards/manifest.json) and
+[filtered manifest](proof/cp27-candidate/filtered-shards/manifest.json):
+concatenate numeric `part-*` files, check archive SHA256, unzip and
+check exact buffer hashes. Neither scene geometry nor default
+render flags depend on this optional workflow.
+
+- [Actual raw vs official guided OIDN, same AgX conversion](proof/cp27-candidate/comparison.jpg)
+- [Original actual Cycles raw PNG](proof/cp27-candidate/annular-north-eye.png)
+- [Actual filtered display PNG](proof/cp27-candidate/oidn-display.png)
+- [Actual raw guide export audit](proof/cp27-candidate/guide-export-audit.json)
+- [Exact physical audit](proof/cp27-candidate/physical-audit.json)
+- [Actual OIDN and color-roundtrip verification](proof/cp27-candidate/oidn-verification.json)

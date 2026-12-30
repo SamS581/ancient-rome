@@ -1,0 +1,14 @@
+{
+  "input_sha256": "26acf637e78a74baab95ef34171fd00a2905269109e6bdd49a4a09066680d164",
+  "output_sha256": "bab7fa3330b389e75981d8cf52c5afe2c622daf261ff6172b65380dc5ed41524",
+  "resolution": [
+    640,
+    480
+  ],
+  "view_transform": "AgX",
+  "look": "None",
+  "exposure": 0.6499999761581421,
+  "gamma": 1.0,
+  "display": "sRGB",
+  "no_3d_render": true
+}
