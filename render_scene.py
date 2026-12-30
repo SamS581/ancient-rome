@@ -364,6 +364,13 @@ if args.cp8_paving:
     audit["cp8_paving"]=cp8_audit
 audit["material_map_names"]=sorted(material_images)
 # One batched mesh/material, not thousands of Blender objects.
+if args.claudianum_context:
+    cb30,ca30=claud30.build()
+    for name,b in cb30.items():
+        assert name not in model.mesh
+        model.mesh[name].indexed(b.v,b.f)
+    audit["claudianum_context"]=ca30
+    del cb30
 audit['blender_meshes']=len(model.mesh)
 coll=bpy.data.collections.new("Colosseum — " + args.variant.upper() + " archaeological exterior")
 scene.collection.children.link(coll)

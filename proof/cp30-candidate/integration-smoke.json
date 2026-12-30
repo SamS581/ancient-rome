@@ -1,0 +1,10 @@
+{
+  "actual_executed_pre_mesh_AST_block": true,
+  "mesh_batches": 10,
+  "vertices": 27758,
+  "mesh_stats_match_independent_builder": true,
+  "audit_key_present": true,
+  "predeclared_probe_count": 54,
+  "actual_blender_physical_checks_yet": false,
+  "source_geometry_changed": false
+}

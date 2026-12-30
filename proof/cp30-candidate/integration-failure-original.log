@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/50e4f3f81e77/rome-experience-work/cp15-work/render_scene.py", line 839, in <module>
+    q=audit["claudianum_context"];counts30={};failed30=[];actual30=[]
+      ~~~~~^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'claudianum_context'
+
+Error: script failed, file: 'render_scene.py', exiting.
+Blender 4.3.2
+
+Blender quit

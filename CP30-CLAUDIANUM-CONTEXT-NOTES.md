@@ -115,3 +115,12 @@ Only select optional if actual comparison shows visually meaningful
 coherent surrounding context without source overclaim. Independent
 translated view after first visual gate, no matched translated baseline
 unless separately rendered. No actual render yet.
+
+First actual invocation stopped before the physical checks and render:
+the intended model/audit injection had not matched the exact existing
+single-quoted Blender mesh-count statement. The missing audit key
+triggered an immediate KeyError. Corrected integration now explicitly
+adds all independent context mesh batches before mesh instantiation
+and registers the matching audit. Original failed invocation preserved.
+No ray coordinates, tolerance, source geometry or actual comparison
+settings changed. No corrected actual yet.
