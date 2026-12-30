@@ -1,0 +1,281 @@
+{
+  "source_primary": [
+    "Piranesi 1756 LIV section (CP31 ledger), rock/rubble behind chambers and upper ground near upper order",
+    "https://iris.uniroma3.it/retrieve/7ad58f64-ed0c-42b0-89ca-be953842f73f/Botta%20Germano_Articolo%20U%2BD%20n.21.pdf#page=5 Botta/Germano: preserved substructure at ancient street level, significant historical transformations",
+    "https://bollettinodarte.cultura.gov.it/?page_id=4016 Barbera government survey: severe ancient and later leveling/fill, modern grades not ancient",
+    "https://www.sotterraneidiroma.it/sites/cave-del-tempio-di-claudio 2004 hard tuff subsurface survey commissioned by Soprintendenza (no exact outer rock face claim)",
+    "https://www.mdpi.com/2076-3263/10/7/266 primary geological model near Colosseum documents anthropogenic fill up to20m, study area does not reach our site: no numerical terrain inferred from it.",
+    "https://penelope.uchicago.edu/Thayer/E/Gazetteer/Places/Europe/Italy/Lazio/Roma/Rome/_Texts/PLATOP%2A/Caelius_Mons.html topographic description Caelian heights vary 45-54m in villa areas, not ancient exact site elevation"
+  ],
+  "qualitative_historical_maps": [
+    {
+      "file": "platner1911.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/The_Topography_and_Monuments_of_Ancient_Rome.jpg",
+      "sha256": "97ab8bc5488dfce458d9ff3584f771433dc82fa0ae198807c6f3e2a7bb789ae2",
+      "rights": "1911 original public domain; qualitative hachures no numeric contour DEM"
+    },
+    {
+      "file": "brocchi1820.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Carta_fisica_del_suolo_di_Roma_n%C3%A9_primi_tempi_della_fondazione_di_questa_citt%C3%A0_-_Di_G._Brocchi..._%3B_Campi_dis._%3B_Pietro_Ruga%2C_inc._-_btv1b8490397w.jpg",
+      "sha256": "bf9b8f014128d3e4c97edf0612dbe3371f641f647c3ae234d89eb98beb79fa80",
+      "rights": "1820 original PD-Art, south-up, speculative historical geology; qualitative only"
+    }
+  ],
+  "inference": "Nominal prior CP30 platform top near 50m ASL, local ~15m above interpreted toe; candidate14.78m. Site absolute registration remains approximate. Actual chamber rear wall from D+2~8.2-8.6m overlaps terrain from8m outside occupied rooms. Lateral wing slopes are visibility proxy in uncertain continuation, not reported ancient exact forms. No temple/modern flora/streets, no walkable slope claim.",
+  "geometry": {
+    "terrain_approx": true,
+    "plateau_local_height_m": 14.78,
+    "front_contact_depth_m": 8.0,
+    "sides_local_m": [
+      -22.318666666666665,
+      61.78
+    ],
+    "rear_m": 34.0,
+    "grids": [
+      {
+        "bounds": [
+          -2.3186666666666667,
+          34.78,
+          8.0,
+          34.0
+        ],
+        "grid": [
+          62,
+          44
+        ],
+        "vertices": 3048,
+        "triangles": 6092
+      },
+      {
+        "bounds": [
+          -22.318666666666665,
+          -2.3186666666666667,
+          0.0,
+          8.0
+        ],
+        "grid": [
+          34,
+          14
+        ],
+        "vertices": 622,
+        "triangles": 1240
+      },
+      {
+        "bounds": [
+          -22.318666666666665,
+          -2.3186666666666667,
+          8.0,
+          34.0
+        ],
+        "grid": [
+          34,
+          44
+        ],
+        "vertices": 1732,
+        "triangles": 3460
+      },
+      {
+        "bounds": [
+          34.78,
+          61.78,
+          0.0,
+          8.0
+        ],
+        "grid": [
+          45,
+          14
+        ],
+        "vertices": 809,
+        "triangles": 1614
+      },
+      {
+        "bounds": [
+          34.78,
+          61.78,
+          8.0,
+          34.0
+        ],
+        "grid": [
+          45,
+          44
+        ],
+        "vertices": 2249,
+        "triangles": 4494
+      }
+    ],
+    "material": "generic earth / weathered tuff analogue; no measured local ancient surface",
+    "source": "Piranesi LIV section rock/rubble behind rooms; approximate prior platform upper elevation; Brocchi1820 and Platner1911 qualitative hill hachures, no ancient DEM",
+    "visibility_proxy": "outer wing profiles approximate solely in absence of source-documented continuation; no inferred new facade or access route"
+  },
+  "new_probe_plan": [
+    {
+      "u": 0.0,
+      "d": 8.5,
+      "expected": 14.765717722272655,
+      "prefix": "claud39_core"
+    },
+    {
+      "u": 0.0,
+      "d": 16.0,
+      "expected": 14.72498874204604,
+      "prefix": "claud39_core"
+    },
+    {
+      "u": 4.637333333333333,
+      "d": 8.5,
+      "expected": 14.758541349249848,
+      "prefix": "claud39_core"
+    },
+    {
+      "u": 4.637333333333333,
+      "d": 16.0,
+      "expected": 14.809522647260154,
+      "prefix": "claud39_core"
+    },
+    {
+      "u": 9.274666666666667,
+      "d": 8.5,
+      "expected": 14.851232007012134,
+      "prefix": "claud39_core"
+    },
+    {
+      "u": 9.274666666666667,
+      "d": 16.0,
+      "expected": 14.747122716530551,
+      "prefix": "claud39_core"
+    },
+    {
+      "u": 13.911999999999999,
+      "d": 8.5,
+      "expected": 14.832244223288889,
+      "prefix": "claud39_core"
+    },
+    {
+      "u": 13.911999999999999,
+      "d": 16.0,
+      "expected": 14.822378756028185,
+      "prefix": "claud39_core"
+    },
+    {
+      "u": 18.549333333333333,
+      "d": 8.5,
+      "expected": 14.884425983473836,
+      "prefix": "claud39_core"
+    },
+    {
+      "u": 18.549333333333333,
+      "d": 16.0,
+      "expected": 14.802234389860905,
+      "prefix": "claud39_core"
+    },
+    {
+      "u": 23.186666666666667,
+      "d": 8.5,
+      "expected": 14.85671686548673,
+      "prefix": "claud39_core"
+    },
+    {
+      "u": 23.186666666666667,
+      "d": 16.0,
+      "expected": 14.687888399173406,
+      "prefix": "claud39_core"
+    },
+    {
+      "u": 27.823999999999998,
+      "d": 8.5,
+      "expected": 14.641503940690672,
+      "prefix": "claud39_core"
+    },
+    {
+      "u": 27.823999999999998,
+      "d": 16.0,
+      "expected": 14.712009849528746,
+      "prefix": "claud39_core"
+    },
+    {
+      "u": 32.461333333333336,
+      "d": 8.5,
+      "expected": 14.64201639731295,
+      "prefix": "claud39_core"
+    },
+    {
+      "u": 32.461333333333336,
+      "d": 16.0,
+      "expected": 14.644803015655402,
+      "prefix": "claud39_core"
+    },
+    {
+      "u": -7.318666666666667,
+      "d": 3.0,
+      "expected": 3.9214688179070247,
+      "prefix": "claud39_west_wing"
+    },
+    {
+      "u": -7.318666666666667,
+      "d": 8.5,
+      "expected": 12.382047094613382,
+      "prefix": "claud39_west_wing"
+    },
+    {
+      "u": -7.318666666666667,
+      "d": 18.0,
+      "expected": 12.301319061022873,
+      "prefix": "claud39_west_wing"
+    },
+    {
+      "u": -14.318666666666667,
+      "d": 3.0,
+      "expected": 1.6156326979664761,
+      "prefix": "claud39_west_wing"
+    },
+    {
+      "u": -14.318666666666667,
+      "d": 8.5,
+      "expected": 5.157395053887466,
+      "prefix": "claud39_west_wing"
+    },
+    {
+      "u": -14.318666666666667,
+      "d": 18.0,
+      "expected": 5.101176755517329,
+      "prefix": "claud39_west_wing"
+    },
+    {
+      "u": 40.78,
+      "d": 3.0,
+      "expected": 4.023089741084495,
+      "prefix": "claud39_east_wing"
+    },
+    {
+      "u": 40.78,
+      "d": 8.5,
+      "expected": 12.726475237572002,
+      "prefix": "claud39_east_wing"
+    },
+    {
+      "u": 40.78,
+      "d": 18.0,
+      "expected": 12.868113777114353,
+      "prefix": "claud39_east_wing"
+    },
+    {
+      "u": 50.78,
+      "d": 3.0,
+      "expected": 1.6700443793289628,
+      "prefix": "claud39_east_wing"
+    },
+    {
+      "u": 50.78,
+      "d": 8.5,
+      "expected": 5.295727061858963,
+      "prefix": "claud39_east_wing"
+    },
+    {
+      "u": 50.78,
+      "d": 18.0,
+      "expected": 5.27504756143412,
+      "prefix": "claud39_east_wing"
+    }
+  ],
+  "model_only_height_tol_m": 0.1
+}
