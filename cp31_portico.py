@@ -4,9 +4,15 @@ import math, random
 from geometry import Batch
 C=(139.174300939,-100.5278284); U=(-.76262865,-.64683656); V=(.64683656,-.76262865)
 P=3.552*188/144; SP=3.552; H=7.104; D=6.45; N=5
+FULL_N=8
+FULL_DEPTH=(6.45,6.45,6.39,6.61,6.31,6.24,6.20,6.20)
+FULL_DOOR=tuple(w*3.552/144 for w in (88,101,93,87,92,93,95,78))
+FULL_WINDOW=tuple(w*3.552/144 for w in (62,58,63,60,61,60,60,58))
 def xyz(u,d,z):return (C[0]+(200-d)*U[0]+(116+u)*V[0],C[1]+(200-d)*U[1]+(116+u)*V[1],11.57+z)
 def cameras():
     return [dict(name=n,position=xyz(u,-7.6,1.65),look_at=xyz(u+2.1,0,3.65),fov=82) for n,u in [('claud31-eye',8.0),('claud31-translated',10.0)]]
+def frontage_cameras():
+    return [dict(name=n,position=xyz(u,-16.1,1.65),look_at=xyz(17.0,0,5.15),fov=95) for n,u in [('claud37-wide',13.5),('claud37-wide-translated',15.5)]]
 class Builder:
     def __init__(self):self.mesh=defaultdict(Batch);self.rng=random.Random(316)
     def ext(self,p,d0,d1,m):
@@ -102,49 +108,55 @@ UPPER_PASS_D=(1.45,2.55)
 def side_ext(b,profile,u0,u1,m):
     k=len(profile);v=[xyz(u,d,z) for u in (u0,u1) for d,z in profile]
     b.mesh['claud31_'+m].indexed(v,[tuple(range(k-1,-1,-1)),tuple(range(k,2*k))]+[(i,(i+1)%k,(i+1)%k+k,i+k) for i in range(k)])
-def room_geometry(b):
+def room_geometry(b,n=N,frontage=False):
     for tier in range(2):
         z=tier*H
         # Backward wall is actual brick-faced masonry in section, adjacent
         # unknown cut-through mountain remains excluded. Preserve closed rear.
-        b.box(-P/2,(N-.5)*P,z+.48,z+H-.25,D-.14,D,'room_wall')
-        for k in range(N):
+        if not frontage:b.box(-P/2,(N-.5)*P,z+.48,z+H-.25,D-.14,D,'room_wall')
+        for k in range(n):
             u=k*P
             # The visible chamber roof is a closed thick barrel vault rather
             # than CP32's thin flat beam passing through entire room.
-            b.arch(u,SP/2,z+ROOM_SPRING,ROOM_VAULT_THICK,ROOM_FACE_DEPTH,D-.14,'room_vault')
-        for k in range(1,N):
+            dep=FULL_DEPTH[k] if frontage else D
+            b.arch(u,SP/2,z+ROOM_SPRING,ROOM_VAULT_THICK,ROOM_FACE_DEPTH,dep-.14,'room_vault')
+            if frontage:b.box(u-P/2,u+P/2,z+.48,z+H-.25,dep-.14,dep,'room_wall')
+        for k in range(1,n):
             u=(k-.5)*P; a=u-(P-SP)/2; c=u+(P-SP)/2
+            dep=max(FULL_DEPTH[k-1],FULL_DEPTH[k]) if frontage else D
             # Supported loadbearing separation below actual crown.
-            if tier==0:
-                b.box(a,c,z+.48,z+H-.25,ROOM_FACE_DEPTH,D-.14,'room_wall')
+            if tier==0 or (frontage and k%2==0):
+                b.box(a,c,z+.48,z+H-.25,ROOM_FACE_DEPTH,dep-.14,'room_wall')
             else:
                 d0,d1=UPPER_PASS_D;dc=(d0+d1)/2;rh=(d1-d0)/2
                 spring=z+1.80
                 b.box(a,c,z+.48,z+H-.25,ROOM_FACE_DEPTH,d0,'room_wall')
-                b.box(a,c,z+.48,z+H-.25,d1,D-.14,'room_wall')
+                b.box(a,c,z+.48,z+H-.25,d1,dep-.14,'room_wall')
                 for i in range(24):
                     d=d0+(d1-d0)*i/24; e=d0+(d1-d0)*(i+1)/24
                     zf=lambda x:spring+rh*math.sqrt(max(0.,1-((x-dc)/rh)**2))
                     side_ext(b,[(d,zf(d)),(e,zf(e)),(e,z+H-.25),(d,z+H-.25)],a,c,'room_wall')
         # Outer support walls already exist; brick facing along inside cheeks.
-        for u,sgn in [(-P/2,1),((N-.5)*P,-1)]:
+        for u,sgn in [(-P/2,1),((n-.5)*P,-1)]:
             # Retain inferred side room narrower at outer ends; thin masonry behind outer piers only.
             x=u+sgn*(P-SP)/2
-            b.box(min(u,x),max(u,x),z+.48,z+H-.25,ROOM_FACE_DEPTH,D-.14,'room_wall')
-def room_gates():
+            dep=(FULL_DEPTH[0] if sgn==1 else FULL_DEPTH[-1]) if frontage else D
+            b.box(min(u,x),max(u,x),z+.48,z+H-.25,ROOM_FACE_DEPTH,dep-.14,'room_wall')
+def room_gates(n=N,frontage=False):
     checks=[]
     for t in range(2):
         z=t*H
-        for k in range(N):
-            u=k*P
-            checks.append((f'back_{t}_{k}',xyz(u,2.8,z+1.35),xyz(u,D+.3,z+1.35),'claud31_room_wall',D-.14))
+        for k in range(n):
+            u=k*P;dep=FULL_DEPTH[k] if frontage else D
+            checks.append((f'back_{t}_{k}',xyz(u,2.8,z+1.35),xyz(u,dep+.3,z+1.35),'claud31_room_wall',dep-.14))
             checks.append((f'vault_{t}_{k}',xyz(u,3.0,z+3.0),xyz(u,3.0,z+H-.04),'claud31_room_vault',z+ROOM_SPRING+SP/2))
-        for k in range(1,N):
+        for k in range(1,n):
             u=(k-.5)*P
             checks.append((f'partition_{t}_{k}',xyz(u-1.05,4.4,z+1.40),xyz(u+1.05,4.4,z+1.40),'claud31_room_wall',u-(P-SP)/2))
-            if t:
+            if t and (not frontage or k%2==1):
                 checks.append((f'upper_pass_{k}',xyz(u-1.05,2.0,z+1.4),xyz(u+1.05,2.0,z+1.4),None,None))
+            elif t and frontage:
+                checks.append((f'partition_upper_front_{k}',xyz(u-1.05,2.0,z+1.4),xyz(u+1.05,2.0,z+1.4),'claud31_room_wall',u-(P-SP)/2))
     return checks
 def vault_material(name):
     import bpy
@@ -160,24 +172,37 @@ def vault_material(name):
     bump=n.new('ShaderNodeBump');bump.inputs['Distance'].default_value=.004;bump.inputs['Strength'].default_value=.48;bump.invert=True;l.new(q.outputs['Fac'],bump.inputs['Height']);l.new(bump.outputs[0],p.inputs['Normal'])
     p.inputs['Roughness'].default_value=.83
     return mat
-def build(detail,refined=False,rooms=False):
+def build(detail,refined=False,rooms=False,frontage=False):
     assert not refined or detail
     assert not rooms or refined
-    b=Builder(); x0=-P/2;x1=(N-.5)*P
+    assert not frontage or rooms
+    n=FULL_N if frontage else N
+    b=Builder(); x0=-P/2;x1=(n-.5)*P
     b.box(x0-8,x1+8,-12,-.10,-18,D+3,'earth')
     b.box(x0-8,x1+8,-.1,0,-18,D+3,'floor')
     # Individually dimensioned stone surface, ancient paving evidenced but pattern inferred.
-    for i in range(34):
-        for j in range(18):
-            u=x0-8+i*(x1-x0+16)/34;d=-18+j
-            b.box(u+.009,u+(x1-x0+16)/34-.009,0,.025,d+.009,d+.991,'floor')
-    b.box(x0,x1,.0,H*2, D,D+2,'stone')
+    if not frontage:
+        for i in range(34):
+            for j in range(18):
+                u=x0-8+i*(x1-x0+16)/34;d=-18+j
+                b.box(u+.009,u+(x1-x0+16)/34-.009,0,.025,d+.009,d+.991,'floor')
+    else:
+        oldwidth=(N*P+16)/34
+        count=math.ceil((x1-x0+16)/oldwidth)
+        for i in range(count):
+            for j in range(18):
+                u=x0-8+i*oldwidth;d=-18+j
+                b.box(u+.009,min(u+oldwidth,x1+8)-.009,0,.025,d+.009,d+.991,'floor')
+    if not frontage:b.box(x0,x1,.0,H*2,D,D+2,'stone')
+    else:
+        for k in range(n):b.box(k*P-P/2,k*P+P/2,0,H*2,FULL_DEPTH[k],FULL_DEPTH[k]+2,'stone')
     b.box(x0-.45,x0,.025,H*2,0,D,'stone');b.box(x1,x1+.45,.025,H*2,0,D,'stone')
-    for k in range(N):
+    for k in range(n):
         u=k*P;l=u-P/2;r=u+P/2
+        dw=FULL_DOOR[k] if frontage else 2.59;ww=FULL_WINDOW[k] if frontage else 1.60;dep=FULL_DEPTH[k] if frontage else D
         for tier in range(2):
             z=tier*H
-            b.box(l,r,z-.08,z+.48,.0,D,'floor')
+            b.box(l,r,z-.08,z+.48,.0,dep,'floor')
             # Shared room load wall and opening geometry; no complete ancient plan claimed.
             if refined and tier==0:
                 # LIII lower order: large flat architrave above brick infill,
@@ -199,15 +224,15 @@ def build(detail,refined=False,rooms=False):
             if detail:
                 # Lower/upper surviving brick fenestration interpreted as five repeated bays.
                 if tier==0:
-                    b.opening(u,2.59,z+.48,z+1.90,.58,z+2.60,u-SP/2,u+SP/2,.32,.82,'brick')
+                    b.opening(u,dw,z+.48,z+1.90,.58,z+2.60,u-SP/2,u+SP/2,.32,.82,'brick')
                     b.box(u-SP/2,u+SP/2,z+2.60,z+3.18,.32,.82,'brick')
-                    b.opening(u,1.60,z+3.18,z+4.87,.80,z+6.20,u-SP/2,u+SP/2,.32,.82,'brick')
-                    b.arch(u,.80,z+4.87,.16,.19,.34,'brick')
+                    b.opening(u,ww,z+3.18,z+4.87,.80,z+6.20,u-SP/2,u+SP/2,.32,.82,'brick')
+                    if not frontage:b.arch(u,.80,z+4.87,.16,.19,.34,'brick')
                     b.box(u-SP/2,u+SP/2,z+6.20,z+6.65,.32,.82,'brick')
                     if refined:
-                        brick_skin(b,u,z+.48,z+6.37,[(2.59,z+.48,z+1.90,.58),(1.60,z+3.18,z+4.87,.80)])
-                        brick_arch(b,u,2.59,z+1.90,.58,.26)
-                        brick_arch(b,u,1.60,z+4.87,.80,.24)
+                        brick_skin(b,u,z+.48,z+6.37,[(dw,z+.48,z+1.90,.58),(ww,z+3.18,z+4.87,.80)])
+                        brick_arch(b,u,dw,z+1.90,.58,.26)
+                        brick_arch(b,u,ww,z+4.87,.80,.24)
                 else:
                     b.opening(u,1.62,z+.48,z+2.16,.32,z+2.76,u-SP/2,u+SP/2,.32,.82,'brick')
                     b.box(u-SP/2,u+SP/2,z+2.76,z+3.40,.32,.82,'brick')
@@ -218,7 +243,7 @@ def build(detail,refined=False,rooms=False):
                         brick_arch(b,u,.82,z+4.57,.41,.13)
         if detail:
             for st in range(3):b.box(u-1.42,u+1.42,.025,.025+.15*(st+1),-.9+.30*st,-.6+.30*st,'stone')
-    for k in range(N+1):
+    for k in range(n+1):
         u=(k-.5)*P
         if detail:
             for tier in range(2):
@@ -231,8 +256,8 @@ def build(detail,refined=False,rooms=False):
                 for dz,w,depth in [(0,.66,.22),(.18,.78,.30),(.33,.92,.36),(.49,.92,.39)]:
                     b.box(u-w/2,u+w/2,z+5.92+dz,z+6.04+dz,-depth,-.05,'smooth')
             b.box(u-.56,u+.56,0,.35,-.34,0,'smooth')
-    if rooms: room_geometry(b)
-    return b.mesh,dict(detail=detail,refined=refined,rooms=rooms,span=SP,pitch=P,lower_order=H,depth=D,bays=N,source='Piranesi IV LIII/LIV/LV + Ippolito 2009; all location/upper height/pigment/repeated infill inferred',meshes={k:v.stats() for k,v in b.mesh.items()})
+    if rooms: room_geometry(b,n,frontage)
+    return b.mesh,dict(detail=detail,refined=refined,rooms=rooms,frontage=frontage,span=SP,pitch=P,lower_order=H,depth=D,bays=n,source='Piranesi IV LIII/LIV/LV + Ippolito 2009; all location/upper height/pigment/repeated infill inferred',meshes={k:v.stats() for k,v in b.mesh.items()})
 def material(name,cp8,gb):
     import cp11_gatti_materials as gm
     if name.startswith('claud31_rough_'):
@@ -251,5 +276,5 @@ def material(name,cp8,gb):
     if name=='claud31_room_vault':return vault_material(name)
     key={'room_wall':'gatti_brick','stone':'gatti_travertine','smooth':'gatti_travertine','brick':'gatti_brick','floor':'gatti_footpath_stone','earth':'gatti_shoulder'}[name[8:]]
     return gm.make(key,cp8,gb,(V,(-U[0],-U[1])))
-def gate_plan(detail):
-    return [(f'door_{k}',xyz(k*P,-1,1.35),xyz(k*P,1.15,1.35),'clear') for k in range(N)]+[(f'window_{k}',xyz(k*P,-1,4.0),xyz(k*P,1.15,4.0),'clear') for k in range(N)]+[(f'pier_{k}',xyz((k-.5)*P,-1,2.8),xyz((k-.5)*P,1.15,2.8),'hit') for k in range(1,N)]+[(f'ground_{k}',xyz(k*P,-5,1.65),xyz(k*P,-5,-.15),'hit') for k in range(N)]
+def gate_plan(detail,n=N):
+    return [(f'door_{k}',xyz(k*P,-1,1.35),xyz(k*P,1.15,1.35),'clear') for k in range(n)]+[(f'window_{k}',xyz(k*P,-1,4.0),xyz(k*P,1.15,4.0),'clear') for k in range(n)]+[(f'pier_{k}',xyz((k-.5)*P,-1,2.8),xyz((k-.5)*P,1.15,2.8),'hit') for k in range(1,n)]+[(f'ground_{k}',xyz(k*P,-5,1.65),xyz(k*P,-5,-.15),'hit') for k in range(n)]

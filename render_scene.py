@@ -33,7 +33,7 @@ CP5_NEAR={'name':'stone-terrace-detail','position':g.walk_point(44.70*g.PITCH,5.
           'look_at':g.map_oval(45.55*g.PITCH,0,3.4),'fov':76}
 CAMERAS=g.camera_targets()+ctx.cameras()+[CP5_NEAR,
     {'name':'cornice-upward','position':g.walk_point(45.0*g.PITCH,4.8),
-     'look_at':g.map_oval(45.50*g.PITCH,0,8.7),'fov':75}]+paving8.cameras()+gatti.cameras()+north.cameras()+survey.cameras()+cavea.cameras()+access20.cameras()+claud31.cameras()
+     'look_at':g.map_oval(45.50*g.PITCH,0,8.7),'fov':75}]+paving8.cameras()+gatti.cameras()+north.cameras()+survey.cameras()+cavea.cameras()+access20.cameras()+claud31.cameras()+claud31.frontage_cameras()
 
 P=argparse.ArgumentParser()
 P.add_argument("--render",action="store_true")
@@ -69,6 +69,7 @@ P.add_argument("--claudianum-portico-pilot",action="store_true")
 P.add_argument("--claudianum-portico-detail",action="store_true")
 P.add_argument("--claudianum-masonry",action="store_true",help="CP32 source-corrected lower lintel and masonry physical relief")
 P.add_argument("--claudianum-rooms",action="store_true",help="CP36 source-relative deep separate vaulted chambers and bounded upper communication")
+P.add_argument("--claudianum-frontage",action="store_true",help="CP37 bounded eight-bay archival frontage with individual source-relative aperture sizes and room depths")
 P.add_argument("--out",default="out")
 P.add_argument("--samples",default=12,type=int)
 P.add_argument("--width",default=640,type=int)
@@ -87,6 +88,8 @@ if not args.arena_cavea:
 if not args.spectator_access:
     assert args.view not in {q["name"] for q in access20.cameras()}
     CAMERAS=[q for q in CAMERAS if q["name"] not in {c["name"] for c in access20.cameras()}]
+assert not args.claudianum_frontage or args.claudianum_rooms
+assert not args.view.startswith("claud37-") or args.claudianum_rooms
 assert not args.claudianum_rooms or args.claudianum_masonry
 assert not args.claudianum_masonry or args.claudianum_portico_detail
 assert not args.claudianum_portico_detail or args.claudianum_portico_pilot
@@ -372,7 +375,7 @@ if args.cp8_paving:
 audit["material_map_names"]=sorted(material_images)
 # One batched mesh/material, not thousands of Blender objects.
 if args.claudianum_portico_pilot:
-    cb31,ca31=claud31.build(args.claudianum_portico_detail,args.claudianum_masonry,args.claudianum_rooms)
+    cb31,ca31=claud31.build(args.claudianum_portico_detail,args.claudianum_masonry,args.claudianum_rooms,args.claudianum_frontage)
     for name,b in cb31.items():
         assert name not in model.mesh
         model.mesh[name].indexed(b.v,b.f)
@@ -851,7 +854,7 @@ if args.arena_cavea:
     audit["arena_first_visible_surface_diagnostic"]=vis
 if args.claudianum_portico_pilot:
     q=[]
-    for label,a,b,want in claud31.gate_plan(args.claudianum_portico_detail):
+    for label,a,b,want in claud31.gate_plan(args.claudianum_portico_detail,claud31.FULL_N if args.claudianum_frontage else claud31.N):
         start31=Vector(a); delta31=Vector(b)-start31
         hit31,loc31,_,_,obj31,_=scene.ray_cast(deps,start31,delta31.normalized(),distance=delta31.length)
         good31=(not hit31) if want=="clear" else (hit31 and obj31.name.startswith("claud31_"))
@@ -861,7 +864,7 @@ if args.claudianum_portico_pilot:
     assert all(x["pass_"] for x in q),q
 if args.claudianum_masonry:
     checks32=[]
-    for k in range(claud31.N):
+    for k in range(claud31.FULL_N if args.claudianum_frontage else claud31.N):
         u=k*claud31.P
         for label,x,z,prefix in [('flat_lintel',u,6.58,'claud31_rough_'),('brick_panel_left',u-1.32,4.02,'claud31_brick'),('brick_panel_right',u+1.32,4.02,'claud31_brick'),('upper_keystone',u,claud31.H+4.70+claud31.SP/2+.10,'claud31_smooth')]:
             a=claud31.xyz(x,-1,z);b=claud31.xyz(x,1.15,z)
@@ -872,7 +875,7 @@ if args.claudianum_masonry:
     assert all(x["pass_"] for x in checks32),checks32
 if args.claudianum_rooms:
     probes36=[]
-    for label,a,b,name,target in claud31.room_gates():
+    for label,a,b,name,target in claud31.room_gates(claud31.FULL_N if args.claudianum_frontage else claud31.N,args.claudianum_frontage):
         hit,loc,_,_,obj,_=ray(a,b)
         actual=None;err=None
         if hit:
@@ -884,6 +887,21 @@ if args.claudianum_rooms:
     audit['claud31']['room_probes']=probes36
     (out/'cp36-room-audit.json').write_text(json.dumps(probes36,indent=2))
     assert all(x['pass_'] for x in probes36),probes36
+if args.view.startswith("claud37-"):
+    support37=[]
+    cams37=claud31.frontage_cameras()
+    for q in cams37:
+        a=q['position'];b=(a[0],a[1],a[2]-2)
+        hit,loc,_,_,obj,_=ray(a,b)
+        gap=a[2]-loc.z if hit else None
+        support37.append(dict(camera=q['name'],ground=obj.name if hit else None,eye_clearance_m=gap,pass_=bool(hit and obj.name.startswith('claud31_floor') and 1.62<=gap<=1.66)))
+    for d in (-16.35,-16.1,-15.85):
+        for z in (1.20,1.65):
+            hit,*_=ray(claud31.xyz(13.5,d,z),claud31.xyz(15.5,d,z))
+            support37.append(dict(wide_local_segment=[d,z],pass_=not hit))
+    audit['cp37_wide_support']=support37
+    (out/'cp37-wide-support.json').write_text(json.dumps(support37,indent=2))
+    assert all(x['pass_'] for x in support37),support37
 audit["camera_views"]=CAMERAS
 audit["build_seconds"]=time.monotonic()-start
 scene.render.engine='CYCLES';scene.cycles.device='CPU'

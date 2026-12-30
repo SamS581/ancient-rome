@@ -1,0 +1,202 @@
+{
+  "source": "Piranesi LIII 1756 1900x1244 preview; original SHA and rights in CP31 source ledger. Eight plan bays, last partially constrained by later fabric; original extents unknown beyond shown section. Apertures visually picked nominal widths in plate, estimated from modern lower span 3.552m /144px. Fifth lower damaged F, midpoint/median inferred, final narrower depicted width not exact historical restoration. Upper surviving infill G only, other openings restored provisionally; B upper communicating doors shown in alternating partitions between room pairs. No new temple or exact ancient city placement.",
+  "door_picks_width_px": [
+    88,
+    101,
+    93,
+    87,
+    92,
+    93,
+    95,
+    78
+  ],
+  "window_picks_width_px": [
+    62,
+    58,
+    63,
+    60,
+    61,
+    60,
+    60,
+    58
+  ],
+  "door_width_m": [
+    2.170666666666667,
+    2.4913333333333334,
+    2.294,
+    2.146,
+    2.2693333333333334,
+    2.294,
+    2.3433333333333333,
+    1.924
+  ],
+  "window_width_m": [
+    1.5293333333333332,
+    1.4306666666666665,
+    1.554,
+    1.48,
+    1.5046666666666666,
+    1.48,
+    1.48,
+    1.4306666666666665
+  ],
+  "room_depth_m": [
+    6.45,
+    6.45,
+    6.39,
+    6.61,
+    6.31,
+    6.24,
+    6.2,
+    6.2
+  ],
+  "depth_basis": "plate A labels 28.6,29.6,28.2,27.11,27.9 etc in historical notation, approximate relative depths transferred within prior model; first two depth nominal, no absolute ancient measurement claim",
+  "nominal_full_width_m": 37.09866666666667,
+  "bays": 8,
+  "upper_open_partition_numbers": [
+    1,
+    3,
+    5,
+    7
+  ],
+  "new_matched_camera_pair": [
+    {
+      "name": "claud37-wide",
+      "position": [
+        58.135584194,
+        -339.069619191,
+        13.22
+      ],
+      "look_at": [
+        72.677833419,
+        -331.32475085,
+        16.72
+      ],
+      "fov": 95
+    },
+    {
+      "name": "claud37-wide-translated",
+      "position": [
+        59.42925731400001,
+        -340.59487649100004,
+        13.22
+      ],
+      "look_at": [
+        72.677833419,
+        -331.32475085,
+        16.72
+      ],
+      "fov": 95
+    }
+  ],
+  "local_eye_probes": "two real downward rays and six shoulder/head open segments, no connected route",
+  "geometry": {
+    "detail": true,
+    "refined": true,
+    "rooms": true,
+    "frontage": true,
+    "span": 3.552,
+    "pitch": 4.637333333333333,
+    "lower_order": 7.104,
+    "depth": 6.45,
+    "bays": 8,
+    "source": "Piranesi IV LIII/LIV/LV + Ippolito 2009; all location/upper height/pigment/repeated infill inferred",
+    "meshes": {
+      "claud31_earth": {
+        "vertices": 8,
+        "faces": 6,
+        "triangles": 12
+      },
+      "claud31_floor": {
+        "vertices": 6904,
+        "faces": 5178,
+        "triangles": 10356
+      },
+      "claud31_stone": {
+        "vertices": 2704,
+        "faces": 2028,
+        "triangles": 4056
+      },
+      "claud31_rough_0": {
+        "vertices": 1114,
+        "faces": 1050,
+        "triangles": 1996
+      },
+      "claud31_rough_1": {
+        "vertices": 1378,
+        "faces": 1314,
+        "triangles": 2492
+      },
+      "claud31_rough_2": {
+        "vertices": 984,
+        "faces": 936,
+        "triangles": 1776
+      },
+      "claud31_rough_3": {
+        "vertices": 720,
+        "faces": 672,
+        "triangles": 1280
+      },
+      "claud31_rough_4": {
+        "vertices": 1182,
+        "faces": 1134,
+        "triangles": 2148
+      },
+      "claud31_rough_5": {
+        "vertices": 1017,
+        "faces": 969,
+        "triangles": 1838
+      },
+      "claud31_rough_6": {
+        "vertices": 889,
+        "faces": 873,
+        "triangles": 1646
+      },
+      "claud31_smooth": {
+        "vertices": 1304,
+        "faces": 978,
+        "triangles": 1956
+      },
+      "claud31_brick": {
+        "vertices": 8896,
+        "faces": 6672,
+        "triangles": 13344
+      },
+      "claud31_brick_relief_0": {
+        "vertices": 26376,
+        "faces": 19782,
+        "triangles": 39564
+      },
+      "claud31_brick_relief_1": {
+        "vertices": 26368,
+        "faces": 19776,
+        "triangles": 39552
+      },
+      "claud31_brick_relief_4": {
+        "vertices": 26136,
+        "faces": 19602,
+        "triangles": 39204
+      },
+      "claud31_brick_relief_3": {
+        "vertices": 26976,
+        "faces": 20232,
+        "triangles": 40464
+      },
+      "claud31_brick_relief_2": {
+        "vertices": 26424,
+        "faces": 19818,
+        "triangles": 39636
+      },
+      "claud31_room_vault": {
+        "vertices": 2176,
+        "faces": 1632,
+        "triangles": 3264
+      },
+      "claud31_room_wall": {
+        "vertices": 1072,
+        "faces": 804,
+        "triangles": 1608
+      }
+    }
+  }
+}
