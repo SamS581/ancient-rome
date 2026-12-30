@@ -1,0 +1,32 @@
+{
+  "archive_bytes": 3269910,
+  "sha256": "c44f561389bebe8a30ba35a040794b94ad779faeb124306396f5f9bf90222d51",
+  "original_pfm_sha256": "6b2173538b2a49b6ff28ae70a9b02c83eb8997e12948be013ca1d3dacca809fb",
+  "parts": [
+    {
+      "name": "hdr-filtered-000.part",
+      "bytes": 750000,
+      "sha256": "07dbf3b5e589de6a3a1287f4359a2c00a6e39284efad5c6aaa563062e07428be"
+    },
+    {
+      "name": "hdr-filtered-001.part",
+      "bytes": 750000,
+      "sha256": "fd2fddb40add33fb8aafdf01ac10b66bcfaa8e1e820fb1e2b777047e21df582d"
+    },
+    {
+      "name": "hdr-filtered-002.part",
+      "bytes": 750000,
+      "sha256": "0d4489454449006c9a0923ec829ba8210c3ac63b91347927ff72e3110a5b8854"
+    },
+    {
+      "name": "hdr-filtered-003.part",
+      "bytes": 750000,
+      "sha256": "5d5bd150dc084071a40cc597b3ede4bde835c6f9e91dfb54b2275d3a2e45ed7b"
+    },
+    {
+      "name": "hdr-filtered-004.part",
+      "bytes": 269910,
+      "sha256": "f58683f50ac61d1a121d5379c301b6d7657554b069f4ac27922b4de73d791de2"
+    }
+  ]
+}
