@@ -1,0 +1,135 @@
+[
+  {
+    "label": "door_0",
+    "expect": "clear",
+    "hit": false,
+    "object": null,
+    "pass_": true
+  },
+  {
+    "label": "door_1",
+    "expect": "clear",
+    "hit": false,
+    "object": null,
+    "pass_": true
+  },
+  {
+    "label": "door_2",
+    "expect": "clear",
+    "hit": false,
+    "object": null,
+    "pass_": true
+  },
+  {
+    "label": "door_3",
+    "expect": "clear",
+    "hit": false,
+    "object": null,
+    "pass_": true
+  },
+  {
+    "label": "door_4",
+    "expect": "clear",
+    "hit": false,
+    "object": null,
+    "pass_": true
+  },
+  {
+    "label": "window_0",
+    "expect": "clear",
+    "hit": false,
+    "object": null,
+    "pass_": true
+  },
+  {
+    "label": "window_1",
+    "expect": "clear",
+    "hit": false,
+    "object": null,
+    "pass_": true
+  },
+  {
+    "label": "window_2",
+    "expect": "clear",
+    "hit": false,
+    "object": null,
+    "pass_": true
+  },
+  {
+    "label": "window_3",
+    "expect": "clear",
+    "hit": false,
+    "object": null,
+    "pass_": true
+  },
+  {
+    "label": "window_4",
+    "expect": "clear",
+    "hit": false,
+    "object": null,
+    "pass_": true
+  },
+  {
+    "label": "pier_1",
+    "expect": "hit",
+    "hit": true,
+    "object": "claud31_rough_6",
+    "pass_": true
+  },
+  {
+    "label": "pier_2",
+    "expect": "hit",
+    "hit": true,
+    "object": "claud31_rough_6",
+    "pass_": true
+  },
+  {
+    "label": "pier_3",
+    "expect": "hit",
+    "hit": true,
+    "object": "claud31_rough_3",
+    "pass_": true
+  },
+  {
+    "label": "pier_4",
+    "expect": "hit",
+    "hit": true,
+    "object": "claud31_rough_6",
+    "pass_": true
+  },
+  {
+    "label": "ground_0",
+    "expect": "hit",
+    "hit": true,
+    "object": "claud31_floor",
+    "pass_": true
+  },
+  {
+    "label": "ground_1",
+    "expect": "hit",
+    "hit": true,
+    "object": "claud31_floor",
+    "pass_": true
+  },
+  {
+    "label": "ground_2",
+    "expect": "hit",
+    "hit": true,
+    "object": "claud31_floor",
+    "pass_": true
+  },
+  {
+    "label": "ground_3",
+    "expect": "hit",
+    "hit": true,
+    "object": "claud31_floor",
+    "pass_": true
+  },
+  {
+    "label": "ground_4",
+    "expect": "hit",
+    "hit": true,
+    "object": "claud31_floor",
+    "pass_": true
+  }
+]
