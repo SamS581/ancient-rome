@@ -1,0 +1,26 @@
+{
+  "file": "point-chisel-height.png",
+  "sha256": "d2d7e99954b69fb1447d7e1d9dfa05a7dbffbeddd96d7e910951ebfd7d941172",
+  "dimensions": [
+    1536,
+    1536
+  ],
+  "meter_extent": 1.2,
+  "texel_m": 0.0007812499999999999,
+  "strokes": 1800,
+  "length_inferred_m": [
+    0.004,
+    0.012
+  ],
+  "width_inferred_m": [
+    0.0018,
+    0.0044
+  ],
+  "depth_inferred_shader_max_m": 0.0025,
+  "coverage_nonflat": 0.024497138129340276,
+  "min_normalized_height": 0.17989858984947205,
+  "seed": 291820,
+  "license": "original generated asset, not source photo",
+  "periodic_wrap": true,
+  "historical_exact_measurement": false
+}

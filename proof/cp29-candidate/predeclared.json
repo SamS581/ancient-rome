@@ -1,0 +1,225 @@
+{
+  "groups": {
+    "ashlar": {
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "roughness": [
+        0.67,
+        0.85
+      ],
+      "pore_m": 0.0065,
+      "tool_m": 0.0025
+    },
+    "shaft": {
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "roughness": [
+        0.57,
+        0.77
+      ],
+      "pore_m": 0.0028,
+      "tool_m": 0.00065
+    },
+    "moulding": {
+      "indices": [],
+      "roughness": [
+        0.5,
+        0.69
+      ],
+      "pore_m": 0.0018,
+      "tool_m": 0.00035
+    }
+  },
+  "known_exact_material_names": [
+    "travertine_0",
+    "travertine_1",
+    "travertine_2",
+    "travertine_3",
+    "travertine_4",
+    "travertine_5",
+    "travertine_6",
+    "travertine_shaft_0",
+    "travertine_shaft_1",
+    "travertine_shaft_2",
+    "travertine_shaft_3",
+    "travertine_shaft_4",
+    "travertine_shaft_5",
+    "travertine_shaft_6",
+    "ornamental_stone"
+  ],
+  "initial_eye": {
+    "name": "stone-terrace-detail",
+    "position": [
+      -91.76874018220707,
+      -33.205619957880494,
+      1.22
+    ],
+    "look_at": [
+      -84.02862844789617,
+      -35.68769620974014,
+      3.4
+    ],
+    "fov": 76
+  },
+  "translated_eye": [
+    -90.75165406728944,
+    -35.1031023036287,
+    1.22
+  ],
+  "actual_camera_translation_m": 2.152882583325056,
+  "predeclared_ground_probe_positions_m": [
+    [
+      -91.76874018220707,
+      -33.205619957880494,
+      1.22
+    ],
+    [
+      -91.6444534835794,
+      -33.44443237678622,
+      1.22
+    ],
+    [
+      -91.5193468972446,
+      -33.68278419101263,
+      1.22
+    ],
+    [
+      -91.39342329394952,
+      -33.92067333752437,
+      1.22
+    ],
+    [
+      -91.26668564120249,
+      -34.158097600443924,
+      1.22
+    ],
+    [
+      -91.1391369118452,
+      -34.395054786931695,
+      1.22
+    ],
+    [
+      -91.01078008380252,
+      -34.63154272712265,
+      1.22
+    ],
+    [
+      -90.88161813983432,
+      -34.867559274060355,
+      1.22
+    ],
+    [
+      -90.75165406728944,
+      -35.1031023036287,
+      1.22
+    ]
+  ],
+  "new_geometry": false,
+  "reference_mesh_stats": {
+    "travertine_0": {
+      "vertices": 97464,
+      "faces": 78842,
+      "triangles": 157684
+    },
+    "travertine_1": {
+      "vertices": 81396,
+      "faces": 64704,
+      "triangles": 129408
+    },
+    "travertine_2": {
+      "vertices": 74496,
+      "faces": 59540,
+      "triangles": 119080
+    },
+    "travertine_3": {
+      "vertices": 88548,
+      "faces": 70268,
+      "triangles": 140536
+    },
+    "travertine_4": {
+      "vertices": 87120,
+      "faces": 71034,
+      "triangles": 142068
+    },
+    "travertine_5": {
+      "vertices": 79776,
+      "faces": 63658,
+      "triangles": 127316
+    },
+    "travertine_6": {
+      "vertices": 81688,
+      "faces": 67260,
+      "triangles": 134520
+    },
+    "travertine_shaft_0": {
+      "vertices": 34956,
+      "faces": 33970,
+      "triangles": 69796
+    },
+    "travertine_shaft_1": {
+      "vertices": 37440,
+      "faces": 36386,
+      "triangles": 74756
+    },
+    "travertine_shaft_2": {
+      "vertices": 39420,
+      "faces": 38298,
+      "triangles": 78708
+    },
+    "travertine_shaft_3": {
+      "vertices": 56160,
+      "faces": 54596,
+      "triangles": 112136
+    },
+    "travertine_shaft_4": {
+      "vertices": 46980,
+      "faces": 45654,
+      "triangles": 93804
+    },
+    "travertine_shaft_5": {
+      "vertices": 35028,
+      "faces": 34042,
+      "triangles": 69940
+    },
+    "travertine_shaft_6": {
+      "vertices": 40896,
+      "faces": 39774,
+      "triangles": 81660
+    },
+    "ornamental_stone": {
+      "vertices": 82480,
+      "faces": 66000,
+      "triangles": 148160
+    }
+  },
+  "source_material_sha_verified_runtime": true,
+  "raw_baseline_render": {
+    "view": "stone-terrace-detail",
+    "resolution": [
+      640,
+      480
+    ],
+    "samples": 8,
+    "denoised": false,
+    "seconds": 36.311701460999984,
+    "exposure": -0.65,
+    "sun_energy": 2.8,
+    "world_strength": 0.31,
+    "sun_elevation": 32.0,
+    "sun_azimuth": -105.0
+  }
+}

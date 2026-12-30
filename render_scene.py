@@ -25,12 +25,14 @@ import cp21_finish as finish21
 import cp22_portico as portico22
 import cp27_guides as guide27
 import cp28_gallery_wrap as wrap28
+import cp29_exterior_finish as exterior29
 
 # Fixed view from the earlier CP4 material experiment, whose raw CP3
 # baseline is independently preserved on the rejected CP4 branch.
 CP5_NEAR={'name':'stone-terrace-detail','position':g.walk_point(44.70*g.PITCH,5.5),
           'look_at':g.map_oval(45.55*g.PITCH,0,3.4),'fov':76}
-CAMERAS=g.camera_targets()+ctx.cameras()+[CP5_NEAR,
+CP29_TRANSLATED={'name':'stone-terrace-finish-translated','position':g.walk_point(44.70*g.PITCH+2.,5.5),'look_at':CP5_NEAR['look_at'],'fov':76}
+CAMERAS=g.camera_targets()+ctx.cameras()+[CP5_NEAR,CP29_TRANSLATED,
     {'name':'cornice-upward','position':g.walk_point(45.0*g.PITCH,4.8),
      'look_at':g.map_oval(45.50*g.PITCH,0,8.7),'fov':75}]+paving8.cameras()+gatti.cameras()+north.cameras()+survey.cameras()+cavea.cameras()+access20.cameras()
 
@@ -64,6 +66,7 @@ P.add_argument("--finished-cavea",action="store_true",help="CP21 source-informed
 P.add_argument("--summit-portico",action="store_true",help="CP22 bounded inferred upper colonnade and timber gallery")
 P.add_argument("--export-denoise-guides",action="store_true",help="CP27 export actual linear EXR/PFM beauty, albedo, normal; no image filtering")
 P.add_argument("--gallery-wrap-plaster",action="store_true",help="CP28 source-qualified coherent red/ivory gallery finish wrapping actual architecture")
+P.add_argument("--exterior-finish",action="store_true",help="CP29 source-informed porous vs smoothly dressed exterior travertine treatment")
 P.add_argument("--out",default="out")
 P.add_argument("--samples",default=12,type=int)
 P.add_argument("--width",default=640,type=int)
@@ -124,6 +127,7 @@ else:
     direction=(-math.cos(azimuth)*math.cos(elevation),-math.sin(azimuth)*math.cos(elevation),-math.sin(elevation))
     sunob.rotation_euler=Vector(direction).to_track_quat('-Z','Y').to_euler()
 
+assert not args.exterior_finish or args.variant=="cp5"
 assert not args.cp8_paving or args.variant=="cp5"
 assert not args.compare_cp8 or (args.cp8_paving and args.render)
 assert not args.cp8_second_view or (args.cp8_paving and args.render)
@@ -168,6 +172,8 @@ if args.context:
         im=bpy.data.images.load(str(path),check_existing=True)
         im.colorspace_settings.name='sRGB'
         material_images[name]=im
+
+exterior_material_bundle=exterior29.load() if args.exterior_finish else None
 
 def stone_material(name):
     if args.gallery_wrap_plaster and name.startswith("articulated_cp28_"):return wrap28.material(name,finish_imgs)
@@ -377,7 +383,7 @@ for name,batch in model.mesh.items():
         for face in m.polygons:
             face.use_smooth=abs(face.normal.z)<.95
     obj=bpy.data.objects.new(name,m);coll.objects.link(obj)
-    obj.data.materials.append(stone_material(name))
+    obj.data.materials.append(exterior29.make(name,material_images,exterior_material_bundle) if args.exterior_finish and name in exterior29.NAMES else stone_material(name))
     if args.articulated_arcade and name=="survey_new_vault_plaster":
         art_originals[name]=obj.data.materials[0]
         obj.data.materials[0]=articulation.make_material("articulated_lime",art_bundle)
@@ -831,6 +837,15 @@ if args.arena_cavea:
                 surf.append({"pixel_cell":[x,y],"object":name,"position_m":list(l),"normal":list(n)})
         vis[camera_name]={"grid":[20,15],"first_surface_counts":stats,"hits":surf}
     audit["arena_first_visible_surface_diagnostic"]=vis
+if args.exterior_finish:
+    audit["exterior_finish"]=exterior29.verify(coll.objects)
+    samples29=[]
+    for j in range(9):
+        pp=g.walk_point(44.70*g.PITCH+2.*j/8,5.5)
+        hit,loc,_,_,obj,_=ray(pp,(pp[0],pp[1],-1.))
+        assert hit and -.54<=loc.z<=-.40,(j,loc)
+        samples29.append({"position_m":list(pp),"support_z":float(loc.z),"eye_clearance_m":float(pp[2]-loc.z),"support_object":obj.name})
+    audit["exterior_finish"]["translated_path_ground_hits"]=samples29
 audit["camera_views"]=CAMERAS
 audit["build_seconds"]=time.monotonic()-start
 scene.render.engine='CYCLES';scene.cycles.device='CPU'
