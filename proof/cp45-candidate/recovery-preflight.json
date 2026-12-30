@@ -1,0 +1,54 @@
+{
+  "all_restored_33_exact_source_meshes": true,
+  "untouched_29_exact_source_meshes": {
+    "earth": "0ace0055cd99a6b379bdb6330f921c02c542d00946734d1b019b70c441462d0f",
+    "road_bedding": "15fae78e0caff7adc1d59c2026159eab2c1f333ef33fb9d3c6db3f7a6b8be548",
+    "trav_2": "3e11548539b08cbc9ebfe884f8a7445e5209dfc1960b42ca02120468408df4d9",
+    "trav_3": "4f0881074946eaddc8dce37c35f87a8aea3ec6d77433def50596dcc983c11c4a",
+    "trav_5": "3ec0982aeabe4b93f8a726f244fe6744a6bbddb1fb403fdaf72d6f9b4efd5758",
+    "trav_0": "230d8b1ed25a0fc90e7bf0e1e2e9c4878ca5c5a9373ceb735f6ecdbd9ca893ea",
+    "trav_6": "83c1384421c405c4a758efe81fd2b82e06cdd63b9981263f94facdde08f7d800",
+    "trav_1": "bf9cda02b4a02b4561de02745eef2b465c7ddc85213f9518879506a60c6c9bd8",
+    "trav_4": "7bdac7481aaf1bc198431ed4187c98ffe0d293048922ae9c9a22e097dbf13762",
+    "tufa_3": "d55ad45a0ae9dd25fc2ee1723932cfd451a6d06f7ddb75c8a4ee638912062854",
+    "tufa_0": "19758806d0034a268bcf7e85c5c383ec74a4115d3ebcbc9ed9f93ae461954e6f",
+    "tufa_1": "c8f4a8dae9e434284fb65b16878ddb74137780de39b27cd777570b7f3116faba",
+    "tufa_2": "010f258687c277abe23f2f23afb645a14320661d4dbc548ae2f282608a13cb4f",
+    "brick_core": "2e03dcebbadd112bf9b93d4ad0cb49d12119aad2ba68a812c31715118b31144d",
+    "brick_2": "6d7959905fec4985f8a4cbf6d509e4aa21ac484e5a8cf5974498ca3f8d15c3de",
+    "brick_3": "fa98406e4ebe4af15a3a3d56a7e3cefa7db36f25be752c39a551f07d06f09a8d",
+    "brick_6": "67adda573568bbfc3c0c2f1d71939502e01f67207d261551e722dd8cb2df98d8",
+    "brick_1": "be72dc0519e56601f319d5c7a23c620ec6f25bac0f7c4bed30f9cd2d183dfcea",
+    "brick_4": "adf0be73239c0d5e04e925529111ea3fce8b66f66f75a5cf69a7486a6e229976",
+    "brick_5": "4af50a4cd0d69d103e47616bb66ac7e2fcf3a2f2440e3a856e930499c24e0d41",
+    "brick_0": "c4f5b08ac7bfe47ab0a9eef05fc2908893cebe91d39bea5e00a7405fd6407b17",
+    "cp42_brick_core": "0b2c0fb2638508989ebe2c2ea9c8d0c05d6a0a9bfb47ff9d4d44ef35e55d7e94",
+    "cp42_brick_5": "62b2bdaf6409bf58b3c2db2daf5afedabd7eca3f566d0b65ab6a89b71e74f621",
+    "cp42_brick_2": "a30ebc1b733bdc22c7d1d946f03d4768dd330fcce338713e2a7db7df857b9534",
+    "cp42_brick_0": "14f14a64076ca52c66672a10a9894a5674a7462310070a5263f78f616899f2f0",
+    "cp42_brick_1": "3ef3dc521a90898f5cb2f69e44aeaf2122cae656bfb8769335fd39a7b9a49e80",
+    "cp42_brick_3": "604acd5ed806e72ddf4fc366ab239735c623f06d1b0b744a393b3f7f9f48f829",
+    "cp42_brick_6": "9b3264dad73876105cba85b69a9d35a8b5aa3701549db306e62d7ad807a5f652",
+    "cp42_brick_4": "25520b62806964b4ee363421c8c14d10d96d70ff9369546a8e0cbeffb7d70b28"
+  },
+  "old_4_road": {
+    "road_0": "5550b99694c226b5e874084cba996604f726cdfc80392e02e9e47b8c3427dfab",
+    "road_1": "deabca9a9eb91a65537e273d9ff320ed887eb90ce4abfb609b99894ab36713c6",
+    "road_2": "d9d29ece84d736e363bbd77c528ab054073a4f875a6daa8cecae77abb105c2c2",
+    "road_3": "d3fdf6f077b4d9f3db5877d319b94f6a21535ac0930a96bf5882891f08836ff6"
+  },
+  "new_4_road": {
+    "road_0": "cd070de5a15f0aa858cdc9be71e6650aaf160aaa607952662bbf9bd395899ad8",
+    "road_1": "c294cce125059e784a8078596a810fb059155f853b47fa6b41cf278ef2fa4d28",
+    "road_2": "e43bda3351ad036da28e05454693d7d9c6931a1fb5a5990ab8eca5bd757ef171",
+    "road_3": "8acfdb433a649fc48b30f3ec4e47a184707804f0079200593849e16120644eed"
+  },
+  "restored_source_asset_hashes_verified": 31,
+  "restored_baseline_blob_sha1": {
+    "proof/cp44-candidate/raw-wide.png": "3029a32e702ce5915908eda16ba59fe0fcc5deba",
+    "proof/cp44-candidate/raw-through.png": "c6d50e1cfcb0cccaf37bddafa7808f4fdbb11bd3",
+    "proof/cp44-candidate/physical-audit.json": "86bc764a0a44918d90645434127b83230e49bc02",
+    "proof/cp44-candidate/physical-audit-through.json": "c9446013c8e4b6ad43a915f3892bcbe9c626341c"
+  },
+  "integration_preflight_initial_failure": "dict iteration unpack ValueError fixed by items(), no geometry or thresholds changed"
+}

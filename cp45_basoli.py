@@ -106,7 +106,7 @@ def replace(meshes,audit,expected):
  meshes.update(new)
  unchanged={k:base.exact_mesh_sha(v) for k,v in meshes.items() if k not in new}
  assert unchanged=={k:v for k,v in old.items() if k not in new}
- info['untouched_mesh_sha256']=unchanged;info['old_road_hashes']={k:old[k] for k in new};info['new_road_hashes']={k:base.exact_mesh_sha(v) for k,v in new}
+ info['untouched_mesh_sha256']=unchanged;info['old_road_hashes']={k:old[k] for k in new};info['new_road_hashes']={k:base.exact_mesh_sha(v) for k,v in new.items()}
  audit['cp45']=info
  return meshes,audit
 def probes():
