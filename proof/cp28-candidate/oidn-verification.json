@@ -1,0 +1,122 @@
+{
+  "actual_linear_changed_channels": 921600,
+  "actual_linear_float_mae": 0.028225919231772423,
+  "native_filter_output_finite": true,
+  "same_agx_raw_roundtrip_mae_8bit": 0.4533235677083333,
+  "same_agx_raw_roundtrip_max_8bit": 2.0,
+  "agx_equivalence_gate": true,
+  "predeclared_tolerance": "0.5 mean channel code and 3 max code, 8-bit",
+  "resolution": [
+    640,
+    480
+  ],
+  "guide_exports": {
+    "guides_actual_linear": true,
+    "source_sockets": {
+      "raw-linear": "Image",
+      "albedo-linear": "Denoising Albedo",
+      "normal-linear": "Denoising Normal"
+    },
+    "width": 640,
+    "height": 480,
+    "files": {
+      "raw-linear": {
+        "exr_name": "raw-linear-0001.exr",
+        "exr_sha256": "a5a568696617f114b08e7f7334228a9a0a26bdf59f5d18bfd634231ff0eb05c2",
+        "pfm_name": "raw-linear.pfm",
+        "pfm_sha256": "bb1736055ba70c5806adfeb83e92f635f7deffa8d9ed3e0a8b807089f36f599a",
+        "pfm_bytes": 3686416,
+        "exr_loaded_colorspace": "Linear Rec.709",
+        "actual_min": 0.0,
+        "actual_max": 1.4759751558303833,
+        "actual_mean": 0.08893030881881714,
+        "actual_std": 0.11400320380926132,
+        "orientation": "Blender bottom-up rows, PFM bottom-up little-endian"
+      },
+      "albedo-linear": {
+        "exr_name": "albedo-linear-0001.exr",
+        "exr_sha256": "aa7edac388316f054334a403093308c44bad1e664939fce83bf770e1d8a4a875",
+        "pfm_name": "albedo-linear.pfm",
+        "pfm_sha256": "69979c46c317c1330da8f3d07db5c3bcde4399c4340a65e15357805c16280ebc",
+        "pfm_bytes": 3686416,
+        "exr_loaded_colorspace": "Linear Rec.709",
+        "actual_min": 0.05148469656705856,
+        "actual_max": 0.7380300164222717,
+        "actual_mean": 0.4412403106689453,
+        "actual_std": 0.16084249317646027,
+        "orientation": "Blender bottom-up rows, PFM bottom-up little-endian"
+      },
+      "normal-linear": {
+        "exr_name": "normal-linear-0001.exr",
+        "exr_sha256": "decc6f45fca93f9b01675f72010cbdf391a66d29d5687feb8faa2c8bd36b939c",
+        "pfm_name": "normal-linear.pfm",
+        "pfm_sha256": "52b3763e639a32d45c8b458f32b8f648450009ff86cd5c648bd2891aa8ee52b5",
+        "pfm_bytes": 3686416,
+        "exr_loaded_colorspace": "Linear Rec.709",
+        "actual_min": -0.9999598264694214,
+        "actual_max": 0.9973040223121643,
+        "actual_mean": -0.12533098459243774,
+        "actual_std": 0.5549682974815369,
+        "orientation": "Blender bottom-up rows, PFM bottom-up little-endian"
+      }
+    },
+    "OIDN_not_run_in_Blender": true
+  },
+  "png_sha256": {
+    "actual_raw": "38f964eba3fcc5287ab19a13feedbc61d3d9049df602c95ad78640b101856aa1",
+    "roundtrip_same_linear_raw": "443440d4e3ae2dcff3794952591ddba09d04efdd9e3ed6771a3c3c8ecfd1793f",
+    "actual_oidn_display": "84c510a69a24cd95ad7de4b89aed249720a3972e01e419209abed5dbda64d8d9"
+  },
+  "filtered_pfm_sha256": "108392a70fade520ef084ca9df7e08626985528c322c2055c32704dd23bd1087",
+  "no_new_geometry_detail_claim": true,
+  "same_conversion_highpass_proxy": {
+    "actual_raw": {
+      "floor_patch": 0.08100787469326912,
+      "ceiling_patch": 0.07025513725490196,
+      "shadow_stone_patch": 0.09427345659749312
+    },
+    "roundtrip_same_linear_raw": {
+      "floor_patch": 0.08102338025455795,
+      "ceiling_patch": 0.07025485633484163,
+      "shadow_stone_patch": 0.09427659931346542
+    },
+    "actual_oidn_display": {
+      "floor_patch": 0.0026830165348010544,
+      "ceiling_patch": 0.0037909999999999997,
+      "shadow_stone_patch": 0.000279104904561294
+    }
+  },
+  "same_conversion_edge_stats": {
+    "actual_raw": {
+      "right_bright_pier_dark_boundary": {
+        "x": 445.5,
+        "magnitude": 0.10913252049910843
+      },
+      "same_pier_open_side": {
+        "x": 373.5,
+        "magnitude": 0.10463374688057075
+      }
+    },
+    "roundtrip_same_linear_raw": {
+      "right_bright_pier_dark_boundary": {
+        "x": 445.5,
+        "magnitude": 0.10873514438502652
+      },
+      "same_pier_open_side": {
+        "x": 373.5,
+        "magnitude": 0.10488581818181819
+      }
+    },
+    "actual_oidn_display": {
+      "right_bright_pier_dark_boundary": {
+        "x": 445.5,
+        "magnitude": 0.10678135472370731
+      },
+      "same_pier_open_side": {
+        "x": 373.5,
+        "magnitude": 0.09950375757575758
+      }
+    }
+  },
+  "no_photo_accuracy_claim": true
+}

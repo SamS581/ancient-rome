@@ -1,0 +1,54 @@
+{
+  "exact_parameters_equal": {
+    "resolution": [
+      640,
+      480
+    ],
+    "samples": 16,
+    "denoised": false,
+    "exposure": 0.65,
+    "sun_energy": 2.8,
+    "world_strength": 0.4,
+    "sun_elevation": 28.0,
+    "sun_azimuth": 65.0,
+    "light_transport": {
+      "max_bounces": 6,
+      "diffuse_bounces": 4
+    },
+    "view": "annular-north-eye"
+  },
+  "camera": {
+    "name": "annular-north-eye",
+    "position": [
+      -0.2697281125073768,
+      73.79967017334944,
+      1.656
+    ],
+    "look_at": [
+      -13.807213867907718,
+      73.81762467645645,
+      3.2
+    ],
+    "fov": 76
+  },
+  "original_checks_equal": {
+    "actual_blender_walk_ground_hits": 80,
+    "actual_blender_open_arch_rays": 80,
+    "actual_blender_pillar_rays": 80,
+    "actual_blender_upper_opening_rays": 80,
+    "actual_blender_upper_gallery_backing_hits": 80,
+    "actual_blender_perimeter_post_hits": 80
+  },
+  "actual_cp28_checks": {
+    "background_red": 48,
+    "background_ivory": 48,
+    "lower_pilaster_front": 48,
+    "pilaster_cheek": 96,
+    "upper_pilaster_stone": 48,
+    "return_red": 66,
+    "return_ivory": 66
+  },
+  "raw_seconds": 76.88937964100023,
+  "old_raw_seconds": 88.44458133199987,
+  "comparison": "same actual geometry base except bounded CP28 skin; same raw and OIDN pipeline; no photo reference"
+}

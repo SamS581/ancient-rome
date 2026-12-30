@@ -1,0 +1,21 @@
+Initializing device
+
+Intel(R) Open Image Denoise 2.5.1
+  Compiler  : Clang 22.1.0 (https://github.com/intel/llvm 59bccf316708d4026291cf9cbfd9c2a4e185fe18)
+  Build     : Release
+  OS        : Linux (x86-64)
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+  Device    : AMD EPYC 9V74 80-Core Processor                
+    Type    : CPU
+    ISA     : AVX-512
+  Tasking   : TBB2023.1 TBB_header_interface_12190 TBB_lib_interface_12190
+    Threads : 1 (non-affinitized)
+
+  device=CPU, version=2.5.1, msec=15.0866
+Loading input
+Resolution: 640x480
+Initializing filter
+  filter=RT, msec=27.1285
+Denoising 0% Denoising 3% Denoising 7% Denoising 11% Denoising 14% Denoising 18% Denoising 22% Denoising 25% Denoising 29% Denoising 33% Denoising 37% Denoising 40% Denoising 44% Denoising 48% Denoising 51% Denoising 55% Denoising 59% Denoising 62% Denoising 66% Denoising 70% Denoising 74% Denoising 77% Denoising 81% Denoising 85% Denoising 88% Denoising 92% Denoising 96% Denoising 100% 
+  msec=1004.97
+Saving output

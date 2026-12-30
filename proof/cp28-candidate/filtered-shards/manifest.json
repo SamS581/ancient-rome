@@ -1,0 +1,33 @@
+{
+  "format": "concatenate part-* in order then unzip",
+  "zip_sha256": "bc6db775a41c9d6827a74f7dfbae62628fee5a9f7cae1eb72ee8e929c056abdf",
+  "zip_bytes": 3297071,
+  "pfm_sha256": "108392a70fade520ef084ca9df7e08626985528c322c2055c32704dd23bd1087",
+  "parts": [
+    {
+      "name": "part-00",
+      "bytes": 750000,
+      "sha256": "a7e3c8286ff5f08ead7b76ec23218387d9d9045462adb5a355f4f7ac1dbbe41f"
+    },
+    {
+      "name": "part-01",
+      "bytes": 750000,
+      "sha256": "2872bb484117ed3ba6e5bb51b2643f1d2364a52e5b528dc7ae2897673669aaf5"
+    },
+    {
+      "name": "part-02",
+      "bytes": 750000,
+      "sha256": "91ae69363b4b2d19fea53d0fee284f09db9caa43ec7b80452d2bb0925bf1b712"
+    },
+    {
+      "name": "part-03",
+      "bytes": 750000,
+      "sha256": "b09c24792effa3e0acc22d31ca98abd3f1c7d100f36f57f2be91237c94bc33bd"
+    },
+    {
+      "name": "part-04",
+      "bytes": 297071,
+      "sha256": "a8addb0eb7b469ebbd490dac8de5802e65ffe771d6bbf1e4094d43dc9d163978"
+    }
+  ]
+}
