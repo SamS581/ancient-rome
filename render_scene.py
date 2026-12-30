@@ -25,6 +25,7 @@ import cp21_finish as finish21
 import cp22_portico as portico22
 import cp27_guides as guide27
 import cp28_gallery_wrap as wrap28
+import cp31_portico as claud31
 
 # Fixed view from the earlier CP4 material experiment, whose raw CP3
 # baseline is independently preserved on the rejected CP4 branch.
@@ -32,7 +33,7 @@ CP5_NEAR={'name':'stone-terrace-detail','position':g.walk_point(44.70*g.PITCH,5.
           'look_at':g.map_oval(45.55*g.PITCH,0,3.4),'fov':76}
 CAMERAS=g.camera_targets()+ctx.cameras()+[CP5_NEAR,
     {'name':'cornice-upward','position':g.walk_point(45.0*g.PITCH,4.8),
-     'look_at':g.map_oval(45.50*g.PITCH,0,8.7),'fov':75}]+paving8.cameras()+gatti.cameras()+north.cameras()+survey.cameras()+cavea.cameras()+access20.cameras()
+     'look_at':g.map_oval(45.50*g.PITCH,0,8.7),'fov':75}]+paving8.cameras()+gatti.cameras()+north.cameras()+survey.cameras()+cavea.cameras()+access20.cameras()+claud31.cameras()
 
 P=argparse.ArgumentParser()
 P.add_argument("--render",action="store_true")
@@ -64,6 +65,8 @@ P.add_argument("--finished-cavea",action="store_true",help="CP21 source-informed
 P.add_argument("--summit-portico",action="store_true",help="CP22 bounded inferred upper colonnade and timber gallery")
 P.add_argument("--export-denoise-guides",action="store_true",help="CP27 export actual linear EXR/PFM beauty, albedo, normal; no image filtering")
 P.add_argument("--gallery-wrap-plaster",action="store_true",help="CP28 source-qualified coherent red/ivory gallery finish wrapping actual architecture")
+P.add_argument("--claudianum-portico-pilot",action="store_true")
+P.add_argument("--claudianum-portico-detail",action="store_true")
 P.add_argument("--out",default="out")
 P.add_argument("--samples",default=12,type=int)
 P.add_argument("--width",default=640,type=int)
@@ -82,6 +85,9 @@ if not args.arena_cavea:
 if not args.spectator_access:
     assert args.view not in {q["name"] for q in access20.cameras()}
     CAMERAS=[q for q in CAMERAS if q["name"] not in {c["name"] for c in access20.cameras()}]
+assert not args.claudianum_portico_detail or args.claudianum_portico_pilot
+assert not args.claudianum_portico_pilot or (args.context and args.gatti_context and args.cp8_paving and args.variant=="cp5")
+assert args.claudianum_portico_pilot or not args.view.startswith("claud31-")
 assert not args.spectator_access or args.arena_cavea
 assert not args.spectator_view or (args.spectator_access and args.render)
 assert not args.finished_cavea or args.spectator_access
@@ -170,6 +176,7 @@ if args.context:
         material_images[name]=im
 
 def stone_material(name):
+    if name.startswith("claud31_"):return claud31.material(name,cp8_bundle,gatti_bundle)
     if args.gallery_wrap_plaster and name.startswith("articulated_cp28_"):return wrap28.material(name,finish_imgs)
     if args.summit_portico and name.startswith("summit_"):return portico22.material(name,finish_imgs,material_images["meta-marble-color.jpg"])
     if args.finished_cavea and name.startswith(("cavea_marble_","cavea_plaster_")):return finish21.make_material(name,finish_imgs,material_images["meta-marble-color.jpg"])
@@ -360,6 +367,13 @@ if args.cp8_paving:
     audit["cp8_paving"]=cp8_audit
 audit["material_map_names"]=sorted(material_images)
 # One batched mesh/material, not thousands of Blender objects.
+if args.claudianum_portico_pilot:
+    cb31,ca31=claud31.build(args.claudianum_portico_detail)
+    for name,b in cb31.items():
+        assert name not in model.mesh
+        model.mesh[name].indexed(b.v,b.f)
+    audit['claud31']=ca31
+    del cb31
 audit['blender_meshes']=len(model.mesh)
 coll=bpy.data.collections.new("Colosseum — " + args.variant.upper() + " archaeological exterior")
 scene.collection.children.link(coll)
@@ -831,6 +845,16 @@ if args.arena_cavea:
                 surf.append({"pixel_cell":[x,y],"object":name,"position_m":list(l),"normal":list(n)})
         vis[camera_name]={"grid":[20,15],"first_surface_counts":stats,"hits":surf}
     audit["arena_first_visible_surface_diagnostic"]=vis
+if args.claudianum_portico_pilot:
+    q=[]
+    for label,a,b,want in claud31.gate_plan(args.claudianum_portico_detail):
+        start31=Vector(a); delta31=Vector(b)-start31
+        hit31,loc31,_,_,obj31,_=scene.ray_cast(deps,start31,delta31.normalized(),distance=delta31.length)
+        good31=(not hit31) if want=="clear" else (hit31 and obj31.name.startswith("claud31_"))
+        q.append(dict(label=label,expect=want,hit=bool(hit31),object=obj31.name if hit31 else None,pass_=bool(good31)))
+    audit["claud31"]["actual_probes"]=q
+    (out/"cp31-physical-audit.json").write_text(json.dumps(q,indent=2))
+    assert all(x["pass_"] for x in q),q
 audit["camera_views"]=CAMERAS
 audit["build_seconds"]=time.monotonic()-start
 scene.render.engine='CYCLES';scene.cycles.device='CPU'

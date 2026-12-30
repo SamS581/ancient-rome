@@ -1,0 +1,64 @@
+{
+  "source_primary": "https://dsdra.web.uniroma1.it/sites/default/files/Disegnare%2038_2009_0.pdf#page=77",
+  " source_note": "Ippolito 2009 measured lower 7.104m, clear width3.552m, .592m module; two deep floors and rough travertine. Piranesi 1756 purpose misidentified. Lower brick openings drawn; repeated five bays and upper infill inferred, not precise ancient survival. Lower function uncertain. Geometry analog not connected route.",
+  "prints": [
+    {
+      "plate": "LIII",
+      "file": "Piranesi-4061.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Piranesi-4061.jpg",
+      "sha256": "626bffce5563bff74c86f0ee3575a415e6772002e9e75c76dcbf7d4641e208aa"
+    },
+    {
+      "plate": "LIV",
+      "file": "Piranesi-4062.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Piranesi-4062.jpg",
+      "sha256": "9556f49d7e9915d6bbf99c55ecdb80fb2bdf3aa4e31e60bc47a9f23486627c21"
+    },
+    {
+      "plate": "LV",
+      "file": "Piranesi-4063.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Piranesi-4063.jpg",
+      "sha256": "9daba4895bdb11bf0c3be041156a1f4bf330eba5bfa28748a0838b05d7e27aad"
+    }
+  ],
+  "rights": "Wikimedia PD-Art original 1756 prints; not copied as texture. Met API reproductions rejected for rights uncertainty. Existing CC0 generic paving as analog.",
+  "preview_pick_intervals_px": [
+    [
+      206,
+      350
+    ],
+    [
+      399,
+      543
+    ],
+    [
+      585,
+      727
+    ],
+    [
+      768,
+      916
+    ],
+    [
+      958,
+      1103
+    ],
+    [
+      1147,
+      1290
+    ],
+    [
+      1336,
+      1481
+    ],
+    [
+      1527,
+      1653
+    ]
+  ],
+  "preview_width": 1900,
+  "median_clear_px": 144,
+  "median_pitch_px": 188,
+  "depth_pick_px": 262,
+  "location": "Independent CP30 source registration e6381f76b03dfe6c288013c4f0ba348f03221c57. Nominal map shape residual .786m and separate datum discrepancy 7.844m; approximate local grade 11.57m. Unselected broader context not imported."
+}
