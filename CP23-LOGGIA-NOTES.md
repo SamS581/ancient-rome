@@ -1,0 +1,49 @@
+# CP23 — optional northern minor-axis viewing box hypothesis
+
+This experiment addresses the uniform empty lower bowl via actual spatial
+hierarchy documented at the Colosseum, without inventing a ceremonial
+scene or copying modern reconstruction artwork.
+
+Primary archaeological source: H.-J. Beste and R. Rea (2022),
+*Colosseo. Il podio e il palco dell'imperatore. Proposte per una
+ricostruzione*, RM 128, 336–358. DOI
+[10.34780/izc6-l6zf](https://publications.dainst.org/journals/rm/article/view/4033),
+especially §§25–29 and notes 55–70, pp351–355.
+The paper reports an approximately 11m interruption of the northern
+minor-axis podium shoulder wall, and surviving pillars with recessed
+blocks and evidence of former marble facing. The authors support a
+hypothetical northern imperial viewing platform, but other scholars
+favor the south. They propose a platform approximately 10.5×4.1m
+(overall 43.05m², usable roughly 40m² after stairs), elevated above
+the senatorial terrace, and an ascent of 14 steps. A roof or cloth
+canopy is possible by analogy, not established historical detail. The
+function of the opposite box is itself disputed. No modern article
+figures, images, prose or protected reconstruction drawings reproduced;
+facts and independent inferred geometry only. Source copyright reserved.
+
+The new separate `--minor-axis-loggia` requires CP22 and uses the
+10.5×4.10m measured-proposal footprint on the northern minor axis with
+14 physical treads. The chosen existing model terrace datum, rise .165m,
+run .27m, stair .82m width and 7.133m platform height are explicit
+inferences; usable plan area 39.9504m². The three closed under-platform
+solids enclose (not remove or claim historical continuity with) earlier
+provisional terrace geometry. Stair supports remain real geometry. No
+below-platform room or inferred connection to the exterior. No
+specific occupant, statue, ornament or exact historical
+position/appearance claimed. The opposite box is withheld rather
+than mirroring the disputed north interpretation.
+
+The canopy is a bounded illustrative cloth roof over four posts;
+positive-side posts are moved inward to keep the actual stair clear.
+Stone uses existing verified generic CC0 geological maps, not ancient
+marble color measurements; generic original procedural linen/wood, no
+exact ancient color/material claim. The actual body clearance of the
+bounded steps is testable but connected access is **not** claimed.
+
+Predeclared physical checks: all prior CP21 and CP22 gates untouched;
+12 independent deck supports, 14 tread supports, 14 head and shoulder
+clearance rays, 5 frontal guard intersections, 4 actual post-base
+deck supports and 8 closed roof intersections. Actual CP22 arena-eye
+raw is valid same-camera baseline with identical raw lighting/camera/
+sample settings. Close or translated views require new matched actuals
+if selected. No actual CP23 render yet.

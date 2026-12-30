@@ -23,6 +23,7 @@ import cp17_cavea as cavea
 import cp20_access as access20
 import cp21_finish as finish21
 import cp22_portico as portico22
+import cp23_loggia as loggia23
 
 # Fixed view from the earlier CP4 material experiment, whose raw CP3
 # baseline is independently preserved on the rejected CP4 branch.
@@ -60,6 +61,7 @@ P.add_argument("--spectator-access",action="store_true",help="CP20 bounded sourc
 P.add_argument("--spectator-view",action="store_true",help="Render additional new supported spectator eye viewpoint")
 P.add_argument("--finished-cavea",action="store_true",help="CP21 source-informed marble panel and circulation finish pilot")
 P.add_argument("--summit-portico",action="store_true",help="CP22 bounded inferred upper colonnade and timber gallery")
+P.add_argument("--minor-axis-loggia",action="store_true",help="CP23 bounded high-status viewing box hypothesis")
 P.add_argument("--out",default="out")
 P.add_argument("--samples",default=12,type=int)
 P.add_argument("--width",default=640,type=int)
@@ -82,6 +84,7 @@ assert not args.spectator_access or args.arena_cavea
 assert not args.spectator_view or (args.spectator_access and args.render)
 assert not args.finished_cavea or args.spectator_access
 assert not args.summit_portico or args.finished_cavea
+assert not args.minor_axis_loggia or args.summit_portico
 out=Path(args.out);out.mkdir(parents=True,exist_ok=True)
 assert not args.context or args.variant in ("cp2","cp5")
 assert not args.compare_context or (args.context and args.render)
@@ -164,6 +167,7 @@ if args.context:
         material_images[name]=im
 
 def stone_material(name):
+    if args.minor_axis_loggia and name.startswith("loggia_"):return loggia23.material(name,finish_imgs,material_images["meta-marble-color.jpg"])
     if args.summit_portico and name.startswith("summit_"):return portico22.material(name,finish_imgs,material_images["meta-marble-color.jpg"])
     if args.finished_cavea and name.startswith(("cavea_marble_","cavea_plaster_")):return finish21.make_material(name,finish_imgs,material_images["meta-marble-color.jpg"])
     if name.startswith(("arena_","cavea_")):return cavea.make_material(name,cavea_imgs,material_images["meta-marble-color.jpg"])
@@ -342,6 +346,11 @@ if args.summit_portico:
     for name,b in pb.items():model.mesh[name].indexed(b.v,b.f)
     audit["summit_portico"]=pa
     del pb
+if args.minor_axis_loggia:
+    lb,la=loggia23.build()
+    for name,b in lb.items():model.mesh[name].indexed(b.v,b.f)
+    audit["minor_axis_loggia"]=la
+    del lb
 if args.cp8_paving:
     cp8_batches,cp8_audit=paving8.build()
     assert set(cp8_batches)=={k for k in model.mesh if k.startswith("paving_")}
@@ -359,7 +368,7 @@ for name,batch in model.mesh.items():
     m.from_pydata(batch.v,[],batch.f)
     if m.validate():changed+=1
     m.update()
-    if name.startswith(("travertine_shaft_","summit_shaft_")):
+    if name.startswith(("travertine_shaft_","summit_shaft_","loggia_column")):
         # Smooth the physically revolved cylindrical side surface; keep
         # near-horizontal end caps flat and the separate abacus block sharp.
         for face in m.polygons:
@@ -783,6 +792,43 @@ if args.summit_portico:
             else:fails.append(("timber",i,j,obj.name if hit else None,float(loc.z) if hit else None))
     audit["summit_portico"]["actual_physical_checks"]=checks
     assert not fails and list(checks.values())==[80,80,80,320,80],(checks,fails)
+if args.minor_axis_loggia:
+    m=loggia23;z=m.Z
+    check={"platform_support":0,"tread_support":0,"tread_head_clearance":0,"tread_shoulder_clearance":0,"front_guard":0,"four_post_support":0,"canopy_roof":0}
+    failures=[]
+    # Fixed platform points avoid stair channel, column feet and parapet.
+    for x in (-3.70,-1.60,.45,2.35):
+        for y in (m.Y0+.70,m.Y0+1.75,m.Y0+2.85):
+            hit,loc,_,_,obj,_=ray((x,y,z+.4),(x,y,z-.2))
+            if hit and obj.name.startswith(("loggia_marble","loggia_bedding")) and abs(loc.z-z)<.024:check["platform_support"]+=1
+            else:failures.append(("platform",x,y,obj.name if hit else None,float(loc.z) if hit else None))
+    for j in range(m.N):
+        x=(m.SX0+m.SX1)/2;y=m.Y1-(j+.5)*m.TREAD;zz=m.LOW+(j+1)*m.RISE
+        hit,loc,_,_,obj,_=ray((x,y,zz+.45),(x,y,zz-.10))
+        if hit and obj.name.startswith("loggia_marble") and abs(loc.z-zz)<.024:check["tread_support"]+=1
+        else:failures.append(("tread",j,obj.name if hit else None,float(loc.z) if hit else None))
+        if not ray((x,y,zz+1.65),(x,y,zz+2.05))[0]:check["tread_head_clearance"]+=1
+        else:failures.append(("head",j))
+        if not ray((x-.31,y,zz+1.15),(x+.31,y,zz+1.15))[0]:check["tread_shoulder_clearance"]+=1
+        else:failures.append(("shoulder",j))
+    for x in (-3.7,-1.8,.1,2.1,4.0):
+        hit,loc,_,_,obj,_=ray((x,m.Y0-.2,z+.28),(x,m.Y0+.4,z+.28))
+        if hit and obj.name.startswith("loggia_marble"):check["front_guard"]+=1
+        else:failures.append(("guard",x,obj.name if hit else None))
+    for x,y in m.POSTS:
+        # Shaft axis intersects the real column base at deck; sample
+        # immediately outside the base to verify actual deck bearing.
+        xi=x+.24 if x<0 else x-.24
+        hit,loc,_,_,obj,_=ray((xi,y,z+.45),(xi,y,z-.10))
+        if hit and obj.name.startswith(("loggia_marble","loggia_bedding")) and abs(loc.z-z)<.024:check["four_post_support"]+=1
+        else:failures.append(("post_floor",x,y,obj.name if hit else None))
+    for x in (-3.5,-1.2,1.2,3.5):
+        for y in (m.Y0+1.1,m.Y0+2.9):
+            hit,loc,_,_,obj,_=ray((x,y,m.CANOPY_BASE+.45),(x,y,m.CANOPY_BASE-.2))
+            if hit and obj.name=="loggia_linen":check["canopy_roof"]+=1
+            else:failures.append(("canopy",x,y,obj.name if hit else None))
+    audit["minor_axis_loggia"]["actual_physical_checks"]=check
+    assert not failures and list(check.values())==[12,14,14,14,5,4,8],(check,failures)
 # Diagnose actual camera-visible bowl surfaces and direct sunlight,
 # independently of the visual selection. No shader/display changes.
 if args.arena_cavea:

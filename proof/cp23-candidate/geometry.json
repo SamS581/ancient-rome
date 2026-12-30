@@ -1,0 +1,61 @@
+{
+  "minor_axis_north_hypothesis": true,
+  "precise_imperial_position_contested": true,
+  "platform_width_m": 10.5,
+  "platform_depth_m": 4.1,
+  "gross_platform_m2": 43.05,
+  "usable_platform_m2_approx": 39.950399999999995,
+  "source_14_step_proposal": 14,
+  "inferred_stair_rise_m": 0.165,
+  "inferred_stair_tread_m": 0.27,
+  "inferred_platform_z_m": 7.133287208441777,
+  "inferred_canopy": "bounded cloth over four posts; archaeological roof possible not proven",
+  "no_connected_route_claim": true,
+  "mesh_stats": {
+    "loggia_core": {
+      "vertices": 136,
+      "faces": 102,
+      "triangles": 204
+    },
+    "loggia_bedding": {
+      "vertices": 24,
+      "faces": 18,
+      "triangles": 36
+    },
+    "loggia_marble_0": {
+      "vertices": 320,
+      "faces": 240,
+      "triangles": 480
+    },
+    "loggia_marble_1": {
+      "vertices": 312,
+      "faces": 234,
+      "triangles": 468
+    },
+    "loggia_marble_2": {
+      "vertices": 280,
+      "faces": 210,
+      "triangles": 420
+    },
+    "loggia_trim": {
+      "vertices": 24,
+      "faces": 18,
+      "triangles": 36
+    },
+    "loggia_column": {
+      "vertices": 576,
+      "faces": 488,
+      "triangles": 1136
+    },
+    "loggia_wood": {
+      "vertices": 64,
+      "faces": 48,
+      "triangles": 96
+    },
+    "loggia_linen": {
+      "vertices": 1394,
+      "faces": 1392,
+      "triangles": 2784
+    }
+  }
+}
