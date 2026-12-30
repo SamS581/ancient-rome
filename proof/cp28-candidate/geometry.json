@@ -1,0 +1,5911 @@
+{
+  "source_color_evidence": "ordinary circulation white and red plaster, exact ancient layout not demonstrated",
+  "modeled_coverage_hypothesis": "12 adjacent bays, four interior backgrounds, their lower pilaster fronts and cheeks, ordinary radial returns only",
+  "inferred_red_dado_height_m": 1.12,
+  "modeled_skin_depth_m": 0.024,
+  "gross_finish_area_m2_before_overlaps": 1365.876212450794,
+  "upper_stone_architecture_retained": true,
+  "exact_ancient_palette_or_surface_claim": false,
+  "counts": {
+    "pier_background_red": 48,
+    "pier_background_ivory": 48,
+    "wrapped_lower_pilaster_fronts": 48,
+    "wrapped_lower_pilaster_cheeks": 96,
+    "radial_return_red": 66,
+    "radial_return_ivory": 66
+  },
+  "predeclared_probes": [
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        23.535191507803543,
+        72.64547778906136,
+        0.6
+      ],
+      "end": [
+        23.211366878001396,
+        72.7155744612555,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        22.467648412670368,
+        72.87264240302306,
+        0.6
+      ],
+      "end": [
+        22.791973483841325,
+        72.8048175965076,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_red",
+      "start": [
+        22.18015287222833,
+        72.24995942571586,
+        0.6
+      ],
+      "end": [
+        22.349659266442117,
+        73.07267905129959,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_ivory",
+      "start": [
+        22.18015287222833,
+        72.24995942571586,
+        2.25
+      ],
+      "end": [
+        22.349659266442117,
+        73.07267905129959,
+        2.25
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "lower_pilaster_front",
+      "start": [
+        22.862684396706697,
+        72.10703188742865,
+        0.6
+      ],
+      "end": [
+        23.037514350732387,
+        72.92863671164487,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "upper_pilaster_stone",
+      "start": [
+        22.862684396706697,
+        72.10703188742865,
+        2.25
+      ],
+      "end": [
+        23.037514350732387,
+        72.92863671164487,
+        2.25
+      ],
+      "material": "articulated_stone"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        17.030614833140447,
+        73.8578346403223,
+        0.6
+      ],
+      "end": [
+        16.70300740769777,
+        73.90817948702284,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        15.950854304801961,
+        74.0199442072393,
+        0.6
+      ],
+      "end": [
+        16.278814275237497,
+        73.97186532148295,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_red",
+      "start": [
+        15.701508951905796,
+        73.38101180349413,
+        0.6
+      ],
+      "end": [
+        15.820919628083159,
+        74.21248103949439,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_ivory",
+      "start": [
+        15.701508951905796,
+        73.38101180349413,
+        2.25
+      ],
+      "end": [
+        15.820919628083159,
+        74.21248103949439,
+        2.25
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "lower_pilaster_front",
+      "start": [
+        16.391765054388838,
+        73.27963267957178,
+        0.6
+      ],
+      "end": [
+        16.516479838390417,
+        74.11032288816428,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "upper_pilaster_stone",
+      "start": [
+        16.391765054388838,
+        73.27963267957178,
+        2.25
+      ],
+      "end": [
+        16.516479838390417,
+        74.11032288816428,
+        2.25
+      ],
+      "material": "articulated_stone"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        10.462616499148757,
+        74.67621328878181,
+        0.6
+      ],
+      "end": [
+        10.132495942442027,
+        74.70685170771702,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        9.374813194503709,
+        74.77341472047725,
+        0.6
+      ],
+      "end": [
+        9.705143169467652,
+        74.74503794368496,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_red",
+      "start": [
+        9.164088553027922,
+        74.12071578857936,
+        0.6
+      ],
+      "end": [
+        9.233558796244504,
+        74.95783817228885,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_ivory",
+      "start": [
+        9.164088553027922,
+        74.12071578857936,
+        2.25
+      ],
+      "end": [
+        9.233558796244504,
+        74.95783817228885,
+        2.25
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "lower_pilaster_front",
+      "start": [
+        9.859386237272275,
+        74.06080211674978,
+        0.6
+      ],
+      "end": [
+        9.934146764768354,
+        74.89746863545871,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "upper_pilaster_stone",
+      "start": [
+        9.859386237272275,
+        74.06080211674978,
+        2.25
+      ],
+      "end": [
+        9.934146764768354,
+        74.89746863545871,
+        2.25
+      ],
+      "material": "articulated_stone"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        3.856162539981913,
+        75.10138361427607,
+        0.6
+      ],
+      "end": [
+        3.524760460437767,
+        75.11234578496988,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        2.7643684130302444,
+        75.13377298609407,
+        0.6
+      ],
+      "end": [
+        3.0958398721076916,
+        75.12507016728934,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_red",
+      "start": [
+        2.5927662014213517,
+        74.46971000307028,
+        0.6
+      ],
+      "end": [
+        2.612391418927624,
+        75.3094807163235,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_ivory",
+      "start": [
+        2.5927662014213517,
+        74.46971000307028,
+        2.25
+      ],
+      "end": [
+        2.612391418927624,
+        75.3094807163235,
+        2.25
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "lower_pilaster_front",
+      "start": [
+        3.290498306254203,
+        74.4512078966282,
+        0.6
+      ],
+      "end": [
+        3.3154068148534086,
+        75.29083850957616,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "upper_pilaster_stone",
+      "start": [
+        3.290498306254203,
+        74.4512078966282,
+        2.25
+      ],
+      "end": [
+        3.3154068148534086,
+        75.29083850957616,
+        2.25
+      ],
+      "material": "articulated_stone"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        -2.7643684130303146,
+        75.13377298609406,
+        0.6
+      ],
+      "end": [
+        -3.095839872107762,
+        75.12507016728934,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        -3.856162539981983,
+        75.10138361427607,
+        0.6
+      ],
+      "end": [
+        -3.5247604604378373,
+        75.11234578496988,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_red",
+      "start": [
+        -3.988094413148722,
+        74.4283157926695,
+        0.6
+      ],
+      "end": [
+        -4.018286608999329,
+        75.26777301689818,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_ivory",
+      "start": [
+        -3.988094413148722,
+        74.4283157926695,
+        2.25
+      ],
+      "end": [
+        -4.018286608999329,
+        75.26777301689818,
+        2.25
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "lower_pilaster_front",
+      "start": [
+        -3.290498306254273,
+        74.4512078966282,
+        0.6
+      ],
+      "end": [
+        -3.315406814853479,
+        75.29083850957616,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "upper_pilaster_stone",
+      "start": [
+        -3.290498306254273,
+        74.4512078966282,
+        2.25
+      ],
+      "end": [
+        -3.315406814853479,
+        75.29083850957616,
+        2.25
+      ],
+      "material": "articulated_stone"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        -9.374813194503757,
+        74.77341472047725,
+        0.6
+      ],
+      "end": [
+        -9.705143169467682,
+        74.74503794368496,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        -10.462616499148725,
+        74.67621328878182,
+        0.6
+      ],
+      "end": [
+        -10.132495942442056,
+        74.70685170771702,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_red",
+      "start": [
+        -10.554273861478759,
+        73.99649437923333,
+        0.6
+      ],
+      "end": [
+        -10.634325830782359,
+        74.83267120396037,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_ivory",
+      "start": [
+        -10.554273861478759,
+        73.99649437923333,
+        2.25
+      ],
+      "end": [
+        -10.634325830782359,
+        74.83267120396037,
+        2.25
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "lower_pilaster_front",
+      "start": [
+        -9.859386237272306,
+        74.0608021167498,
+        0.6
+      ],
+      "end": [
+        -9.934146764768384,
+        74.89746863545871,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "upper_pilaster_stone",
+      "start": [
+        -9.859386237272306,
+        74.0608021167498,
+        2.25
+      ],
+      "end": [
+        -9.934146764768384,
+        74.89746863545871,
+        2.25
+      ],
+      "material": "articulated_stone"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        -15.95085430480193,
+        74.01994420723932,
+        0.6
+      ],
+      "end": [
+        -16.278814275237465,
+        73.97186532148297,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        -17.030614833140454,
+        73.8578346403223,
+        0.6
+      ],
+      "end": [
+        -16.703007407697758,
+        73.90817948702285,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_red",
+      "start": [
+        -17.081330865580668,
+        73.17385188883891,
+        0.6
+      ],
+      "end": [
+        -17.211351580866964,
+        74.00372815286653,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_ivory",
+      "start": [
+        -17.081330865580668,
+        73.17385188883891,
+        2.25
+      ],
+      "end": [
+        -17.211351580866964,
+        74.00372815286653,
+        2.25
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "lower_pilaster_front",
+      "start": [
+        -16.391765054388827,
+        73.27963267957178,
+        0.6
+      ],
+      "end": [
+        -16.516479838390406,
+        74.11032288816428,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "upper_pilaster_stone",
+      "start": [
+        -16.391765054388827,
+        73.27963267957178,
+        2.25
+      ],
+      "end": [
+        -16.516479838390406,
+        74.11032288816428,
+        2.25
+      ],
+      "material": "articulated_stone"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        -22.467648412670336,
+        72.87264240302306,
+        0.6
+      ],
+      "end": [
+        -22.791973483841275,
+        72.8048175965076,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        -23.53519150780349,
+        72.64547778906137,
+        0.6
+      ],
+      "end": [
+        -23.21136687800135,
+        72.71557446125551,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_red",
+      "start": [
+        -23.544235033278202,
+        71.95969266797557,
+        0.6
+      ],
+      "end": [
+        -23.72439086723119,
+        72.78014612521291,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_ivory",
+      "start": [
+        -23.544235033278202,
+        71.95969266797557,
+        2.25
+      ],
+      "end": [
+        -23.72439086723119,
+        72.78014612521291,
+        2.25
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "lower_pilaster_front",
+      "start": [
+        -22.862684396706648,
+        72.10703188742866,
+        0.6
+      ],
+      "end": [
+        -23.037514350732334,
+        72.92863671164488,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "upper_pilaster_stone",
+      "start": [
+        -22.862684396706648,
+        72.10703188742866,
+        2.25
+      ],
+      "end": [
+        -23.037514350732334,
+        72.92863671164488,
+        2.25
+      ],
+      "material": "articulated_stone"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        -28.899450866343077,
+        71.33053022858917,
+        0.6
+      ],
+      "end": [
+        -29.218822002529297,
+        71.24290594185199,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        -29.950417201675254,
+        71.03813360637534,
+        0.6
+      ],
+      "end": [
+        -29.6317028634828,
+        71.12803604816469,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_red",
+      "start": [
+        -29.916997473470573,
+        70.35312447058486,
+        0.6
+      ],
+      "end": [
+        -30.14749628964742,
+        71.16088080497109,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_ivory",
+      "start": [
+        -29.916997473470573,
+        70.35312447058486,
+        2.25
+      ],
+      "end": [
+        -30.14749628964742,
+        71.16088080497109,
+        2.25
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "lower_pilaster_front",
+      "start": [
+        -29.246274874278757,
+        70.54212158257234,
+        0.6
+      ],
+      "end": [
+        -29.47142444683988,
+        71.35138524169435,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "upper_pilaster_stone",
+      "start": [
+        -29.246274874278757,
+        70.54212158257234,
+        2.25
+      ],
+      "end": [
+        -29.47142444683988,
+        71.35138524169435,
+        2.25
+      ],
+      "material": "articulated_stone"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        -35.219236231143014,
+        69.39252083054006,
+        0.6
+      ],
+      "end": [
+        -35.53225856765845,
+        69.28504372154434,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        -36.249016868742366,
+        69.03471717021901,
+        0.6
+      ],
+      "end": [
+        -35.9368171243845,
+        69.14447803931834,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_red",
+      "start": [
+        -36.17229310061204,
+        68.3532247333622,
+        0.6
+      ],
+      "end": [
+        -36.45336018354452,
+        69.14480624836355,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_ivory",
+      "start": [
+        -36.17229310061204,
+        68.3532247333622,
+        2.25
+      ],
+      "end": [
+        -36.45336018354452,
+        69.14480624836355,
+        2.25
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "lower_pilaster_front",
+      "start": [
+        -35.51537053575075,
+        68.58397262033728,
+        0.6
+      ],
+      "end": [
+        -35.79106458729062,
+        69.37744145396941,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "upper_pilaster_stone",
+      "start": [
+        -35.51537053575075,
+        68.58397262033728,
+        2.25
+      ],
+      "end": [
+        -35.79106458729062,
+        69.37744145396941,
+        2.25
+      ],
+      "material": "articulated_stone"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        -41.398308935086064,
+        67.05764366525676,
+        0.6
+      ],
+      "end": [
+        -41.70349565708243,
+        66.93027298311678,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        -42.40198432344843,
+        66.63430366932045,
+        0.6
+      ],
+      "end": [
+        -42.097798385436725,
+        66.76396098237849,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_red",
+      "start": [
+        -42.281083277012584,
+        65.95927935312625,
+        0.6
+      ],
+      "end": [
+        -42.612927067474835,
+        66.73095266401087,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_ivory",
+      "start": [
+        -42.281083277012584,
+        65.95927935312625,
+        2.25
+      ],
+      "end": [
+        -42.612927067474835,
+        66.73095266401087,
+        2.25
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "lower_pilaster_front",
+      "start": [
+        -41.64113205132296,
+        66.23183512792552,
+        0.6
+      ],
+      "end": [
+        -41.96758278857306,
+        67.00580535742331,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "upper_pilaster_stone",
+      "start": [
+        -41.64113205132296,
+        66.23183512792552,
+        2.25
+      ],
+      "end": [
+        -41.96758278857306,
+        67.00580535742331,
+        2.25
+      ],
+      "material": "articulated_stone"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        -47.405929138357386,
+        64.32535010029699,
+        0.6
+      ],
+      "end": [
+        -47.70167929547915,
+        64.1780768637996,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        -48.37820554429298,
+        63.836450975198545,
+        0.6
+      ],
+      "end": [
+        -48.08364741203594,
+        63.986009176484764,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_red",
+      "start": [
+        -48.212249495319035,
+        63.17110774006502,
+        0.6
+      ],
+      "end": [
+        -48.595014488618276,
+        63.91883159277044,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_ivory",
+      "start": [
+        -48.212249495319035,
+        63.17110774006502,
+        2.25
+      ],
+      "end": [
+        -48.595014488618276,
+        63.91883159277044,
+        2.25
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "lower_pilaster_front",
+      "start": [
+        -47.59268009524782,
+        63.48545275799824,
+        0.6
+      ],
+      "end": [
+        -47.97004149089967,
+        64.23591819828958,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "upper_pilaster_stone",
+      "start": [
+        -47.59268009524782,
+        63.48545275799824,
+        2.25
+      ],
+      "end": [
+        -47.97004149089967,
+        64.23591819828958,
+        2.25
+      ],
+      "material": "articulated_stone"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        22.51860499452573,
+        67.98371642788553,
+        0.6
+      ],
+      "end": [
+        22.20906618279128,
+        68.05072071822006,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        21.498109897850302,
+        68.20086948518868,
+        0.6
+      ],
+      "end": [
+        21.808155911043734,
+        68.13603080431147,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_red",
+      "start": [
+        21.486928801753738,
+        68.88531321073494,
+        0.6
+      ],
+      "end": [
+        21.31742240753995,
+        68.0625935851512,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_ivory",
+      "start": [
+        21.486928801753738,
+        68.88531321073494,
+        2.25
+      ],
+      "end": [
+        21.31742240753995,
+        68.0625935851512,
+        2.25
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "lower_pilaster_front",
+      "start": [
+        22.147688759328478,
+        68.74694483462764,
+        0.6
+      ],
+      "end": [
+        21.972858805302792,
+        67.92534001041142,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "upper_pilaster_stone",
+      "start": [
+        22.147688759328478,
+        68.74694483462764,
+        2.25
+      ],
+      "end": [
+        21.972858805302792,
+        67.92534001041142,
+        2.25
+      ],
+      "material": "articulated_stone"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        16.298777383762577,
+        69.14297715835971,
+        0.6
+      ],
+      "end": [
+        15.98540219633204,
+        69.19113487326827,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        15.265890769330653,
+        69.29804923989781,
+        0.6
+      ],
+      "end": [
+        15.579623793880181,
+        69.25205602466707,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_red",
+      "start": [
+        15.21315949829526,
+        69.98058262837091,
+        0.6
+      ],
+      "end": [
+        15.093748822117897,
+        69.14911339237065,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_ivory",
+      "start": [
+        15.21315949829526,
+        69.98058262837091,
+        2.25
+      ],
+      "end": [
+        15.093748822117897,
+        69.14911339237065,
+        2.25
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "lower_pilaster_front",
+      "start": [
+        15.881723585953772,
+        69.8823894642062,
+        0.6
+      ],
+      "end": [
+        15.757008801952193,
+        69.05169925561371,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "upper_pilaster_stone",
+      "start": [
+        15.881723585953772,
+        69.8823894642062,
+        2.25
+      ],
+      "end": [
+        15.757008801952193,
+        69.05169925561371,
+        2.25
+      ],
+      "material": "articulated_stone"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        10.014589882109263,
+        69.92597758116113,
+        0.6
+      ],
+      "end": [
+        9.698662623420267,
+        69.95529872170951,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        8.973535397902593,
+        70.01900169072422,
+        0.6
+      ],
+      "end": [
+        9.289675433589125,
+        69.99184389252586,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_red",
+      "start": [
+        8.879978652614852,
+        70.69716714304238,
+        0.6
+      ],
+      "end": [
+        8.810508409398272,
+        69.86004475933291,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_ivory",
+      "start": [
+        8.879978652614852,
+        70.69716714304238,
+        2.25
+      ],
+      "end": [
+        8.810508409398272,
+        69.86004475933291,
+        2.25
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "lower_pilaster_front",
+      "start": [
+        9.553640855677443,
+        70.63911780555095,
+        0.6
+      ],
+      "end": [
+        9.478880328181365,
+        69.80245128684203,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "upper_pilaster_stone",
+      "start": [
+        9.553640855677443,
+        70.63911780555095,
+        2.25
+      ],
+      "end": [
+        9.478880328181365,
+        69.80245128684203,
+        2.25
+      ],
+      "material": "articulated_stone"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        3.69133622631053,
+        70.33291431964369,
+        0.6
+      ],
+      "end": [
+        3.374106561715338,
+        70.3434076924455,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        2.646225760103703,
+        70.36391874921327,
+        0.6
+      ],
+      "end": [
+        2.963525956788848,
+        70.35558799882038,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_red",
+      "start": [
+        2.5125056706800266,
+        71.0353305815334,
+        0.6
+      ],
+      "end": [
+        2.492880453173755,
+        70.19555986828017,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_ivory",
+      "start": [
+        2.5125056706800266,
+        71.0353305815334,
+        2.25
+      ],
+      "end": [
+        2.492880453173755,
+        70.19555986828017,
+        2.25
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "lower_pilaster_front",
+      "start": [
+        3.1886308941091803,
+        71.01740143816062,
+        0.6
+      ],
+      "end": [
+        3.1637223855099745,
+        70.17777082521266,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "upper_pilaster_stone",
+      "start": [
+        3.1886308941091803,
+        71.01740143816062,
+        2.25
+      ],
+      "end": [
+        3.1637223855099745,
+        70.17777082521266,
+        2.25
+      ],
+      "material": "articulated_stone"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        -2.6462257601037704,
+        70.36391874921325,
+        0.6
+      ],
+      "end": [
+        -2.963525956788915,
+        70.35558799882038,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        -3.691336226310597,
+        70.33291431964369,
+        0.6
+      ],
+      "end": [
+        -3.374106561715405,
+        70.3434076924455,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_red",
+      "start": [
+        -3.864618499445278,
+        70.99521843567452,
+        0.6
+      ],
+      "end": [
+        -3.8344263035946713,
+        70.15576121144584,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_ivory",
+      "start": [
+        -3.864618499445278,
+        70.99521843567452,
+        2.25
+      ],
+      "end": [
+        -3.8344263035946713,
+        70.15576121144584,
+        2.25
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "lower_pilaster_front",
+      "start": [
+        -3.1886308941092483,
+        71.01740143816062,
+        0.6
+      ],
+      "end": [
+        -3.163722385510042,
+        70.17777082521266,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "upper_pilaster_stone",
+      "start": [
+        -3.1886308941092483,
+        71.01740143816062,
+        2.25
+      ],
+      "end": [
+        -3.163722385510042,
+        70.17777082521266,
+        2.25
+      ],
+      "material": "articulated_stone"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        -8.97353539790264,
+        70.01900169072422,
+        0.6
+      ],
+      "end": [
+        -9.289675433589151,
+        69.99184389252586,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        -10.014589882109235,
+        69.92597758116115,
+        0.6
+      ],
+      "end": [
+        -9.698662623420296,
+        69.95529872170951,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_red",
+      "start": [
+        -10.226888264802339,
+        70.57681275151421,
+        0.6
+      ],
+      "end": [
+        -10.146836295498737,
+        69.74063592678716,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_ivory",
+      "start": [
+        -10.226888264802339,
+        70.57681275151421,
+        2.25
+      ],
+      "end": [
+        -10.146836295498737,
+        69.74063592678716,
+        2.25
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "lower_pilaster_front",
+      "start": [
+        -9.553640855677472,
+        70.63911780555095,
+        0.6
+      ],
+      "end": [
+        -9.478880328181393,
+        69.80245128684203,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "upper_pilaster_stone",
+      "start": [
+        -9.553640855677472,
+        70.63911780555095,
+        2.25
+      ],
+      "end": [
+        -9.478880328181393,
+        69.80245128684203,
+        2.25
+      ],
+      "material": "articulated_stone"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        -15.265890769330623,
+        69.29804923989782,
+        0.6
+      ],
+      "end": [
+        -15.579623793880153,
+        69.25205602466708,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        -16.298777383762587,
+        69.14297715835971,
+        0.6
+      ],
+      "end": [
+        -15.985402196332029,
+        69.19113487326827,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_red",
+      "start": [
+        -16.549589924981667,
+        69.77993743264504,
+        0.6
+      ],
+      "end": [
+        -16.41956920969537,
+        68.95006116861742,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_ivory",
+      "start": [
+        -16.549589924981667,
+        69.77993743264504,
+        2.25
+      ],
+      "end": [
+        -16.41956920969537,
+        68.95006116861742,
+        2.25
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "lower_pilaster_front",
+      "start": [
+        -15.881723585953761,
+        69.8823894642062,
+        0.6
+      ],
+      "end": [
+        -15.757008801952182,
+        69.05169925561371,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "upper_pilaster_stone",
+      "start": [
+        -15.881723585953761,
+        69.8823894642062,
+        2.25
+      ],
+      "end": [
+        -15.757008801952182,
+        69.05169925561371,
+        2.25
+      ],
+      "material": "articulated_stone"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        -21.49810989785027,
+        68.20086948518868,
+        0.6
+      ],
+      "end": [
+        -21.80815591104369,
+        68.13603080431147,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        -22.51860499452568,
+        67.98371642788554,
+        0.6
+      ],
+      "end": [
+        -22.209066182791233,
+        68.05072071822008,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_red",
+      "start": [
+        -22.80745834050566,
+        68.60431431839143,
+        0.6
+      ],
+      "end": [
+        -22.627302506552674,
+        67.7838608611541,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_ivory",
+      "start": [
+        -22.80745834050566,
+        68.60431431839143,
+        2.25
+      ],
+      "end": [
+        -22.627302506552674,
+        67.7838608611541,
+        2.25
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "lower_pilaster_front",
+      "start": [
+        -22.147688759328428,
+        68.74694483462766,
+        0.6
+      ],
+      "end": [
+        -21.972858805302742,
+        67.92534001041142,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "upper_pilaster_stone",
+      "start": [
+        -22.147688759328428,
+        68.74694483462766,
+        2.25
+      ],
+      "end": [
+        -21.972858805302742,
+        67.92534001041142,
+        2.25
+      ],
+      "material": "articulated_stone"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        -27.644192215906386,
+        66.72729301462397,
+        0.6
+      ],
+      "end": [
+        -27.949222268865576,
+        66.643603424751,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        -28.647905125637934,
+        66.44804325657749,
+        0.6
+      ],
+      "end": [
+        -28.343539309084452,
+        66.53389828524877,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_red",
+      "start": [
+        -28.97433493657443,
+        67.04967307766209,
+        0.6
+      ],
+      "end": [
+        -28.743836120397585,
+        66.24191674327587,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_ivory",
+      "start": [
+        -28.97433493657443,
+        67.04967307766209,
+        2.25
+      ],
+      "end": [
+        -28.743836120397585,
+        66.24191674327587,
+        2.25
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "lower_pilaster_front",
+      "start": [
+        -28.325488942394777,
+        67.232505739077,
+        0.6
+      ],
+      "end": [
+        -28.100339369833655,
+        66.42324207995499,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "upper_pilaster_stone",
+      "start": [
+        -28.325488942394777,
+        67.232505739077,
+        2.25
+      ],
+      "end": [
+        -28.100339369833655,
+        66.42324207995499,
+        2.25
+      ],
+      "material": "articulated_stone"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        -33.67698349614339,
+        64.87733272494395,
+        0.6
+      ],
+      "end": [
+        -33.97560059839823,
+        64.77480169984872,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        -34.65929995138341,
+        64.53602099797166,
+        0.6
+      ],
+      "end": [
+        -34.36151249956534,
+        64.64071489428578,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_red",
+      "start": [
+        -35.02282338172269,
+        65.11592290479767,
+        0.6
+      ],
+      "end": [
+        -34.741756298790214,
+        64.32434138979632,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_ivory",
+      "start": [
+        -35.02282338172269,
+        65.11592290479767,
+        2.25
+      ],
+      "end": [
+        -34.741756298790214,
+        64.32434138979632,
+        2.25
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "lower_pilaster_front",
+      "start": [
+        -34.387874705870395,
+        65.33895229413388,
+        0.6
+      ],
+      "end": [
+        -34.11218065433052,
+        64.54548346050174,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "upper_pilaster_stone",
+      "start": [
+        -34.387874705870395,
+        65.33895229413388,
+        2.25
+      ],
+      "end": [
+        -34.11218065433052,
+        64.54548346050174,
+        2.25
+      ],
+      "material": "articulated_stone"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        -39.56784211898546,
+        62.65141417024804,
+        0.6
+      ],
+      "end": [
+        -39.858568102458975,
+        62.530078732209056,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        -40.52387358268408,
+        62.24817015870362,
+        0.6
+      ],
+      "end": [
+        -40.23415355951131,
+        62.37166146045017,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_red",
+      "start": [
+        -40.92395392355692,
+        62.803395375243056,
+        0.6
+      ],
+      "end": [
+        -40.59211013309467,
+        62.031722064358426,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_ivory",
+      "start": [
+        -40.92395392355692,
+        62.803395375243056,
+        2.25
+      ],
+      "end": [
+        -40.59211013309467,
+        62.031722064358426,
+        2.25
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "lower_pilaster_front",
+      "start": [
+        -40.30605846937582,
+        63.066557526409724,
+        0.6
+      ],
+      "end": [
+        -39.97960773212572,
+        62.292587296911925,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "upper_pilaster_stone",
+      "start": [
+        -40.30605846937582,
+        63.066557526409724,
+        2.25
+      ],
+      "end": [
+        -39.97960773212572,
+        62.292587296911925,
+        2.25
+      ],
+      "material": "articulated_stone"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        -45.28633453035036,
+        60.05068218041855,
+        0.6
+      ],
+      "end": [
+        -45.567591966429,
+        59.91062582137183,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        -46.21086787947699,
+        59.58579048838002,
+        0.6
+      ],
+      "end": [
+        -45.93080381618318,
+        59.72798949835667,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_red",
+      "start": [
+        -46.64686957014987,
+        60.11316898107259,
+        0.6
+      ],
+      "end": [
+        -46.26410457685063,
+        59.36544512836717,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_ivory",
+      "start": [
+        -46.64686957014987,
+        60.11316898107259,
+        2.25
+      ],
+      "end": [
+        -46.26410457685063,
+        59.36544512836717,
+        2.25
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "lower_pilaster_front",
+      "start": [
+        -46.04939906477644,
+        60.416301829018366,
+        0.6
+      ],
+      "end": [
+        -45.67203766912459,
+        59.665836388727016,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "upper_pilaster_stone",
+      "start": [
+        -46.04939906477644,
+        60.416301829018366,
+        2.25
+      ],
+      "end": [
+        -45.67203766912459,
+        59.665836388727016,
+        2.25
+      ],
+      "material": "articulated_stone"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        22.04688565992,
+        65.82055280269229,
+        0.6
+      ],
+      "end": [
+        21.743975793686175,
+        65.88612215729427,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        21.048221907883857,
+        66.03306026930184,
+        0.6
+      ],
+      "end": [
+        21.35164211241273,
+        65.96960721884638,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_red",
+      "start": [
+        20.77056249287404,
+        65.40834336451796,
+        0.6
+      ],
+      "end": [
+        20.940068887087826,
+        66.23106299010169,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_ivory",
+      "start": [
+        20.77056249287404,
+        65.40834336451796,
+        2.25
+      ],
+      "end": [
+        20.940068887087826,
+        66.23106299010169,
+        2.25
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "lower_pilaster_front",
+      "start": [
+        21.408824072672306,
+        65.27468635133287,
+        0.6
+      ],
+      "end": [
+        21.583654026697992,
+        66.0962911755491,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "upper_pilaster_stone",
+      "start": [
+        21.408824072672306,
+        65.27468635133287,
+        2.25
+      ],
+      "end": [
+        21.583654026697992,
+        66.0962911755491,
+        2.25
+      ],
+      "material": "articulated_stone"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        15.959188111082799,
+        66.95517572178446,
+        0.6
+      ],
+      "end": [
+        15.652417006784733,
+        67.00231855764419,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        14.94805206208684,
+        67.10698224955324,
+        0.6
+      ],
+      "end": [
+        15.255183459171157,
+        67.06195683302896,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_red",
+      "start": [
+        14.708507235879022,
+        66.46663526194122,
+        0.6
+      ],
+      "end": [
+        14.827917912056385,
+        67.2981044979415,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_ivory",
+      "start": [
+        14.708507235879022,
+        66.46663526194122,
+        2.25
+      ],
+      "end": [
+        14.827917912056385,
+        67.2981044979415,
+        2.25
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "lower_pilaster_front",
+      "start": [
+        15.354655153566146,
+        66.37173441598793,
+        0.6
+      ],
+      "end": [
+        15.479369937567725,
+        67.20242462458043,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "upper_pilaster_stone",
+      "start": [
+        15.354655153566146,
+        66.37173441598793,
+        2.25
+      ],
+      "end": [
+        15.479369937567725,
+        67.20242462458043,
+        2.25
+      ],
+      "material": "articulated_stone"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        9.806695310506019,
+        67.72175984076027,
+        0.6
+      ],
+      "end": [
+        9.497354065903712,
+        67.7504697340847,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        8.78733334551219,
+        67.81284557755237,
+        0.6
+      ],
+      "end": [
+        9.096888925644166,
+        67.78625341323139,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_red",
+      "start": [
+        8.586384172354302,
+        67.15932849760354,
+        0.6
+      ],
+      "end": [
+        8.655854415570884,
+        67.99645088131302,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_ivory",
+      "start": [
+        8.586384172354302,
+        67.15932849760354,
+        2.25
+      ],
+      "end": [
+        8.655854415570884,
+        67.99645088131302,
+        2.25
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "lower_pilaster_front",
+      "start": [
+        9.23768862637854,
+        67.10320573243587,
+        0.6
+      ],
+      "end": [
+        9.312449153874619,
+        67.93987225114479,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "upper_pilaster_stone",
+      "start": [
+        9.23768862637854,
+        67.10320573243587,
+        2.25
+      ],
+      "end": [
+        9.312449153874619,
+        67.93987225114479,
+        2.25
+      ],
+      "material": "articulated_stone"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        3.6148530564129846,
+        68.12023577888763,
+        0.6
+      ],
+      "end": [
+        3.304199715684141,
+        68.13051161877236,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        2.5914048738346422,
+        68.1505975636578,
+        0.6
+      ],
+      "end": [
+        2.9021292814660193,
+        68.14243946149641,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_red",
+      "start": [
+        2.4295657633618544,
+        67.48629959099894,
+        0.6
+      ],
+      "end": [
+        2.449190980868126,
+        68.32607030425217,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_ivory",
+      "start": [
+        2.4295657633618544,
+        67.48629959099894,
+        2.25
+      ],
+      "end": [
+        2.449190980868126,
+        68.32607030425217,
+        2.25
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "lower_pilaster_front",
+      "start": [
+        3.083362792291109,
+        67.46896253820199,
+        0.6
+      ],
+      "end": [
+        3.1082713008903147,
+        68.30859315114995,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "upper_pilaster_stone",
+      "start": [
+        3.083362792291109,
+        67.46896253820199,
+        2.25
+      ],
+      "end": [
+        3.1082713008903147,
+        68.30859315114995,
+        2.25
+      ],
+      "material": "articulated_stone"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        -2.591404873834708,
+        68.15059756365778,
+        0.6
+      ],
+      "end": [
+        -2.902129281466085,
+        68.14243946149641,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        -3.6148530564130503,
+        68.12023577888763,
+        0.6
+      ],
+      "end": [
+        -3.3041997156842067,
+        68.13051161877236,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_red",
+      "start": [
+        -3.7370205288861658,
+        67.44751230946997,
+        0.6
+      ],
+      "end": [
+        -3.7672127247367726,
+        68.28696953369865,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_ivory",
+      "start": [
+        -3.7370205288861658,
+        67.44751230946997,
+        2.25
+      ],
+      "end": [
+        -3.7672127247367726,
+        68.28696953369865,
+        2.25
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "lower_pilaster_front",
+      "start": [
+        -3.0833627922911746,
+        67.46896253820199,
+        0.6
+      ],
+      "end": [
+        -3.108271300890381,
+        68.30859315114995,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "upper_pilaster_stone",
+      "start": [
+        -3.0833627922911746,
+        67.46896253820199,
+        2.25
+      ],
+      "end": [
+        -3.108271300890381,
+        68.30859315114995,
+        2.25
+      ],
+      "material": "articulated_stone"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        -8.787333345512236,
+        67.81284557755235,
+        0.6
+      ],
+      "end": [
+        -9.096888925644194,
+        67.78625341323139,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        -9.80669531050599,
+        67.72175984076028,
+        0.6
+      ],
+      "end": [
+        -9.497354065903739,
+        67.7504697340847,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_red",
+      "start": [
+        -9.888573394531166,
+        67.04297021844155,
+        0.6
+      ],
+      "end": [
+        -9.968625363834768,
+        67.8791470431686,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_ivory",
+      "start": [
+        -9.888573394531166,
+        67.04297021844155,
+        2.25
+      ],
+      "end": [
+        -9.968625363834768,
+        67.8791470431686,
+        2.25
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "lower_pilaster_front",
+      "start": [
+        -9.237688626378569,
+        67.10320573243587,
+        0.6
+      ],
+      "end": [
+        -9.312449153874647,
+        67.93987225114479,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "upper_pilaster_stone",
+      "start": [
+        -9.237688626378569,
+        67.10320573243587,
+        2.25
+      ],
+      "end": [
+        -9.312449153874647,
+        67.93987225114479,
+        2.25
+      ],
+      "material": "articulated_stone"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        -14.94805206208681,
+        67.10698224955325,
+        0.6
+      ],
+      "end": [
+        -15.255183459171127,
+        67.06195683302897,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        -15.959188111082808,
+        66.95517572178446,
+        0.6
+      ],
+      "end": [
+        -15.652417006784722,
+        67.0023185576442,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_red",
+      "start": [
+        -16.000097616331246,
+        66.27272226919499,
+        0.6
+      ],
+      "end": [
+        -16.130118331617542,
+        67.1025985332226,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_ivory",
+      "start": [
+        -16.000097616331246,
+        66.27272226919499,
+        2.25
+      ],
+      "end": [
+        -16.130118331617542,
+        67.1025985332226,
+        2.25
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "lower_pilaster_front",
+      "start": [
+        -15.354655153566137,
+        66.37173441598793,
+        0.6
+      ],
+      "end": [
+        -15.479369937567716,
+        67.20242462458043,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "upper_pilaster_stone",
+      "start": [
+        -15.354655153566137,
+        66.37173441598793,
+        2.25
+      ],
+      "end": [
+        -15.479369937567716,
+        67.20242462458043,
+        2.25
+      ],
+      "material": "articulated_stone"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        -21.04822190788383,
+        66.03306026930183,
+        0.6
+      ],
+      "end": [
+        -21.351642112412684,
+        65.96960721884638,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        -22.04688565991995,
+        65.8205528026923,
+        0.6
+      ],
+      "end": [
+        -21.74397579368613,
+        65.88612215729428,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_red",
+      "start": [
+        -22.0460854708234,
+        65.13692173125744,
+        0.6
+      ],
+      "end": [
+        -22.226241304776384,
+        65.95737518849478,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_ivory",
+      "start": [
+        -22.0460854708234,
+        65.13692173125744,
+        2.25
+      ],
+      "end": [
+        -22.226241304776384,
+        65.95737518849478,
+        2.25
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "lower_pilaster_front",
+      "start": [
+        -21.408824072672257,
+        65.27468635133289,
+        0.6
+      ],
+      "end": [
+        -21.583654026697943,
+        66.09629117554911,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "upper_pilaster_stone",
+      "start": [
+        -21.408824072672257,
+        65.27468635133289,
+        2.25
+      ],
+      "end": [
+        -21.583654026697943,
+        66.09629117554911,
+        2.25
+      ],
+      "material": "articulated_stone"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        -27.061723564583378,
+        64.59128592890866,
+        0.6
+      ],
+      "end": [
+        -27.360099027747186,
+        64.50942212814705,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        -28.04350980679472,
+        64.31813661576894,
+        0.6
+      ],
+      "end": [
+        -27.74580203162946,
+        64.40211355241557,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_red",
+      "start": [
+        -28.000203034874666,
+        63.6359409501965,
+        0.6
+      ],
+      "end": [
+        -28.23070185105151,
+        64.44369728458273,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_ivory",
+      "start": [
+        -28.000203034874666,
+        63.6359409501965,
+        2.25
+      ],
+      "end": [
+        -28.23070185105151,
+        64.44369728458273,
+        2.25
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "lower_pilaster_front",
+      "start": [
+        -27.3739639631186,
+        63.8124033701685,
+        0.6
+      ],
+      "end": [
+        -27.599113535679727,
+        64.6216670292905,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "upper_pilaster_stone",
+      "start": [
+        -27.3739639631186,
+        63.8124033701685,
+        2.25
+      ],
+      "end": [
+        -27.599113535679727,
+        64.6216670292905,
+        2.25
+      ],
+      "material": "articulated_stone"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        -32.961343042088814,
+        62.78218243426777,
+        0.6
+      ],
+      "end": [
+        -33.25327578700515,
+        62.6819465049425,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        -33.92163503386437,
+        62.448523340616894,
+        0.6
+      ],
+      "end": [
+        -33.63053521458738,
+        62.550866045960554,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_red",
+      "start": [
+        -33.83498035266282,
+        61.770548644970546,
+        0.6
+      ],
+      "end": [
+        -34.1160474355953,
+        62.562130159971886,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_ivory",
+      "start": [
+        -33.83498035266282,
+        61.770548644970546,
+        2.25
+      ],
+      "end": [
+        -34.1160474355953,
+        62.562130159971886,
+        2.25
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "lower_pilaster_front",
+      "start": [
+        -33.22273913091023,
+        61.98560186628381,
+        0.6
+      ],
+      "end": [
+        -33.4984331824501,
+        62.779070699915934,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "upper_pilaster_stone",
+      "start": [
+        -33.22273913091023,
+        61.98560186628381,
+        2.25
+      ],
+      "end": [
+        -33.4984331824501,
+        62.779070699915934,
+        2.25
+      ],
+      "material": "articulated_stone"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        -38.71846375597261,
+        60.60682316067042,
+        0.6
+      ],
+      "end": [
+        -39.00247962686365,
+        60.4882882135826,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        -39.65238735167687,
+        60.212904144354425,
+        0.6
+      ],
+      "end": [
+        -39.369379843015324,
+        60.33353427618082,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_red",
+      "start": [
+        -39.5215188567224,
+        59.54215697805206,
+        0.6
+      ],
+      "end": [
+        -39.85336264718465,
+        60.3138302889367,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_ivory",
+      "start": [
+        -39.5215188567224,
+        59.54215697805206,
+        2.25
+      ],
+      "end": [
+        -39.85336264718465,
+        60.3138302889367,
+        2.25
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "lower_pilaster_front",
+      "start": [
+        -38.92641547266409,
+        59.79561191365119,
+        0.6
+      ],
+      "end": [
+        -39.25286620991419,
+        60.569582143148985,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "upper_pilaster_stone",
+      "start": [
+        -38.92641547266409,
+        59.79561191365119,
+        2.25
+      ],
+      "end": [
+        -39.25286620991419,
+        60.569582143148985,
+        2.25
+      ],
+      "material": "articulated_stone"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        -44.302794275720075,
+        58.067138743152356,
+        0.6
+      ],
+      "end": [
+        -44.577326758597195,
+        57.93043117988887,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        -45.20517375727537,
+        57.613387047760156,
+        0.6
+      ],
+      "end": [
+        -44.931835272648755,
+        57.75217122507628,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_red",
+      "start": [
+        -45.02923180084952,
+        56.953145555948495,
+        0.6
+      ],
+      "end": [
+        -45.41199679414876,
+        57.700869408653915,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_ivory",
+      "start": [
+        -45.02923180084952,
+        56.953145555948495,
+        2.25
+      ],
+      "end": [
+        -45.41199679414876,
+        57.700869408653915,
+        2.25
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "lower_pilaster_front",
+      "start": [
+        -44.45459792839066,
+        57.24469193254896,
+        0.6
+      ],
+      "end": [
+        -44.83195932404251,
+        57.99515737284032,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "upper_pilaster_stone",
+      "start": [
+        -44.45459792839066,
+        57.24469193254896,
+        2.25
+      ],
+      "end": [
+        -44.83195932404251,
+        57.99515737284032,
+        2.25
+      ],
+      "material": "articulated_stone"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        21.184371170715263,
+        61.86531961130904,
+        0.6
+      ],
+      "end": [
+        20.893581989649487,
+        61.92826525988579,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        20.225624907085535,
+        62.06933285478587,
+        0.6
+      ],
+      "end": [
+        20.516930161989414,
+        62.00841335813615,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_red",
+      "start": [
+        20.223261683515357,
+        62.75195320858471,
+        0.6
+      ],
+      "end": [
+        20.053755289301566,
+        61.92923358300097,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_ivory",
+      "start": [
+        20.223261683515357,
+        62.75195320858471,
+        2.25
+      ],
+      "end": [
+        20.053755289301566,
+        61.92923358300097,
+        2.25
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "lower_pilaster_front",
+      "start": [
+        20.8443345985011,
+        62.62189565660898,
+        0.6
+      ],
+      "end": [
+        20.669504644475413,
+        61.800290832392754,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "upper_pilaster_stone",
+      "start": [
+        20.8443345985011,
+        62.62189565660898,
+        2.25
+      ],
+      "end": [
+        20.669504644475413,
+        61.800290832392754,
+        2.25
+      ],
+      "material": "articulated_stone"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        15.338266629648043,
+        62.95489356221111,
+        0.6
+      ],
+      "end": [
+        15.043570750959354,
+        63.00018074404066,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        14.36690036844888,
+        63.10072919323122,
+        0.6
+      ],
+      "end": [
+        14.66196102998483,
+        63.05747334675784,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_red",
+      "start": [
+        14.322955056440222,
+        63.781994438033166,
+        0.6
+      ],
+      "end": [
+        14.203544380262857,
+        62.9505252020329,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_ivory",
+      "start": [
+        14.322955056440222,
+        63.781994438033166,
+        2.25
+      ],
+      "end": [
+        14.203544380262857,
+        62.9505252020329,
+        2.25
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "lower_pilaster_front",
+      "start": [
+        14.951977115727825,
+        63.68960890917315,
+        0.6
+      ],
+      "end": [
+        14.827262331726248,
+        62.85891870058066,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "upper_pilaster_stone",
+      "start": [
+        14.951977115727825,
+        63.68960890917315,
+        2.25
+      ],
+      "end": [
+        14.827262331726248,
+        62.85891870058066,
+        2.25
+      ],
+      "material": "articulated_stone"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        9.426570801968158,
+        63.69146131579755,
+        0.6
+      ],
+      "end": [
+        9.129271744656359,
+        63.71905357507892,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        8.446872490244056,
+        63.77900283788861,
+        0.6
+      ],
+      "end": [
+        8.7443887327812,
+        63.75344490595766,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_red",
+      "start": [
+        8.362079239698929,
+        64.45643483827283,
+        0.6
+      ],
+      "end": [
+        8.292608996482347,
+        63.61931245456335,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_ivory",
+      "start": [
+        8.362079239698929,
+        64.45643483827283,
+        2.25
+      ],
+      "end": [
+        8.292608996482347,
+        63.61931245456335,
+        2.25
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "lower_pilaster_front",
+      "start": [
+        8.9963024686677,
+        64.40178396615623,
+        0.6
+      ],
+      "end": [
+        8.921541941171622,
+        63.56511744744731,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "upper_pilaster_stone",
+      "start": [
+        8.9963024686677,
+        64.40178396615623,
+        2.25
+      ],
+      "end": [
+        8.921541941171622,
+        63.56511744744731,
+        2.25
+      ],
+      "material": "articulated_stone"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        3.475007522474721,
+        64.07446711657569,
+        0.6
+      ],
+      "end": [
+        3.1763786509679615,
+        64.084345208734,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        2.491167708958561,
+        64.1036538584544,
+        0.6
+      ],
+      "end": [
+        2.789868625245092,
+        64.09581143468534,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_red",
+      "start": [
+        2.3662000273679906,
+        64.77485502767743,
+        0.6
+      ],
+      "end": [
+        2.3465748098617185,
+        63.93508431442421,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_ivory",
+      "start": [
+        2.3662000273679906,
+        64.77485502767743,
+        2.25
+      ],
+      "end": [
+        2.3465748098617185,
+        63.93508431442421,
+        2.25
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "lower_pilaster_front",
+      "start": [
+        3.0029384107832993,
+        64.75797032955903,
+        0.6
+      ],
+      "end": [
+        2.9780299021840935,
+        63.91833971661107,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "upper_pilaster_stone",
+      "start": [
+        3.0029384107832993,
+        64.75797032955903,
+        2.25
+      ],
+      "end": [
+        2.9780299021840935,
+        63.91833971661107,
+        2.25
+      ],
+      "material": "articulated_stone"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        -2.491167708958624,
+        64.10365385845438,
+        0.6
+      ],
+      "end": [
+        -2.7898686252451554,
+        64.09581143468534,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        -3.4750075224747845,
+        64.07446711657569,
+        0.6
+      ],
+      "end": [
+        -3.1763786509680245,
+        64.084345208734,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_red",
+      "start": [
+        -3.6395362227513077,
+        64.73707993685464,
+        0.6
+      ],
+      "end": [
+        -3.6093440269007004,
+        63.89762271262597,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_ivory",
+      "start": [
+        -3.6395362227513077,
+        64.73707993685464,
+        2.25
+      ],
+      "end": [
+        -3.6093440269007004,
+        63.89762271262597,
+        2.25
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "lower_pilaster_front",
+      "start": [
+        -3.002938410783363,
+        64.75797032955903,
+        0.6
+      ],
+      "end": [
+        -2.978029902184157,
+        63.91833971661107,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "upper_pilaster_stone",
+      "start": [
+        -3.002938410783363,
+        64.75797032955903,
+        2.25
+      ],
+      "end": [
+        -2.978029902184157,
+        63.91833971661107,
+        2.25
+      ],
+      "material": "articulated_stone"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        -8.446872490244099,
+        63.77900283788861,
+        0.6
+      ],
+      "end": [
+        -8.744388732781227,
+        63.75344490595766,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        -9.426570801968131,
+        63.69146131579756,
+        0.6
+      ],
+      "end": [
+        -9.129271744656386,
+        63.71905357507892,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_red",
+      "start": [
+        -9.630102274348177,
+        64.34312957194126,
+        0.6
+      ],
+      "end": [
+        -9.550050305044575,
+        63.50695274721421,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_ivory",
+      "start": [
+        -9.630102274348177,
+        64.34312957194126,
+        2.25
+      ],
+      "end": [
+        -9.550050305044575,
+        63.50695274721421,
+        2.25
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "lower_pilaster_front",
+      "start": [
+        -8.996302468667727,
+        64.40178396615623,
+        0.6
+      ],
+      "end": [
+        -8.921541941171649,
+        63.565117447447314,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "upper_pilaster_stone",
+      "start": [
+        -8.996302468667727,
+        64.40178396615623,
+        2.25
+      ],
+      "end": [
+        -8.921541941171649,
+        63.565117447447314,
+        2.25
+      ],
+      "material": "articulated_stone"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        -14.366900368448851,
+        63.10072919323123,
+        0.6
+      ],
+      "end": [
+        -14.661961029984802,
+        63.05747334675785,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        -15.338266629648054,
+        62.95489356221111,
+        0.6
+      ],
+      "end": [
+        -15.043570750959345,
+        63.00018074404067,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_red",
+      "start": [
+        -15.580287832519582,
+        63.59322481969447,
+        0.6
+      ],
+      "end": [
+        -15.450267117233286,
+        62.763348555666845,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_ivory",
+      "start": [
+        -15.580287832519582,
+        63.59322481969447,
+        2.25
+      ],
+      "end": [
+        -15.450267117233286,
+        62.763348555666845,
+        2.25
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "lower_pilaster_front",
+      "start": [
+        -14.951977115727816,
+        63.68960890917315,
+        0.6
+      ],
+      "end": [
+        -14.827262331726237,
+        62.85891870058066,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "upper_pilaster_stone",
+      "start": [
+        -14.951977115727816,
+        63.68960890917315,
+        2.25
+      ],
+      "end": [
+        -14.827262331726237,
+        62.85891870058066,
+        2.25
+      ],
+      "material": "articulated_stone"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        -20.225624907085507,
+        62.06933285478586,
+        0.6
+      ],
+      "end": [
+        -20.51693016198937,
+        62.00841335813615,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        -21.184371170715217,
+        61.865319611309054,
+        0.6
+      ],
+      "end": [
+        -20.89358198964944,
+        61.9282652598858,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_red",
+      "start": [
+        -21.46439984067071,
+        62.487848560479094,
+        0.6
+      ],
+      "end": [
+        -21.28424400671772,
+        61.66739510324175,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_ivory",
+      "start": [
+        -21.46439984067071,
+        62.487848560479094,
+        2.25
+      ],
+      "end": [
+        -21.28424400671772,
+        61.66739510324175,
+        2.25
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "lower_pilaster_front",
+      "start": [
+        -20.84433459850105,
+        62.62189565660899,
+        0.6
+      ],
+      "end": [
+        -20.669504644475364,
+        61.80029083239276,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "upper_pilaster_stone",
+      "start": [
+        -20.84433459850105,
+        62.62189565660899,
+        2.25
+      ],
+      "end": [
+        -20.669504644475364,
+        61.80029083239276,
+        2.25
+      ],
+      "material": "articulated_stone"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        -25.99670965818173,
+        60.68570707021449,
+        0.6
+      ],
+      "end": [
+        -26.282917546906326,
+        60.60718163073517,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        -26.938404119012176,
+        60.42371210614771,
+        0.6
+      ],
+      "end": [
+        -26.652870229345726,
+        60.50425504833096,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_red",
+      "start": [
+        -27.25597041028885,
+        61.02786414209328,
+        0.6
+      ],
+      "end": [
+        -27.025471594112002,
+        60.22010780770705,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_ivory",
+      "start": [
+        -27.25597041028885,
+        61.02786414209328,
+        2.25
+      ],
+      "end": [
+        -27.025471594112002,
+        60.22010780770705,
+        2.25
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "lower_pilaster_front",
+      "start": [
+        -26.647002930993477,
+        61.1994597247304,
+        0.6
+      ],
+      "end": [
+        -26.421853358432354,
+        60.39019606560839,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "upper_pilaster_stone",
+      "start": [
+        -26.647002930993477,
+        61.1994597247304,
+        2.25
+      ],
+      "end": [
+        -26.421853358432354,
+        60.39019606560839,
+        2.25
+      ],
+      "material": "articulated_stone"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        -31.6528313585492,
+        58.951308119395485,
+        0.6
+      ],
+      "end": [
+        -31.932542100608057,
+        58.855268654388084,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        -32.57285275410055,
+        58.631641471328436,
+        0.6
+      ],
+      "end": [
+        -32.29398092622015,
+        58.72968514517151,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_red",
+      "start": [
+        -32.9274733368566,
+        59.214696956643095,
+        0.6
+      ],
+      "end": [
+        -32.64640625392413,
+        58.42311544164175,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_ivory",
+      "start": [
+        -32.9274733368566,
+        59.214696956643095,
+        2.25
+      ],
+      "end": [
+        -32.64640625392413,
+        58.42311544164175,
+        2.25
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "lower_pilaster_front",
+      "start": [
+        -32.332580513337135,
+        59.42365641955311,
+        0.6
+      ],
+      "end": [
+        -32.05688646179726,
+        58.630187585920986,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "upper_pilaster_stone",
+      "start": [
+        -32.332580513337135,
+        59.42365641955311,
+        2.25
+      ],
+      "end": [
+        -32.05688646179726,
+        58.630187585920986,
+        2.25
+      ],
+      "material": "articulated_stone"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        -37.16541919923867,
+        56.868393885278564,
+        0.6
+      ],
+      "end": [
+        -37.43716597513617,
+        56.75497949154749,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        -38.05891969783478,
+        56.49152514209373,
+        0.6
+      ],
+      "end": [
+        -37.788185675969714,
+        56.60692377219616,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_red",
+      "start": [
+        -38.4500644378904,
+        57.05058473048847,
+        0.6
+      ],
+      "end": [
+        -38.118220647428146,
+        56.27891141960384,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_ivory",
+      "start": [
+        -38.4500644378904,
+        57.05058473048847,
+        2.25
+      ],
+      "end": [
+        -38.118220647428146,
+        56.27891141960384,
+        2.25
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "lower_pilaster_front",
+      "start": [
+        -37.87237409834651,
+        57.296623394731895,
+        0.6
+      ],
+      "end": [
+        -37.545923361096406,
+        56.522653165234104,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "upper_pilaster_stone",
+      "start": [
+        -37.87237409834651,
+        57.296623394731895,
+        2.25
+      ],
+      "end": [
+        -37.545923361096406,
+        56.522653165234104,
+        2.25
+      ],
+      "material": "articulated_stone"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        -42.50444161535313,
+        54.44033180711909,
+        0.6
+      ],
+      "end": [
+        -42.7666778679297,
+        54.309747344336195,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "pilaster_cheek",
+      "start": [
+        -43.36631389194475,
+        54.006949021398945,
+        0.6
+      ],
+      "end": [
+        -43.10527278125045,
+        54.13948935320814,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_red",
+      "start": [
+        -43.79336343376818,
+        54.53890111602294,
+        0.6
+      ],
+      "end": [
+        -43.41059844046894,
+        53.79117726331752,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "background_ivory",
+      "start": [
+        -43.79336343376818,
+        54.53890111602294,
+        2.25
+      ],
+      "end": [
+        -43.41059844046894,
+        53.79117726331752,
+        2.25
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "lower_pilaster_front",
+      "start": [
+        -43.2361766516069,
+        54.82159547785625,
+        0.6
+      ],
+      "end": [
+        -42.85881525595506,
+        54.0711300375649,
+        0.6
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "upper_pilaster_stone",
+      "start": [
+        -43.2361766516069,
+        54.82159547785625,
+        2.25
+      ],
+      "end": [
+        -42.85881525595506,
+        54.0711300375649,
+        2.25
+      ],
+      "material": "articulated_stone"
+    },
+    {
+      "kind": "return_red",
+      "start": [
+        24.93109112406705,
+        73.78857620948628,
+        0.5680000000000001
+      ],
+      "end": [
+        24.46892613604235,
+        73.89327671961782,
+        0.5680000000000001
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "return_ivory",
+      "start": [
+        24.93109112406705,
+        73.78857620948628,
+        3.026
+      ],
+      "end": [
+        24.46892613604235,
+        73.89327671961782,
+        3.026
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "return_red",
+      "start": [
+        21.658030057355788,
+        74.48508973343328,
+        0.5680000000000001
+      ],
+      "end": [
+        22.122821580062848,
+        74.39251953649388,
+        0.5680000000000001
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "return_ivory",
+      "start": [
+        21.658030057355788,
+        74.48508973343328,
+        3.026
+      ],
+      "end": [
+        22.122821580062848,
+        74.39251953649388,
+        3.026
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "return_red",
+      "start": [
+        18.35481234297923,
+        75.08358102094823,
+        0.5680000000000001
+      ],
+      "end": [
+        17.887042528522272,
+        75.16000191995685,
+        0.5680000000000001
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "return_ivory",
+      "start": [
+        18.35481234297923,
+        75.08358102094823,
+        3.026
+      ],
+      "end": [
+        17.887042528522272,
+        75.16000191995685,
+        3.026
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "return_red",
+      "start": [
+        15.04492813047787,
+        75.58053227079813,
+        0.5680000000000001
+      ],
+      "end": [
+        15.514546000480824,
+        75.51620347365858,
+        0.5680000000000001
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "return_ivory",
+      "start": [
+        15.04492813047787,
+        75.58053227079813,
+        3.026
+      ],
+      "end": [
+        15.514546000480824,
+        75.51620347365858,
+        3.026
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "return_red",
+      "start": [
+        11.711149130948119,
+        75.97914217119876,
+        0.5680000000000001
+      ],
+      "end": [
+        11.239571843078664,
+        76.02736602494143,
+        0.5680000000000001
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "return_ivory",
+      "start": [
+        11.711149130948119,
+        75.97914217119876,
+        3.026
+      ],
+      "end": [
+        11.239571843078664,
+        76.02736602494143,
+        3.026
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "return_red",
+      "start": [
+        8.377033468467712,
+        76.27707782890734,
+        0.5680000000000001
+      ],
+      "end": [
+        8.84970805987219,
+        76.24091837022148,
+        0.5680000000000001
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "return_ivory",
+      "start": [
+        8.377033468467712,
+        76.27707782890734,
+        3.026
+      ],
+      "end": [
+        8.84970805987219,
+        76.24091837022148,
+        3.026
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "return_red",
+      "start": [
+        5.025108100559647,
+        76.47626286051842,
+        0.5680000000000001
+      ],
+      "end": [
+        4.551461312571005,
+        76.4963459688023,
+        0.5680000000000001
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "return_ivory",
+      "start": [
+        5.025108100559647,
+        76.47626286051842,
+        3.026
+      ],
+      "end": [
+        4.551461312571005,
+        76.4963459688023,
+        3.026
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "return_red",
+      "start": [
+        -5.025108100559718,
+        76.47626286051842,
+        0.5680000000000001
+      ],
+      "end": [
+        -4.551461312571076,
+        76.4963459688023,
+        0.5680000000000001
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "return_ivory",
+      "start": [
+        -5.025108100559718,
+        76.47626286051842,
+        3.026
+      ],
+      "end": [
+        -4.551461312571076,
+        76.4963459688023,
+        3.026
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "return_red",
+      "start": [
+        -8.377033468467763,
+        76.27707782890734,
+        0.5680000000000001
+      ],
+      "end": [
+        -8.84970805987222,
+        76.24091837022148,
+        0.5680000000000001
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "return_ivory",
+      "start": [
+        -8.377033468467763,
+        76.27707782890734,
+        3.026
+      ],
+      "end": [
+        -8.84970805987222,
+        76.24091837022148,
+        3.026
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "return_red",
+      "start": [
+        -11.711149130948108,
+        75.97914217119876,
+        0.5680000000000001
+      ],
+      "end": [
+        -11.239571843078652,
+        76.02736602494143,
+        0.5680000000000001
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "return_ivory",
+      "start": [
+        -11.711149130948108,
+        75.97914217119876,
+        3.026
+      ],
+      "end": [
+        -11.239571843078652,
+        76.02736602494143,
+        3.026
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "return_red",
+      "start": [
+        -15.044928130477858,
+        75.58053227079813,
+        0.5680000000000001
+      ],
+      "end": [
+        -15.514546000480832,
+        75.51620347365858,
+        0.5680000000000001
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "return_ivory",
+      "start": [
+        -15.044928130477858,
+        75.58053227079813,
+        3.026
+      ],
+      "end": [
+        -15.514546000480832,
+        75.51620347365858,
+        3.026
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "return_red",
+      "start": [
+        -18.35481234297926,
+        75.08358102094823,
+        0.5680000000000001
+      ],
+      "end": [
+        -17.88704252852228,
+        75.16000191995685,
+        0.5680000000000001
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "return_ivory",
+      "start": [
+        -18.35481234297926,
+        75.08358102094823,
+        3.026
+      ],
+      "end": [
+        -17.88704252852228,
+        75.16000191995685,
+        3.026
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "return_red",
+      "start": [
+        -21.658030057355713,
+        74.4850897334333,
+        0.5680000000000001
+      ],
+      "end": [
+        -22.122821580062816,
+        74.39251953649388,
+        0.5680000000000001
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "return_ivory",
+      "start": [
+        -21.658030057355713,
+        74.4850897334333,
+        3.026
+      ],
+      "end": [
+        -22.122821580062816,
+        74.39251953649388,
+        3.026
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "return_red",
+      "start": [
+        -24.931091124067038,
+        73.78857620948628,
+        0.5680000000000001
+      ],
+      "end": [
+        -24.468926136042317,
+        73.89327671961782,
+        0.5680000000000001
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "return_ivory",
+      "start": [
+        -24.931091124067038,
+        73.78857620948628,
+        3.026
+      ],
+      "end": [
+        -24.468926136042317,
+        73.89327671961782,
+        3.026
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "return_red",
+      "start": [
+        -28.190852099075936,
+        72.98957900578081,
+        0.5680000000000001
+      ],
+      "end": [
+        -28.648973634344237,
+        72.86867393943254,
+        0.5680000000000001
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "return_ivory",
+      "start": [
+        -28.190852099075936,
+        72.98957900578081,
+        3.026
+      ],
+      "end": [
+        -28.648973634344237,
+        72.86867393943254,
+        3.026
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "return_red",
+      "start": [
+        -31.413922380431153,
+        72.09282355950742,
+        0.5680000000000001
+      ],
+      "end": [
+        -30.959248282540972,
+        72.22590246109077,
+        0.5680000000000001
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "return_ivory",
+      "start": [
+        -31.413922380431153,
+        72.09282355950742,
+        3.026
+      ],
+      "end": [
+        -30.959248282540972,
+        72.22590246109077,
+        3.026
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "return_red",
+      "start": [
+        -34.616655522845775,
+        71.0926050970125,
+        0.5680000000000001
+      ],
+      "end": [
+        -35.066158218131946,
+        70.94326320135997,
+        0.5680000000000001
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "return_ivory",
+      "start": [
+        -34.616655522845775,
+        71.0926050970125,
+        3.026
+      ],
+      "end": [
+        -35.066158218131946,
+        70.94326320135997,
+        3.026
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "return_red",
+      "start": [
+        -37.7757914028224,
+        69.99488977244789,
+        0.5680000000000001
+      ],
+      "end": [
+        -37.33061003076868,
+        70.15644774387455,
+        0.5680000000000001
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "return_ivory",
+      "start": [
+        -37.7757914028224,
+        69.99488977244789,
+        3.026
+      ],
+      "end": [
+        -37.33061003076868,
+        70.15644774387455,
+        3.026
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "return_red",
+      "start": [
+        -40.907045374629206,
+        68.7927582818583,
+        0.5680000000000001
+      ],
+      "end": [
+        -41.34584917900261,
+        68.61488617961595,
+        0.5680000000000001
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "return_ivory",
+      "start": [
+        -40.907045374629206,
+        68.7927582818583,
+        3.026
+      ],
+      "end": [
+        -41.34584917900261,
+        68.61488617961595,
+        3.026
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "return_red",
+      "start": [
+        -43.9873272012706,
+        67.49346059759458,
+        0.5680000000000001
+      ],
+      "end": [
+        -43.55378443218897,
+        67.68357999944175,
+        0.5680000000000001
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "return_ivory",
+      "start": [
+        -43.9873272012706,
+        67.49346059759458,
+        3.026
+      ],
+      "end": [
+        -43.55378443218897,
+        67.68357999944175,
+        3.026
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "return_red",
+      "start": [
+        -47.03157130948215,
+        66.08890508345053,
+        0.5680000000000001
+      ],
+      "end": [
+        -47.45743495052396,
+        65.88244282198458,
+        0.5680000000000001
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "return_ivory",
+      "start": [
+        -47.03157130948215,
+        66.08890508345053,
+        3.026
+      ],
+      "end": [
+        -47.45743495052396,
+        65.88244282198458,
+        3.026
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "return_red",
+      "start": [
+        -50.016904099333864,
+        64.58768138142365,
+        0.5680000000000001
+      ],
+      "end": [
+        -49.59731743639132,
+        64.80639890955769,
+        0.5680000000000001
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "return_ivory",
+      "start": [
+        -50.016904099333864,
+        64.58768138142365,
+        3.026
+      ],
+      "end": [
+        -49.59731743639132,
+        64.80639890955769,
+        3.026
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "return_red",
+      "start": [
+        23.303130967227577,
+        66.67414168411969,
+        0.5680000000000001
+      ],
+      "end": [
+        22.871836041266228,
+        66.77184876469522,
+        0.5680000000000001
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "return_ivory",
+      "start": [
+        23.303130967227577,
+        66.67414168411969,
+        3.026
+      ],
+      "end": [
+        22.871836041266228,
+        66.77184876469522,
+        3.026
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "return_red",
+      "start": [
+        20.24786792370949,
+        67.32430237136093,
+        0.5680000000000001
+      ],
+      "end": [
+        20.681843700759536,
+        67.23786960520138,
+        0.5680000000000001
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "return_ivory",
+      "start": [
+        20.24786792370949,
+        67.32430237136093,
+        3.026
+      ],
+      "end": [
+        20.681843700759536,
+        67.23786960520138,
+        3.026
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "return_red",
+      "start": [
+        17.16269103781297,
+        67.88328382696007,
+        0.5680000000000001
+      ],
+      "end": [
+        16.72567157016348,
+        67.9546809427161,
+        0.5680000000000001
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "return_ivory",
+      "start": [
+        17.16269103781297,
+        67.88328382696007,
+        3.026
+      ],
+      "end": [
+        16.72567157016348,
+        67.9546809427161,
+        3.026
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "return_red",
+      "start": [
+        14.06979970909989,
+        68.34765196971435,
+        0.5680000000000001
+      ],
+      "end": [
+        14.508709861141444,
+        68.28752956008466,
+        0.5680000000000001
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "return_ivory",
+      "start": [
+        14.06979970909989,
+        68.34765196971435,
+        3.026
+      ],
+      "end": [
+        14.508709861141444,
+        68.28752956008466,
+        3.026
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "return_red",
+      "start": [
+        10.953359350878248,
+        68.72027259410848,
+        0.5680000000000001
+      ],
+      "end": [
+        10.512442776836881,
+        68.76536105324033,
+        0.5680000000000001
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "return_ivory",
+      "start": [
+        10.953359350878248,
+        68.72027259410848,
+        3.026
+      ],
+      "end": [
+        10.512442776836881,
+        68.76536105324033,
+        3.026
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "return_red",
+      "start": [
+        7.8356579479549815,
+        68.99886751085698,
+        0.5680000000000001
+      ],
+      "end": [
+        8.277698890380693,
+        68.96505152165953,
+        0.5680000000000001
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "return_ivory",
+      "start": [
+        7.8356579479549815,
+        68.99886751085698,
+        3.026
+      ],
+      "end": [
+        8.277698890380693,
+        68.96505152165953,
+        3.026
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "return_red",
+      "start": [
+        4.700625238968422,
+        69.1851625484586,
+        0.5680000000000001
+      ],
+      "end": [
+        4.257587632221013,
+        69.20394779344308,
+        0.5680000000000001
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "return_ivory",
+      "start": [
+        4.700625238968422,
+        69.1851625484586,
+        3.026
+      ],
+      "end": [
+        4.257587632221013,
+        69.20394779344308,
+        3.026
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "return_red",
+      "start": [
+        -4.700625238968489,
+        69.1851625484586,
+        0.5680000000000001
+      ],
+      "end": [
+        -4.25758763222108,
+        69.20394779344308,
+        0.5680000000000001
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "return_ivory",
+      "start": [
+        -4.700625238968489,
+        69.1851625484586,
+        3.026
+      ],
+      "end": [
+        -4.25758763222108,
+        69.20394779344308,
+        3.026
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "return_red",
+      "start": [
+        -7.835657947955029,
+        68.99886751085698,
+        0.5680000000000001
+      ],
+      "end": [
+        -8.277698890380721,
+        68.96505152165953,
+        0.5680000000000001
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "return_ivory",
+      "start": [
+        -7.835657947955029,
+        68.99886751085698,
+        3.026
+      ],
+      "end": [
+        -8.277698890380721,
+        68.96505152165953,
+        3.026
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "return_red",
+      "start": [
+        -10.95335935087824,
+        68.72027259410848,
+        0.5680000000000001
+      ],
+      "end": [
+        -10.51244277683687,
+        68.76536105324033,
+        0.5680000000000001
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "return_ivory",
+      "start": [
+        -10.95335935087824,
+        68.72027259410848,
+        3.026
+      ],
+      "end": [
+        -10.51244277683687,
+        68.76536105324033,
+        3.026
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "return_red",
+      "start": [
+        -14.069799709099877,
+        68.34765196971435,
+        0.5680000000000001
+      ],
+      "end": [
+        -14.508709861141453,
+        68.28752956008466,
+        0.5680000000000001
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "return_ivory",
+      "start": [
+        -14.069799709099877,
+        68.34765196971435,
+        3.026
+      ],
+      "end": [
+        -14.508709861141453,
+        68.28752956008466,
+        3.026
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "return_red",
+      "start": [
+        -17.162691037812998,
+        67.88328382696007,
+        0.5680000000000001
+      ],
+      "end": [
+        -16.725671570163488,
+        67.9546809427161,
+        0.5680000000000001
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "return_ivory",
+      "start": [
+        -17.162691037812998,
+        67.88328382696007,
+        3.026
+      ],
+      "end": [
+        -16.725671570163488,
+        67.9546809427161,
+        3.026
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "return_red",
+      "start": [
+        -20.24786792370942,
+        67.32430237136094,
+        0.5680000000000001
+      ],
+      "end": [
+        -20.681843700759504,
+        67.23786960520138,
+        0.5680000000000001
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "return_ivory",
+      "start": [
+        -20.24786792370942,
+        67.32430237136094,
+        3.026
+      ],
+      "end": [
+        -20.681843700759504,
+        67.23786960520138,
+        3.026
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "return_red",
+      "start": [
+        -23.303130967227567,
+        66.67414168411969,
+        0.5680000000000001
+      ],
+      "end": [
+        -22.871836041266196,
+        66.77184876469522,
+        0.5680000000000001
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "return_ivory",
+      "start": [
+        -23.303130967227567,
+        66.67414168411969,
+        3.026
+      ],
+      "end": [
+        -22.871836041266196,
+        66.77184876469522,
+        3.026
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "return_red",
+      "start": [
+        -26.343958519338244,
+        65.9288129713403,
+        0.5680000000000001
+      ],
+      "end": [
+        -26.771132779545496,
+        65.81607536783966,
+        0.5680000000000001
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "return_ivory",
+      "start": [
+        -26.343958519338244,
+        65.9288129713403,
+        3.026
+      ],
+      "end": [
+        -26.771132779545496,
+        65.81607536783966,
+        3.026
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "return_red",
+      "start": [
+        -29.348280965095046,
+        65.09292652946239,
+        0.5680000000000001
+      ],
+      "end": [
+        -28.924614005451943,
+        65.2169299082497,
+        0.5680000000000001
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "return_ivory",
+      "start": [
+        -29.348280965095046,
+        65.09292652946239,
+        3.026
+      ],
+      "end": [
+        -28.924614005451943,
+        65.2169299082497,
+        3.026
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "return_red",
+      "start": [
+        -32.33109786783607,
+        64.16139603267085,
+        0.5680000000000001
+      ],
+      "end": [
+        -32.74951410448173,
+        64.02238226475407,
+        0.5680000000000001
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "return_ivory",
+      "start": [
+        -32.33109786783607,
+        64.16139603267085,
+        3.026
+      ],
+      "end": [
+        -32.74951410448173,
+        64.02238226475407,
+        3.026
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "return_red",
+      "start": [
+        -35.27051174233716,
+        63.14003698695759,
+        0.5680000000000001
+      ],
+      "end": [
+        -34.856473599846666,
+        63.2902929386601,
+        0.5680000000000001
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "return_ivory",
+      "start": [
+        -35.27051174233716,
+        63.14003698695759,
+        3.026
+      ],
+      "end": [
+        -34.856473599846666,
+        63.2902929386601,
+        3.026
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "return_red",
+      "start": [
+        -38.180920020783944,
+        62.022701159270106,
+        0.5680000000000001
+      ],
+      "end": [
+        -38.58851271742707,
+        61.85748072147958,
+        0.5680000000000001
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "return_ivory",
+      "start": [
+        -38.180920020783944,
+        62.022701159270106,
+        3.026
+      ],
+      "end": [
+        -38.58851271742707,
+        61.85748072147958,
+        3.026
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "return_red",
+      "start": [
+        -41.04064990095985,
+        60.816445862264246,
+        0.5680000000000001
+      ],
+      "end": [
+        -40.638359943537225,
+        60.99286008758212,
+        0.5680000000000001
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "return_ivory",
+      "start": [
+        -41.04064990095985,
+        60.816445862264246,
+        3.026
+      ],
+      "end": [
+        -40.638359943537225,
+        60.99286008758212,
+        3.026
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "return_red",
+      "start": [
+        -43.86337016866083,
+        59.51410969353278,
+        0.5680000000000001
+      ],
+      "end": [
+        -44.25794311323027,
+        59.3228174614113,
+        0.5680000000000001
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "return_ivory",
+      "start": [
+        -43.86337016866083,
+        59.51410969353278,
+        3.026
+      ],
+      "end": [
+        -44.25794311323027,
+        59.3228174614113,
+        3.026
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "return_red",
+      "start": [
+        -46.62769491753139,
+        58.12403736198919,
+        0.5680000000000001
+      ],
+      "end": [
+        -46.23940958007549,
+        58.326438437727816,
+        0.5680000000000001
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "return_ivory",
+      "start": [
+        -46.62769491753139,
+        58.12403736198919,
+        3.026
+      ],
+      "end": [
+        -46.23940958007549,
+        58.326438437727816,
+        3.026
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "return_red",
+      "start": [
+        21.917889221889826,
+        60.62042368764063,
+        0.5680000000000001
+      ],
+      "end": [
+        21.512861829855314,
+        60.7121800141247,
+        0.5680000000000001
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "return_ivory",
+      "start": [
+        21.917889221889826,
+        60.62042368764063,
+        3.026
+      ],
+      "end": [
+        21.512861829855314,
+        60.7121800141247,
+        3.026
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "return_red",
+      "start": [
+        19.047951914085658,
+        61.23114244864684,
+        0.5680000000000001
+      ],
+      "end": [
+        19.45570637538761,
+        61.149932061726545,
+        0.5680000000000001
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "return_ivory",
+      "start": [
+        19.047951914085658,
+        61.23114244864684,
+        3.026
+      ],
+      "end": [
+        19.45570637538761,
+        61.149932061726545,
+        3.026
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "return_red",
+      "start": [
+        16.148307368479923,
+        61.75650473470359,
+        0.5680000000000001
+      ],
+      "end": [
+        15.737453568277738,
+        61.82362708104844,
+        0.5680000000000001
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "return_ivory",
+      "start": [
+        16.148307368479923,
+        61.75650473470359,
+        3.026
+      ],
+      "end": [
+        15.737453568277738,
+        61.82362708104844,
+        3.026
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "return_red",
+      "start": [
+        13.240056677193934,
+        62.19314770251911,
+        0.5680000000000001
+      ],
+      "end": [
+        13.652837434946889,
+        62.13660453501725,
+        0.5680000000000001
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "return_ivory",
+      "start": [
+        13.240056677193934,
+        62.19314770251911,
+        3.026
+      ],
+      "end": [
+        13.652837434946889,
+        62.13660453501725,
+        3.026
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "return_red",
+      "start": [
+        10.308551163692002,
+        62.543653885165995,
+        0.5680000000000001
+      ],
+      "end": [
+        9.893723987820538,
+        62.58607441690124,
+        0.5680000000000001
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "return_ivory",
+      "start": [
+        10.308551163692002,
+        62.543653885165995,
+        3.026
+      ],
+      "end": [
+        9.893723987820538,
+        62.58607441690124,
+        3.026
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "return_red",
+      "start": [
+        7.3749980431240685,
+        62.80579164130703,
+        0.5680000000000001
+      ],
+      "end": [
+        7.790972617033861,
+        62.77396972533713,
+        0.5680000000000001
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "return_ivory",
+      "start": [
+        7.3749980431240685,
+        62.80579164130703,
+        3.026
+      ],
+      "end": [
+        7.790972617033861,
+        62.77396972533713,
+        3.026
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "return_red",
+      "start": [
+        4.424520689582243,
+        62.98111850028092,
+        0.5680000000000001
+      ],
+      "end": [
+        4.007528631595858,
+        62.99879938505451,
+        0.5680000000000001
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "return_ivory",
+      "start": [
+        4.424520689582243,
+        62.98111850028092,
+        3.026
+      ],
+      "end": [
+        4.007528631595858,
+        62.99879938505451,
+        3.026
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "return_red",
+      "start": [
+        -4.424520689582305,
+        62.98111850028092,
+        0.5680000000000001
+      ],
+      "end": [
+        -4.00752863159592,
+        62.99879938505451,
+        0.5680000000000001
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "return_ivory",
+      "start": [
+        -4.424520689582305,
+        62.98111850028092,
+        3.026
+      ],
+      "end": [
+        -4.00752863159592,
+        62.99879938505451,
+        3.026
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "return_red",
+      "start": [
+        -7.374998043124113,
+        62.80579164130703,
+        0.5680000000000001
+      ],
+      "end": [
+        -7.790972617033888,
+        62.77396972533713,
+        0.5680000000000001
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "return_ivory",
+      "start": [
+        -7.374998043124113,
+        62.80579164130703,
+        3.026
+      ],
+      "end": [
+        -7.790972617033888,
+        62.77396972533713,
+        3.026
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "return_red",
+      "start": [
+        -10.308551163691993,
+        62.543653885165995,
+        0.5680000000000001
+      ],
+      "end": [
+        -9.893723987820527,
+        62.58607441690124,
+        0.5680000000000001
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "return_ivory",
+      "start": [
+        -10.308551163691993,
+        62.543653885165995,
+        3.026
+      ],
+      "end": [
+        -9.893723987820527,
+        62.58607441690124,
+        3.026
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "return_red",
+      "start": [
+        -13.240056677193923,
+        62.19314770251911,
+        0.5680000000000001
+      ],
+      "end": [
+        -13.652837434946898,
+        62.13660453501725,
+        0.5680000000000001
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "return_ivory",
+      "start": [
+        -13.240056677193923,
+        62.19314770251911,
+        3.026
+      ],
+      "end": [
+        -13.652837434946898,
+        62.13660453501725,
+        3.026
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "return_red",
+      "start": [
+        -16.148307368479948,
+        61.75650473470359,
+        0.5680000000000001
+      ],
+      "end": [
+        -15.737453568277745,
+        61.82362708104844,
+        0.5680000000000001
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "return_ivory",
+      "start": [
+        -16.148307368479948,
+        61.75650473470359,
+        3.026
+      ],
+      "end": [
+        -15.737453568277745,
+        61.82362708104844,
+        3.026
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "return_red",
+      "start": [
+        -19.047951914085594,
+        61.23114244864686,
+        0.5680000000000001
+      ],
+      "end": [
+        -19.45570637538758,
+        61.149932061726545,
+        0.5680000000000001
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "return_ivory",
+      "start": [
+        -19.047951914085594,
+        61.23114244864686,
+        3.026
+      ],
+      "end": [
+        -19.45570637538758,
+        61.149932061726545,
+        3.026
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "return_red",
+      "start": [
+        -21.91788922188982,
+        60.62042368764063,
+        0.5680000000000001
+      ],
+      "end": [
+        -21.512861829855286,
+        60.7121800141247,
+        0.5680000000000001
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "return_ivory",
+      "start": [
+        -21.91788922188982,
+        60.62042368764063,
+        3.026
+      ],
+      "end": [
+        -21.512861829855286,
+        60.7121800141247,
+        3.026
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "return_red",
+      "start": [
+        -24.77242491939081,
+        59.92076183822259,
+        0.5680000000000001
+      ],
+      "end": [
+        -25.173265944635947,
+        59.814973981275955,
+        0.5680000000000001
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "return_ivory",
+      "start": [
+        -24.77242491939081,
+        59.92076183822259,
+        3.026
+      ],
+      "end": [
+        -25.173265944635947,
+        59.814973981275955,
+        3.026
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "return_red",
+      "start": [
+        -27.590613427962392,
+        59.1366692228284,
+        0.5680000000000001
+      ],
+      "end": [
+        -27.193330641250583,
+        59.25295018102389,
+        0.5680000000000001
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "return_ivory",
+      "start": [
+        -27.590613427962392,
+        59.1366692228284,
+        3.026
+      ],
+      "end": [
+        -27.193330641250583,
+        59.25295018102389,
+        3.026
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "return_red",
+      "start": [
+        -30.38630219099206,
+        58.263585756877845,
+        0.5680000000000001
+      ],
+      "end": [
+        -30.7782667604746,
+        58.133360259135,
+        0.5680000000000001
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "return_ivory",
+      "start": [
+        -30.38630219099206,
+        58.263585756877845,
+        3.026
+      ],
+      "end": [
+        -30.7782667604746,
+        58.133360259135,
+        3.026
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "return_red",
+      "start": [
+        -33.13875320090749,
+        57.30719875887665,
+        0.5680000000000001
+      ],
+      "end": [
+        -32.7512150323226,
+        57.447837749462046,
+        0.5680000000000001
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "return_ivory",
+      "start": [
+        -33.13875320090749,
+        57.30719875887665,
+        3.026
+      ],
+      "end": [
+        -32.7512150323226,
+        57.447837749462046,
+        3.026
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "return_red",
+      "start": [
+        -35.861242461536115,
+        56.2620161049521,
+        0.5680000000000001
+      ],
+      "end": [
+        -36.242277426305655,
+        56.10756104963919,
+        0.5680000000000001
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "return_ivory",
+      "start": [
+        -35.861242461536115,
+        56.2620161049521,
+        3.026
+      ],
+      "end": [
+        -36.242277426305655,
+        56.10756104963919,
+        3.026
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "return_red",
+      "start": [
+        -38.533303275011626,
+        55.13493117238912,
+        0.5680000000000001
+      ],
+      "end": [
+        -38.15760653560318,
+        55.299683575041485,
+        0.5680000000000001
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "return_ivory",
+      "start": [
+        -38.533303275011626,
+        55.13493117238912,
+        3.026
+      ],
+      "end": [
+        -38.15760653560318,
+        55.299683575041485,
+        3.026
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "return_red",
+      "start": [
+        -41.167527485131856,
+        53.919574100690056,
+        0.5680000000000001
+      ],
+      "end": [
+        -41.535474975256285,
+        53.74119014389562,
+        0.5680000000000001
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "return_ivory",
+      "start": [
+        -41.167527485131856,
+        53.919574100690056,
+        3.026
+      ],
+      "end": [
+        -41.535474975256285,
+        53.74119014389562,
+        3.026
+      ],
+      "material": "articulated_cp28_ivory"
+    },
+    {
+      "kind": "return_red",
+      "start": [
+        -43.743795073551524,
+        52.624081183635255,
+        0.5680000000000001
+      ],
+      "end": [
+        -43.3821442348371,
+        52.8125984853153,
+        0.5680000000000001
+      ],
+      "material": "articulated_cp28_red"
+    },
+    {
+      "kind": "return_ivory",
+      "start": [
+        -43.743795073551524,
+        52.624081183635255,
+        3.026
+      ],
+      "end": [
+        -43.3821442348371,
+        52.8125984853153,
+        3.026
+      ],
+      "material": "articulated_cp28_ivory"
+    }
+  ],
+  "mesh_stats": {
+    "articulated_cp28_red": {
+      "vertices": 2064,
+      "faces": 1548,
+      "triangles": 3096
+    },
+    "articulated_cp28_ivory": {
+      "vertices": 912,
+      "faces": 684,
+      "triangles": 1368
+    }
+  }
+}
