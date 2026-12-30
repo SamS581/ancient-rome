@@ -10,10 +10,10 @@ import cp11_gatti_materials as gm
 from math import sqrt,radians
 p=argparse.ArgumentParser()
 p.add_argument('--out',required=True);p.add_argument('--view',choices=q.CAMERAS,default='dol40-east')
-p.add_argument('--arcade-ground-continuity',action='store_true');p.add_argument('--further-source-arcade',action='store_true');p.add_argument('--close-fit-basoli',action='store_true');p.add_argument('--neronian-clay-palette',action='store_true');p.add_argument('--clivus-context',action='store_true');p.add_argument('--continuous-masonry',action='store_true');p.add_argument('--simplified',action='store_true');p.add_argument('--samples',type=int,default=24)
+p.add_argument('--source-east-gate-face',action='store_true');p.add_argument('--arcade-ground-continuity',action='store_true');p.add_argument('--further-source-arcade',action='store_true');p.add_argument('--close-fit-basoli',action='store_true');p.add_argument('--neronian-clay-palette',action='store_true');p.add_argument('--clivus-context',action='store_true');p.add_argument('--continuous-masonry',action='store_true');p.add_argument('--simplified',action='store_true');p.add_argument('--samples',type=int,default=24)
 p.add_argument('--width',type=int,default=640);p.add_argument('--height',type=int,default=480)
 p.add_argument('--threads',type=int,default=1);p.add_argument('--audit-only',action='store_true')
-a=p.parse_args(sys.argv[sys.argv.index('--')+1:]);assert not a.neronian_clay_palette or (a.continuous_masonry and a.clivus_context);assert not a.close_fit_basoli or (a.neronian_clay_palette and a.clivus_context);assert not a.further_source_arcade or a.close_fit_basoli;assert not a.arcade_ground_continuity or a.further_source_arcade;out=Path(a.out);out.mkdir(parents=True,exist_ok=True)
+a=p.parse_args(sys.argv[sys.argv.index('--')+1:]);assert not a.neronian_clay_palette or (a.continuous_masonry and a.clivus_context);assert not a.close_fit_basoli or (a.neronian_clay_palette and a.clivus_context);assert not a.further_source_arcade or a.close_fit_basoli;assert not a.arcade_ground_continuity or a.further_source_arcade;assert not a.source_east_gate_face or a.arcade_ground_continuity;out=Path(a.out);out.mkdir(parents=True,exist_ok=True)
 bpy.ops.object.select_all(action='SELECT');bpy.ops.object.delete(use_global=False)
 if a.continuous_masonry:
  assert not a.simplified
@@ -52,6 +52,9 @@ if a.continuous_masonry:
 else:
  assert not a.clivus_context
  meshes,audit=q.build(not a.simplified)
+if a.source_east_gate_face:
+ import cp47_gate_face as gateface
+ meshes,audit=gateface.add(meshes,audit)
 stone=ms.load();road=gm.load()
 def grain(name,low,high,s=.045,rough=.82):
  mat=bpy.data.materials.new(name);mat.use_nodes=True;n=mat.node_tree.nodes;l=mat.node_tree.links;n.clear()
@@ -195,6 +198,16 @@ if a.arcade_ground_continuity:
  for x,y,z,expected in wings.probes():
   h,l=ray((x,y,z+1.6),(0,0,-1),2.4);err=abs(l[2]-z) if l else 100.
   check('cp46_ground_wing_contact',bool(h==expected and err<=.035),x=x,y=y,actual=h,expected=expected,modeled_error_m=err)
+if a.source_east_gate_face:
+ info=audit['cp47_gate_face']
+ for k,x,z,dep in info['cut_probe_oracle']:
+  h,l=ray((x,-1.50,z),(0,1,0),.50)
+  expected=-1.224+dep;err=abs(l[1]-expected) if l else 100.
+  check('cp47_incised_actual_depth',h=='dol40_'+k and err<=.0004,x=x,z=z,actual=h,cut_depth_m=dep,modeled_error_m=err)
+ for k,x,z,expected in info['spandrel_probe_oracle']:
+  h,l=ray((x,-1.50,z),(0,1,0),.50)
+  err=abs(l[1]-expected) if l else 100.
+  check('cp47_spandrel_actual_surface',h=='dol40_'+k and err<=.001,x=x,z=z,actual=h,modeled_error_m=err)
 audit['physical_checks']=checks;audit['passed']=sum(t['pass_'] for t in checks);audit['total']=len(checks);audit['camera_views']=q.CAMERAS
 (out/'physical-audit.json').write_text(json.dumps(audit,indent=2))
 fail=[t for t in checks if not t['pass_']]

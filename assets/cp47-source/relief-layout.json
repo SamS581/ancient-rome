@@ -1,0 +1,166 @@
+{
+  "source_scale_m_per_print_pixel": 0.003,
+  "relative_layout_only": true,
+  "source_letter_height_m_inferred": 0.06,
+  "max_cut_m": 0.006,
+  "origin_xz": [
+    -0.94,
+    7.257
+  ],
+  "pixel_m": 0.001,
+  "shape_hw": [
+    550,
+    1880
+  ],
+  "records": [
+    {
+      "text": "P. CORNELIVS P. F DOLABELLA",
+      "source_print_xyxy": [
+        208,
+        438,
+        647,
+        458
+      ],
+      "local_bounds_xz": [
+        -0.7605000000000001,
+        7.708,
+        0.5565,
+        7.768
+      ],
+      "pixels_xyxy": [
+        179,
+        39,
+        1496,
+        99
+      ]
+    },
+    {
+      "text": "C IVNIVS C F SILANVS FLAMEN",
+      "source_print_xyxy": [
+        208,
+        466,
+        647,
+        486
+      ],
+      "local_bounds_xz": [
+        -0.7605000000000001,
+        7.624,
+        0.5565,
+        7.684
+      ],
+      "pixels_xyxy": [
+        179,
+        123,
+        1496,
+        183
+      ]
+    },
+    {
+      "text": "MARTIALIS",
+      "source_print_xyxy": [
+        267,
+        494,
+        417,
+        514
+      ],
+      "local_bounds_xz": [
+        -0.5835,
+        7.54,
+        -0.1335,
+        7.6
+      ],
+      "pixels_xyxy": [
+        356,
+        207,
+        806,
+        267
+      ]
+    },
+    {
+      "text": "EX S C",
+      "source_print_xyxy": [
+        346,
+        521,
+        461,
+        541
+      ],
+      "local_bounds_xz": [
+        -0.34650000000000003,
+        7.459,
+        -0.0015,
+        7.519
+      ],
+      "pixels_xyxy": [
+        593,
+        288,
+        938,
+        348
+      ]
+    },
+    {
+      "text": "FACIVNDVM CVRAVERVNT",
+      "source_print_xyxy": [
+        208,
+        549,
+        585,
+        569
+      ],
+      "local_bounds_xz": [
+        -0.7605000000000001,
+        7.375,
+        0.3705,
+        7.435
+      ],
+      "pixels_xyxy": [
+        179,
+        372,
+        1310,
+        432
+      ]
+    },
+    {
+      "text": "IDEMQVE PROBAVERVNT",
+      "source_print_xyxy": [
+        236,
+        576,
+        591,
+        596
+      ],
+      "local_bounds_xz": [
+        -0.6765,
+        7.294,
+        0.3885,
+        7.354
+      ],
+      "pixels_xyxy": [
+        263,
+        453,
+        1328,
+        513
+      ]
+    },
+    {
+      "text": "COS",
+      "source_print_xyxy": [
+        660,
+        451,
+        715,
+        471
+      ],
+      "local_bounds_xz": [
+        0.5955,
+        7.669,
+        0.7605000000000001,
+        7.729
+      ],
+      "pixels_xyxy": [
+        1535,
+        78,
+        1700,
+        138
+      ]
+    }
+  ],
+  "positive_pixels": 58851,
+  "depth_sha256": "10ee3d84fe4d12acaa977b974c6d2754c2f4f4cb84e7c925f9df0a7a73026ebf"
+}

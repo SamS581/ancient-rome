@@ -1,0 +1,504 @@
+{
+  "source_relative_epigraphy_not_exact_original": true,
+  "source_relative_spandrel_only": true,
+  "east_face_only": true,
+  "old_non_travertine_meshes_exact": {
+    "earth": "0ace0055cd99a6b379bdb6330f921c02c542d00946734d1b019b70c441462d0f",
+    "road_bedding": "15fae78e0caff7adc1d59c2026159eab2c1f333ef33fb9d3c6db3f7a6b8be548",
+    "road_1": "c294cce125059e784a8078596a810fb059155f853b47fa6b41cf278ef2fa4d28",
+    "road_0": "cd070de5a15f0aa858cdc9be71e6650aaf160aaa607952662bbf9bd395899ad8",
+    "road_3": "8acfdb433a649fc48b30f3ec4e47a184707804f0079200593849e16120644eed",
+    "road_2": "e43bda3351ad036da28e05454693d7d9c6931a1fb5a5990ab8eca5bd757ef171",
+    "tufa_3": "d55ad45a0ae9dd25fc2ee1723932cfd451a6d06f7ddb75c8a4ee638912062854",
+    "tufa_0": "19758806d0034a268bcf7e85c5c383ec74a4115d3ebcbc9ed9f93ae461954e6f",
+    "tufa_1": "c8f4a8dae9e434284fb65b16878ddb74137780de39b27cd777570b7f3116faba",
+    "tufa_2": "010f258687c277abe23f2f23afb645a14320661d4dbc548ae2f282608a13cb4f",
+    "brick_core": "2e03dcebbadd112bf9b93d4ad0cb49d12119aad2ba68a812c31715118b31144d",
+    "brick_2": "6d7959905fec4985f8a4cbf6d509e4aa21ac484e5a8cf5974498ca3f8d15c3de",
+    "brick_3": "fa98406e4ebe4af15a3a3d56a7e3cefa7db36f25be752c39a551f07d06f09a8d",
+    "brick_6": "67adda573568bbfc3c0c2f1d71939502e01f67207d261551e722dd8cb2df98d8",
+    "brick_1": "be72dc0519e56601f319d5c7a23c620ec6f25bac0f7c4bed30f9cd2d183dfcea",
+    "brick_4": "adf0be73239c0d5e04e925529111ea3fce8b66f66f75a5cf69a7486a6e229976",
+    "brick_5": "4af50a4cd0d69d103e47616bb66ac7e2fcf3a2f2440e3a856e930499c24e0d41",
+    "brick_0": "c4f5b08ac7bfe47ab0a9eef05fc2908893cebe91d39bea5e00a7405fd6407b17",
+    "cp42_brick_core": "0b2c0fb2638508989ebe2c2ea9c8d0c05d6a0a9bfb47ff9d4d44ef35e55d7e94",
+    "cp42_brick_5": "62b2bdaf6409bf58b3c2db2daf5afedabd7eca3f566d0b65ab6a89b71e74f621",
+    "cp42_brick_2": "a30ebc1b733bdc22c7d1d946f03d4768dd330fcce338713e2a7db7df857b9534",
+    "cp42_brick_0": "14f14a64076ca52c66672a10a9894a5674a7462310070a5263f78f616899f2f0",
+    "cp42_brick_1": "3ef3dc521a90898f5cb2f69e44aeaf2122cae656bfb8769335fd39a7b9a49e80",
+    "cp42_brick_3": "604acd5ed806e72ddf4fc366ab239735c623f06d1b0b744a393b3f7f9f48f829",
+    "cp42_brick_6": "9b3264dad73876105cba85b69a9d35a8b5aa3701549db306e62d7ad807a5f652",
+    "cp42_brick_4": "25520b62806964b4ee363421c8c14d10d96d70ff9369546a8e0cbeffb7d70b28",
+    "cp46_brick_core": "67737c864f938fd5cea209df6b24572ebb193be587304d11a3a2b4153b4b161c",
+    "cp46_brick_5": "907b2e45716469b5c8365024ee53aaf1e5f46609c4b026924a55cb88e7d1d0d6",
+    "cp46_brick_2": "143504e5f26271a53ceb013f3631f03de1eb8219771215935906ef968094e319",
+    "cp46_brick_0": "51e9fa9da15c16ece792c0bc8813e651a5505ab2a371fe7933438e1217ff9dad",
+    "cp46_brick_1": "cbff835a4293b50ebaa94236be3bec8f40cae8ca981ccdb453605a076f83c9b2",
+    "cp46_brick_3": "2463de9adb5f134cb23badede96808056c38bc4b9c3e0f35f0d0efbea261c8ce",
+    "cp46_brick_4": "5019e3a756710faa8bbcc328e4a2a40939bc70d235f02166a7c60869d60b1bb2",
+    "cp46_brick_6": "dfc6019ecdde896be5a1cc35a1db31853bff8a0ed150699695978320491bac17",
+    "cp46_earth": "ba9e1b18660588fae9e3da328d693f52c307e79d4a27f3a0a1fdbd53888e470f",
+    "cp46_road_bedding": "f0f1b7fc108b23f7c345f372e37ee4749f8be079ada09309b4cff4287f8018ca",
+    "cp46_trav_2": "c3b438221729d4d948a8754afbec6e57ef91c064bd191709f8c724c739b5194d",
+    "cp46_road_0": "5681356b6ebe46d9b7af9ffe5c3a2b53c752e94cec1d0c872b6f7c547cf018f8",
+    "cp46_road_1": "dcff2fe54781f918bbaf088053d07ad2aa92fac17ece9aaab9889572f9afa52a",
+    "cp46_road_2": "d4444a087288165fda0c2133b812ede2c7c2ef281ad62dcdfae76957a0888730",
+    "cp46_road_3": "c95822a3b1eba3e812930978bb441725654ee2330d6365d47e9c837f5804664e",
+    "cp46_ground_wings": "2a59348c6665118ba2dd7baa7fe24548f45fd6941a1264ae0b54c66ce0c7b422"
+  },
+  "physical_cut_cap_m": 0.006,
+  "old_attic_block_only_replaced": {
+    "trav_0": {
+      "retained_original_faces": 150,
+      "removed_original_faces": 6,
+      "retained_original_indexed_face_sha256": "d57f3960f90e4a4f0ed594b091106ce9b2d44f176e72f76c1f9df1117fb48d4b",
+      "retained_original_vertex_count": 208,
+      "retained_original_vertex_sha256": "c450a3416895ca71bce65ad25ea1eaa44bd086e5132711836f6a4b1311a36a3f"
+    },
+    "trav_1": {
+      "retained_original_faces": 126,
+      "removed_original_faces": 6,
+      "retained_original_indexed_face_sha256": "7e03fa056b6ec5ac28cf323c654488de60c94bc1645dc6405c879d4df4d4d48c",
+      "retained_original_vertex_count": 176,
+      "retained_original_vertex_sha256": "b0fcc62d40bc8acfe9a583ccc7ae6b4b6874061f6627903dcce80907624a0633"
+    }
+  },
+  "ring_conservative_polygon_nonoverlap": true,
+  "edited_attic_boxes": [
+    {
+      "material": "trav_0",
+      "old_bounds_xz": [
+        -0.0051374981819392075,
+        7.243999999999999,
+        1.095856822829313,
+        7.804363289728107
+      ],
+      "vertices": 132599,
+      "faces": 133346,
+      "cut_vertices": 6899,
+      "max_cut_m": 0.0036694628859144096
+    },
+    {
+      "material": "trav_1",
+      "old_bounds_xz": [
+        -0.9905061930226772,
+        7.243999999999999,
+        -0.013137498181939208,
+        7.804363289728107
+      ],
+      "vertices": 130097,
+      "faces": 130835,
+      "cut_vertices": 12032,
+      "max_cut_m": 0.003733166099114893
+    }
+  ],
+  "new_spandrel_stones": 22,
+  "cut_probe_oracle": [
+    [
+      "trav_0",
+      0.34054704132223734,
+      7.62856778061835,
+      0.0036694628859143806
+    ],
+    [
+      "trav_0",
+      -0.0031393216530133314,
+      7.257,
+      0.0
+    ],
+    [
+      "trav_1",
+      -0.2608335115988347,
+      7.512702558705101,
+      0.0037331660991149463
+    ],
+    [
+      "trav_1",
+      -0.94,
+      7.257,
+      0.0
+    ]
+  ],
+  "spandrel_probe_oracle": [
+    [
+      "trav_2",
+      -3.0389766246497882,
+      4.8355,
+      -1.224
+    ],
+    [
+      "trav_6",
+      2.650597873449395,
+      5.052828618263647,
+      -1.224
+    ],
+    [
+      "trav_2",
+      3.061621248799607,
+      4.8355,
+      -1.224
+    ],
+    [
+      "trav_5",
+      -3.129488198567127,
+      5.385,
+      -1.224
+    ],
+    [
+      "trav_2",
+      -2.630212200125114,
+      5.385,
+      -1.224
+    ],
+    [
+      "trav_6",
+      2.9507240015579876,
+      5.385,
+      -1.224
+    ],
+    [
+      "trav_2",
+      -2.8345489217012996,
+      5.9350000000000005,
+      -1.224
+    ],
+    [
+      "trav_5",
+      -2.1712651508851843,
+      6.176101613417202,
+      -1.224
+    ],
+    [
+      "trav_4",
+      2.3612728127126075,
+      6.025614580357355,
+      -1.224
+    ],
+    [
+      "trav_2",
+      3.0245565835287227,
+      5.9350000000000005,
+      -1.224
+    ],
+    [
+      "trav_0",
+      -3.097608032363123,
+      6.484999999999999,
+      -1.224
+    ],
+    [
+      "trav_4",
+      -2.1952577894575773,
+      6.484999999999999,
+      -1.224
+    ],
+    [
+      "trav_6",
+      -1.5980208854033906,
+      6.739958805352774,
+      -1.224
+    ],
+    [
+      "trav_2",
+      1.697101970590256,
+      6.701466005859301,
+      -1.224
+    ],
+    [
+      "trav_4",
+      2.509360114043381,
+      6.484999999999999,
+      -1.224
+    ],
+    [
+      "trav_5",
+      3.312629271762061,
+      6.484999999999999,
+      -1.224
+    ],
+    [
+      "trav_4",
+      -2.8861929656527168,
+      7.0,
+      -1.224
+    ],
+    [
+      "trav_5",
+      -1.7225231729944503,
+      7.0,
+      -1.224
+    ],
+    [
+      "trav_2",
+      -0.7015649948852283,
+      7.196879820688336,
+      -1.224
+    ],
+    [
+      "trav_6",
+      0.8092621457936042,
+      7.181094664539245,
+      -1.224
+    ],
+    [
+      "trav_3",
+      1.9856978784183863,
+      7.0,
+      -1.224
+    ],
+    [
+      "trav_6",
+      3.0416705201682768,
+      7.0,
+      -1.224
+    ]
+  ],
+  "prior_geometry_gates_retained": true,
+  "mesh_by_material_after": {
+    "earth": {
+      "vertices": 1328,
+      "faces": 1324,
+      "triangles": 2648
+    },
+    "road_bedding": {
+      "vertices": 272,
+      "faces": 268,
+      "triangles": 536
+    },
+    "road_1": {
+      "vertices": 5298,
+      "faces": 5282,
+      "triangles": 9416
+    },
+    "road_0": {
+      "vertices": 4802,
+      "faces": 4791,
+      "triangles": 8544
+    },
+    "road_3": {
+      "vertices": 5377,
+      "faces": 5342,
+      "triangles": 9566
+    },
+    "road_2": {
+      "vertices": 5448,
+      "faces": 5411,
+      "triangles": 9680
+    },
+    "trav_2": {
+      "vertices": 1316,
+      "faces": 1258,
+      "triangles": 2516
+    },
+    "trav_3": {
+      "vertices": 868,
+      "faces": 686,
+      "triangles": 1372
+    },
+    "trav_5": {
+      "vertices": 476,
+      "faces": 416,
+      "triangles": 832
+    },
+    "trav_0": {
+      "vertices": 132891,
+      "faces": 133578,
+      "triangles": 265658
+    },
+    "trav_6": {
+      "vertices": 572,
+      "faces": 512,
+      "triangles": 1024
+    },
+    "trav_1": {
+      "vertices": 130273,
+      "faces": 130961,
+      "triangles": 260442
+    },
+    "trav_4": {
+      "vertices": 656,
+      "faces": 602,
+      "triangles": 1204
+    },
+    "tufa_3": {
+      "vertices": 32,
+      "faces": 24,
+      "triangles": 48
+    },
+    "tufa_0": {
+      "vertices": 32,
+      "faces": 24,
+      "triangles": 48
+    },
+    "tufa_1": {
+      "vertices": 32,
+      "faces": 24,
+      "triangles": 48
+    },
+    "tufa_2": {
+      "vertices": 24,
+      "faces": 18,
+      "triangles": 36
+    },
+    "brick_core": {
+      "vertices": 1064,
+      "faces": 798,
+      "triangles": 1596
+    },
+    "brick_2": {
+      "vertices": 57884,
+      "faces": 43414,
+      "triangles": 86824
+    },
+    "brick_3": {
+      "vertices": 59028,
+      "faces": 44260,
+      "triangles": 88564
+    },
+    "brick_6": {
+      "vertices": 58244,
+      "faces": 43682,
+      "triangles": 87368
+    },
+    "brick_1": {
+      "vertices": 58452,
+      "faces": 43832,
+      "triangles": 87692
+    },
+    "brick_4": {
+      "vertices": 57912,
+      "faces": 43430,
+      "triangles": 86876
+    },
+    "brick_5": {
+      "vertices": 57928,
+      "faces": 43442,
+      "triangles": 86900
+    },
+    "brick_0": {
+      "vertices": 57860,
+      "faces": 43388,
+      "triangles": 86804
+    },
+    "cp42_brick_core": {
+      "vertices": 1328,
+      "faces": 996,
+      "triangles": 1992
+    },
+    "cp42_brick_5": {
+      "vertices": 50916,
+      "faces": 38182,
+      "triangles": 76384
+    },
+    "cp42_brick_2": {
+      "vertices": 51744,
+      "faces": 38808,
+      "triangles": 77616
+    },
+    "cp42_brick_0": {
+      "vertices": 52384,
+      "faces": 39290,
+      "triangles": 78572
+    },
+    "cp42_brick_1": {
+      "vertices": 50548,
+      "faces": 37914,
+      "triangles": 75816
+    },
+    "cp42_brick_3": {
+      "vertices": 51588,
+      "faces": 38686,
+      "triangles": 77392
+    },
+    "cp42_brick_6": {
+      "vertices": 50196,
+      "faces": 37646,
+      "triangles": 75296
+    },
+    "cp42_brick_4": {
+      "vertices": 49956,
+      "faces": 37460,
+      "triangles": 74948
+    },
+    "cp46_brick_core": {
+      "vertices": 3320,
+      "faces": 2490,
+      "triangles": 4980
+    },
+    "cp46_brick_5": {
+      "vertices": 132560,
+      "faces": 99416,
+      "triangles": 198848
+    },
+    "cp46_brick_2": {
+      "vertices": 132320,
+      "faces": 99228,
+      "triangles": 198504
+    },
+    "cp46_brick_0": {
+      "vertices": 130576,
+      "faces": 97926,
+      "triangles": 195876
+    },
+    "cp46_brick_1": {
+      "vertices": 129132,
+      "faces": 96844,
+      "triangles": 193708
+    },
+    "cp46_brick_3": {
+      "vertices": 131292,
+      "faces": 98456,
+      "triangles": 196964
+    },
+    "cp46_brick_4": {
+      "vertices": 130712,
+      "faces": 98032,
+      "triangles": 196072
+    },
+    "cp46_brick_6": {
+      "vertices": 131008,
+      "faces": 98254,
+      "triangles": 196516
+    },
+    "cp46_earth": {
+      "vertices": 2640,
+      "faces": 2638,
+      "triangles": 5276
+    },
+    "cp46_road_bedding": {
+      "vertices": 352,
+      "faces": 350,
+      "triangles": 700
+    },
+    "cp46_trav_2": {
+      "vertices": 704,
+      "faces": 700,
+      "triangles": 1400
+    },
+    "cp46_road_0": {
+      "vertices": 2809,
+      "faces": 2798,
+      "triangles": 4994
+    },
+    "cp46_road_1": {
+      "vertices": 2921,
+      "faces": 2903,
+      "triangles": 5202
+    },
+    "cp46_road_2": {
+      "vertices": 2998,
+      "faces": 2953,
+      "triangles": 5316
+    },
+    "cp46_road_3": {
+      "vertices": 3104,
+      "faces": 3075,
+      "triangles": 5520
+    },
+    "cp46_ground_wings": {
+      "vertices": 952,
+      "faces": 944,
+      "triangles": 1888
+    }
+  }
+}
