@@ -1,0 +1,107 @@
+Blender 4.3.2
+Fra:1 Mem:143.26M (Peak 148.33M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | dol40_brick_0
+Fra:1 Mem:147.32M (Peak 148.33M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | dol40_brick_5
+Fra:1 Mem:151.38M (Peak 152.26M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | dol40_brick_4
+Fra:1 Mem:155.44M (Peak 156.32M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | dol40_brick_1
+Fra:1 Mem:159.54M (Peak 160.43M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | dol40_brick_6
+Fra:1 Mem:163.62M (Peak 164.51M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | dol40_brick_3
+Fra:1 Mem:167.76M (Peak 168.66M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | dol40_brick_2
+Fra:1 Mem:171.82M (Peak 172.70M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | dol40_brick_core
+Fra:1 Mem:171.89M (Peak 172.70M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | dol40_tufa_2
+Fra:1 Mem:171.89M (Peak 172.70M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | dol40_tufa_1
+Fra:1 Mem:171.89M (Peak 172.70M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | dol40_tufa_0
+Fra:1 Mem:171.90M (Peak 172.70M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | dol40_tufa_3
+Fra:1 Mem:171.90M (Peak 172.70M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | dol40_trav_4
+Fra:1 Mem:171.91M (Peak 172.70M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | dol40_trav_1
+Fra:1 Mem:171.92M (Peak 172.70M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | dol40_trav_6
+Fra:1 Mem:171.94M (Peak 172.70M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | dol40_trav_0
+Fra:1 Mem:171.95M (Peak 172.70M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | dol40_trav_5
+Fra:1 Mem:171.97M (Peak 172.70M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | dol40_trav_3
+Fra:1 Mem:172.02M (Peak 172.70M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | dol40_trav_2
+Fra:1 Mem:172.03M (Peak 172.70M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | dol40_road_2
+Fra:1 Mem:172.22M (Peak 172.70M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | dol40_road_3
+Fra:1 Mem:172.41M (Peak 172.70M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | dol40_road_0
+Fra:1 Mem:172.62M (Peak 172.70M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | dol40_road_1
+Fra:1 Mem:172.81M (Peak 172.81M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | dol40_road_bedding
+Fra:1 Mem:172.81M (Peak 172.81M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | dol40_earth
+Fra:1 Mem:172.81M (Peak 172.81M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:169.51M (Peak 172.81M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:169.51M (Peak 172.81M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:169.51M (Peak 172.81M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:169.51M (Peak 172.81M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:169.78M (Peak 172.81M) | Time:00:00.13 | Mem:0.18M, Peak:0.18M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:169.78M (Peak 172.81M) | Time:00:00.13 | Mem:0.18M, Peak:0.18M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:169.78M (Peak 172.81M) | Time:00:00.13 | Mem:0.18M, Peak:0.18M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:169.78M (Peak 172.81M) | Time:00:00.14 | Mem:0.18M, Peak:0.18M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:169.78M (Peak 172.81M) | Time:00:00.14 | Mem:0.18M, Peak:0.18M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:169.78M (Peak 172.81M) | Time:00:00.14 | Mem:0.18M, Peak:0.18M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:169.78M (Peak 172.81M) | Time:00:00.14 | Mem:0.19M, Peak:0.19M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:169.78M (Peak 172.81M) | Time:00:00.14 | Mem:0.19M, Peak:0.19M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:169.78M (Peak 172.81M) | Time:00:00.14 | Mem:0.19M, Peak:0.19M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:169.78M (Peak 172.81M) | Time:00:00.14 | Mem:0.19M, Peak:0.19M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:179.46M (Peak 179.46M) | Time:00:00.18 | Mem:0.19M, Peak:0.19M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:184.28M (Peak 184.28M) | Time:00:00.20 | Mem:0.19M, Peak:0.19M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:184.28M (Peak 184.28M) | Time:00:00.20 | Mem:5.01M, Peak:5.01M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:184.28M (Peak 184.28M) | Time:00:00.20 | Mem:5.01M, Peak:5.01M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:184.28M (Peak 184.28M) | Time:00:00.20 | Mem:24.36M, Peak:24.36M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:184.28M (Peak 184.28M) | Time:00:00.45 | Mem:52.36M, Peak:52.36M | Scene, ViewLayer | Updating Scene BVH | Building BVH 61%
+Fra:1 Mem:184.28M (Peak 184.28M) | Time:00:00.55 | Mem:49.01M, Peak:68.36M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:184.28M (Peak 184.28M) | Time:00:00.55 | Mem:49.01M, Peak:68.36M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:209.22M (Peak 209.22M) | Time:00:00.56 | Mem:49.01M, Peak:68.36M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:209.22M (Peak 209.22M) | Time:00:00.56 | Mem:73.95M, Peak:73.95M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:209.22M (Peak 209.22M) | Time:00:00.56 | Mem:73.95M, Peak:73.95M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:209.22M (Peak 209.22M) | Time:00:00.56 | Mem:73.95M, Peak:73.95M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:209.22M (Peak 209.22M) | Time:00:00.56 | Mem:73.95M, Peak:73.95M | Scene, ViewLayer | Updating Images | Loading sky_nishita
+Fra:1 Mem:210.23M (Peak 210.23M) | Time:00:00.95 | Mem:74.95M, Peak:74.95M | Scene, ViewLayer | Updating Images | Loading walk1-height.png
+Fra:1 Mem:210.25M (Peak 210.25M) | Time:00:00.96 | Mem:74.97M, Peak:74.97M | Scene, ViewLayer | Updating Images | Loading walk1-color.jpg
+Fra:1 Mem:210.34M (Peak 210.34M) | Time:00:00.96 | Mem:75.06M, Peak:75.06M | Scene, ViewLayer | Updating Images | Loading walk0-height.png
+Fra:1 Mem:210.37M (Peak 210.37M) | Time:00:00.96 | Mem:75.08M, Peak:75.08M | Scene, ViewLayer | Updating Images | Loading walk0-color.jpg
+Fra:1 Mem:210.47M (Peak 210.47M) | Time:00:00.96 | Mem:75.18M, Peak:75.18M | Scene, ViewLayer | Updating Images | Loading walk3-height.png
+Fra:1 Mem:210.49M (Peak 210.49M) | Time:00:00.96 | Mem:75.20M, Peak:75.20M | Scene, ViewLayer | Updating Images | Loading walk3-color.jpg
+Fra:1 Mem:210.57M (Peak 210.57M) | Time:00:00.96 | Mem:75.28M, Peak:75.28M | Scene, ViewLayer | Updating Images | Loading walk2-height.png
+Fra:1 Mem:210.59M (Peak 210.59M) | Time:00:00.96 | Mem:75.31M, Peak:75.31M | Scene, ViewLayer | Updating Images | Loading walk2-color.jpg
+Fra:1 Mem:210.68M (Peak 210.68M) | Time:00:00.96 | Mem:75.40M, Peak:75.40M | Scene, ViewLayer | Updating Images | Loading dressed3-height.png
+Fra:1 Mem:210.77M (Peak 210.77M) | Time:00:00.97 | Mem:75.49M, Peak:75.49M | Scene, ViewLayer | Updating Images | Loading dressed3-color.jpg
+Fra:1 Mem:211.14M (Peak 211.14M) | Time:00:00.97 | Mem:75.86M, Peak:75.86M | Scene, ViewLayer | Updating Images | Loading dressed2-height.png
+Fra:1 Mem:211.26M (Peak 211.26M) | Time:00:00.97 | Mem:75.98M, Peak:75.98M | Scene, ViewLayer | Updating Images | Loading dressed2-color.jpg
+Fra:1 Mem:211.75M (Peak 211.75M) | Time:00:00.97 | Mem:76.47M, Peak:76.47M | Scene, ViewLayer | Updating Images | Loading dressed1-height.png
+Fra:1 Mem:211.85M (Peak 211.85M) | Time:00:00.97 | Mem:76.56M, Peak:76.56M | Scene, ViewLayer | Updating Images | Loading dressed1-color.jpg
+Fra:1 Mem:212.23M (Peak 212.23M) | Time:00:00.97 | Mem:76.95M, Peak:76.95M | Scene, ViewLayer | Updating Images | Loading dressed0-height.png
+Fra:1 Mem:212.34M (Peak 212.34M) | Time:00:00.98 | Mem:77.06M, Peak:77.06M | Scene, ViewLayer | Updating Images | Loading dressed0-color.jpg
+Fra:1 Mem:212.80M (Peak 212.80M) | Time:00:00.98 | Mem:77.52M, Peak:77.52M | Scene, ViewLayer | Updating Images | Loading clay2-Displacement.png
+Fra:1 Mem:212.83M (Peak 212.83M) | Time:00:00.98 | Mem:77.54M, Peak:77.54M | Scene, ViewLayer | Updating Images | Loading clay2-Rough.png
+Fra:1 Mem:212.85M (Peak 212.85M) | Time:00:00.98 | Mem:77.57M, Peak:77.57M | Scene, ViewLayer | Updating Images | Loading clay2-Diffuse.png
+Fra:1 Mem:212.94M (Peak 212.94M) | Time:00:00.98 | Mem:77.66M, Peak:77.66M | Scene, ViewLayer | Updating Images | Loading clay3-Displacement.png
+Fra:1 Mem:212.95M (Peak 212.95M) | Time:00:00.98 | Mem:77.67M, Peak:77.67M | Scene, ViewLayer | Updating Images | Loading clay3-Rough.png
+Fra:1 Mem:212.96M (Peak 212.96M) | Time:00:00.98 | Mem:77.68M, Peak:77.68M | Scene, ViewLayer | Updating Images | Loading clay3-Diffuse.png
+Fra:1 Mem:212.99M (Peak 212.99M) | Time:00:00.98 | Mem:77.71M, Peak:77.71M | Scene, ViewLayer | Updating Images | Loading clay1-Displacement.png
+Fra:1 Mem:213.02M (Peak 213.02M) | Time:00:00.98 | Mem:77.74M, Peak:77.74M | Scene, ViewLayer | Updating Images | Loading clay1-Rough.png
+Fra:1 Mem:213.05M (Peak 213.05M) | Time:00:00.98 | Mem:77.77M, Peak:77.77M | Scene, ViewLayer | Updating Images | Loading clay1-Diffuse.png
+Fra:1 Mem:213.18M (Peak 213.18M) | Time:00:00.98 | Mem:77.89M, Peak:77.89M | Scene, ViewLayer | Updating Images | Loading clay4-Displacement.png
+Fra:1 Mem:213.18M (Peak 213.18M) | Time:00:00.98 | Mem:77.90M, Peak:77.90M | Scene, ViewLayer | Updating Images | Loading clay4-Rough.png
+Fra:1 Mem:213.19M (Peak 213.19M) | Time:00:00.98 | Mem:77.91M, Peak:77.91M | Scene, ViewLayer | Updating Images | Loading clay4-Diffuse.png
+Fra:1 Mem:213.22M (Peak 213.22M) | Time:00:00.98 | Mem:77.94M, Peak:77.94M | Scene, ViewLayer | Updating Images | Loading clay0-Displacement.png
+Fra:1 Mem:213.24M (Peak 213.24M) | Time:00:00.99 | Mem:77.96M, Peak:77.96M | Scene, ViewLayer | Updating Images | Loading clay0-Rough.png
+Fra:1 Mem:213.27M (Peak 213.27M) | Time:00:00.99 | Mem:77.98M, Peak:77.98M | Scene, ViewLayer | Updating Images | Loading clay0-Diffuse.png
+Fra:1 Mem:213.35M (Peak 213.35M) | Time:00:00.99 | Mem:78.07M, Peak:78.07M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:213.35M (Peak 213.35M) | Time:00:00.99 | Mem:78.07M, Peak:78.07M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:213.35M (Peak 213.35M) | Time:00:00.99 | Mem:78.15M, Peak:78.15M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:213.35M (Peak 213.35M) | Time:00:00.99 | Mem:78.15M, Peak:78.15M | Scene, ViewLayer | Updating Lights | Importance map
+Fra:1 Mem:277.39M (Peak 565.35M) | Time:00:03.93 | Mem:142.20M, Peak:302.17M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:277.39M (Peak 565.35M) | Time:00:03.93 | Mem:142.20M, Peak:302.17M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:277.39M (Peak 565.35M) | Time:00:03.93 | Mem:142.20M, Peak:302.17M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:277.39M (Peak 565.35M) | Time:00:03.93 | Mem:142.12M, Peak:302.17M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:277.39M (Peak 565.35M) | Time:00:03.93 | Mem:142.20M, Peak:302.17M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:277.39M (Peak 565.35M) | Time:00:03.93 | Mem:142.20M, Peak:302.17M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:277.39M (Peak 565.35M) | Time:00:03.93 | Mem:142.20M, Peak:302.17M | Scene, ViewLayer | Sample 0/24
+Fra:1 Mem:282.08M (Peak 565.35M) | Time:00:05.59 | Remaining:00:38.25 | Mem:146.89M, Peak:302.17M | Scene, ViewLayer | Sample 1/24
+Fra:1 Mem:282.08M (Peak 565.35M) | Time:00:30.49 | Remaining:00:10.93 | Mem:146.89M, Peak:302.17M | Scene, ViewLayer | Sample 17/24
+Fra:1 Mem:286.77M (Peak 565.35M) | Time:00:39.57 | Mem:146.89M, Peak:302.17M | Scene, ViewLayer | Sample 24/24
+Fra:1 Mem:286.77M (Peak 565.35M) | Time:00:39.57 | Mem:146.89M, Peak:302.17M | Scene, ViewLayer | Finished
+Saved: '/workspace/scratch/50e4f3f81e77/rome-experience-work/cp15-work/out/cp41-translated/dol40-translated.png'
+Time: 00:39.87 (Saving: 00:00.28)
+
+CP40 gate passed 101 101
+CP40 completed {'view': 'dol40-translated', 'width': 640, 'height': 480, 'samples': 24, 'denoise': False, 'adaptive': False, 'threads': 1, 'exposure': -0.45, 'sun_energy': 2.8, 'sun_vector': [-0.58, 0.56, -0.6], 'world_strength': 0.24, 'bounces': [5, 3], 'seconds': 39.88650831599989}
+
+Blender quit
