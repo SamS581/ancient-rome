@@ -24,6 +24,7 @@ import cp20_access as access20
 import cp21_finish as finish21
 import cp22_portico as portico22
 import cp27_guides as guide27
+import cp35_guides as guide35
 import cp28_gallery_wrap as wrap28
 import cp31_portico as claud31
 
@@ -64,6 +65,7 @@ P.add_argument("--spectator-view",action="store_true",help="Render additional ne
 P.add_argument("--finished-cavea",action="store_true",help="CP21 source-informed marble panel and circulation finish pilot")
 P.add_argument("--summit-portico",action="store_true",help="CP22 bounded inferred upper colonnade and timber gallery")
 P.add_argument("--export-denoise-guides",action="store_true",help="CP27 export actual linear EXR/PFM beauty, albedo, normal; no image filtering")
+P.add_argument("--export-surface-guides",action="store_true",help="CP35 depth/index-confirmed no-surface guide export; raw preserved")
 P.add_argument("--gallery-wrap-plaster",action="store_true",help="CP28 source-qualified coherent red/ivory gallery finish wrapping actual architecture")
 P.add_argument("--claudianum-portico-pilot",action="store_true")
 P.add_argument("--claudianum-portico-detail",action="store_true")
@@ -96,6 +98,7 @@ assert not args.finished_cavea or args.spectator_access
 assert not args.summit_portico or args.finished_cavea
 assert not args.gallery_wrap_plaster or args.articulated_arcade
 assert not args.export_denoise_guides or (args.render and args.articulated_arcade and not args.denoised_preview)
+assert not args.export_surface_guides or (args.render and args.claudianum_masonry and not args.denoised_preview and not args.export_denoise_guides)
 out=Path(args.out);out.mkdir(parents=True,exist_ok=True)
 assert not args.context or args.variant in ("cp2","cp5")
 assert not args.compare_context or (args.context and args.render)
@@ -884,7 +887,7 @@ scene.view_settings.exposure=args.exposure
 scene.render.image_settings.file_format='PNG'
 scene.render.image_settings.color_mode='RGB'
 preview_slot=None
-guide_links=guide27.configure(scene,out) if args.export_denoise_guides else None
+guide_links=guide27.configure(scene,out) if args.export_denoise_guides else guide35.configure(scene,out) if args.export_surface_guides else None
 if args.denoised_preview:
     scene.view_layers[0].cycles.denoising_store_passes=True
     scene.use_nodes=True
@@ -912,6 +915,9 @@ if args.render:
 (out/"physical-audit.json").write_text(json.dumps(audit,indent=2))
 if args.export_denoise_guides:
     audit["actual_denoise_guide_exports"]=guide27.export_pfm(out,guide_links,scene)
+    (out/"physical-audit.json").write_text(json.dumps(audit,indent=2))
+if args.export_surface_guides:
+    audit["actual_surface_guide_exports"]=guide35.export(out,guide_links,scene)
     (out/"physical-audit.json").write_text(json.dumps(audit,indent=2))
 if args.compare_cp8:
     cp8_replacements={ob.name:ob.data for ob in coll.objects if ob.name in cp8_originals}
