@@ -10,10 +10,10 @@ import cp11_gatti_materials as gm
 from math import sqrt,radians
 p=argparse.ArgumentParser()
 p.add_argument('--out',required=True);p.add_argument('--view',choices=q.CAMERAS,default='dol40-east')
-p.add_argument('--further-source-arcade',action='store_true');p.add_argument('--close-fit-basoli',action='store_true');p.add_argument('--neronian-clay-palette',action='store_true');p.add_argument('--clivus-context',action='store_true');p.add_argument('--continuous-masonry',action='store_true');p.add_argument('--simplified',action='store_true');p.add_argument('--samples',type=int,default=24)
+p.add_argument('--arcade-ground-continuity',action='store_true');p.add_argument('--further-source-arcade',action='store_true');p.add_argument('--close-fit-basoli',action='store_true');p.add_argument('--neronian-clay-palette',action='store_true');p.add_argument('--clivus-context',action='store_true');p.add_argument('--continuous-masonry',action='store_true');p.add_argument('--simplified',action='store_true');p.add_argument('--samples',type=int,default=24)
 p.add_argument('--width',type=int,default=640);p.add_argument('--height',type=int,default=480)
 p.add_argument('--threads',type=int,default=1);p.add_argument('--audit-only',action='store_true')
-a=p.parse_args(sys.argv[sys.argv.index('--')+1:]);assert not a.neronian_clay_palette or (a.continuous_masonry and a.clivus_context);assert not a.close_fit_basoli or (a.neronian_clay_palette and a.clivus_context);assert not a.further_source_arcade or a.close_fit_basoli;out=Path(a.out);out.mkdir(parents=True,exist_ok=True)
+a=p.parse_args(sys.argv[sys.argv.index('--')+1:]);assert not a.neronian_clay_palette or (a.continuous_masonry and a.clivus_context);assert not a.close_fit_basoli or (a.neronian_clay_palette and a.clivus_context);assert not a.further_source_arcade or a.close_fit_basoli;assert not a.arcade_ground_continuity or a.further_source_arcade;out=Path(a.out);out.mkdir(parents=True,exist_ok=True)
 bpy.ops.object.select_all(action='SELECT');bpy.ops.object.delete(use_global=False)
 if a.continuous_masonry:
  assert not a.simplified
@@ -42,6 +42,13 @@ if a.continuous_masonry:
     expected_all={**expected_cp45['untouched_29_exact_source_meshes'],**expected_cp45['new_4_road']}
     assert {k:clivus.exact_mesh_sha(v) for k,v in meshes.items()}==expected_all
     meshes,audit=farther.build(meshes,audit)
+    if a.arcade_ground_continuity:
+     import cp46_ground_wings as wings
+     old_all={k:clivus.exact_mesh_sha(v) for k,v in meshes.items()}
+     m,info=wings.build(meshes['earth'],meshes['cp46_earth'])
+     meshes['cp46_ground_wings']=m
+     assert {k:clivus.exact_mesh_sha(meshes[k]) for k in old_all}==old_all
+     info['all_previous_meshes_exact_sha256']=old_all;audit['cp46_ground_wings']=info
 else:
  assert not a.clivus_context
  meshes,audit=q.build(not a.simplified)
@@ -55,6 +62,7 @@ def grain(name,low,high,s=.045,rough=.82):
  fine=n.new('ShaderNodeTexNoise');fine.inputs['Scale'].default_value=85;fine.inputs['Detail'].default_value=2.5;l.new(v,fine.inputs['Vector'])
  b=n.new('ShaderNodeBump');b.inputs['Distance'].default_value=s;b.inputs['Strength'].default_value=.28;l.new(fine.outputs['Fac'],b.inputs['Height']);l.new(b.outputs[0],p.inputs['Normal']);return mat
 def mat(name):
+ if name=='cp46_ground_wings':return mat('earth')
  if name.startswith('cp46_'):return mat(name[len('cp46_'):])
  if name.startswith('cp42_'):return mat(name[len('cp42_'):])
  if a.continuous_masonry and name.startswith('brick_'):
@@ -183,6 +191,10 @@ if a.further_source_arcade:
  for x,y,z,u,st in farther.seam_probes():
   h,l=ray((x,y,z+1.65),(0,0,-1),2.4);err=abs(l[2]-z) if l else 100.
   check('cp46_seam_support',bool(h and h.startswith(('dol40_road','dol40_cp46_road')) and err<=.035),u=u,s=st,actual=h,modeled_error_m=err)
+if a.arcade_ground_continuity:
+ for x,y,z,expected in wings.probes():
+  h,l=ray((x,y,z+1.6),(0,0,-1),2.4);err=abs(l[2]-z) if l else 100.
+  check('cp46_ground_wing_contact',bool(h==expected and err<=.035),x=x,y=y,actual=h,expected=expected,modeled_error_m=err)
 audit['physical_checks']=checks;audit['passed']=sum(t['pass_'] for t in checks);audit['total']=len(checks);audit['camera_views']=q.CAMERAS
 (out/'physical-audit.json').write_text(json.dumps(audit,indent=2))
 fail=[t for t in checks if not t['pass_']]
