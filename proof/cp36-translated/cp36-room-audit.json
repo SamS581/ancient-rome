@@ -1,0 +1,610 @@
+[
+  {
+    "label": "back_0_0",
+    "origin": [
+      63.81697211900001,
+      -316.54892143200004,
+      12.92
+    ],
+    "end": [
+      66.8293552865,
+      -313.99391702,
+      12.92
+    ],
+    "expect": "claud31_room_wall",
+    "source_relative_target_m": 6.3100000000000005,
+    "actual_local_m": 6.309993194687431,
+    "error_m": 6.805312569468924e-06,
+    "object": "claud31_room_wall",
+    "pass_": true
+  },
+  {
+    "label": "vault_0_0",
+    "origin": [
+      63.96949784899999,
+      -316.41955412000004,
+      14.57
+    ],
+    "end": [
+      63.96949784899999,
+      -316.41955412000004,
+      18.634
+    ],
+    "expect": "claud31_room_vault",
+    "source_relative_target_m": 6.784,
+    "actual_local_m": 6.776668243408203,
+    "error_m": 0.007331756591796967,
+    "object": "claud31_room_vault",
+    "pass_": true
+  },
+  {
+    "label": "back_0_1",
+    "origin": [
+      66.81656885990668,
+      -320.0854846916,
+      12.92
+    ],
+    "end": [
+      69.82895202740667,
+      -317.5304802796,
+      12.92
+    ],
+    "expect": "claud31_room_wall",
+    "source_relative_target_m": 6.3100000000000005,
+    "actual_local_m": 6.309994427226111,
+    "error_m": 5.572773889461757e-06,
+    "object": "claud31_room_wall",
+    "pass_": true
+  },
+  {
+    "label": "vault_0_1",
+    "origin": [
+      66.96909458990666,
+      -319.9561173796,
+      14.57
+    ],
+    "end": [
+      66.96909458990666,
+      -319.9561173796,
+      18.634
+    ],
+    "expect": "claud31_room_vault",
+    "source_relative_target_m": 6.784,
+    "actual_local_m": 6.776668243408203,
+    "error_m": 0.007331756591796967,
+    "object": "claud31_room_vault",
+    "pass_": true
+  },
+  {
+    "label": "back_0_2",
+    "origin": [
+      69.81616560081335,
+      -323.6220479512,
+      12.92
+    ],
+    "end": [
+      72.82854876831334,
+      -321.0670435392,
+      12.92
+    ],
+    "expect": "claud31_room_wall",
+    "source_relative_target_m": 6.3100000000000005,
+    "actual_local_m": 6.310001478159645,
+    "error_m": 1.478159644463517e-06,
+    "object": "claud31_room_wall",
+    "pass_": true
+  },
+  {
+    "label": "vault_0_2",
+    "origin": [
+      69.96869133081333,
+      -323.4926806392,
+      14.57
+    ],
+    "end": [
+      69.96869133081333,
+      -323.4926806392,
+      18.634
+    ],
+    "expect": "claud31_room_vault",
+    "source_relative_target_m": 6.784,
+    "actual_local_m": 6.776668243408203,
+    "error_m": 0.007331756591796967,
+    "object": "claud31_room_vault",
+    "pass_": true
+  },
+  {
+    "label": "back_0_3",
+    "origin": [
+      72.81576234172002,
+      -327.1586112108,
+      12.92
+    ],
+    "end": [
+      75.82814550922001,
+      -324.6036067988,
+      12.92
+    ],
+    "expect": "claud31_room_wall",
+    "source_relative_target_m": 6.3100000000000005,
+    "actual_local_m": 6.310002710698326,
+    "error_m": 2.7106983253588623e-06,
+    "object": "claud31_room_wall",
+    "pass_": true
+  },
+  {
+    "label": "vault_0_3",
+    "origin": [
+      72.96828807172,
+      -327.0292438988,
+      14.57
+    ],
+    "end": [
+      72.96828807172,
+      -327.0292438988,
+      18.634
+    ],
+    "expect": "claud31_room_vault",
+    "source_relative_target_m": 6.784,
+    "actual_local_m": 6.776668243408203,
+    "error_m": 0.007331756591796967,
+    "object": "claud31_room_vault",
+    "pass_": true
+  },
+  {
+    "label": "back_0_4",
+    "origin": [
+      75.81535908262668,
+      -330.6951744704,
+      12.92
+    ],
+    "end": [
+      78.82774225012668,
+      -328.1401700584,
+      12.92
+    ],
+    "expect": "claud31_room_wall",
+    "source_relative_target_m": 6.3100000000000005,
+    "actual_local_m": 6.310003943237006,
+    "error_m": 3.943237005366029e-06,
+    "object": "claud31_room_wall",
+    "pass_": true
+  },
+  {
+    "label": "vault_0_4",
+    "origin": [
+      75.96788481262666,
+      -330.5658071584,
+      14.57
+    ],
+    "end": [
+      75.96788481262666,
+      -330.5658071584,
+      18.634
+    ],
+    "expect": "claud31_room_vault",
+    "source_relative_target_m": 6.784,
+    "actual_local_m": 6.776668243408203,
+    "error_m": 0.007331756591796967,
+    "object": "claud31_room_vault",
+    "pass_": true
+  },
+  {
+    "label": "partition_0_1",
+    "origin": [
+      65.85779794145333,
+      -316.4815044833,
+      12.97
+    ],
+    "end": [
+      67.21615471745334,
+      -318.0830246483,
+      12.97
+    ],
+    "expect": "claud31_room_wall",
+    "source_relative_target_m": 1.776,
+    "actual_local_m": 1.7759970006807055,
+    "error_m": 2.9993192944832714e-06,
+    "object": "claud31_room_wall",
+    "pass_": true
+  },
+  {
+    "label": "partition_0_2",
+    "origin": [
+      68.85739468236,
+      -320.01806774290003,
+      12.97
+    ],
+    "end": [
+      70.21575145836,
+      -321.61958790790004,
+      12.97
+    ],
+    "expect": "claud31_room_wall",
+    "source_relative_target_m": 6.413333333333333,
+    "actual_local_m": 6.413327150330363,
+    "error_m": 6.18300297006158e-06,
+    "object": "claud31_room_wall",
+    "pass_": true
+  },
+  {
+    "label": "partition_0_3",
+    "origin": [
+      71.85699142326666,
+      -323.5546310025,
+      12.97
+    ],
+    "end": [
+      73.21534819926667,
+      -325.1561511675,
+      12.97
+    ],
+    "expect": "claud31_room_wall",
+    "source_relative_target_m": 11.050666666666666,
+    "actual_local_m": 11.050662234951336,
+    "error_m": 4.431715330710517e-06,
+    "object": "claud31_room_wall",
+    "pass_": true
+  },
+  {
+    "label": "partition_0_4",
+    "origin": [
+      74.85658816417333,
+      -327.09119426210003,
+      12.97
+    ],
+    "end": [
+      76.21494494017332,
+      -328.6927144271,
+      12.97
+    ],
+    "expect": "claud31_room_wall",
+    "source_relative_target_m": 15.688,
+    "actual_local_m": 15.687992384600994,
+    "error_m": 7.61539900651087e-06,
+    "object": "claud31_room_wall",
+    "pass_": true
+  },
+  {
+    "label": "back_1_0",
+    "origin": [
+      63.81697211900001,
+      -316.54892143200004,
+      20.024
+    ],
+    "end": [
+      66.8293552865,
+      -313.99391702,
+      20.024
+    ],
+    "expect": "claud31_room_wall",
+    "source_relative_target_m": 6.3100000000000005,
+    "actual_local_m": 6.309993194687431,
+    "error_m": 6.805312569468924e-06,
+    "object": "claud31_room_wall",
+    "pass_": true
+  },
+  {
+    "label": "vault_1_0",
+    "origin": [
+      63.96949784899999,
+      -316.41955412000004,
+      21.674
+    ],
+    "end": [
+      63.96949784899999,
+      -316.41955412000004,
+      25.738
+    ],
+    "expect": "claud31_room_vault",
+    "source_relative_target_m": 13.888,
+    "actual_local_m": 13.880668334960937,
+    "error_m": 0.007331665039062685,
+    "object": "claud31_room_vault",
+    "pass_": true
+  },
+  {
+    "label": "back_1_1",
+    "origin": [
+      66.81656885990668,
+      -320.0854846916,
+      20.024
+    ],
+    "end": [
+      69.82895202740667,
+      -317.5304802796,
+      20.024
+    ],
+    "expect": "claud31_room_wall",
+    "source_relative_target_m": 6.3100000000000005,
+    "actual_local_m": 6.309994427226111,
+    "error_m": 5.572773889461757e-06,
+    "object": "claud31_room_wall",
+    "pass_": true
+  },
+  {
+    "label": "vault_1_1",
+    "origin": [
+      66.96909458990666,
+      -319.9561173796,
+      21.674
+    ],
+    "end": [
+      66.96909458990666,
+      -319.9561173796,
+      25.738
+    ],
+    "expect": "claud31_room_vault",
+    "source_relative_target_m": 13.888,
+    "actual_local_m": 13.880668334960937,
+    "error_m": 0.007331665039062685,
+    "object": "claud31_room_vault",
+    "pass_": true
+  },
+  {
+    "label": "back_1_2",
+    "origin": [
+      69.81616560081335,
+      -323.6220479512,
+      20.024
+    ],
+    "end": [
+      72.82854876831334,
+      -321.0670435392,
+      20.024
+    ],
+    "expect": "claud31_room_wall",
+    "source_relative_target_m": 6.3100000000000005,
+    "actual_local_m": 6.310001478159645,
+    "error_m": 1.478159644463517e-06,
+    "object": "claud31_room_wall",
+    "pass_": true
+  },
+  {
+    "label": "vault_1_2",
+    "origin": [
+      69.96869133081333,
+      -323.4926806392,
+      21.674
+    ],
+    "end": [
+      69.96869133081333,
+      -323.4926806392,
+      25.738
+    ],
+    "expect": "claud31_room_vault",
+    "source_relative_target_m": 13.888,
+    "actual_local_m": 13.880668334960937,
+    "error_m": 0.007331665039062685,
+    "object": "claud31_room_vault",
+    "pass_": true
+  },
+  {
+    "label": "back_1_3",
+    "origin": [
+      72.81576234172002,
+      -327.1586112108,
+      20.024
+    ],
+    "end": [
+      75.82814550922001,
+      -324.6036067988,
+      20.024
+    ],
+    "expect": "claud31_room_wall",
+    "source_relative_target_m": 6.3100000000000005,
+    "actual_local_m": 6.310002710698326,
+    "error_m": 2.7106983253588623e-06,
+    "object": "claud31_room_wall",
+    "pass_": true
+  },
+  {
+    "label": "vault_1_3",
+    "origin": [
+      72.96828807172,
+      -327.0292438988,
+      21.674
+    ],
+    "end": [
+      72.96828807172,
+      -327.0292438988,
+      25.738
+    ],
+    "expect": "claud31_room_vault",
+    "source_relative_target_m": 13.888,
+    "actual_local_m": 13.880668334960937,
+    "error_m": 0.007331665039062685,
+    "object": "claud31_room_vault",
+    "pass_": true
+  },
+  {
+    "label": "back_1_4",
+    "origin": [
+      75.81535908262668,
+      -330.6951744704,
+      20.024
+    ],
+    "end": [
+      78.82774225012668,
+      -328.1401700584,
+      20.024
+    ],
+    "expect": "claud31_room_wall",
+    "source_relative_target_m": 6.3100000000000005,
+    "actual_local_m": 6.310003943237006,
+    "error_m": 3.943237005366029e-06,
+    "object": "claud31_room_wall",
+    "pass_": true
+  },
+  {
+    "label": "vault_1_4",
+    "origin": [
+      75.96788481262666,
+      -330.5658071584,
+      21.674
+    ],
+    "end": [
+      75.96788481262666,
+      -330.5658071584,
+      25.738
+    ],
+    "expect": "claud31_room_vault",
+    "source_relative_target_m": 13.888,
+    "actual_local_m": 13.880668334960937,
+    "error_m": 0.007331665039062685,
+    "object": "claud31_room_vault",
+    "pass_": true
+  },
+  {
+    "label": "partition_1_1",
+    "origin": [
+      65.85779794145333,
+      -316.4815044833,
+      20.073999999999998
+    ],
+    "end": [
+      67.21615471745334,
+      -318.0830246483,
+      20.073999999999998
+    ],
+    "expect": "claud31_room_wall",
+    "source_relative_target_m": 1.776,
+    "actual_local_m": 1.7759970006807055,
+    "error_m": 2.9993192944832714e-06,
+    "object": "claud31_room_wall",
+    "pass_": true
+  },
+  {
+    "label": "upper_pass_1",
+    "origin": [
+      64.02748918145332,
+      -318.0339122273,
+      20.073999999999998
+    ],
+    "end": [
+      65.38584595745333,
+      -319.6354323923,
+      20.073999999999998
+    ],
+    "expect": null,
+    "source_relative_target_m": null,
+    "actual_local_m": null,
+    "error_m": null,
+    "object": null,
+    "pass_": true
+  },
+  {
+    "label": "partition_1_2",
+    "origin": [
+      68.85739468236,
+      -320.01806774290003,
+      20.073999999999998
+    ],
+    "end": [
+      70.21575145836,
+      -321.61958790790004,
+      20.073999999999998
+    ],
+    "expect": "claud31_room_wall",
+    "source_relative_target_m": 6.413333333333333,
+    "actual_local_m": 6.413327150330363,
+    "error_m": 6.18300297006158e-06,
+    "object": "claud31_room_wall",
+    "pass_": true
+  },
+  {
+    "label": "upper_pass_2",
+    "origin": [
+      67.02708592235999,
+      -321.5704754869,
+      20.073999999999998
+    ],
+    "end": [
+      68.38544269836,
+      -323.17199565190003,
+      20.073999999999998
+    ],
+    "expect": null,
+    "source_relative_target_m": null,
+    "actual_local_m": null,
+    "error_m": null,
+    "object": null,
+    "pass_": true
+  },
+  {
+    "label": "partition_1_3",
+    "origin": [
+      71.85699142326666,
+      -323.5546310025,
+      20.073999999999998
+    ],
+    "end": [
+      73.21534819926667,
+      -325.1561511675,
+      20.073999999999998
+    ],
+    "expect": "claud31_room_wall",
+    "source_relative_target_m": 11.050666666666666,
+    "actual_local_m": 11.050662234951336,
+    "error_m": 4.431715330710517e-06,
+    "object": "claud31_room_wall",
+    "pass_": true
+  },
+  {
+    "label": "upper_pass_3",
+    "origin": [
+      70.02668266326666,
+      -325.1070387465,
+      20.073999999999998
+    ],
+    "end": [
+      71.38503943926666,
+      -326.7085589115,
+      20.073999999999998
+    ],
+    "expect": null,
+    "source_relative_target_m": null,
+    "actual_local_m": null,
+    "error_m": null,
+    "object": null,
+    "pass_": true
+  },
+  {
+    "label": "partition_1_4",
+    "origin": [
+      74.85658816417333,
+      -327.09119426210003,
+      20.073999999999998
+    ],
+    "end": [
+      76.21494494017332,
+      -328.6927144271,
+      20.073999999999998
+    ],
+    "expect": "claud31_room_wall",
+    "source_relative_target_m": 15.688,
+    "actual_local_m": 15.687992384600994,
+    "error_m": 7.61539900651087e-06,
+    "object": "claud31_room_wall",
+    "pass_": true
+  },
+  {
+    "label": "upper_pass_4",
+    "origin": [
+      73.02627940417332,
+      -328.6436020061,
+      20.073999999999998
+    ],
+    "end": [
+      74.38463618017332,
+      -330.2451221711,
+      20.073999999999998
+    ],
+    "expect": null,
+    "source_relative_target_m": null,
+    "actual_local_m": null,
+    "error_m": null,
+    "object": null,
+    "pass_": true
+  }
+]
