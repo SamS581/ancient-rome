@@ -1,0 +1,86 @@
+{
+  "raw_before_sha256": "72fb5d60c3355a3be98c8217fdeee6a623e7366f15ecc400044b0ea0474c8df7",
+  "raw_after_sha256": "3f0f4fef74b3237c53bec98abf885e84ec2bcebacc93e8cf26f857ea2e42f20e",
+  "whole_abs_rgb_difference_mean_255": 0.077900390625,
+  "fixed_spandrel_rectangle_abs_rgb_difference_mean_255": 1.4371823340735257,
+  "not_photographic_error": true,
+  "fixed_wide_projection": {
+    "camera": {
+      "position": [
+        1.45,
+        -14.5,
+        1.65
+      ],
+      "target": [
+        0,
+        0,
+        5.95
+      ],
+      "fov": 82
+    },
+    "capital_60mm_projected_px": 1.4011007726972333,
+    "source_extent_corner_px": [
+      [
+        297.6741052978024,
+        199.0997249546247
+      ],
+      [
+        336.1424031867134,
+        186.27090034519583
+      ]
+    ]
+  },
+  "existing_translated_projection": {
+    "camera": {
+      "position": [
+        -0.55,
+        -14.5,
+        1.65
+      ],
+      "target": [
+        0,
+        0,
+        5.95
+      ],
+      "fov": 82
+    },
+    "capital_60mm_projected_px": 1.4060557727933067,
+    "source_extent_corner_px": [
+      [
+        301.66270906978156,
+        197.81286082567522
+      ],
+      [
+        340.4497237796993,
+        187.10675192535788
+      ]
+    ]
+  },
+  "proposed_optional_detail_analytic_not_rendered": {
+    "camera": {
+      "position": [
+        0,
+        -7.5,
+        1.65
+      ],
+      "target": [
+        0,
+        0,
+        6.6
+      ],
+      "fov": 32
+    },
+    "capital_60mm_projected_px": 5.75045716404415,
+    "source_extent_corner_px": [
+      [
+        218.3626460402169,
+        72.81840772723092
+      ],
+      [
+        418.5158717069466,
+        26.023025171202022
+      ]
+    ]
+  },
+  "visual_judgment": "New continuous horizontal stone joints and outer radial wedge outline visibly stronger; text not legible wide; still schematic stone, noisy, sparse surrounding context."
+}
