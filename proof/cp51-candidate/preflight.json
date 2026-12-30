@@ -1,0 +1,142 @@
+[
+  {
+    "counts": {
+      "trunk": 1,
+      "root": 7,
+      "primary": 12,
+      "secondary": 60,
+      "terminal": 300,
+      "shoot": 3000,
+      "leaf": 36000
+    },
+    "geometry_bounds_m": [
+      [
+        -2.6212991269706487,
+        -2.284522385858694,
+        -0.16996771879399877
+      ],
+      [
+        2.6789779202927924,
+        2.3966876011552034,
+        5.431512859322286
+      ]
+    ],
+    "leaf_bounds_m": [
+      [
+        -2.6212991269706487,
+        -2.284522385858694,
+        1.7916467978180433
+      ],
+      [
+        2.6789779202927924,
+        2.3966876011552034,
+        5.431512859322286
+      ]
+    ],
+    "root_extent_m": 0.6858702577737558,
+    "leaf_length_range_m": [
+      0.03200147217735531,
+      0.06899987865352424
+    ],
+    "leaf_width_range_m": [
+      0.012000524447112582,
+      0.025999129618220634
+    ],
+    "approx_unoccluded_leaf_area_m2": 23.129271945676432,
+    "wood_vertices": 35724,
+    "leaf_vertices": 252000,
+    "wood_faces": 21540,
+    "leaf_triangles": 216000,
+    "all_individual_leaves_attached_to_physical_shoot": true,
+    "max_parametric_attachment_residual_m": 4.861113751925218e-16,
+    "exact_historical_tree_position_claim": false,
+    "staging_xy_m": [
+      -9.6,
+      1.8
+    ],
+    "nominal_height_m": 5.9,
+    "seed": 51051,
+    "world_bounds_xy": [
+      [
+        -12.22129912697065,
+        -0.4845223858586938
+      ],
+      [
+        -6.921022079707207,
+        4.196687601155204
+      ]
+    ],
+    "trunk_to_modeled_road_center_m": 9.6,
+    "min_horizontal_canopy_to_modeled_road_center_m": 6.921022079707207
+  },
+  {
+    "counts": {
+      "trunk": 1,
+      "root": 7,
+      "primary": 12,
+      "secondary": 60,
+      "terminal": 300,
+      "shoot": 3000,
+      "leaf": 36000
+    },
+    "geometry_bounds_m": [
+      [
+        -2.9199067996690387,
+        -2.48761554747892,
+        -0.19589499793206636
+      ],
+      [
+        3.0346651979316053,
+        3.0279784415975177,
+        6.364738378601115
+      ]
+    ],
+    "leaf_bounds_m": [
+      [
+        -2.9199067996690387,
+        -2.48761554747892,
+        1.9381769198398355
+      ],
+      [
+        3.0346651979316053,
+        3.0279784415975177,
+        6.364738378601115
+      ]
+    ],
+    "root_extent_m": 0.7948031815171251,
+    "leaf_length_range_m": [
+      0.03200126472337719,
+      0.06899920521658653
+    ],
+    "leaf_width_range_m": [
+      0.012000672987238958,
+      0.025999690065940904
+    ],
+    "approx_unoccluded_leaf_area_m2": 23.116679382287703,
+    "wood_vertices": 35724,
+    "leaf_vertices": 252000,
+    "wood_faces": 21540,
+    "leaf_triangles": 216000,
+    "all_individual_leaves_attached_to_physical_shoot": true,
+    "max_parametric_attachment_residual_m": 4.81741954385381e-16,
+    "exact_historical_tree_position_claim": false,
+    "staging_xy_m": [
+      -10.9,
+      21.4
+    ],
+    "nominal_height_m": 6.8,
+    "seed": 51052,
+    "world_bounds_xy": [
+      [
+        -13.819906799669038,
+        18.912384452521078
+      ],
+      [
+        -7.865334802068395,
+        24.427978441597517
+      ]
+    ],
+    "trunk_to_modeled_road_center_m": 8.047137836469213,
+    "min_horizontal_canopy_to_modeled_road_center_m": 5.0124726385376075
+  }
+]
