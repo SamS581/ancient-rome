@@ -12,7 +12,7 @@ DETAIL_VIEW='dol47-inscription-detail'
 DETAIL_CAMERA=dict(position=(0,-7.5,1.65),target=(0,0,6.6),fov=32)
 p=argparse.ArgumentParser()
 p.add_argument('--out',required=True);p.add_argument('--view',choices=(*q.CAMERAS,DETAIL_VIEW),default='dol40-east')
-p.add_argument('--source-east-gate-face',action='store_true');p.add_argument('--arcade-ground-continuity',action='store_true');p.add_argument('--further-source-arcade',action='store_true');p.add_argument('--close-fit-basoli',action='store_true');p.add_argument('--neronian-clay-palette',action='store_true');p.add_argument('--clivus-context',action='store_true');p.add_argument('--continuous-masonry',action='store_true');p.add_argument('--simplified',action='store_true');p.add_argument('--samples',type=int,default=24)
+p.add_argument('--oak-landscape',action='store_true');p.add_argument('--source-east-gate-face',action='store_true');p.add_argument('--arcade-ground-continuity',action='store_true');p.add_argument('--further-source-arcade',action='store_true');p.add_argument('--close-fit-basoli',action='store_true');p.add_argument('--neronian-clay-palette',action='store_true');p.add_argument('--clivus-context',action='store_true');p.add_argument('--continuous-masonry',action='store_true');p.add_argument('--simplified',action='store_true');p.add_argument('--samples',type=int,default=24)
 p.add_argument('--width',type=int,default=640);p.add_argument('--height',type=int,default=480)
 p.add_argument('--threads',type=int,default=1);p.add_argument('--audit-only',action='store_true')
 a=p.parse_args(sys.argv[sys.argv.index('--')+1:]);assert not a.neronian_clay_palette or (a.continuous_masonry and a.clivus_context);assert not a.close_fit_basoli or (a.neronian_clay_palette and a.clivus_context);assert not a.further_source_arcade or a.close_fit_basoli;assert not a.arcade_ground_continuity or a.further_source_arcade;assert not a.source_east_gate_face or a.arcade_ground_continuity;out=Path(a.out);out.mkdir(parents=True,exist_ok=True)
@@ -95,6 +95,11 @@ scene=bpy.context.scene;deps=bpy.context.evaluated_depsgraph_get()
 def ray(o,d,dist):
  hit,loc,n,idx,ob,m=scene.ray_cast(deps,Vector(o),Vector(d),distance=dist)
  return (ob.name,list(loc)) if hit else (None,None)
+if a.oak_landscape:
+ assert a.source_east_gate_face and a.arcade_ground_continuity and a.further_source_arcade
+ import cp51_blender as trees
+ audit['cp51_trees']=trees.add(scene,ray)
+ bpy.context.view_layer.update();deps=bpy.context.evaluated_depsgraph_get()
 checks=[]
 def check(k,ok,**kw):checks.append(dict(kind=k,pass_=bool(ok),**kw))
 # Gate opening at multiple shoulder/body heights across width and passage.
@@ -221,6 +226,20 @@ if a.source_east_gate_face:
   h,l=ray((x,-1.50,z),(0,1,0),.50)
   err=abs(l[1]-expected) if l else 100.
   check('cp47_spandrel_actual_surface',h=='dol40_'+k and err<=.001,x=x,z=z,actual=h,modeled_error_m=err)
+if a.oak_landscape:
+ for tree in audit['cp51_trees']:
+  i=tree['index'];x,y=tree['base_xy_m'];z=tree['ground_z_m']
+  for ht in (.12,.60,1.20):
+   for dx,dy in ((-1,0),(1,0),(0,-1),(0,1)):
+    h,l=ray((x+.5*dx,y+.5*dy,z+ht),(-dx,-dy,0),.68)
+    check('cp51_actual_trunk_contact',h==f'dol40_cp51_{i}_wood',tree=i,height=ht,direction=[dx,dy],actual=h,hit=l)
+ # Walkable strip clearance along the existing virtual path, no historical route claim.
+ for yy in (-10,-4,4,12,20,30):
+  x=clivus.center(yy);z=clivus.grade(yy)
+  for ht in (.5,1.65,2.1):
+   for dx in (-1,1):
+    h,l=ray((x,yy,z+ht),(dx,0,0),1.40)
+    check('cp51_walk_strip_clearance',h is None,s=yy,height=ht,direction=dx,actual=h)
 audit['physical_checks']=checks;audit['passed']=sum(t['pass_'] for t in checks);audit['total']=len(checks);audit['camera_views']=q.CAMERAS
 (out/'physical-audit.json').write_text(json.dumps(audit,indent=2))
 fail=[t for t in checks if not t['pass_']]
