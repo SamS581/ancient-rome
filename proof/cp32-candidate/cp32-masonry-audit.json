@@ -1,0 +1,142 @@
+[
+  {
+    "bay": 0,
+    "label": "flat_lintel",
+    "expected_prefix": "claud31_rough_",
+    "object": "claud31_rough_4",
+    "pass_": true
+  },
+  {
+    "bay": 0,
+    "label": "brick_panel_left",
+    "expected_prefix": "claud31_brick",
+    "object": "claud31_brick_relief_1",
+    "pass_": true
+  },
+  {
+    "bay": 0,
+    "label": "brick_panel_right",
+    "expected_prefix": "claud31_brick",
+    "object": "claud31_brick_relief_3",
+    "pass_": true
+  },
+  {
+    "bay": 0,
+    "label": "upper_keystone",
+    "expected_prefix": "claud31_smooth",
+    "object": "claud31_smooth",
+    "pass_": true
+  },
+  {
+    "bay": 1,
+    "label": "flat_lintel",
+    "expected_prefix": "claud31_rough_",
+    "object": "claud31_rough_4",
+    "pass_": true
+  },
+  {
+    "bay": 1,
+    "label": "brick_panel_left",
+    "expected_prefix": "claud31_brick",
+    "object": "claud31_brick_relief_0",
+    "pass_": true
+  },
+  {
+    "bay": 1,
+    "label": "brick_panel_right",
+    "expected_prefix": "claud31_brick",
+    "object": "claud31_brick_relief_0",
+    "pass_": true
+  },
+  {
+    "bay": 1,
+    "label": "upper_keystone",
+    "expected_prefix": "claud31_smooth",
+    "object": "claud31_smooth",
+    "pass_": true
+  },
+  {
+    "bay": 2,
+    "label": "flat_lintel",
+    "expected_prefix": "claud31_rough_",
+    "object": "claud31_rough_4",
+    "pass_": true
+  },
+  {
+    "bay": 2,
+    "label": "brick_panel_left",
+    "expected_prefix": "claud31_brick",
+    "object": "claud31_brick_relief_1",
+    "pass_": true
+  },
+  {
+    "bay": 2,
+    "label": "brick_panel_right",
+    "expected_prefix": "claud31_brick",
+    "object": "claud31_brick_relief_1",
+    "pass_": true
+  },
+  {
+    "bay": 2,
+    "label": "upper_keystone",
+    "expected_prefix": "claud31_smooth",
+    "object": "claud31_smooth",
+    "pass_": true
+  },
+  {
+    "bay": 3,
+    "label": "flat_lintel",
+    "expected_prefix": "claud31_rough_",
+    "object": "claud31_rough_4",
+    "pass_": true
+  },
+  {
+    "bay": 3,
+    "label": "brick_panel_left",
+    "expected_prefix": "claud31_brick",
+    "object": "claud31_brick_relief_0",
+    "pass_": true
+  },
+  {
+    "bay": 3,
+    "label": "brick_panel_right",
+    "expected_prefix": "claud31_brick",
+    "object": "claud31_brick_relief_1",
+    "pass_": true
+  },
+  {
+    "bay": 3,
+    "label": "upper_keystone",
+    "expected_prefix": "claud31_smooth",
+    "object": "claud31_smooth",
+    "pass_": true
+  },
+  {
+    "bay": 4,
+    "label": "flat_lintel",
+    "expected_prefix": "claud31_rough_",
+    "object": "claud31_rough_4",
+    "pass_": true
+  },
+  {
+    "bay": 4,
+    "label": "brick_panel_left",
+    "expected_prefix": "claud31_brick",
+    "object": "claud31_brick_relief_3",
+    "pass_": true
+  },
+  {
+    "bay": 4,
+    "label": "brick_panel_right",
+    "expected_prefix": "claud31_brick",
+    "object": "claud31_brick_relief_0",
+    "pass_": true
+  },
+  {
+    "bay": 4,
+    "label": "upper_keystone",
+    "expected_prefix": "claud31_smooth",
+    "object": "claud31_smooth",
+    "pass_": true
+  }
+]
