@@ -8,7 +8,8 @@ sys.path.insert(0,str(Path(__file__).resolve().parent))
 from cp54_pacis import *
 from cp59_transverse_front import CAM59
 from cp60_axial_shrine import CAM60
-ALL_CAMERAS={**CAMERAS,**CAM59,**CAM60}
+CAM61_WING={'rear-wing-eye': ((37.0, 29.5, 1.65), (64.0, 22.4, 6.2)), 'rear-wing-translated': ((39.0, 29.5, 1.65), (66.0, 22.4, 6.2))}
+ALL_CAMERAS={**CAMERAS,**CAM59,**CAM60,**CAM61_WING}
 P=argparse.ArgumentParser()
 P.add_argument('--view',choices=ALL_CAMERAS,default='garden-primary')
 P.add_argument('--out',type=Path,required=True)
@@ -381,7 +382,8 @@ sun=bpy.data.lights.new('Illustrative sun','SUN');sun.energy=2.6;sun.angle=.025
 ob=bpy.data.objects.new('Illustrative sun',sun);scene.collection.objects.link(ob)
 a=math.radians(62);e=math.radians(38);ob.rotation_euler=Vector((-math.cos(e)*math.cos(a),-math.cos(e)*math.sin(a),-math.sin(e))).to_track_quat('-Z','Y').to_euler()
 loc,target=ALL_CAMERAS[args.view]
-c=bpy.data.cameras.new(args.view);c.lens=28;c.clip_end=200
+lens=26 if args.view in CAM61_WING else 28
+c=bpy.data.cameras.new(args.view);c.lens=lens;c.clip_end=200
 co=bpy.data.objects.new(args.view,c);scene.collection.objects.link(co);co.location=loc;co.rotation_euler=(Vector(target)-Vector(loc)).to_track_quat('-Z','Y').to_euler();scene.camera=co
 scene.render.engine='CYCLES';scene.cycles.device='CPU';scene.render.threads_mode='FIXED';scene.render.threads=1
 scene.cycles.samples=args.samples;scene.cycles.use_adaptive_sampling=False;scene.cycles.use_denoising=False;scene.cycles.max_bounces=5;scene.cycles.diffuse_bounces=3;scene.cycles.glossy_bounces=3;scene.cycles.transparent_max_bounces=4
@@ -390,5 +392,5 @@ scene.view_settings.view_transform='AgX';scene.view_settings.exposure=0.;scene.v
 scene.render.image_settings.file_format='PNG';scene.render.image_settings.color_mode='RGB'
 scene.render.filepath=str((args.out/'raw.png').resolve())
 t=time.monotonic();bpy.ops.render.render(write_still=True)
-audit['render']={'view':args.view,'location':loc,'target':target,'lens_mm':28,'samples':args.samples,'resolution':[args.width,args.height],'raw':True,'denoised':False,'seconds':time.monotonic()-t,'sun_elevation':38,'sun_azimuth':62,'sun_energy':2.6,'world_strength':.55,'exposure':0.}
+audit['render']={'view':args.view,'location':loc,'target':target,'lens_mm':lens,'samples':args.samples,'resolution':[args.width,args.height],'raw':True,'denoised':False,'seconds':time.monotonic()-t,'sun_elevation':38,'sun_azimuth':62,'sun_energy':2.6,'world_strength':.55,'exposure':0.}
 (args.out/'audit.json').write_text(json.dumps(audit,indent=2)+'\n')
