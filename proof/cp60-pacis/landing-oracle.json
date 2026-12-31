@@ -1,0 +1,788 @@
+{
+  "source_rf_m": 0.297,
+  "old_platform_front_x": 63.25,
+  "new_platform_front_x": 62.65,
+  "advance_m": 0.6000000000000014,
+  "column_footprint_min_x": 62.82,
+  "pier_base_min_x": 62.86,
+  "column_front_support_margin_m": 0.1700000000000017,
+  "pier_front_support_margin_m": 0.21000000000000085,
+  "all20_original_samples_analytic": [
+    {
+      "i": 0,
+      "j": 5,
+      "y": 43.447250000000004,
+      "xOld": 61.45,
+      "x": 60.85,
+      "z": 0.286,
+      "oldPred": "tread",
+      "newPred": "tread",
+      "plinth": null
+    },
+    {
+      "i": 0,
+      "j": 12,
+      "y": 51.70725,
+      "xOld": 61.45,
+      "x": 60.85,
+      "z": 0.286,
+      "oldPred": "tread",
+      "newPred": "tread",
+      "plinth": null
+    },
+    {
+      "i": 0,
+      "j": 19,
+      "y": 59.96725,
+      "xOld": 61.45,
+      "x": 60.85,
+      "z": 0.286,
+      "oldPred": "tread",
+      "newPred": "tread",
+      "plinth": null
+    },
+    {
+      "i": 0,
+      "j": 25,
+      "y": 67.04725,
+      "xOld": 61.45,
+      "x": 60.85,
+      "z": 0.286,
+      "oldPred": "tread",
+      "newPred": "tread",
+      "plinth": null
+    },
+    {
+      "i": 1,
+      "j": 5,
+      "y": 43.447250000000004,
+      "xOld": 61.85,
+      "x": 61.25,
+      "z": 0.572,
+      "oldPred": "tread",
+      "newPred": "tread",
+      "plinth": null
+    },
+    {
+      "i": 1,
+      "j": 12,
+      "y": 51.70725,
+      "xOld": 61.85,
+      "x": 61.25,
+      "z": 0.572,
+      "oldPred": "tread",
+      "newPred": "tread",
+      "plinth": null
+    },
+    {
+      "i": 1,
+      "j": 19,
+      "y": 59.96725,
+      "xOld": 61.85,
+      "x": 61.25,
+      "z": 0.572,
+      "oldPred": "tread",
+      "newPred": "tread",
+      "plinth": null
+    },
+    {
+      "i": 1,
+      "j": 25,
+      "y": 67.04725,
+      "xOld": 61.85,
+      "x": 61.25,
+      "z": 0.572,
+      "oldPred": "tread",
+      "newPred": "tread",
+      "plinth": null
+    },
+    {
+      "i": 2,
+      "j": 5,
+      "y": 43.447250000000004,
+      "xOld": 62.25,
+      "x": 61.65,
+      "z": 0.8579999999999999,
+      "oldPred": "tread",
+      "newPred": "tread",
+      "plinth": null
+    },
+    {
+      "i": 2,
+      "j": 12,
+      "y": 51.70725,
+      "xOld": 62.25,
+      "x": 61.65,
+      "z": 0.8579999999999999,
+      "oldPred": "tread",
+      "newPred": "tread",
+      "plinth": null
+    },
+    {
+      "i": 2,
+      "j": 19,
+      "y": 59.96725,
+      "xOld": 62.25,
+      "x": 61.65,
+      "z": 0.8579999999999999,
+      "oldPred": "tread",
+      "newPred": "tread",
+      "plinth": null
+    },
+    {
+      "i": 2,
+      "j": 25,
+      "y": 67.04725,
+      "xOld": 62.25,
+      "x": 61.65,
+      "z": 0.8579999999999999,
+      "oldPred": "tread",
+      "newPred": "tread",
+      "plinth": null
+    },
+    {
+      "i": 3,
+      "j": 5,
+      "y": 43.447250000000004,
+      "xOld": 62.65,
+      "x": 62.05,
+      "z": 1.144,
+      "oldPred": "tread",
+      "newPred": "tread",
+      "plinth": null
+    },
+    {
+      "i": 3,
+      "j": 12,
+      "y": 51.70725,
+      "xOld": 62.65,
+      "x": 62.05,
+      "z": 1.144,
+      "oldPred": "tread",
+      "newPred": "tread",
+      "plinth": null
+    },
+    {
+      "i": 3,
+      "j": 19,
+      "y": 59.96725,
+      "xOld": 62.65,
+      "x": 62.05,
+      "z": 1.144,
+      "oldPred": "tread",
+      "newPred": "tread",
+      "plinth": null
+    },
+    {
+      "i": 3,
+      "j": 25,
+      "y": 67.04725,
+      "xOld": 62.65,
+      "x": 62.05,
+      "z": 1.144,
+      "oldPred": "tread",
+      "newPred": "tread",
+      "plinth": null
+    },
+    {
+      "i": 4,
+      "j": 5,
+      "y": 43.447250000000004,
+      "xOld": 63.05,
+      "x": 62.449999999999996,
+      "z": 1.43,
+      "oldPred": "plinth",
+      "newPred": "tread",
+      "plinth": 43.8625
+    },
+    {
+      "i": 4,
+      "j": 12,
+      "y": 51.70725,
+      "xOld": 63.05,
+      "x": 62.449999999999996,
+      "z": 1.43,
+      "oldPred": "plinth",
+      "newPred": "tread",
+      "plinth": 52.7725
+    },
+    {
+      "i": 4,
+      "j": 19,
+      "y": 59.96725,
+      "xOld": 63.05,
+      "x": 62.449999999999996,
+      "z": 1.43,
+      "oldPred": "tread",
+      "newPred": "tread",
+      "plinth": null
+    },
+    {
+      "i": 4,
+      "j": 25,
+      "y": 67.04725,
+      "xOld": 63.05,
+      "x": 62.449999999999996,
+      "z": 1.43,
+      "oldPred": "plinth",
+      "newPred": "tread",
+      "plinth": 66.1375
+    }
+  ],
+  "old_predicted_plinth_labels": [
+    "CP60 plaza stair 4 5",
+    "CP60 plaza stair 4 12",
+    "CP60 plaza stair 4 25"
+  ],
+  "new_fixed_stair_checks": [
+    {
+      "label": "CP60 plaza stair 0 5",
+      "origin": [
+        60.85,
+        43.447250000000004,
+        3.1
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected_name": "cp60_white_treads",
+      "expected_z": 0.286,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "CP60 plaza stair 0 12",
+      "origin": [
+        60.85,
+        51.70725,
+        3.1
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected_name": "cp60_white_treads",
+      "expected_z": 0.286,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "CP60 plaza stair 0 19",
+      "origin": [
+        60.85,
+        59.96725,
+        3.1
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected_name": "cp60_white_treads",
+      "expected_z": 0.286,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "CP60 plaza stair 0 25",
+      "origin": [
+        60.85,
+        67.04725,
+        3.1
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected_name": "cp60_white_treads",
+      "expected_z": 0.286,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "CP60 plaza stair 1 5",
+      "origin": [
+        61.25,
+        43.447250000000004,
+        3.1
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected_name": "cp60_white_treads",
+      "expected_z": 0.572,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "CP60 plaza stair 1 12",
+      "origin": [
+        61.25,
+        51.70725,
+        3.1
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected_name": "cp60_white_treads",
+      "expected_z": 0.572,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "CP60 plaza stair 1 19",
+      "origin": [
+        61.25,
+        59.96725,
+        3.1
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected_name": "cp60_white_treads",
+      "expected_z": 0.572,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "CP60 plaza stair 1 25",
+      "origin": [
+        61.25,
+        67.04725,
+        3.1
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected_name": "cp60_white_treads",
+      "expected_z": 0.572,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "CP60 plaza stair 2 5",
+      "origin": [
+        61.65,
+        43.447250000000004,
+        3.1
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected_name": "cp60_white_treads",
+      "expected_z": 0.8579999999999999,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "CP60 plaza stair 2 12",
+      "origin": [
+        61.65,
+        51.70725,
+        3.1
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected_name": "cp60_white_treads",
+      "expected_z": 0.8579999999999999,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "CP60 plaza stair 2 19",
+      "origin": [
+        61.65,
+        59.96725,
+        3.1
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected_name": "cp60_white_treads",
+      "expected_z": 0.8579999999999999,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "CP60 plaza stair 2 25",
+      "origin": [
+        61.65,
+        67.04725,
+        3.1
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected_name": "cp60_white_treads",
+      "expected_z": 0.8579999999999999,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "CP60 plaza stair 3 5",
+      "origin": [
+        62.05,
+        43.447250000000004,
+        3.1
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected_name": "cp60_white_treads",
+      "expected_z": 1.144,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "CP60 plaza stair 3 12",
+      "origin": [
+        62.05,
+        51.70725,
+        3.1
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected_name": "cp60_white_treads",
+      "expected_z": 1.144,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "CP60 plaza stair 3 19",
+      "origin": [
+        62.05,
+        59.96725,
+        3.1
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected_name": "cp60_white_treads",
+      "expected_z": 1.144,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "CP60 plaza stair 3 25",
+      "origin": [
+        62.05,
+        67.04725,
+        3.1
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected_name": "cp60_white_treads",
+      "expected_z": 1.144,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "CP60 plaza stair 4 5",
+      "origin": [
+        62.449999999999996,
+        43.447250000000004,
+        3.1
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected_name": "cp60_white_treads",
+      "expected_z": 1.43,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "CP60 plaza stair 4 12",
+      "origin": [
+        62.449999999999996,
+        51.70725,
+        3.1
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected_name": "cp60_white_treads",
+      "expected_z": 1.43,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "CP60 plaza stair 4 19",
+      "origin": [
+        62.449999999999996,
+        59.96725,
+        3.1
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected_name": "cp60_white_treads",
+      "expected_z": 1.43,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "CP60 plaza stair 4 25",
+      "origin": [
+        62.449999999999996,
+        67.04725,
+        3.1
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected_name": "cp60_white_treads",
+      "expected_z": 1.43,
+      "tolerance_m": 0.008
+    }
+  ],
+  "new_landing_toe_checks": [
+    {
+      "label": "CP60 landing toe 0",
+      "origin": [
+        62.71,
+        43.8625,
+        1.83
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected_name": "cp60_white_floor",
+      "expected_z": 1.43,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "CP60 landing toe 1",
+      "origin": [
+        62.71,
+        48.3175,
+        1.83
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected_name": "cp60_white_floor",
+      "expected_z": 1.43,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "CP60 landing toe 2",
+      "origin": [
+        62.71,
+        52.7725,
+        1.83
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected_name": "cp60_white_floor",
+      "expected_z": 1.43,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "CP60 landing toe 3",
+      "origin": [
+        62.71,
+        57.2275,
+        1.83
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected_name": "cp60_white_floor",
+      "expected_z": 1.43,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "CP60 landing toe 4",
+      "origin": [
+        62.71,
+        61.6825,
+        1.83
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected_name": "cp60_white_floor",
+      "expected_z": 1.43,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "CP60 landing toe 5",
+      "origin": [
+        62.71,
+        66.1375,
+        1.83
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected_name": "cp60_white_floor",
+      "expected_z": 1.43,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "CP60 landing toe 6",
+      "origin": [
+        62.71,
+        38.182375,
+        1.83
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected_name": "cp60_white_floor",
+      "expected_z": 1.43,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "CP60 landing toe 7",
+      "origin": [
+        62.71,
+        71.81762499999999,
+        1.83
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected_name": "cp60_white_floor",
+      "expected_z": 1.43,
+      "tolerance_m": 0.008
+    }
+  ],
+  "new_landing_join_checks": [
+    {
+      "label": "CP60 landing join 50.545 -0.025",
+      "origin": [
+        63.225,
+        50.545,
+        1.83
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected_name": "cp60_white_floor",
+      "expected_z": 1.43,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "CP60 landing join 50.545 0.025",
+      "origin": [
+        63.275,
+        50.545,
+        1.83
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected_name": "cp60_white_floor",
+      "expected_z": 1.43,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "CP60 landing join 55 -0.025",
+      "origin": [
+        63.225,
+        55,
+        1.83
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected_name": "cp60_white_floor",
+      "expected_z": 1.43,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "CP60 landing join 55 0.025",
+      "origin": [
+        63.275,
+        55,
+        1.83
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected_name": "cp60_white_floor",
+      "expected_z": 1.43,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "CP60 landing join 59.455 -0.025",
+      "origin": [
+        63.225,
+        59.455,
+        1.83
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected_name": "cp60_white_floor",
+      "expected_z": 1.43,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "CP60 landing join 59.455 0.025",
+      "origin": [
+        63.275,
+        59.455,
+        1.83
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected_name": "cp60_white_floor",
+      "expected_z": 1.43,
+      "tolerance_m": 0.008
+    }
+  ],
+  "qualification": "Independent arithmetic of original and revised source boxes only; no native result used, no revised actual claim. Original console tail showed two of predicted identities; complete legacy audit survives only if host retained."
+}

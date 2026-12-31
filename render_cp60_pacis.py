@@ -46,7 +46,7 @@ def material(name):
  n=m.node_tree.nodes;l=m.node_tree.links
  p=n.get('Principled BSDF')
  p.inputs['Roughness'].default_value=.57
- name={'cp60_giallo_shafts':'giallo_fluted_drums','cp60_shaft_core':'yellow_joint_backing','cp60_hall_wall':'rear_tuff_wall','cp60_platform_bed':'podium_bedding','cp60_stair_bed':'podium_bedding','cp60_pier_core':'rear_tuff_wall','cp60_ground_extension':'packed_earth','cp60_roof_shell':'roof_tile_underlay','cp60_wood_ceiling':'wood_ceiling','cp60_wood_tie':'wood_tie_beams','cp60_wood_side_beam':'wood_tie_beams'}.get(name,name)
+ name={'cp60_giallo_shafts':'giallo_fluted_drums','cp60_shaft_core':'yellow_joint_backing','cp60_hall_wall':'rear_tuff_wall','cp60_platform_bed':'podium_bedding','cp60_landing_bed':'podium_bedding','cp60_stair_bed':'podium_bedding','cp60_pier_core':'rear_tuff_wall','cp60_ground_extension':'packed_earth','cp60_roof_shell':'roof_tile_underlay','cp60_wood_ceiling':'wood_ceiling','cp60_wood_tie':'wood_tie_beams','cp60_wood_side_beam':'wood_tie_beams'}.get(name,name)
  co=n.new('ShaderNodeTexCoord')
  def tex(path,non=False,scale=1):
   v=n.new('ShaderNodeVectorMath');v.operation='SCALE';v.inputs['Scale'].default_value=scale
@@ -292,11 +292,17 @@ if args.shrine_cp60:
   for j in (6,12,18,24):
    x=FRONT-.75+(i+.5)*1.18;y=Y0+(j+.5)*1.18
    ray(f'CP60 source hall support {i} {j}',(x,y,FLOOR+.6),(0,0,-1),'cp60_white_floor',FLOOR)
- for i in range(5):
-  x=FRONT-.75-(5-i-.5)*RUN;z=(i+1)*RISER
-  for j in (5,12,19,25):
-   y=Y0+(j+.5)*1.18
-   ray(f'CP60 plaza stair {i} {j}',(x,y,3.1),(0,0,-1),'cp60_white_treads',z)
+ # Original 20 stair-center probes move exactly with actual riser geometry;
+ # frozen independent arithmetic predicts every identity, no relaxed gate.
+ from cp60_axial_shrine import OLD_PLATFORM_FRONT,LANDING_FRONT
+ landing_oracle=json.loads((base/'proof/cp60-pacis/landing-oracle.json').read_text())
+ assert abs(landing_oracle['new_platform_front_x']-LANDING_FRONT)<1e-9 and abs(landing_oracle['old_platform_front_x']-OLD_PLATFORM_FRONT)<1e-9
+ assert abs(landing_oracle['column_front_support_margin_m']-(FRONT-1.18-LANDING_FRONT))<1e-9
+ assert abs(landing_oracle['pier_front_support_margin_m']-(FRONT-1.14-LANDING_FRONT))<1e-9
+ assert len(landing_oracle['new_fixed_stair_checks'])==20
+ assert len(landing_oracle['new_landing_toe_checks'])==8 and len(landing_oracle['new_landing_join_checks'])==6
+ for q in landing_oracle['new_fixed_stair_checks']+landing_oracle['new_landing_toe_checks']+landing_oracle['new_landing_join_checks']:
+  ray(q['label'],q['origin'],q['direction'],q['expected_name'],q['expected_z'],q['tolerance_m'])
  for x in (FRONT+7.,SECOND+4.1):
   for y in (MIDY-4,MIDY+4):
    ray(f'CP60 timber ceiling {x} {y}',(x,y,EAVE-2.),(0,0,1),'cp60_wood_ceiling',EAVE-.24,dist=3.)
@@ -309,6 +315,9 @@ audit={'cp':'60' if args.shrine_cp60 else '59' if args.front_cp59 else '56' if a
 if args.front_cp59:
  audit['strip_oracle']=strip_oracle
  audit['legacy_strip_gate']={'passed':sum(q['name']=='cp59_white_luni_paving' and abs(q['hit'][2]-Z)<=q['tolerance_m'] for q in checks if q['label'].startswith('CP59 source strip tiles') and q['hit'] is not None),'total':24,'preserved_original_failure_labels':[q['label'] for q in strip_oracle if not q['predicted_legacy_match']]}
+if args.shrine_cp60:
+ audit['landing_oracle']=landing_oracle
+ audit['old_stair_gate_status']='Initial native failed before render, two console-tail failures observed; independent oracle predicts three original plinth contacts. Full old audit recovery pending if host retained.'
 (args.out/'audit.json').write_text(json.dumps(audit,indent=2)+'\n')
 print('CP60' if args.shrine_cp60 else 'CP59' if args.front_cp59 else 'CP56' if args.continuous_cp56 else 'CP55' if args.mature_cp55 else 'CP54','ACTUAL CHECK',audit['passed'],audit['total'],flush=True)
 for c in checks:

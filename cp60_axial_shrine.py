@@ -8,6 +8,9 @@ import math
 RF=.297
 HALL_AXIS=118*RF;WALL=3.5*RF;OUTER=121.5*RF
 FRONT=64.;MIDY=55.;BACK=FRONT+HALL_AXIS;SECOND=BACK-WALL/2-20.
+# Corrected landing extends 0.60m ahead of original platform. This provides
+# independent 0.17m support margin at the widest column plinth footprint.
+OLD_PLATFORM_FRONT=FRONT-.75;LANDING_FRONT=FRONT-1.35
 Y0=MIDY-OUTER/2;Y1=MIDY+OUTER/2; CY0=MIDY-HALL_AXIS/2;CY1=MIDY+HALL_AXIS/2
 CH=60*RF;D=6*RF;PITCH60=15*RF
 COLY=tuple(MIDY+(i-2.5)*PITCH60 for i in range(6));ROWS=(FRONT,SECOND)
@@ -70,12 +73,17 @@ def extend_shrine(p):
  assert len(COLY)==6 and all(abs(b-a-PITCH60)<1e-9 for a,b in zip(COLY,COLY[1:]))
  # New bounded pad adjoining exact older y=35 edge. Former scene unaffected.
  p.box('cp60_ground_extension',25.,104.,35.,80.,-.36,0.)
- p.box('cp60_platform_bed',FRONT-.75,BACK+WALL/2,Y0,Y1,-.02,FLOOR-.055)
- tiles(p,'cp60_white_floor',FRONT-.75,BACK+WALL/2,Y0,Y1,FLOOR-.055,FLOOR,dx=1.18,dy=1.18)
+ assert FRONT-1.18-LANDING_FRONT>=.16 and FRONT-1.14-LANDING_FRONT>=.20
+ # Preserve original hall slab grid exactly; add adjoining terminal landing
+ # panel/bed rather than shifting all original tile coordinates.
+ p.box('cp60_platform_bed',OLD_PLATFORM_FRONT,BACK+WALL/2,Y0,Y1,-.02,FLOOR-.055)
+ tiles(p,'cp60_white_floor',OLD_PLATFORM_FRONT,BACK+WALL/2,Y0,Y1,FLOOR-.055,FLOOR,dx=1.18,dy=1.18)
+ p.box('cp60_landing_bed',LANDING_FRONT,OLD_PLATFORM_FRONT,Y0,Y1,-.02,FLOOR-.055)
+ tiles(p,'cp60_white_floor',LANDING_FRONT,OLD_PLATFORM_FRONT,Y0,Y1,FLOOR-.055,FLOOR,dx=1.18,dy=1.18)
  # Same five-step rise as source surrounding portico; hall not separate
  # raised temple podium. Exact stair layout a regional inference.
  for i in range(5):
-  x0=FRONT-.75-(5-i)*RUN;x1=x0+RUN;z=(i+1)*RISER
+  x0=LANDING_FRONT-(5-i)*RUN;x1=x0+RUN;z=(i+1)*RISER
   p.box('cp60_stair_bed',x0,x1,Y0,Y1,-.02,z-.04)
   for j in range(math.ceil((Y1-Y0)/1.18)):
    y0=Y0+j*1.18;y1=min(Y1,y0+1.18)
@@ -112,7 +120,7 @@ def extend_shrine(p):
  for y0,y1 in [(Y0,Y0+WALL),(Y1-WALL,Y1)]:
   p.box('cp60_wood_side_beam',FRONT+1.51,SECOND-1.51,y0,y1,EAVE-.58,EAVE-.24)
  old={n:len(p.mesh[n].v)==nv and len(p.mesh[n].f)==nf and mesh_prefix(p.mesh[n],nv,nf)==h for n,(nv,nf,h) in before.items()};assert all(old.values())
- p.audit.update({'cp60_axial_hypothesis':True,'prior_meshes_exact_cp60':old,'source_rf_m':RF,'source_wall_axis_m':HALL_AXIS,'source_wall_thickness_m':WALL,'source_outer_width_m':OUTER,'source_col_height_m':CH,'source_lower_diameter_m':D,'source_col_pitch_m':PITCH60,'six_free_column_axes_m':COLY,'two_row_x_m':ROWS,'source_cella_depth_m':20.,'inferred_pier_inner_limits_m':PIER_CLEAR,'source_scope_cp60':'bounded 2022 Tucci axial shrine interpretation, inferred angle piers/roof details, alternative hexastyle, no furnishings or historical walk claim','mesh_stats':{n:b.stats() for n,b in p.mesh.items()}})
+ p.audit.update({'cp60_axial_hypothesis':True,'prior_meshes_exact_cp60':old,'source_rf_m':RF,'source_wall_axis_m':HALL_AXIS,'source_wall_thickness_m':WALL,'source_outer_width_m':OUTER,'source_col_height_m':CH,'source_lower_diameter_m':D,'source_col_pitch_m':PITCH60,'six_free_column_axes_m':COLY,'two_row_x_m':ROWS,'source_cella_depth_m':20.,'corrected_landing_front_m':LANDING_FRONT,'old_platform_front_m':OLD_PLATFORM_FRONT,'front_column_support_margin_m':FRONT-1.18-LANDING_FRONT,'front_pier_base_support_margin_m':FRONT-1.14-LANDING_FRONT,'inferred_pier_inner_limits_m':PIER_CLEAR,'source_scope_cp60':'bounded 2022 Tucci axial shrine interpretation, inferred angle piers/roof details, alternative hexastyle, no furnishings or historical walk claim','mesh_stats':{n:b.stats() for n,b in p.mesh.items()}})
  return p
 if __name__=='__main__':
  from cp55_mature import replant
