@@ -1,0 +1,14 @@
+{
+  "exit_code": 124,
+  "cap_seconds": 145,
+  "kill_grace_seconds": 5,
+  "actual_early_audit": "af5ee8f7c46abfb50ec8a87ddd3da5d55a7ef98d",
+  "passed_native_checks": 964,
+  "prior_exact": 882,
+  "last_observed_sample": 17,
+  "total_samples": 24,
+  "actual_raw": false,
+  "source_unchanged": true,
+  "decision": "No visual selection; no automatic retry",
+  "observed_build_seconds": 56.312179229999856
+}
