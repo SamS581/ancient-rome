@@ -531,3 +531,46 @@ clearly visible against the central Ionic recess at the upward view but
 small/cropped in the original near view. Overall architecture is still
 pale/noisy and incomplete; localized detail only, no scene-wide lifelike
 realism or connected travel route claim.
+
+
+## CP53 — optional source-supported upper cornice and wooden mast frame
+
+The original 1540 Serlio Book III woodcut (printed LXIX) and adjacent text
+(LXVIII), early measured Codex Coner drawing, and archaeological records
+support three mast brackets per pilaster bay and actual channels through the
+crowning cornice. The simplified prior solid placeholders are optionally
+replaced with 240 physical corbel pockets, matching open cornice slots, and
+240 illustrative square timber masts. The surviving socket size range and
+documented dimensional analog constrain the 0.40 m mast section and 0.44 ×
+0.42 m channel. Source-relative corbel placement is inferred from the later
+archival drawing; the representative total mast length (7.5 m), upper taper,
+finish, profile and exact ancient offsets remain uncertain. No awning,
+ropes, rigging, operational or structural feasibility claim.
+
+```sh
+blender -b -noaudio --factory-startup -t 1 --python-exit-code 1 -P render_scene.py -- --variant cp5 --context --cp53-camera-check --velarium-masts --render --view wide-context --out out/cp53 --width 768 --height 576 --samples 12 --threads 1 --sun-elevation 32 --sun-azimuth -105 --exposure -.65 --sun-energy 2.8 --world-strength .31
+```
+
+Remove only `--velarium-masts` to reproduce the exact matched default
+baseline (the option is scoped to CP5 exterior/context). Previously
+selected defaults remain reproducible; CP52 statuary and CP53 mast frame
+were validated independently, not as a combined scene. No new route claim;
+the wide exterior camera stands on the existing illustrative context
+ground, not a surveyed ancient road.
+
+- [Original Serlio text page LXVIII](assets/cp53-source/serlio-n73.jpg)
+- [Original Serlio woodcut LXIX](assets/cp53-source/serlio-n74.jpg)
+- [Source ledger and uncertainty](docs/CP53-velarium-source.md)
+- [Physical preflight](docs/CP53-physical-preflight.md)
+- [Exact unchanged baseline raw](proof/cp53-wide-baseline/wide-context.png)
+- [Exact mast candidate raw](proof/cp53-wide-retry/wide-context.png)
+- [Actual physical proof](proof/cp53-wide-retry/physical-audit.json)
+
+Baseline and candidate matched camera, lighting and raw12 sampling.
+480 prior actual ray values identical, 93/93 standing/original-attic gates
+and 960/960 mast/stone/through-channel/support gates; zero validation
+repairs. The upper silhouette is more historically representative and
+coherent in the wide actual, but some central mast tips reach the upper
+image edge, repeated masts remain schematic, and the scene is bare/noisy.
+No scene-wide or exact historic photorealism claim, and the additional
+approach view was not rendered.
