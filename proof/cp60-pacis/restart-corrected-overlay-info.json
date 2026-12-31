@@ -1,0 +1,22 @@
+{
+  "base_cp56_zip_sha256": "64abd5ce8ee6f7fdd9eccf548c91b15cb0671417311ccedd2fa2a624effe5949",
+  "base_cp59_overlay_sha256": "e1168bcfb2c41a7a21f68785eda26f4870a3c9c64c8edbab99174e20b327af5e",
+  "base_cp59_selected_commit": "87a300f458247e6cf338e68d7a51978e2718e48d",
+  "corrected_cp60_source_commit": "952ce213995ddf17af64d388c453ee1fab4270b3",
+  "files": {
+    "cp60_axial_shrine.py": {
+      "bytes": 8838,
+      "sha256": "e14f568a7f4e7a4f892ee2ffac61f24aff313a7a82efba4c5e8f0a93326a327e"
+    },
+    "render_cp60_pacis.py": {
+      "bytes": 26101,
+      "sha256": "c55a6325a218d26768f0f977369d647495706abfcb8b8729bac3c2d0fed1fbbb"
+    },
+    "proof/cp60-pacis/landing-oracle.json": {
+      "bytes": 14706,
+      "sha256": "72e07e01fa9ed8880a08be88155b21e052b6eb15b84d881a50cdf059b67f5b4a"
+    }
+  },
+  "overlay_bytes": 14619,
+  "overlay_sha256": "42b4a934d6da2a0b7efe6ac664a714c64448b098aaf2fcd52178b872a55f9b8c"
+}
