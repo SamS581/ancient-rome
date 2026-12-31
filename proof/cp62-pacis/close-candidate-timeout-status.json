@@ -1,0 +1,15 @@
+{
+  "exit_code": 124,
+  "cap_seconds": 145,
+  "kill_grace_seconds": 5,
+  "actual_early_audit_commit": "16155c7b725c0e7a70b85e3c7ef9c49a6ba42087",
+  "actual_prior_rays_exact": 916,
+  "source_plant_bound_checks_exact": 48,
+  "body_controls_exact": 11,
+  "non_camera_signature_exact": true,
+  "actual_raw": false,
+  "last_observed_sample": 21,
+  "total_samples": 24,
+  "last_observed_render_seconds": 128.4,
+  "decision": "No close visual claim or automatic retry; previous CP61 remains selected"
+}
