@@ -70,6 +70,24 @@ def preflight():
     assert 6<=sum(q['expected_source_first_y'] is not None for q in probes)<25
     return v,f,probes
 
+def upward_camera():
+    return {'name':'cp52-upward-eye','position':g.walk_point(S,10.),
+            'look_at':g.map_oval(S,0,Z+1.70),'fov':60}
+
+def camera_support(old_ray):
+    """Actual physical ground and local standing-space checks, both A and B."""
+    q=upward_camera();p=q['position'];checks=[]
+    for x,y in ((0.,0.),(-.20,0.),(.20,0.),(0.,-.20),(0.,.20)):
+        h,loc,_,_,ob,_=old_ray((p[0]+x,p[1]+y,p[2]),(p[0]+x,p[1]+y,-1.))
+        gap=p[2]-loc.z if h else None
+        checks.append(dict(kind='support',local=[x,y],hit=ob.name if h else None,eye_clearance_m=gap,pass_=bool(h and 1.62<=gap<=1.76)))
+    for x,y in ((-.25,0.),(.25,0.),(0.,-.25),(0.,.25)):
+        for zz in (p[2]-.45,p[2]):
+            h,*_=old_ray((p[0],p[1],zz),(p[0]+x,p[1]+y,zz))
+            checks.append(dict(kind='standing_body_clearance',local=[x,y,zz],pass_=not h))
+    assert all(v['pass_'] for v in checks), checks
+    return checks
+
 def install(scene,coll,stone_material,old_ray,out):
     import bpy
     from mathutils import Vector
@@ -85,7 +103,7 @@ def install(scene,coll,stone_material,old_ray,out):
     result=dict(source_sha256=SHA,bay=BAY,level=LEVEL,source_cast_height_m=1.92,
                 candidate_inferred_pedestal_m=[.92,.60,.165],original_sill_contact=init,
                 placement_scope='One representative figure; identity, placement and neutral marble interpretation inferred.')
-    def save(): (out/'cp52-physical-audit.json').write_text(json.dumps(result,indent=2)+'\\n')
+    def save(): (out/'cp52-physical-audit.json').write_text(json.dumps(result,indent=2)+'\n')
     # Keep original failed support evidence before any new object is added.
     save()
     assert all(q['pass_'] for q in init),init

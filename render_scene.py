@@ -32,7 +32,7 @@ import cp52_statue as statue52
 # baseline is independently preserved on the rejected CP4 branch.
 CP5_NEAR={'name':'stone-terrace-detail','position':g.walk_point(44.70*g.PITCH,5.5),
           'look_at':g.map_oval(45.55*g.PITCH,0,3.4),'fov':76}
-CAMERAS=g.camera_targets()+ctx.cameras()+[CP5_NEAR,
+CAMERAS=g.camera_targets()+ctx.cameras()+[CP5_NEAR,statue52.upward_camera(),
     {'name':'cornice-upward','position':g.walk_point(45.0*g.PITCH,4.8),
      'look_at':g.map_oval(45.50*g.PITCH,0,8.7),'fov':75}]+paving8.cameras()+gatti.cameras()+north.cameras()+survey.cameras()+cavea.cameras()+access20.cameras()+claud31.cameras()+claud31.frontage_cameras()
 
@@ -905,6 +905,9 @@ if args.view.startswith("claud37-"):
     audit['cp37_wide_support']=support37
     (out/'cp37-wide-support.json').write_text(json.dumps(support37,indent=2))
     assert all(x['pass_'] for x in support37),support37
+if args.view=="cp52-upward-eye":
+    assert args.variant=="cp5" and args.context and not args.source_annular and not args.arena_cavea and not args.gatti_context
+    audit["cp52_upward_standing_camera_support"]=statue52.camera_support(ray)
 if args.upper_arcade_statue:
     audit["cp52_single_source_statue"]=statue52.install(scene,coll,stone_material,ray,out)
 audit["camera_views"]=CAMERAS
