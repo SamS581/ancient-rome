@@ -1,0 +1,13 @@
+CP56 ACTUAL CHECK 620 622
+FAILED {'label': 'CP59 source strip tiles 0 0', 'pass': False, 'origin': [-37.16, 3.2199999999999998, 0.5], 'direction': [0, 0, -1], 'name': 'cp59_white_base_plinth', 'hit': [-37.15999984741211, 3.2200000286102295, 0.18999996781349182], 'expected_name': 'cp59_white_luni_paving', 'expected_z': 0.04, 'tolerance_m': 0.008}
+FAILED {'label': 'CP59 source strip tiles 0 27', 'pass': False, 'origin': [-37.16, 28.599999999999998, 0.5], 'direction': [0, 0, -1], 'name': 'cp59_white_base_plinth', 'hit': [-37.15999984741211, 28.600000381469727, 0.1899999976158142], 'expected_name': 'cp59_white_luni_paving', 'expected_z': 0.04, 'tolerance_m': 0.008}
+Traceback (most recent call last):
+  File "/workspace/scratch/50e4f3f81e77/rome-experience-work/cp15-work/render_cp59_pacis.py", line 265, in <module>
+    assert audit['passed']==audit['total'],'FAIL CLOSED, no render'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: FAIL CLOSED, no render
+
+Error: script failed, file: 'render_cp59_pacis.py', exiting.
+Blender 4.3.2
+
+Blender quit
