@@ -53,10 +53,10 @@ def volute_round(w,axis,az,sign):
  # small stone relief sweeps with stem anchored radially in original core.
  def map_q(u,z,r):
   return (axis+r*math.cos(az)-u*math.sin(az),r*math.sin(az)+u*math.cos(az),CAPROOT+z)
- pts=[map_q(sign*u,z,r) for u,z,r in [(0,.49,.435),(.075,.61,.465),(.16,.71,.52)]]
+ pts=[map_q(sign*u,z,r) for u,z,r in [(0,.49,.435),(.075,.61,.465),(.12,.67,.535),(.145,.71,.58)]]
  for i in range(1,27):
   t=i/26;ang=-math.pi/2+math.tau*1.02*t;rad=.11*(1-t)+.021*t
-  pts.append(map_q(sign*(.16+rad*math.cos(ang)),.82+rad*math.sin(ang),.52+.055*t))
+  pts.append(map_q(.145*sign+sign*rad*math.cos(ang),.82+rad*math.sin(ang),.58+.057*t))
  sweep(w.mesh['white_capital_helix'],pts,.020,9)
 def flat_profiles(w,y):
  # Carved panel is a solid shallow stone mass, up to 1.22 m former
@@ -116,6 +116,8 @@ def extend_detail(p):
  # new protrusion into standing eye or original open aisle.
  for n,b in w.mesh.items():
   assert len(b.v)>0 and len(b.f)>0,n
+  if n=='white_capital_helix':
+   assert max(max(abs(q[0]-min(AXES61,key=lambda t:abs(q[0]-t))),abs(q[1])) for q in b.v)<=.61+1e-9
   if 'cap' in n:assert min(q[2] for q in b.v)>=CAPROOT-.001 and max(q[2] for q in b.v)<=TOP+.001,(n,min(q[2] for q in b.v),max(q[2] for q in b.v))
  p.audit['cp62_detail']={'source_cap_height_m':CAP,'source_flat_pilaster_width_m':.90,'source_veneer_thickness_m':.12,'modeled_axes':AXES61,'replaced_meshes':sorted(replace),'unchanged_meshes_exact':unchanged,'original_geometry_counts':{k:list(v[:2]) for k,v in old.items()},'new_geometry_counts':{n:b.stats() for n,b in p.mesh.items() if n in replace or n.startswith('cp62_')},'scope':'representative inferred Corinthian carving, no exact lost motifs or phase claim; existing cap envelope, existing source architectural geometry unchanged except leaf and flat cap; neutral exposed upper/reveal veneer only'}
  p.audit['mesh_stats']={n:b.stats() for n,b in p.mesh.items()}

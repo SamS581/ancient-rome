@@ -20,7 +20,7 @@ def define():
   ang=3*math.pi/8;d=(math.sin(ang),-math.cos(ang),0);o=(FRONT-1.25*math.sin(ang),y+1.25*math.cos(ang),CAPROOT+.32+.52*.5)
   ray(f'CP62 round upper acanthus {y}',o,d,'cp61_white_capital_leaf',.9)
   t=.54;ang=-math.pi/2+math.tau*1.02*t;r=.11*(1-t)+.021*t
-  u=.16+r*math.cos(ang);z=.82+r*math.sin(ang);rad=.52+.055*t;az=math.pi/4
+  u=.145+r*math.cos(ang);z=.82+r*math.sin(ang);rad=.58+.057*t;az=math.pi/4
   # Point from frozen centerline of exposed round carved helix, source-local
   # tangential offset held fixed; ray along radial approach.
   o=(FRONT-(rad+.6)*math.sin(az)-u*math.cos(az),y+(rad+.6)*math.cos(az)-u*math.sin(az),CAPROOT+z)
