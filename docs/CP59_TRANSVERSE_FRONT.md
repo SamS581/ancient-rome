@@ -14,3 +14,6 @@ Run candidate:
 blender -b -t 1 --python-exit-code 1 --python render_cp59_pacis.py -- --mature-cp55 --continuous-cp56 --front-cp59 --view front-corner-eye --out out/cp59-primary --samples 16 --width 768 --height 576
 ```
 Baseline omits --front-cp59. No actual render claimed at preparation. Compare raw after fixed candidate and baseline; do not select simply because added walls occlude sky. 
+
+## Initial physical failure and frozen independent oracle
+Original native run exited 1 before any PNG: 620/622; all previous 512 native record dictionaries equal CP56. Two of the 24 strip rays hit intentional physical column plinths at z=.19, rather than z=.04 paving. Preserve exact failed audit. Independent `cp59_strip_oracle.py` evaluates every original fixed query using only source plinth boxes, individual pavement tile interior and source y-axis positions, not any native audit. Predicts 22 paving and 2 plinth top hits, exact IDs `CP59 source strip tiles 0 0` and `CP59 source strip tiles 0 27`, and unchanged 8mm tolerance. All original coordinates, geometry, materials and other checks unchanged. Prior failed gate remains explicitly logged (legacy 22/24 strip; 620/622 overall), and revised native test must pass all independent predictions before rendering. Local source-only analytic comparison agrees with 24/24 archived initial first hits; no claim of rerun.

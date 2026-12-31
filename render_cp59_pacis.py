@@ -247,19 +247,21 @@ if args.front_cp59:
   y=(a+b)/2
   ray(f'CP59 wall between columns {y}',(XC+1.3,y,5.),(-1,0,0),'cp59_front_inner_finish',dist=3.)
   ray(f'CP59 attached wall band {y}',(XW+.38,y,HT+.5),(0,0,-1),'cp59_white_wall_entablature',HT)
- for i in (0,3,6,9):
-  for j in (0,7,15,27,36,39):
-   x=XW+(i+.5)*1.18;y=YMIN+(j+.5)*.94
-   assert x<PAVE_X and y<YMAX
-   ray(f'CP59 source strip tiles {i} {j}',(x,y,.5),(0,0,-1),'cp59_white_luni_paving',Z)
+ from cp59_strip_oracle import predict
+ strip_oracle=predict()
+ for q in strip_oracle:
+  ray(q['label'],q['origin'],q['direction'],q['expected_name'],q['expected_z'],q['tolerance_m'])
  # Actual support and shallow physical step onto original earthen floor.
  for y in (6.05,21.05,33.05):
   ray(f'CP59 substrate join earth {y}',(PAVE_X+.025,y,.5),(0,0,-1),'packed_earth',0)
   # Last partial tile center, not its 6mm inference joints.
   ray(f'CP59 substrate join paving {y}',(PAVE_X-.025,y,.5),(0,0,-1),'cp59_white_luni_paving',Z)
 audit={'cp':'59' if args.front_cp59 else '56' if args.continuous_cp56 else '55' if args.mature_cp55 else '54','preflight':p.audit,'actual_meshes':{n:{'vertices':len(ob.data.vertices),'faces':len(ob.data.polygons)} for n,ob in objects.items()},'asset_sha256':manifest,'actual_checks':checks,'passed':sum(c['pass'] for c in checks),'total':len(checks),'source_scope':'bounded inferred regional section; no connected route or ancient exact location','build_seconds':time.monotonic()-t0}
+if args.front_cp59:
+ audit['strip_oracle']=strip_oracle
+ audit['legacy_strip_gate']={'passed':sum(q['name']=='cp59_white_luni_paving' and abs(q['hit'][2]-Z)<=q['tolerance_m'] for q in checks if q['label'].startswith('CP59 source strip tiles') and q['hit'] is not None),'total':24,'preserved_original_failure_labels':[q['label'] for q in strip_oracle if not q['predicted_legacy_match']]}
 (args.out/'audit.json').write_text(json.dumps(audit,indent=2)+'\n')
-print('CP56' if args.continuous_cp56 else 'CP55' if args.mature_cp55 else 'CP54','ACTUAL CHECK',audit['passed'],audit['total'],flush=True)
+print('CP59' if args.front_cp59 else 'CP56' if args.continuous_cp56 else 'CP55' if args.mature_cp55 else 'CP54','ACTUAL CHECK',audit['passed'],audit['total'],flush=True)
 for c in checks:
  if not c['pass']:print('FAILED',c,flush=True)
 assert audit['passed']==audit['total'],'FAIL CLOSED, no render'
