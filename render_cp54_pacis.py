@@ -14,7 +14,9 @@ P.add_argument('--width',type=int,default=768)
 P.add_argument('--height',type=int,default=576)
 P.add_argument('--audit-only',action='store_true')
 P.add_argument('--mature-cp55',action='store_true')
+P.add_argument('--continuous-cp56',action='store_true')
 args=P.parse_args(sys.argv[sys.argv.index('--')+1:])
+assert not args.continuous_cp56 or args.mature_cp55,'CP56 extends CP55 only'
 args.out.mkdir(parents=True,exist_ok=True)
 base=Path(__file__).resolve().parent
 bpy.ops.wm.read_factory_settings(use_empty=True)
@@ -103,6 +105,9 @@ p=Pacis().build()
 if args.mature_cp55:
  from cp55_mature import replant
  p=replant(p)
+if args.continuous_cp56:
+ from cp56_portico_continuity import extend
+ p=extend(p)
 objects={}
 for name,b in p.mesh.items():
  mesh=bpy.data.meshes.new(name);mesh.from_pydata(b.v,[],b.f);mesh.update()
@@ -166,9 +171,41 @@ for i in range(21):
  ray(f'virtual path floor {i}',(x,17.1,1.65),(0,0,-1),'packed_earth',0)
  for d in ((0,1,0),(0,-1,0)):
   ray(f'virtual path shoulder {i} {d}',(x,17.1,1.15),d,dist=.35,miss=True)
-audit={'cp':'55' if args.mature_cp55 else '54','preflight':p.audit,'actual_meshes':{n:{'vertices':len(ob.data.vertices),'faces':len(ob.data.polygons)} for n,ob in objects.items()},'asset_sha256':manifest,'actual_checks':checks,'passed':sum(c['pass'] for c in checks),'total':len(checks),'source_scope':'bounded inferred regional section; no connected route or ancient exact location','build_seconds':time.monotonic()-t0}
+if args.continuous_cp56:
+ from cp56_portico_continuity import ADDED_AXES,NEW_AXES
+ # Independently qualified actual new column foot/core/abacus and open bays.
+ for x in ADDED_AXES:
+  ray(f'CP56 base top {x}',(x,.65,PLATFORM+.4),(0,0,-1),'white_base_plinth',PLATFORM+.115)
+  ray(f'CP56 shaft skin {x}',(x,1.2,PLATFORM+BASE+3.),(0,-1,0),'giallo_fluted_drums',dist=1.3)
+  ray(f'CP56 abacus {x}',(x,1.1,TOP-.04),(0,-1,0),'white_abacus',dist=.8)
+ for x in (-34.3,-22.3,-10.3,-2.3,25.7,29.7,41.7,53.7,61.7):
+  ray(f'CP56 open bay {x}',(x,1.1,PLATFORM+2.),(0,-1,0),dist=2.2,miss=True)
+  ray(f'CP56 rear panel {x}',(x,-5,PLATFORM+2.),(0,-1,0),('rear_panel_white','rear_panel_yellow'),dist=8.)
+  ray(f'CP56 ceiling {x}',(x,-5.93,TOP-.25),(0,0,1),'wood_ceiling',TOP+1.12+1.48,.025,dist=5)
+ for xa,xb in ((-37.,-1.),(25.,65.)):
+  for k in (1,7,13,19,25):
+   x=xa+(k+.5)*1.15
+   if x>=xb:continue
+   for y in (-10.5,-7.1,-4.3,-2.1):
+    ray(f'CP56 floor {x} {y}',(x,y,PLATFORM+.5),(0,0,-1),'portico_marble_floor',PLATFORM)
+   xx=xa+(k+.5)*1.4
+   if xx>=xb:continue
+   for i in range(5):
+    y=STEP_EDGE+(5-i-.5)*RUN
+    ray(f'CP56 stair {xx} {i}',(xx,y,3.1),(0,0,-1),'white_stair_treads',(i+1)*RISER)
+ # Join supports either side of exact original two x boundaries; old tile joints
+ # are 6mm wide and bed physically spans them. Never assert virtual exact ancient route.
+ for x in (-1.,25.):
+  for dx in (-.025,.025):
+   ray(f'CP56 floor join {x} {dx}',(x+dx,-4.3,PLATFORM+.5),(0,0,-1),'portico_marble_floor',PLATFORM)
+   ray(f'CP56 vault join {x} {dx}',(x+dx,-5.93,TOP-.25),(0,0,1),'wood_ceiling',TOP+1.12+1.48,.025,dist=5)
+  ray(f'CP56 narrow bed seam {x}',(x,-4.3,PLATFORM+.5),(0,0,-1),'podium_bedding',PLATFORM-.055)
+ for x in (-13.,40.):
+  for dx in (-.025,.025):
+   ray(f'CP56 courtyard join {x} {dx}',(x+dx,17.1,1.65),(0,0,-1),'packed_earth',0)
+audit={'cp':'56' if args.continuous_cp56 else '55' if args.mature_cp55 else '54','preflight':p.audit,'actual_meshes':{n:{'vertices':len(ob.data.vertices),'faces':len(ob.data.polygons)} for n,ob in objects.items()},'asset_sha256':manifest,'actual_checks':checks,'passed':sum(c['pass'] for c in checks),'total':len(checks),'source_scope':'bounded inferred regional section; no connected route or ancient exact location','build_seconds':time.monotonic()-t0}
 (args.out/'audit.json').write_text(json.dumps(audit,indent=2)+'\n')
-print('CP55' if args.mature_cp55 else 'CP54','ACTUAL CHECK',audit['passed'],audit['total'],flush=True)
+print('CP56' if args.continuous_cp56 else 'CP55' if args.mature_cp55 else 'CP54','ACTUAL CHECK',audit['passed'],audit['total'],flush=True)
 for c in checks:
  if not c['pass']:print('FAILED',c,flush=True)
 assert audit['passed']==audit['total'],'FAIL CLOSED, no render'
