@@ -1,0 +1,26 @@
+{
+  "Ground102_1K-JPG_Color.jpg": {
+    "bytes": 1447086,
+    "sha256": "d204d0aa547cb98ab926b611a9bb4cd277f95064cb2abdbacbfb7a313b620526"
+  },
+  "Ground102_1K-JPG_Displacement.jpg": {
+    "bytes": 369261,
+    "sha256": "54e9f5ca70b366ac78f3ae7ef68e948c96fc334ba24b8ea3830ce2dfecb46bc0"
+  },
+  "Ground102_1K-JPG_Roughness.jpg": {
+    "bytes": 719665,
+    "sha256": "d730ef7e1e1a0cc016466a4ad8d4230264bc3deefad4d958f2af2ab0975b2de7"
+  },
+  "Marble026_1K-JPG_Color.jpg": {
+    "bytes": 1106770,
+    "sha256": "944d9af73aeb834685510f71eeaf32b21c9944c2dfc4f85280a36d72c8875a85"
+  },
+  "Marble026_1K-JPG_Displacement.jpg": {
+    "bytes": 362076,
+    "sha256": "4a3a15332d43cb0cf0aa933368754b1c3d4a619506b7a7d7b67f3d58264438f2"
+  },
+  "Marble026_1K-JPG_Roughness.jpg": {
+    "bytes": 635649,
+    "sha256": "5d02aa4bcabfdae5f05c0c2ec337f8d5f34ae51ce4f2a83826f0a9178e6bbaed"
+  }
+}

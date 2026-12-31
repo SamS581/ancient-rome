@@ -1,0 +1,286 @@
+{
+  "source_column_axes_m": [
+    0.0,
+    4.0,
+    8.0,
+    12.0,
+    16.0,
+    20.0,
+    24.0
+  ],
+  "shaft_lower_diameter_m": 0.9,
+  "column_height_m": 8.615,
+  "rear_axis_to_ashlar_wall_m": 12.15,
+  "five_risers_m": [
+    0.286,
+    0.286,
+    0.286,
+    0.286,
+    0.286
+  ],
+  "platform_m": 1.43,
+  "garden_segment_m": [
+    20,
+    5
+  ],
+  "rose_count": 48,
+  "rose_heights_m": [
+    0.5746430546556028,
+    0.8476728822294763
+  ],
+  "mesh_stats": {
+    "packed_earth": {
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    "podium_bedding": {
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    "portico_marble_floor": {
+      "vertices": 2208,
+      "faces": 1656,
+      "triangles": 3312
+    },
+    "cipollino_axis_strip": {
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    "white_stair_backing": {
+      "vertices": 40,
+      "faces": 30,
+      "triangles": 60
+    },
+    "white_stair_treads": {
+      "vertices": 720,
+      "faces": 540,
+      "triangles": 1080
+    },
+    "white_base_plinth": {
+      "vertices": 56,
+      "faces": 42,
+      "triangles": 84
+    },
+    "white_base": {
+      "vertices": 6720,
+      "faces": 6062,
+      "triangles": 13412
+    },
+    "yellow_joint_backing": {
+      "vertices": 1344,
+      "faces": 686,
+      "triangles": 2660
+    },
+    "giallo_fluted_drums": {
+      "vertices": 56448,
+      "faces": 48468,
+      "triangles": 112728
+    },
+    "white_capital_core": {
+      "vertices": 4704,
+      "faces": 4046,
+      "triangles": 9380
+    },
+    "white_capital_leaf": {
+      "vertices": 3360,
+      "faces": 2240,
+      "triangles": 4480
+    },
+    "white_abacus": {
+      "vertices": 56,
+      "faces": 42,
+      "triangles": 84
+    },
+    "rear_tuff_wall": {
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    "rear_panel_white": {
+      "vertices": 144,
+      "faces": 120,
+      "triangles": 240
+    },
+    "rear_panel_yellow": {
+      "vertices": 72,
+      "faces": 60,
+      "triangles": 120
+    },
+    "wall_plinth": {
+      "vertices": 48,
+      "faces": 36,
+      "triangles": 72
+    },
+    "pilaster_base": {
+      "vertices": 56,
+      "faces": 42,
+      "triangles": 84
+    },
+    "flat_pilaster_white": {
+      "vertices": 56,
+      "faces": 42,
+      "triangles": 84
+    },
+    "flat_pilaster_cap": {
+      "vertices": 56,
+      "faces": 42,
+      "triangles": 84
+    },
+    "white_architrave": {
+      "vertices": 48,
+      "faces": 36,
+      "triangles": 72
+    },
+    "white_frieze": {
+      "vertices": 16,
+      "faces": 12,
+      "triangles": 24
+    },
+    "white_cornice": {
+      "vertices": 48,
+      "faces": 36,
+      "triangles": 72
+    },
+    "white_dentils": {
+      "vertices": 1680,
+      "faces": 1260,
+      "triangles": 2520
+    },
+    "wood_ceiling": {
+      "vertices": 1568,
+      "faces": 1176,
+      "triangles": 2352
+    },
+    "wood_tie_beams": {
+      "vertices": 56,
+      "faces": 42,
+      "triangles": 84
+    },
+    "attic_plain": {
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    "attic_coping": {
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    "roof_tile_underlay": {
+      "vertices": 16,
+      "faces": 12,
+      "triangles": 24
+    },
+    "dry_podium_core": {
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    "dry_podium_plinth": {
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    "dry_podium_coping": {
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    "podium_white_cladding": {
+      "vertices": 320,
+      "faces": 240,
+      "triangles": 480
+    },
+    "podium_white_top": {
+      "vertices": 128,
+      "faces": 96,
+      "triangles": 192
+    },
+    "rose_stem": {
+      "vertices": 58752,
+      "faces": 39168,
+      "triangles": 97920
+    },
+    "rose_leaf_0": {
+      "vertices": 110906,
+      "faces": 77152,
+      "triangles": 135016
+    },
+    "rose_leaf_1": {
+      "vertices": 111274,
+      "faces": 77408,
+      "triangles": 135464
+    },
+    "rose_leaf_3": {
+      "vertices": 110630,
+      "faces": 76960,
+      "triangles": 134680
+    },
+    "rose_leaf_2": {
+      "vertices": 108790,
+      "faces": 75680,
+      "triangles": 132440
+    },
+    "rose_petal_2": {
+      "vertices": 3912,
+      "faces": 2934,
+      "triangles": 2934
+    },
+    "rose_petal_1": {
+      "vertices": 3928,
+      "faces": 2946,
+      "triangles": 2946
+    },
+    "rose_petal_0": {
+      "vertices": 3680,
+      "faces": 2760,
+      "triangles": 2760
+    },
+    "rose_stamen": {
+      "vertices": 5760,
+      "faces": 3456,
+      "triangles": 10368
+    }
+  },
+  "cameras": {
+    "garden-primary": [
+      [
+        -2.4,
+        17.1,
+        1.65
+      ],
+      [
+        13.5,
+        0.0,
+        4.9
+      ]
+    ],
+    "garden-translated": [
+      [
+        -0.4,
+        17.1,
+        1.65
+      ],
+      [
+        15.5,
+        0.0,
+        4.9
+      ]
+    ],
+    "portico-eye": [
+      [
+        1.9,
+        -4.0,
+        3.08
+      ],
+      [
+        18,
+        -4.3,
+        4.13
+      ]
+    ]
+  }
+}
