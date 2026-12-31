@@ -16,19 +16,33 @@ assert mesh_digests(scene)==a['native_mesh_digests'],'native mesh digest mismatc
 assert image_digests(packed=True)==a['source_image_digests'],'packed image manifest mismatch'
 assert scene_signature(scene)==a['frozen_scene_signature'],'frozen native scene mismatch'
 deps=bpy.context.evaluated_depsgraph_get()
-rs=[]
-for recipe,prior in zip(a['cache_ray_recipes'],a['actual_checks']):
- assert recipe['label']==prior['label']
- hit,loc,normal,idx,ob,_=scene.ray_cast(deps,Vector(recipe['origin']),Vector(recipe['direction']),distance=recipe['dist'])
- got=ob.name if hit else None;point=list(loc) if hit else None
- # Reproduce previously exact native hit coordinates and identity, not just
- # pass count. Serialization may not silently alter field geometry.
- exact=(got==prior['name'] and point==prior['hit'])
- rs.append({'label':prior['label'],'name':got,'hit':point,'exact_prior_native':exact})
-assert len(rs)==964 and all(q['exact_prior_native'] for q in rs)
-proof={'cache_sha256':a['cache_sha256'],'native_mesh_digests_exact':True,'source_image_digests_exact':True,'scene_signature_exact':True,'actual_prior_checks_exact':sum(q['exact_prior_native'] for q in rs),'total':len(rs),'actual_checks':rs,'frozen_scene_signature':a['frozen_scene_signature']}
+# The original native audit mixes 916 true scene BVH rays and 48 source
+# plant-bound conditions. Keep order/identity, do not pretend all are rays.
+recipes={q['label']:q for q in a['cache_ray_recipes']}
+assert len(recipes)==916 and len(a['actual_checks'])==964
+rs=[];plants=[]
+for prior in a['actual_checks']:
+ label=prior['label']
+ if label in recipes:
+  recipe=recipes[label]
+  hit,loc,normal,idx,ob,_=scene.ray_cast(deps,Vector(recipe['origin']),Vector(recipe['direction']),distance=recipe['dist'])
+  got=ob.name if hit else None;point=list(loc) if hit else None
+  exact=(got==prior['name'] and point==prior['hit'])
+  rs.append({'label':label,'name':got,'hit':point,'exact_prior_native':exact})
+ else:
+  assert label.startswith('mature geometry plant ')
+  i=int(label.removeprefix('mature geometry plant '))
+  plant=a['preflight']['actual_plant_bounds'][i]
+  # Exact native vertex/face/setting digests above prove that serialized
+  # plant meshes were not changed; reapply the original source AABB gate
+  # to its archived completed geometry facts, not a synthetic fresh ray.
+  passed=(plant==prior['actual'] and .5<=plant['width_m']<=1.04 and plant['gap_to_podium_m']>=.028 and -.008<=plant['root_height_m']<=0 and .5<=plant['max'][2]<=1.03)
+  plants.append({'label':label,'actual':plant,'exact_prior_source_bound':bool(passed)})
+assert len(rs)==916 and len(plants)==48
+proof={'cache_sha256':a['cache_sha256'],'native_mesh_digests_exact':True,'source_image_digests_exact':True,'scene_signature_exact':True,'actual_prior_rays_exact':sum(q['exact_prior_native'] for q in rs),'ray_total':len(rs),'source_plant_bound_checks_exact':sum(q['exact_prior_source_bound'] for q in plants),'plant_total':len(plants),'total':len(rs)+len(plants),'actual_rays':rs,'source_plant_bounds':plants,'frozen_scene_signature':a['frozen_scene_signature']}
 (out/'replay-audit.json').write_text(json.dumps(proof,indent=2)+'\n')
-print('CP62 EXACT CACHE REPLAY',len(rs),flush=True)
+assert proof['actual_prior_rays_exact']==916 and proof['source_plant_bound_checks_exact']==48,'cache replay physical mismatch; no render'
+print('CP62 EXACT CACHE REPLAY',len(rs),len(plants),flush=True)
 scene.render.filepath=str((out/'raw.png').resolve())
 t=time.monotonic();bpy.ops.render.render(write_still=True)
 proof['render_seconds']=time.monotonic()-t
