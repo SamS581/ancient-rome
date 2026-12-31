@@ -1,0 +1,684 @@
+[
+  {
+    "kind": "standing_ground",
+    "local": [
+      0.0,
+      0.0
+    ],
+    "hit": "earth",
+    "eye_clearance_m": 1.649999861717224,
+    "pass_": true
+  },
+  {
+    "kind": "standing_ground",
+    "local": [
+      -0.2,
+      0.0
+    ],
+    "hit": "earth",
+    "eye_clearance_m": 1.6499999809265136,
+    "pass_": true
+  },
+  {
+    "kind": "standing_ground",
+    "local": [
+      0.2,
+      0.0
+    ],
+    "hit": "earth",
+    "eye_clearance_m": 1.6499999809265136,
+    "pass_": true
+  },
+  {
+    "kind": "standing_ground",
+    "local": [
+      0.0,
+      -0.2
+    ],
+    "hit": "earth",
+    "eye_clearance_m": 1.649999861717224,
+    "pass_": true
+  },
+  {
+    "kind": "standing_ground",
+    "local": [
+      0.0,
+      0.2
+    ],
+    "hit": "earth",
+    "eye_clearance_m": 1.649999861717224,
+    "pass_": true
+  },
+  {
+    "kind": "standing_body",
+    "local": [
+      -0.25,
+      0.0,
+      0.6799999999999999
+    ],
+    "pass_": true
+  },
+  {
+    "kind": "standing_body",
+    "local": [
+      -0.25,
+      0.0,
+      1.13
+    ],
+    "pass_": true
+  },
+  {
+    "kind": "standing_body",
+    "local": [
+      0.25,
+      0.0,
+      0.6799999999999999
+    ],
+    "pass_": true
+  },
+  {
+    "kind": "standing_body",
+    "local": [
+      0.25,
+      0.0,
+      1.13
+    ],
+    "pass_": true
+  },
+  {
+    "kind": "standing_body",
+    "local": [
+      0.0,
+      -0.25,
+      0.6799999999999999
+    ],
+    "pass_": true
+  },
+  {
+    "kind": "standing_body",
+    "local": [
+      0.0,
+      -0.25,
+      1.13
+    ],
+    "pass_": true
+  },
+  {
+    "kind": "standing_body",
+    "local": [
+      0.0,
+      0.25,
+      0.6799999999999999
+    ],
+    "pass_": true
+  },
+  {
+    "kind": "standing_body",
+    "local": [
+      0.0,
+      0.25,
+      1.13
+    ],
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 0,
+    "expected": "open",
+    "hit": null,
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 1,
+    "expected": "bronze",
+    "hit": "bronze",
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 2,
+    "expected": "open",
+    "hit": null,
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 3,
+    "expected": "bronze",
+    "hit": "bronze",
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 4,
+    "expected": "open",
+    "hit": null,
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 5,
+    "expected": "bronze",
+    "hit": "bronze",
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 6,
+    "expected": "open",
+    "hit": null,
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 7,
+    "expected": "bronze",
+    "hit": "bronze",
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 8,
+    "expected": "open",
+    "hit": null,
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 9,
+    "expected": "bronze",
+    "hit": "bronze",
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 10,
+    "expected": "open",
+    "hit": null,
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 11,
+    "expected": "bronze",
+    "hit": "bronze",
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 12,
+    "expected": "open",
+    "hit": null,
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 13,
+    "expected": "bronze",
+    "hit": "bronze",
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 14,
+    "expected": "open",
+    "hit": null,
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 15,
+    "expected": "bronze",
+    "hit": "bronze",
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 16,
+    "expected": "open",
+    "hit": null,
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 17,
+    "expected": "bronze",
+    "hit": "bronze",
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 18,
+    "expected": "open",
+    "hit": null,
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 19,
+    "expected": "bronze",
+    "hit": "bronze",
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 20,
+    "expected": "open",
+    "hit": null,
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 21,
+    "expected": "bronze",
+    "hit": "bronze",
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 22,
+    "expected": "open",
+    "hit": null,
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 23,
+    "expected": "bronze",
+    "hit": "bronze",
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 24,
+    "expected": "open",
+    "hit": null,
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 25,
+    "expected": "bronze",
+    "hit": "bronze",
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 26,
+    "expected": "open",
+    "hit": null,
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 27,
+    "expected": "bronze",
+    "hit": "bronze",
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 28,
+    "expected": "open",
+    "hit": null,
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 29,
+    "expected": "bronze",
+    "hit": "bronze",
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 30,
+    "expected": "open",
+    "hit": null,
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 31,
+    "expected": "bronze",
+    "hit": "bronze",
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 32,
+    "expected": "open",
+    "hit": null,
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 33,
+    "expected": "bronze",
+    "hit": "bronze",
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 34,
+    "expected": "open",
+    "hit": null,
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 35,
+    "expected": "bronze",
+    "hit": "bronze",
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 36,
+    "expected": "open",
+    "hit": null,
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 37,
+    "expected": "bronze",
+    "hit": "bronze",
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 38,
+    "expected": "open",
+    "hit": null,
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 39,
+    "expected": "bronze",
+    "hit": "bronze",
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 40,
+    "expected": "open",
+    "hit": null,
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 41,
+    "expected": "bronze",
+    "hit": "bronze",
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 42,
+    "expected": "open",
+    "hit": null,
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 43,
+    "expected": "bronze",
+    "hit": "bronze",
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 44,
+    "expected": "open",
+    "hit": null,
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 45,
+    "expected": "bronze",
+    "hit": "bronze",
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 46,
+    "expected": "open",
+    "hit": null,
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 47,
+    "expected": "bronze",
+    "hit": "bronze",
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 48,
+    "expected": "open",
+    "hit": null,
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 49,
+    "expected": "bronze",
+    "hit": "bronze",
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 50,
+    "expected": "open",
+    "hit": null,
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 51,
+    "expected": "bronze",
+    "hit": "bronze",
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 52,
+    "expected": "open",
+    "hit": null,
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 53,
+    "expected": "bronze",
+    "hit": "bronze",
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 54,
+    "expected": "open",
+    "hit": null,
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 55,
+    "expected": "bronze",
+    "hit": "bronze",
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 56,
+    "expected": "open",
+    "hit": null,
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 57,
+    "expected": "bronze",
+    "hit": "bronze",
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 58,
+    "expected": "open",
+    "hit": null,
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 59,
+    "expected": "bronze",
+    "hit": "bronze",
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 60,
+    "expected": "open",
+    "hit": null,
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 61,
+    "expected": "bronze",
+    "hit": "bronze",
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 62,
+    "expected": "open",
+    "hit": null,
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 63,
+    "expected": "bronze",
+    "hit": "bronze",
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 64,
+    "expected": "open",
+    "hit": null,
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 65,
+    "expected": "bronze",
+    "hit": "bronze",
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 66,
+    "expected": "open",
+    "hit": null,
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 67,
+    "expected": "bronze",
+    "hit": "bronze",
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 68,
+    "expected": "open",
+    "hit": null,
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 69,
+    "expected": "bronze",
+    "hit": "bronze",
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 70,
+    "expected": "open",
+    "hit": null,
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 71,
+    "expected": "bronze",
+    "hit": "bronze",
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 72,
+    "expected": "open",
+    "hit": null,
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 73,
+    "expected": "bronze",
+    "hit": "bronze",
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 74,
+    "expected": "open",
+    "hit": null,
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 75,
+    "expected": "bronze",
+    "hit": "bronze",
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 76,
+    "expected": "open",
+    "hit": null,
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 77,
+    "expected": "bronze",
+    "hit": "bronze",
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 78,
+    "expected": "open",
+    "hit": null,
+    "pass_": true
+  },
+  {
+    "kind": "original_attic_open_or_bronze",
+    "bay": 79,
+    "expected": "bronze",
+    "hit": "bronze",
+    "pass_": true
+  }
+]

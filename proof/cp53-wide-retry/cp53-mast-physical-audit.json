@@ -1,0 +1,6722 @@
+[
+  {
+    "id": 0,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 0,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 0,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 0,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 1,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_0",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 1,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 1,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 1,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_0",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 2,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_4",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 2,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 2,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 2,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_4",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 3,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_4",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 3,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 3,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 3,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_4",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 4,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 4,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 4,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 4,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 5,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_5",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 5,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 5,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 5,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_5",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 6,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_0",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 6,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 6,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 6,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_0",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 7,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 7,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 7,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 7,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 8,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 8,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 8,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 8,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 9,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 9,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 9,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 9,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 10,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_4",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 10,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 10,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 10,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_4",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 11,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_5",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 11,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 11,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 11,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_5",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 12,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 12,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 12,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 12,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 13,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 13,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 13,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 13,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 14,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 14,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 14,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 14,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 15,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 15,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 15,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 15,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 16,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 16,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 16,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 16,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 17,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 17,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 17,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 17,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 18,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 18,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 18,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 18,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 19,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 19,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 19,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 19,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 20,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 20,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 20,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 20,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 21,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 21,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 21,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 21,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 22,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_0",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 22,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 22,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 22,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_0",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 23,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_4",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 23,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 23,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 23,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_4",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 24,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 24,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 24,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 24,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 25,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 25,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 25,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 25,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 26,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 26,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 26,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 26,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 27,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 27,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 27,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 27,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 28,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 28,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 28,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 28,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 29,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 29,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 29,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 29,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 30,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 30,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 30,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 30,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 31,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_4",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 31,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 31,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 31,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_4",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 32,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_0",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 32,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 32,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 32,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_0",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 33,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 33,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 33,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 33,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 34,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_5",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 34,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 34,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 34,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_5",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 35,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 35,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 35,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 35,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 36,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 36,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 36,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 36,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 37,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 37,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 37,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 37,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 38,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 38,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 38,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 38,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 39,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 39,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 39,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 39,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 40,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_4",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 40,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 40,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 40,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_4",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 41,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 41,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 41,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 41,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 42,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 42,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 42,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 42,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 43,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 43,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 43,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 43,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 44,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_4",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 44,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 44,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 44,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_4",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 45,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 45,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 45,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 45,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 46,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_0",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 46,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 46,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 46,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_0",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 47,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 47,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 47,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 47,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 48,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_0",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 48,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 48,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 48,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_0",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 49,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 49,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 49,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 49,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 50,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 50,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 50,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 50,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 51,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_0",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 51,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 51,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 51,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_0",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 52,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 52,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 52,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 52,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 53,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_5",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 53,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 53,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 53,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_5",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 54,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_5",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 54,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 54,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 54,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_5",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 55,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 55,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 55,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 55,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 56,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_0",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 56,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 56,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 56,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_0",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 57,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 57,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 57,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 57,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 58,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_4",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 58,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 58,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 58,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_4",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 59,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 59,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 59,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 59,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 60,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 60,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 60,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 60,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 61,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_4",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 61,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 61,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 61,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_4",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 62,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 62,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 62,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 62,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 63,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_4",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 63,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 63,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 63,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_4",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 64,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_0",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 64,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 64,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 64,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_0",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 65,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 65,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 65,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 65,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 66,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 66,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 66,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 66,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 67,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_5",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 67,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 67,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 67,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_5",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 68,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 68,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 68,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 68,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 69,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_0",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 69,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 69,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 69,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_0",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 70,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 70,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 70,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 70,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 71,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 71,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 71,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 71,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 72,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 72,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 72,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 72,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 73,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_4",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 73,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 73,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 73,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_4",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 74,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_4",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 74,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 74,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 74,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_4",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 75,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_4",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 75,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 75,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 75,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_4",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 76,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_5",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 76,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 76,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 76,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_5",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 77,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 77,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 77,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 77,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 78,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 78,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 78,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 78,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 79,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 79,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 79,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 79,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 80,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 80,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 80,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 80,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 81,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 81,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 81,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 81,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 82,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 82,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 82,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 82,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 83,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 83,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 83,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 83,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 84,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 84,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 84,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 84,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 85,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 85,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 85,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 85,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 86,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 86,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 86,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 86,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 87,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_0",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 87,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 87,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 87,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_0",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 88,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 88,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 88,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 88,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 89,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 89,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 89,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 89,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 90,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 90,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 90,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 90,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 91,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 91,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 91,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 91,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 92,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_5",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 92,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 92,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 92,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_5",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 93,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 93,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 93,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 93,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 94,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 94,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 94,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 94,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 95,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 95,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 95,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 95,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 96,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 96,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 96,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 96,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 97,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 97,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 97,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 97,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 98,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_5",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 98,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 98,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 98,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_5",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 99,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_0",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 99,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 99,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 99,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_0",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 100,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_5",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 100,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 100,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 100,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_5",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 101,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 101,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 101,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 101,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 102,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 102,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 102,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 102,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 103,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 103,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 103,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 103,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 104,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_4",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 104,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 104,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 104,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_4",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 105,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_0",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 105,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 105,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 105,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_0",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 106,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 106,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 106,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 106,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 107,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_5",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 107,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 107,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 107,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_5",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 108,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_0",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 108,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 108,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 108,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_0",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 109,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_5",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 109,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 109,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 109,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_5",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 110,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 110,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 110,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 110,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 111,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 111,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 111,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 111,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 112,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_5",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 112,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 112,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 112,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_5",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 113,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_4",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 113,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 113,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 113,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_4",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 114,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_5",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 114,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 114,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 114,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_5",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 115,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 115,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 115,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 115,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 116,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 116,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 116,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 116,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 117,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 117,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 117,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 117,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 118,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 118,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 118,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 118,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 119,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_0",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 119,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 119,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 119,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_0",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 120,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_5",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 120,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 120,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 120,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_5",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 121,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 121,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 121,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 121,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 122,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_5",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 122,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 122,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 122,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_5",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 123,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 123,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 123,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 123,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 124,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 124,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 124,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 124,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 125,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_0",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 125,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 125,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 125,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_0",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 126,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 126,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 126,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 126,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 127,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 127,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 127,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 127,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 128,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 128,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 128,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 128,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 129,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 129,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 129,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 129,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 130,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 130,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 130,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 130,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 131,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 131,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 131,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 131,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 132,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 132,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 132,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 132,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 133,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 133,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 133,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 133,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 134,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 134,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 134,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 134,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 135,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 135,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 135,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 135,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 136,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 136,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 136,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 136,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 137,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_0",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 137,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 137,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 137,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_0",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 138,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 138,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 138,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 138,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 139,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 139,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 139,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 139,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 140,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 140,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 140,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 140,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 141,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 141,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 141,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 141,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 142,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 142,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 142,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 142,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 143,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 143,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 143,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 143,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 144,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_0",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 144,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 144,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 144,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_0",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 145,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_4",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 145,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 145,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 145,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_4",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 146,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 146,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 146,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 146,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 147,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_0",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 147,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 147,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 147,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_0",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 148,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 148,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 148,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 148,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 149,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_4",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 149,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 149,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 149,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_4",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 150,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_0",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 150,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 150,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 150,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_0",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 151,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 151,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 151,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 151,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 152,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_0",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 152,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 152,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 152,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_0",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 153,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_4",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 153,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 153,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 153,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_4",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 154,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 154,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 154,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 154,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 155,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_4",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 155,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 155,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 155,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_4",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 156,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 156,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 156,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 156,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 157,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 157,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 157,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 157,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 158,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 158,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 158,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 158,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 159,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_0",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 159,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 159,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 159,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_0",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 160,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_0",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 160,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 160,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 160,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_0",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 161,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 161,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 161,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 161,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 162,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_4",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 162,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 162,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 162,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_4",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 163,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_0",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 163,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 163,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 163,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_0",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 164,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 164,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 164,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 164,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 165,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_5",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 165,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 165,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 165,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_5",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 166,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_0",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 166,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 166,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 166,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_0",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 167,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_0",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 167,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 167,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 167,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_0",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 168,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 168,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 168,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 168,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 169,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 169,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 169,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 169,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 170,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 170,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 170,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 170,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 171,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 171,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 171,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 171,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 172,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_5",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 172,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 172,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 172,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_5",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 173,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 173,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 173,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 173,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 174,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 174,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 174,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 174,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 175,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 175,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 175,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 175,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 176,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 176,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 176,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 176,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 177,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 177,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 177,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 177,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 178,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 178,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 178,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 178,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 179,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_5",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 179,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 179,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 179,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_5",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 180,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_0",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 180,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 180,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 180,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_0",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 181,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 181,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 181,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 181,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 182,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_5",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 182,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 182,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 182,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_5",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 183,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_5",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 183,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 183,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 183,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_5",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 184,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_4",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 184,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 184,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 184,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_4",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 185,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_5",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 185,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 185,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 185,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_5",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 186,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_5",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 186,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 186,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 186,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_5",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 187,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 187,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 187,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 187,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 188,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 188,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 188,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 188,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 189,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 189,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 189,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 189,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 190,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 190,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 190,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 190,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 191,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 191,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 191,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 191,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 192,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 192,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 192,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 192,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 193,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 193,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 193,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 193,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 194,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 194,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 194,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 194,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 195,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 195,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 195,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 195,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 196,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 196,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 196,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 196,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 197,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_0",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 197,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 197,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 197,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_0",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 198,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 198,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 198,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 198,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 199,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_5",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 199,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 199,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 199,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_5",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 200,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 200,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 200,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 200,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 201,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 201,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 201,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 201,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 202,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 202,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 202,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 202,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 203,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 203,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 203,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 203,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 204,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 204,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 204,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 204,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 205,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 205,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 205,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 205,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 206,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 206,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 206,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 206,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 207,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 207,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 207,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 207,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 208,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_0",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 208,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 208,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 208,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_0",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 209,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_4",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 209,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 209,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 209,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_4",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 210,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_5",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 210,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 210,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 210,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_5",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 211,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 211,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 211,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 211,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 212,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 212,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 212,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 212,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_1",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 213,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 213,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 213,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 213,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 214,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 214,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 214,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 214,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 215,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 215,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 215,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 215,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 216,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_4",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 216,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 216,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 216,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_4",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 217,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_4",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 217,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 217,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 217,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_4",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 218,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_0",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 218,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 218,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 218,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_0",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 219,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_4",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 219,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 219,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 219,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_4",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 220,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_0",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 220,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 220,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 220,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_0",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 221,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 221,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 221,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 221,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 222,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 222,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 222,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 222,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 223,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 223,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 223,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 223,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 224,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_0",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 224,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 224,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 224,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_0",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 225,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 225,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 225,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 225,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_2",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 226,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 226,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 226,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 226,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 227,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_5",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 227,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 227,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 227,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_5",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 228,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 228,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 228,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 228,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 229,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 229,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 229,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 229,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_6",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 230,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 230,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 230,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 230,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 231,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 231,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 231,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 231,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 232,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_5",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 232,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 232,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 232,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_5",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 233,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_4",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 233,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 233,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 233,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_4",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 234,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_5",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 234,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 234,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 234,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_5",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 235,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_0",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 235,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 235,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 235,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_0",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 236,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_4",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 236,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 236,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 236,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_4",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 237,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_5",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 237,
+    "kind": "mast_top",
+    "hit": "cp53_mast_0",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 237,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 237,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_5",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 238,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 238,
+    "kind": "mast_top",
+    "hit": "cp53_mast_1",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 238,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 238,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_3",
+    "z": 43.27000045776367,
+    "pass_": true
+  },
+  {
+    "id": 239,
+    "kind": "true_channel_to_seat",
+    "hit": "cp53_corbel_travertine_4",
+    "z": 43.369998931884766,
+    "pass_": true
+  },
+  {
+    "id": 239,
+    "kind": "mast_top",
+    "hit": "cp53_mast_2",
+    "z": 50.869998931884766,
+    "pass_": true
+  },
+  {
+    "id": 239,
+    "kind": "stone_between_channels",
+    "hit": "cp53_crown_travertine_0",
+    "z": 48.5,
+    "pass_": true
+  },
+  {
+    "id": 239,
+    "kind": "physical_bracket_front",
+    "hit": "cp53_corbel_travertine_4",
+    "z": 43.27000045776367,
+    "pass_": true
+  }
+]
