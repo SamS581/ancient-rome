@@ -1,0 +1,1843 @@
+{
+  "source_model": "exact procedural geometry ray-triangle first hit on source-bounded candidate subsets, not native BVH; all expected identities frozen before actual",
+  "camera": {
+    "wing-detail-eye": [
+      [
+        56.0,
+        20.0,
+        1.65
+      ],
+      [
+        64.0,
+        20.0,
+        6.3
+      ]
+    ]
+  },
+  "body": [
+    {
+      "label": "CP62 eye pad support 55.7",
+      "origin": [
+        55.7,
+        20.0,
+        1.65
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0.0,
+      "dist": 2.0,
+      "miss": false
+    },
+    {
+      "label": "CP62 eye pad support 56.0",
+      "origin": [
+        56.0,
+        20.0,
+        1.65
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0.0,
+      "dist": 2.0,
+      "miss": false
+    },
+    {
+      "label": "CP62 eye pad support 56.3",
+      "origin": [
+        56.3,
+        20.0,
+        1.65
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0.0,
+      "dist": 2.0,
+      "miss": false
+    },
+    {
+      "label": "CP62 eye body clear 1.15/(1, 0, 0)",
+      "origin": [
+        56.0,
+        20.0,
+        1.15
+      ],
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "expected_name": null,
+      "expected_z": null,
+      "dist": 0.36,
+      "miss": true
+    },
+    {
+      "label": "CP62 eye body clear 1.15/(-1, 0, 0)",
+      "origin": [
+        56.0,
+        20.0,
+        1.15
+      ],
+      "direction": [
+        -1,
+        0,
+        0
+      ],
+      "expected_name": null,
+      "expected_z": null,
+      "dist": 0.36,
+      "miss": true
+    },
+    {
+      "label": "CP62 eye body clear 1.15/(0, 1, 0)",
+      "origin": [
+        56.0,
+        20.0,
+        1.15
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "expected_name": null,
+      "expected_z": null,
+      "dist": 0.36,
+      "miss": true
+    },
+    {
+      "label": "CP62 eye body clear 1.15/(0, -1, 0)",
+      "origin": [
+        56.0,
+        20.0,
+        1.15
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "expected_name": null,
+      "expected_z": null,
+      "dist": 0.36,
+      "miss": true
+    },
+    {
+      "label": "CP62 eye body clear 1.65/(1, 0, 0)",
+      "origin": [
+        56.0,
+        20.0,
+        1.65
+      ],
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "expected_name": null,
+      "expected_z": null,
+      "dist": 0.36,
+      "miss": true
+    },
+    {
+      "label": "CP62 eye body clear 1.65/(-1, 0, 0)",
+      "origin": [
+        56.0,
+        20.0,
+        1.65
+      ],
+      "direction": [
+        -1,
+        0,
+        0
+      ],
+      "expected_name": null,
+      "expected_z": null,
+      "dist": 0.36,
+      "miss": true
+    },
+    {
+      "label": "CP62 eye body clear 1.65/(0, 1, 0)",
+      "origin": [
+        56.0,
+        20.0,
+        1.65
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "expected_name": null,
+      "expected_z": null,
+      "dist": 0.36,
+      "miss": true
+    },
+    {
+      "label": "CP62 eye body clear 1.65/(0, -1, 0)",
+      "origin": [
+        56.0,
+        20.0,
+        1.65
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "expected_name": null,
+      "expected_z": null,
+      "dist": 0.36,
+      "miss": true
+    }
+  ],
+  "surface_probes": [
+    {
+      "label": "CP62 round lower acanthus 4.0",
+      "origin": [
+        62.75,
+        4.0,
+        9.325
+      ],
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "expected_name": "cp61_white_capital_leaf",
+      "dist": 0.9,
+      "predicted_name": "cp61_white_capital_leaf",
+      "predicted_point": [
+        63.46311614368245,
+        4.0,
+        9.325
+      ],
+      "predicted_distance": 0.7131161436824484,
+      "passed": true
+    },
+    {
+      "label": "CP62 round upper acanthus 4.0",
+      "origin": [
+        62.845150584360894,
+        4.4783542904563625,
+        9.605
+      ],
+      "direction": [
+        0.9238795325112867,
+        -0.38268343236508984,
+        0
+      ],
+      "expected_name": "cp61_white_capital_leaf",
+      "dist": 0.9,
+      "predicted_name": "cp61_white_capital_leaf",
+      "predicted_point": [
+        63.488591962869016,
+        4.211832144886259,
+        9.605
+      ],
+      "predicted_distance": 0.6964559294425768,
+      "passed": true
+    },
+    {
+      "label": "CP62 round exposed helix 4.0",
+      "origin": [
+        63.087645841739246,
+        4.713567174399591,
+        9.903811486119999
+      ],
+      "direction": [
+        0.7071067811865475,
+        -0.7071067811865476,
+        0
+      ],
+      "expected_name": "cp62_white_capital_helix",
+      "dist": 0.9,
+      "predicted_name": "cp61_white_capital_core",
+      "predicted_point": [
+        63.489233139601566,
+        4.311979876537271,
+        9.903811486119999
+      ],
+      "predicted_distance": 0.5679302031136565,
+      "passed": false
+    },
+    {
+      "label": "CP62 flat exposed helix 4.0",
+      "origin": [
+        75.0,
+        4.23670679371536,
+        9.897879924580812
+      ],
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "expected_name": "cp62_white_flat_cap_helix",
+      "dist": 1.3,
+      "predicted_name": "cp62_white_flat_cap_helix",
+      "predicted_point": [
+        75.87055347251895,
+        4.23670679371536,
+        9.897879924580812
+      ],
+      "predicted_distance": 0.8705534725189497,
+      "passed": true
+    },
+    {
+      "label": "CP62 flat relief 4.0",
+      "origin": [
+        75.0,
+        4.0,
+        9.305
+      ],
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "expected_name": "cp62_white_flat_cap_leaf",
+      "dist": 1.3,
+      "predicted_name": "cp62_white_flat_cap_leaf",
+      "predicted_point": [
+        75.88550000000001,
+        4.0,
+        9.305
+      ],
+      "predicted_distance": 0.8855000000000074,
+      "passed": true
+    },
+    {
+      "label": "CP62 flat abacus envelope 4.0",
+      "origin": [
+        75.0,
+        4.0,
+        10.015
+      ],
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "expected_name": "cp61_flat_pilaster_cap",
+      "dist": 1.3,
+      "predicted_name": "cp61_flat_pilaster_cap",
+      "predicted_point": [
+        75.85545454545455,
+        4.0,
+        10.015
+      ],
+      "predicted_distance": 0.8554545454545424,
+      "passed": true
+    },
+    {
+      "label": "CP62 veneer reveal 4.0",
+      "origin": [
+        75.0,
+        4.49,
+        3.4299999999999997
+      ],
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "expected_name": "cp62_white_pilaster_reveal",
+      "dist": 1.3,
+      "predicted_name": "cp62_white_pilaster_reveal",
+      "predicted_point": [
+        76.153,
+        4.49,
+        3.4299999999999997
+      ],
+      "predicted_distance": 1.153000000000006,
+      "passed": true
+    },
+    {
+      "label": "CP62 round lower acanthus 8.0",
+      "origin": [
+        62.75,
+        8.0,
+        9.325
+      ],
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "expected_name": "cp61_white_capital_leaf",
+      "dist": 0.9,
+      "predicted_name": "cp61_white_capital_leaf",
+      "predicted_point": [
+        63.46311614368245,
+        8.0,
+        9.325
+      ],
+      "predicted_distance": 0.7131161436824484,
+      "passed": true
+    },
+    {
+      "label": "CP62 round upper acanthus 8.0",
+      "origin": [
+        62.845150584360894,
+        8.478354290456362,
+        9.605
+      ],
+      "direction": [
+        0.9238795325112867,
+        -0.38268343236508984,
+        0
+      ],
+      "expected_name": "cp61_white_capital_leaf",
+      "dist": 0.9,
+      "predicted_name": "cp61_white_capital_leaf",
+      "predicted_point": [
+        63.488591962869016,
+        8.211832144886259,
+        9.605
+      ],
+      "predicted_distance": 0.6964559294425768,
+      "passed": true
+    },
+    {
+      "label": "CP62 round exposed helix 8.0",
+      "origin": [
+        63.087645841739246,
+        8.713567174399591,
+        9.903811486119999
+      ],
+      "direction": [
+        0.7071067811865475,
+        -0.7071067811865476,
+        0
+      ],
+      "expected_name": "cp62_white_capital_helix",
+      "dist": 0.9,
+      "predicted_name": "cp61_white_capital_core",
+      "predicted_point": [
+        63.489233139601566,
+        8.311979876537272,
+        9.903811486119999
+      ],
+      "predicted_distance": 0.5679302031136565,
+      "passed": false
+    },
+    {
+      "label": "CP62 flat exposed helix 8.0",
+      "origin": [
+        75.0,
+        8.23670679371536,
+        9.897879924580812
+      ],
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "expected_name": "cp62_white_flat_cap_helix",
+      "dist": 1.3,
+      "predicted_name": "cp62_white_flat_cap_helix",
+      "predicted_point": [
+        75.87055347251895,
+        8.23670679371536,
+        9.897879924580812
+      ],
+      "predicted_distance": 0.8705534725189499,
+      "passed": true
+    },
+    {
+      "label": "CP62 flat relief 8.0",
+      "origin": [
+        75.0,
+        8.0,
+        9.305
+      ],
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "expected_name": "cp62_white_flat_cap_leaf",
+      "dist": 1.3,
+      "predicted_name": "cp62_white_flat_cap_leaf",
+      "predicted_point": [
+        75.88550000000001,
+        8.0,
+        9.305
+      ],
+      "predicted_distance": 0.8855000000000074,
+      "passed": true
+    },
+    {
+      "label": "CP62 flat abacus envelope 8.0",
+      "origin": [
+        75.0,
+        8.0,
+        10.015
+      ],
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "expected_name": "cp61_flat_pilaster_cap",
+      "dist": 1.3,
+      "predicted_name": "cp61_flat_pilaster_cap",
+      "predicted_point": [
+        75.85545454545455,
+        8.0,
+        10.015
+      ],
+      "predicted_distance": 0.8554545454545422,
+      "passed": true
+    },
+    {
+      "label": "CP62 veneer reveal 8.0",
+      "origin": [
+        75.0,
+        8.49,
+        3.4299999999999997
+      ],
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "expected_name": "cp62_white_pilaster_reveal",
+      "dist": 1.3,
+      "predicted_name": "cp62_white_pilaster_reveal",
+      "predicted_point": [
+        76.153,
+        8.49,
+        3.4299999999999997
+      ],
+      "predicted_distance": 1.1530000000000058,
+      "passed": true
+    },
+    {
+      "label": "CP62 round lower acanthus 12.0",
+      "origin": [
+        62.75,
+        12.0,
+        9.325
+      ],
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "expected_name": "cp61_white_capital_leaf",
+      "dist": 0.9,
+      "predicted_name": "cp61_white_capital_leaf",
+      "predicted_point": [
+        63.46311614368245,
+        12.0,
+        9.325
+      ],
+      "predicted_distance": 0.7131161436824484,
+      "passed": true
+    },
+    {
+      "label": "CP62 round upper acanthus 12.0",
+      "origin": [
+        62.845150584360894,
+        12.478354290456362,
+        9.605
+      ],
+      "direction": [
+        0.9238795325112867,
+        -0.38268343236508984,
+        0
+      ],
+      "expected_name": "cp61_white_capital_leaf",
+      "dist": 0.9,
+      "predicted_name": "cp61_white_capital_leaf",
+      "predicted_point": [
+        63.488591962869016,
+        12.211832144886259,
+        9.605
+      ],
+      "predicted_distance": 0.6964559294425768,
+      "passed": true
+    },
+    {
+      "label": "CP62 round exposed helix 12.0",
+      "origin": [
+        63.087645841739246,
+        12.713567174399591,
+        9.903811486119999
+      ],
+      "direction": [
+        0.7071067811865475,
+        -0.7071067811865476,
+        0
+      ],
+      "expected_name": "cp62_white_capital_helix",
+      "dist": 0.9,
+      "predicted_name": "cp61_white_capital_core",
+      "predicted_point": [
+        63.489233139601566,
+        12.311979876537272,
+        9.903811486119999
+      ],
+      "predicted_distance": 0.5679302031136565,
+      "passed": false
+    },
+    {
+      "label": "CP62 flat exposed helix 12.0",
+      "origin": [
+        75.0,
+        12.23670679371536,
+        9.897879924580812
+      ],
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "expected_name": "cp62_white_flat_cap_helix",
+      "dist": 1.3,
+      "predicted_name": "cp62_white_flat_cap_helix",
+      "predicted_point": [
+        75.87055347251895,
+        12.23670679371536,
+        9.897879924580812
+      ],
+      "predicted_distance": 0.8705534725189499,
+      "passed": true
+    },
+    {
+      "label": "CP62 flat relief 12.0",
+      "origin": [
+        75.0,
+        12.0,
+        9.305
+      ],
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "expected_name": "cp62_white_flat_cap_leaf",
+      "dist": 1.3,
+      "predicted_name": "cp62_white_flat_cap_leaf",
+      "predicted_point": [
+        75.88550000000001,
+        12.0,
+        9.305
+      ],
+      "predicted_distance": 0.8855000000000074,
+      "passed": true
+    },
+    {
+      "label": "CP62 flat abacus envelope 12.0",
+      "origin": [
+        75.0,
+        12.0,
+        10.015
+      ],
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "expected_name": "cp61_flat_pilaster_cap",
+      "dist": 1.3,
+      "predicted_name": "cp61_flat_pilaster_cap",
+      "predicted_point": [
+        75.85545454545455,
+        12.0,
+        10.015
+      ],
+      "predicted_distance": 0.8554545454545425,
+      "passed": true
+    },
+    {
+      "label": "CP62 veneer reveal 12.0",
+      "origin": [
+        75.0,
+        12.49,
+        3.4299999999999997
+      ],
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "expected_name": "cp62_white_pilaster_reveal",
+      "dist": 1.3,
+      "predicted_name": "cp62_white_pilaster_reveal",
+      "predicted_point": [
+        76.153,
+        12.49,
+        3.4299999999999997
+      ],
+      "predicted_distance": 1.1530000000000058,
+      "passed": true
+    },
+    {
+      "label": "CP62 round lower acanthus 16.0",
+      "origin": [
+        62.75,
+        16.0,
+        9.325
+      ],
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "expected_name": "cp61_white_capital_leaf",
+      "dist": 0.9,
+      "predicted_name": "cp61_white_capital_leaf",
+      "predicted_point": [
+        63.46311614368245,
+        16.0,
+        9.325
+      ],
+      "predicted_distance": 0.7131161436824484,
+      "passed": true
+    },
+    {
+      "label": "CP62 round upper acanthus 16.0",
+      "origin": [
+        62.845150584360894,
+        16.478354290456362,
+        9.605
+      ],
+      "direction": [
+        0.9238795325112867,
+        -0.38268343236508984,
+        0
+      ],
+      "expected_name": "cp61_white_capital_leaf",
+      "dist": 0.9,
+      "predicted_name": "cp61_white_capital_leaf",
+      "predicted_point": [
+        63.488591962869016,
+        16.21183214488626,
+        9.605
+      ],
+      "predicted_distance": 0.6964559294425768,
+      "passed": true
+    },
+    {
+      "label": "CP62 round exposed helix 16.0",
+      "origin": [
+        63.087645841739246,
+        16.71356717439959,
+        9.903811486119999
+      ],
+      "direction": [
+        0.7071067811865475,
+        -0.7071067811865476,
+        0
+      ],
+      "expected_name": "cp62_white_capital_helix",
+      "dist": 0.9,
+      "predicted_name": "cp61_white_capital_core",
+      "predicted_point": [
+        63.489233139601566,
+        16.31197987653727,
+        9.903811486119999
+      ],
+      "predicted_distance": 0.5679302031136556,
+      "passed": false
+    },
+    {
+      "label": "CP62 flat exposed helix 16.0",
+      "origin": [
+        75.0,
+        16.23670679371536,
+        9.897879924580812
+      ],
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "expected_name": "cp62_white_flat_cap_helix",
+      "dist": 1.3,
+      "predicted_name": "cp62_white_flat_cap_helix",
+      "predicted_point": [
+        75.87055347251895,
+        16.23670679371536,
+        9.897879924580812
+      ],
+      "predicted_distance": 0.8705534725189497,
+      "passed": true
+    },
+    {
+      "label": "CP62 flat relief 16.0",
+      "origin": [
+        75.0,
+        16.0,
+        9.305
+      ],
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "expected_name": "cp62_white_flat_cap_leaf",
+      "dist": 1.3,
+      "predicted_name": "cp62_white_flat_cap_leaf",
+      "predicted_point": [
+        75.88550000000001,
+        16.0,
+        9.305
+      ],
+      "predicted_distance": 0.8855000000000074,
+      "passed": true
+    },
+    {
+      "label": "CP62 flat abacus envelope 16.0",
+      "origin": [
+        75.0,
+        16.0,
+        10.015
+      ],
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "expected_name": "cp61_flat_pilaster_cap",
+      "dist": 1.3,
+      "predicted_name": "cp61_flat_pilaster_cap",
+      "predicted_point": [
+        75.85545454545455,
+        16.0,
+        10.015
+      ],
+      "predicted_distance": 0.8554545454545425,
+      "passed": true
+    },
+    {
+      "label": "CP62 veneer reveal 16.0",
+      "origin": [
+        75.0,
+        16.49,
+        3.4299999999999997
+      ],
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "expected_name": "cp62_white_pilaster_reveal",
+      "dist": 1.3,
+      "predicted_name": "cp62_white_pilaster_reveal",
+      "predicted_point": [
+        76.153,
+        16.49,
+        3.4299999999999997
+      ],
+      "predicted_distance": 1.1530000000000058,
+      "passed": true
+    },
+    {
+      "label": "CP62 round lower acanthus 20.0",
+      "origin": [
+        62.75,
+        20.0,
+        9.325
+      ],
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "expected_name": "cp61_white_capital_leaf",
+      "dist": 0.9,
+      "predicted_name": "cp61_white_capital_leaf",
+      "predicted_point": [
+        63.46311614368245,
+        20.0,
+        9.325
+      ],
+      "predicted_distance": 0.7131161436824484,
+      "passed": true
+    },
+    {
+      "label": "CP62 round upper acanthus 20.0",
+      "origin": [
+        62.845150584360894,
+        20.478354290456362,
+        9.605
+      ],
+      "direction": [
+        0.9238795325112867,
+        -0.38268343236508984,
+        0
+      ],
+      "expected_name": "cp61_white_capital_leaf",
+      "dist": 0.9,
+      "predicted_name": "cp61_white_capital_leaf",
+      "predicted_point": [
+        63.488591962869016,
+        20.21183214488626,
+        9.605
+      ],
+      "predicted_distance": 0.6964559294425768,
+      "passed": true
+    },
+    {
+      "label": "CP62 round exposed helix 20.0",
+      "origin": [
+        63.087645841739246,
+        20.71356717439959,
+        9.903811486119999
+      ],
+      "direction": [
+        0.7071067811865475,
+        -0.7071067811865476,
+        0
+      ],
+      "expected_name": "cp62_white_capital_helix",
+      "dist": 0.9,
+      "predicted_name": "cp61_white_capital_core",
+      "predicted_point": [
+        63.489233139601566,
+        20.31197987653727,
+        9.903811486119999
+      ],
+      "predicted_distance": 0.5679302031136556,
+      "passed": false
+    },
+    {
+      "label": "CP62 flat exposed helix 20.0",
+      "origin": [
+        75.0,
+        20.23670679371536,
+        9.897879924580812
+      ],
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "expected_name": "cp62_white_flat_cap_helix",
+      "dist": 1.3,
+      "predicted_name": "cp62_white_flat_cap_helix",
+      "predicted_point": [
+        75.87055347251895,
+        20.23670679371536,
+        9.897879924580812
+      ],
+      "predicted_distance": 0.8705534725189497,
+      "passed": true
+    },
+    {
+      "label": "CP62 flat relief 20.0",
+      "origin": [
+        75.0,
+        20.0,
+        9.305
+      ],
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "expected_name": "cp62_white_flat_cap_leaf",
+      "dist": 1.3,
+      "predicted_name": "cp62_white_flat_cap_leaf",
+      "predicted_point": [
+        75.88550000000001,
+        20.0,
+        9.305
+      ],
+      "predicted_distance": 0.8855000000000074,
+      "passed": true
+    },
+    {
+      "label": "CP62 flat abacus envelope 20.0",
+      "origin": [
+        75.0,
+        20.0,
+        10.015
+      ],
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "expected_name": "cp61_flat_pilaster_cap",
+      "dist": 1.3,
+      "predicted_name": "cp61_flat_pilaster_cap",
+      "predicted_point": [
+        75.85545454545455,
+        20.0,
+        10.015
+      ],
+      "predicted_distance": 0.8554545454545425,
+      "passed": true
+    },
+    {
+      "label": "CP62 veneer reveal 20.0",
+      "origin": [
+        75.0,
+        20.49,
+        3.4299999999999997
+      ],
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "expected_name": "cp62_white_pilaster_reveal",
+      "dist": 1.3,
+      "predicted_name": "cp62_white_pilaster_reveal",
+      "predicted_point": [
+        76.153,
+        20.49,
+        3.4299999999999997
+      ],
+      "predicted_distance": 1.1530000000000058,
+      "passed": true
+    },
+    {
+      "label": "CP62 round lower acanthus 24.0",
+      "origin": [
+        62.75,
+        24.0,
+        9.325
+      ],
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "expected_name": "cp61_white_capital_leaf",
+      "dist": 0.9,
+      "predicted_name": "cp61_white_capital_leaf",
+      "predicted_point": [
+        63.46311614368245,
+        24.0,
+        9.325
+      ],
+      "predicted_distance": 0.7131161436824484,
+      "passed": true
+    },
+    {
+      "label": "CP62 round upper acanthus 24.0",
+      "origin": [
+        62.845150584360894,
+        24.478354290456362,
+        9.605
+      ],
+      "direction": [
+        0.9238795325112867,
+        -0.38268343236508984,
+        0
+      ],
+      "expected_name": "cp61_white_capital_leaf",
+      "dist": 0.9,
+      "predicted_name": "cp61_white_capital_leaf",
+      "predicted_point": [
+        63.488591962869016,
+        24.21183214488626,
+        9.605
+      ],
+      "predicted_distance": 0.6964559294425768,
+      "passed": true
+    },
+    {
+      "label": "CP62 round exposed helix 24.0",
+      "origin": [
+        63.087645841739246,
+        24.71356717439959,
+        9.903811486119999
+      ],
+      "direction": [
+        0.7071067811865475,
+        -0.7071067811865476,
+        0
+      ],
+      "expected_name": "cp62_white_capital_helix",
+      "dist": 0.9,
+      "predicted_name": "cp61_white_capital_core",
+      "predicted_point": [
+        63.489233139601566,
+        24.31197987653727,
+        9.903811486119999
+      ],
+      "predicted_distance": 0.5679302031136556,
+      "passed": false
+    },
+    {
+      "label": "CP62 flat exposed helix 24.0",
+      "origin": [
+        75.0,
+        24.23670679371536,
+        9.897879924580812
+      ],
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "expected_name": "cp62_white_flat_cap_helix",
+      "dist": 1.3,
+      "predicted_name": "cp62_white_flat_cap_helix",
+      "predicted_point": [
+        75.87055347251895,
+        24.23670679371536,
+        9.897879924580812
+      ],
+      "predicted_distance": 0.8705534725189497,
+      "passed": true
+    },
+    {
+      "label": "CP62 flat relief 24.0",
+      "origin": [
+        75.0,
+        24.0,
+        9.305
+      ],
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "expected_name": "cp62_white_flat_cap_leaf",
+      "dist": 1.3,
+      "predicted_name": "cp62_white_flat_cap_leaf",
+      "predicted_point": [
+        75.88550000000001,
+        24.0,
+        9.305
+      ],
+      "predicted_distance": 0.8855000000000074,
+      "passed": true
+    },
+    {
+      "label": "CP62 flat abacus envelope 24.0",
+      "origin": [
+        75.0,
+        24.0,
+        10.015
+      ],
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "expected_name": "cp61_flat_pilaster_cap",
+      "dist": 1.3,
+      "predicted_name": "cp61_flat_pilaster_cap",
+      "predicted_point": [
+        75.85545454545455,
+        24.0,
+        10.015
+      ],
+      "predicted_distance": 0.8554545454545425,
+      "passed": true
+    },
+    {
+      "label": "CP62 veneer reveal 24.0",
+      "origin": [
+        75.0,
+        24.49,
+        3.4299999999999997
+      ],
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "expected_name": "cp62_white_pilaster_reveal",
+      "dist": 1.3,
+      "predicted_name": "cp62_white_pilaster_reveal",
+      "predicted_point": [
+        76.153,
+        24.49,
+        3.4299999999999997
+      ],
+      "predicted_distance": 1.1530000000000058,
+      "passed": true
+    },
+    {
+      "label": "CP62 round lower acanthus 28.0",
+      "origin": [
+        62.75,
+        28.0,
+        9.325
+      ],
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "expected_name": "cp61_white_capital_leaf",
+      "dist": 0.9,
+      "predicted_name": "cp61_white_capital_leaf",
+      "predicted_point": [
+        63.46311614368245,
+        28.0,
+        9.325
+      ],
+      "predicted_distance": 0.7131161436824484,
+      "passed": true
+    },
+    {
+      "label": "CP62 round upper acanthus 28.0",
+      "origin": [
+        62.845150584360894,
+        28.478354290456362,
+        9.605
+      ],
+      "direction": [
+        0.9238795325112867,
+        -0.38268343236508984,
+        0
+      ],
+      "expected_name": "cp61_white_capital_leaf",
+      "dist": 0.9,
+      "predicted_name": "cp61_white_capital_leaf",
+      "predicted_point": [
+        63.488591962869016,
+        28.21183214488626,
+        9.605
+      ],
+      "predicted_distance": 0.6964559294425768,
+      "passed": true
+    },
+    {
+      "label": "CP62 round exposed helix 28.0",
+      "origin": [
+        63.087645841739246,
+        28.71356717439959,
+        9.903811486119999
+      ],
+      "direction": [
+        0.7071067811865475,
+        -0.7071067811865476,
+        0
+      ],
+      "expected_name": "cp62_white_capital_helix",
+      "dist": 0.9,
+      "predicted_name": "cp61_white_capital_core",
+      "predicted_point": [
+        63.489233139601566,
+        28.31197987653727,
+        9.903811486119999
+      ],
+      "predicted_distance": 0.5679302031136556,
+      "passed": false
+    },
+    {
+      "label": "CP62 flat exposed helix 28.0",
+      "origin": [
+        75.0,
+        28.23670679371536,
+        9.897879924580812
+      ],
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "expected_name": "cp62_white_flat_cap_helix",
+      "dist": 1.3,
+      "predicted_name": "cp62_white_flat_cap_helix",
+      "predicted_point": [
+        75.87055347251895,
+        28.23670679371536,
+        9.897879924580812
+      ],
+      "predicted_distance": 0.8705534725189497,
+      "passed": true
+    },
+    {
+      "label": "CP62 flat relief 28.0",
+      "origin": [
+        75.0,
+        28.0,
+        9.305
+      ],
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "expected_name": "cp62_white_flat_cap_leaf",
+      "dist": 1.3,
+      "predicted_name": "cp62_white_flat_cap_leaf",
+      "predicted_point": [
+        75.88550000000001,
+        28.0,
+        9.305
+      ],
+      "predicted_distance": 0.8855000000000074,
+      "passed": true
+    },
+    {
+      "label": "CP62 flat abacus envelope 28.0",
+      "origin": [
+        75.0,
+        28.0,
+        10.015
+      ],
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "expected_name": "cp61_flat_pilaster_cap",
+      "dist": 1.3,
+      "predicted_name": "cp61_flat_pilaster_cap",
+      "predicted_point": [
+        75.85545454545455,
+        28.0,
+        10.015
+      ],
+      "predicted_distance": 0.8554545454545425,
+      "passed": true
+    },
+    {
+      "label": "CP62 veneer reveal 28.0",
+      "origin": [
+        75.0,
+        28.49,
+        3.4299999999999997
+      ],
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "expected_name": "cp62_white_pilaster_reveal",
+      "dist": 1.3,
+      "predicted_name": "cp62_white_pilaster_reveal",
+      "predicted_point": [
+        76.153,
+        28.49,
+        3.4299999999999997
+      ],
+      "predicted_distance": 1.1530000000000058,
+      "passed": true
+    },
+    {
+      "label": "CP62 round lower acanthus 32.0",
+      "origin": [
+        62.75,
+        32.0,
+        9.325
+      ],
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "expected_name": "cp61_white_capital_leaf",
+      "dist": 0.9,
+      "predicted_name": "cp61_white_capital_leaf",
+      "predicted_point": [
+        63.46311614368245,
+        32.0,
+        9.325
+      ],
+      "predicted_distance": 0.7131161436824484,
+      "passed": true
+    },
+    {
+      "label": "CP62 round upper acanthus 32.0",
+      "origin": [
+        62.845150584360894,
+        32.47835429045636,
+        9.605
+      ],
+      "direction": [
+        0.9238795325112867,
+        -0.38268343236508984,
+        0
+      ],
+      "expected_name": "cp61_white_capital_leaf",
+      "dist": 0.9,
+      "predicted_name": "cp61_white_capital_leaf",
+      "predicted_point": [
+        63.488591962869016,
+        32.21183214488626,
+        9.605
+      ],
+      "predicted_distance": 0.6964559294425735,
+      "passed": true
+    },
+    {
+      "label": "CP62 round exposed helix 32.0",
+      "origin": [
+        63.087645841739246,
+        32.71356717439959,
+        9.903811486119999
+      ],
+      "direction": [
+        0.7071067811865475,
+        -0.7071067811865476,
+        0
+      ],
+      "expected_name": "cp62_white_capital_helix",
+      "dist": 0.9,
+      "predicted_name": "cp61_white_capital_core",
+      "predicted_point": [
+        63.489233139601566,
+        32.31197987653727,
+        9.903811486119999
+      ],
+      "predicted_distance": 0.5679302031136578,
+      "passed": false
+    },
+    {
+      "label": "CP62 flat exposed helix 32.0",
+      "origin": [
+        75.0,
+        32.23670679371536,
+        9.897879924580812
+      ],
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "expected_name": "cp62_white_flat_cap_helix",
+      "dist": 1.3,
+      "predicted_name": "cp62_white_flat_cap_helix",
+      "predicted_point": [
+        75.87055347251895,
+        32.23670679371536,
+        9.897879924580812
+      ],
+      "predicted_distance": 0.8705534725189488,
+      "passed": true
+    },
+    {
+      "label": "CP62 flat relief 32.0",
+      "origin": [
+        75.0,
+        32.0,
+        9.305
+      ],
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "expected_name": "cp62_white_flat_cap_leaf",
+      "dist": 1.3,
+      "predicted_name": "cp62_white_flat_cap_leaf",
+      "predicted_point": [
+        75.88550000000001,
+        32.0,
+        9.305
+      ],
+      "predicted_distance": 0.8855000000000074,
+      "passed": true
+    },
+    {
+      "label": "CP62 flat abacus envelope 32.0",
+      "origin": [
+        75.0,
+        32.0,
+        10.015
+      ],
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "expected_name": "cp61_flat_pilaster_cap",
+      "dist": 1.3,
+      "predicted_name": "cp61_flat_pilaster_cap",
+      "predicted_point": [
+        75.85545454545455,
+        32.0,
+        10.015
+      ],
+      "predicted_distance": 0.8554545454545426,
+      "passed": true
+    },
+    {
+      "label": "CP62 veneer reveal 32.0",
+      "origin": [
+        75.0,
+        32.49,
+        3.4299999999999997
+      ],
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "expected_name": "cp62_white_pilaster_reveal",
+      "dist": 1.3,
+      "predicted_name": "cp62_white_pilaster_reveal",
+      "predicted_point": [
+        76.153,
+        32.49,
+        3.4299999999999997
+      ],
+      "predicted_distance": 1.153000000000006,
+      "passed": true
+    },
+    {
+      "label": "CP62 round lower acanthus 36.0",
+      "origin": [
+        62.75,
+        36.0,
+        9.325
+      ],
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "expected_name": "cp61_white_capital_leaf",
+      "dist": 0.9,
+      "predicted_name": "cp61_white_capital_leaf",
+      "predicted_point": [
+        63.46311614368245,
+        36.0,
+        9.325
+      ],
+      "predicted_distance": 0.7131161436824484,
+      "passed": true
+    },
+    {
+      "label": "CP62 round upper acanthus 36.0",
+      "origin": [
+        62.845150584360894,
+        36.47835429045636,
+        9.605
+      ],
+      "direction": [
+        0.9238795325112867,
+        -0.38268343236508984,
+        0
+      ],
+      "expected_name": "cp61_white_capital_leaf",
+      "dist": 0.9,
+      "predicted_name": "cp61_white_capital_leaf",
+      "predicted_point": [
+        63.488591962869016,
+        36.21183214488626,
+        9.605
+      ],
+      "predicted_distance": 0.6964559294425735,
+      "passed": true
+    },
+    {
+      "label": "CP62 round exposed helix 36.0",
+      "origin": [
+        63.087645841739246,
+        36.71356717439959,
+        9.903811486119999
+      ],
+      "direction": [
+        0.7071067811865475,
+        -0.7071067811865476,
+        0
+      ],
+      "expected_name": "cp62_white_capital_helix",
+      "dist": 0.9,
+      "predicted_name": "cp61_white_capital_core",
+      "predicted_point": [
+        63.489233139601566,
+        36.31197987653727,
+        9.903811486119999
+      ],
+      "predicted_distance": 0.5679302031136578,
+      "passed": false
+    },
+    {
+      "label": "CP62 flat exposed helix 36.0",
+      "origin": [
+        75.0,
+        36.23670679371536,
+        9.897879924580812
+      ],
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "expected_name": "cp62_white_flat_cap_helix",
+      "dist": 1.3,
+      "predicted_name": "cp62_white_flat_cap_helix",
+      "predicted_point": [
+        75.87055347251895,
+        36.23670679371536,
+        9.897879924580812
+      ],
+      "predicted_distance": 0.8705534725189488,
+      "passed": true
+    },
+    {
+      "label": "CP62 flat relief 36.0",
+      "origin": [
+        75.0,
+        36.0,
+        9.305
+      ],
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "expected_name": "cp62_white_flat_cap_leaf",
+      "dist": 1.3,
+      "predicted_name": "cp62_white_flat_cap_leaf",
+      "predicted_point": [
+        75.88550000000001,
+        36.0,
+        9.305
+      ],
+      "predicted_distance": 0.8855000000000074,
+      "passed": true
+    },
+    {
+      "label": "CP62 flat abacus envelope 36.0",
+      "origin": [
+        75.0,
+        36.0,
+        10.015
+      ],
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "expected_name": "cp61_flat_pilaster_cap",
+      "dist": 1.3,
+      "predicted_name": "cp61_flat_pilaster_cap",
+      "predicted_point": [
+        75.85545454545455,
+        36.0,
+        10.015
+      ],
+      "predicted_distance": 0.8554545454545426,
+      "passed": true
+    },
+    {
+      "label": "CP62 veneer reveal 36.0",
+      "origin": [
+        75.0,
+        36.49,
+        3.4299999999999997
+      ],
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "expected_name": "cp62_white_pilaster_reveal",
+      "dist": 1.3,
+      "predicted_name": "cp62_white_pilaster_reveal",
+      "predicted_point": [
+        76.153,
+        36.49,
+        3.4299999999999997
+      ],
+      "predicted_distance": 1.153000000000006,
+      "passed": true
+    },
+    {
+      "label": "CP62 neutral upper veneer 6.0",
+      "origin": [
+        75.0,
+        6.0,
+        9.38
+      ],
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "expected_name": "cp62_white_upper_veneer",
+      "dist": 1.3,
+      "predicted_name": "cp62_white_upper_veneer",
+      "predicted_point": [
+        76.15,
+        6.0,
+        9.38
+      ],
+      "predicted_distance": 1.1500000000000057,
+      "passed": true
+    },
+    {
+      "label": "CP62 neutral upper veneer 10.0",
+      "origin": [
+        75.0,
+        10.0,
+        9.38
+      ],
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "expected_name": "cp62_white_upper_veneer",
+      "dist": 1.3,
+      "predicted_name": "cp62_white_upper_veneer",
+      "predicted_point": [
+        76.15,
+        10.0,
+        9.38
+      ],
+      "predicted_distance": 1.150000000000006,
+      "passed": true
+    },
+    {
+      "label": "CP62 neutral upper veneer 14.0",
+      "origin": [
+        75.0,
+        14.0,
+        9.38
+      ],
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "expected_name": "cp62_white_upper_veneer",
+      "dist": 1.3,
+      "predicted_name": "cp62_white_upper_veneer",
+      "predicted_point": [
+        76.15,
+        14.0,
+        9.38
+      ],
+      "predicted_distance": 1.150000000000006,
+      "passed": true
+    },
+    {
+      "label": "CP62 neutral upper veneer 18.0",
+      "origin": [
+        75.0,
+        18.0,
+        9.38
+      ],
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "expected_name": "cp62_white_upper_veneer",
+      "dist": 1.3,
+      "predicted_name": "cp62_white_upper_veneer",
+      "predicted_point": [
+        76.15,
+        18.0,
+        9.38
+      ],
+      "predicted_distance": 1.150000000000006,
+      "passed": true
+    },
+    {
+      "label": "CP62 neutral upper veneer 22.0",
+      "origin": [
+        75.0,
+        22.0,
+        9.38
+      ],
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "expected_name": "cp62_white_upper_veneer",
+      "dist": 1.3,
+      "predicted_name": "cp62_white_upper_veneer",
+      "predicted_point": [
+        76.15,
+        22.0,
+        9.38
+      ],
+      "predicted_distance": 1.150000000000006,
+      "passed": true
+    },
+    {
+      "label": "CP62 neutral upper veneer 26.0",
+      "origin": [
+        75.0,
+        26.0,
+        9.38
+      ],
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "expected_name": "cp62_white_upper_veneer",
+      "dist": 1.3,
+      "predicted_name": "cp62_white_upper_veneer",
+      "predicted_point": [
+        76.15,
+        26.0,
+        9.38
+      ],
+      "predicted_distance": 1.150000000000006,
+      "passed": true
+    },
+    {
+      "label": "CP62 neutral upper veneer 30.0",
+      "origin": [
+        75.0,
+        30.0,
+        9.38
+      ],
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "expected_name": "cp62_white_upper_veneer",
+      "dist": 1.3,
+      "predicted_name": "cp62_white_upper_veneer",
+      "predicted_point": [
+        76.15,
+        30.0,
+        9.38
+      ],
+      "predicted_distance": 1.150000000000006,
+      "passed": true
+    },
+    {
+      "label": "CP62 neutral upper veneer 34.0",
+      "origin": [
+        75.0,
+        34.0,
+        9.38
+      ],
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "expected_name": "cp62_white_upper_veneer",
+      "dist": 1.3,
+      "predicted_name": "cp62_white_upper_veneer",
+      "predicted_point": [
+        76.15,
+        34.0,
+        9.38
+      ],
+      "predicted_distance": 1.150000000000006,
+      "passed": true
+    }
+  ],
+  "passed": 62,
+  "total": 71
+}
