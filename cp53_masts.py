@@ -35,7 +35,9 @@ def corbel(model,s,mat):
     a=[g.map_oval(s-w,d,z) for d,z in profile];b=[g.map_oval(s+w,d,z) for d,z in profile]
     k=len(a);fs=[tuple(reversed(range(k))),tuple(range(k,2*k))]
     for i in range(k):j=(i+1)%k;fs.append((i,j,k+j,k+i))
-    model.mesh[mat].indexed(a+b,fs)
+    # s tangent, outward d and z is a left-handed basis: reverse
+    # the lower swept profile for outward-facing stone surfaces.
+    model.mesh[mat].indexed(a+b,[tuple(reversed(f)) for f in fs])
     # Physical shallow 5cm socket rim, open center. No fake carved decal.
     a0=D-HOLE_D/2;a1=D+HOLE_D/2;t=HOLE_T/2
     for x0,x1,d0,d1 in [(-w,-t,-.12,CORBEL_PROJ),(t,w,-.12,CORBEL_PROJ),(-t,t,-.12,a0),(-t,t,a1,CORBEL_PROJ)]:
