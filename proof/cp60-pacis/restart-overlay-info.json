@@ -1,0 +1,17 @@
+{
+  "base_cp56_zip_sha256": "64abd5ce8ee6f7fdd9eccf548c91b15cb0671417311ccedd2fa2a624effe5949",
+  "base_cp59_overlay_sha256": "e1168bcfb2c41a7a21f68785eda26f4870a3c9c64c8edbab99174e20b327af5e",
+  "base_cp59_selected_commit": "87a300f458247e6cf338e68d7a51978e2718e48d",
+  "files": {
+    "cp60_axial_shrine.py": {
+      "bytes": 8015,
+      "sha256": "4639e1b88dd5aac75e71c22af1f906644f74f47ff1d1d6bf0f870da6ff59d72b"
+    },
+    "render_cp60_pacis.py": {
+      "bytes": 24941,
+      "sha256": "35cca5ca416675a03390adc2a649061059dc92c3dd6681d26d9c7e5fb0b99201"
+    }
+  },
+  "overlay_bytes": 12588,
+  "overlay_sha256": "8cb807a09fe4efc017a22dbd7920b64fe967712e61300c7b2a8f6ecdde0caab5"
+}
