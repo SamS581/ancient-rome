@@ -1,0 +1,11 @@
+CP61 ACTUAL CHECK 893 893
+Traceback (most recent call last):
+  File "/workspace/scratch/50e4f3f81e77/rome-experience-work/cp15-work/render_cp62_close16_baseline.py", line 436, in <module>
+    assert audit['passed']==audit['total']==893 and all(audit['matched_screen_gate'][k] for k in ('native_checks_exact','old_cp61_mesh_counts_exact','scene_signature_exact','source_images_exact')) and len(native_same)==112 and all(native_same.values()),'Exact paired-screen gate failed; no render'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Exact paired-screen gate failed; no render
+
+Error: script failed, file: 'render_cp62_close16_baseline.py', exiting.
+Blender 4.3.2
+
+Blender quit
