@@ -1,0 +1,27 @@
+{
+  "source": "Poly Haven Coated Pine, Charlotte Baglioni scanning, Rico Cilliers processing; public CC0, generic modern pine comparator not documented Roman fir, no use of coating/gloss/patina as ancient evidence. Only local neutral grain from actual scan.",
+  "source_url": "https://polyhaven.com/a/coated_pine",
+  "source_download": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/coated_pine/coated_pine_diff_1k.jpg",
+  "source_license": "CC0-1.0",
+  "provider_width_m": 0.7,
+  "source_sha256": "afee7cfb2ec1716edc712f929cdb3d3dfbac5a0ba290e25943b4472a8144bbaf",
+  "source_bytes": 710600,
+  "crop_pixel_xyxy": [
+    20,
+    45,
+    420,
+    175
+  ],
+  "derived_sha256": "a863f391444af4cc3202e04753e70cdc87a3de2f12343573e3f28020280c9766",
+  "derived_bytes": 109393,
+  "derived_resolution": [
+    800,
+    260
+  ],
+  "native_pixel_scale_m": 0.00068359375,
+  "derived_tile_m": [
+    0.546875,
+    0.177734375
+  ],
+  "recipe": "8-bit luma minus GaussianBlur sigma12 local base; neutral 128 + 3.6*highpass, clipped to uint8; mirror horizontally/vertically for coherent small tile. No original colour, gloss or invented ornament. Physical map used with neutral inferred wood reflectance, not exact species."
+}

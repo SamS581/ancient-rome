@@ -1,0 +1,2119 @@
+{
+  "source": "Exact source-triangle first hit on old physical vault/beam/masonry + independent new closed rails, intended recess and butt joints frozen before native",
+  "passed": 88,
+  "total": 88,
+  "records": [
+    {
+      "label": "CP63 cross rail 4.0/2/4",
+      "origin": [
+        72.855,
+        4.966666666666667,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp63_wood_crossgrain",
+      "expected_z": 12.447145389442875,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp63_wood_crossgrain",
+      "predicted_point": [
+        72.855,
+        4.966666666666667,
+        12.447145389442873
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 long rail 4.0/2/4",
+      "origin": [
+        73.08666666666667,
+        5.173333333333334,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp63_wood_longgrain",
+      "expected_z": 12.388102010110426,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp63_wood_longgrain",
+      "predicted_point": [
+        73.08666666666667,
+        5.173333333333334,
+        12.388102010110426
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 open recessed field 4.0/2/4",
+      "origin": [
+        72.855,
+        5.173333333333334,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp61_wood_ceiling",
+      "expected_z": 12.507145389442876,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp61_wood_ceiling",
+      "predicted_point": [
+        72.855,
+        5.173333333333334,
+        12.507145389442874
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 cross rail 4.0/5/10",
+      "origin": [
+        70.075,
+        6.206666666666667,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp63_wood_crossgrain",
+      "expected_z": 12.815,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp63_wood_crossgrain",
+      "predicted_point": [
+        70.075,
+        6.206666666666667,
+        12.815
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 long rail 4.0/5/10",
+      "origin": [
+        70.30666666666667,
+        6.413333333333334,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp63_wood_longgrain",
+      "expected_z": 12.810031731541654,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp63_wood_longgrain",
+      "predicted_point": [
+        70.30666666666667,
+        6.413333333333334,
+        12.810031731541653
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 open recessed field 4.0/5/10",
+      "origin": [
+        70.075,
+        6.413333333333334,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp61_wood_ceiling",
+      "expected_z": 12.875,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp61_wood_ceiling",
+      "predicted_point": [
+        70.075,
+        6.413333333333334,
+        12.875
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 cross rail 4.0/7/17",
+      "origin": [
+        66.83166666666666,
+        7.033333333333333,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp63_wood_crossgrain",
+      "expected_z": 12.322815934443737,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp63_wood_crossgrain",
+      "predicted_point": [
+        66.83166666666666,
+        7.033333333333333,
+        12.322815934443735
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 long rail 4.0/7/17",
+      "origin": [
+        67.06333333333333,
+        7.24,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp63_wood_longgrain",
+      "expected_z": 12.388102010110428,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp63_wood_longgrain",
+      "predicted_point": [
+        67.06333333333333,
+        7.24,
+        12.388102010110426
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 open recessed field 4.0/7/17",
+      "origin": [
+        66.83166666666666,
+        7.24,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp61_wood_ceiling",
+      "expected_z": 12.382815934443737,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp61_wood_ceiling",
+      "predicted_point": [
+        66.83166666666666,
+        7.24,
+        12.382815934443736
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 exact butt seam support 4.0/1",
+      "origin": [
+        69.38,
+        5.832833333333332,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp63_wood_longgrain",
+      "expected_z": 12.788967851705348,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp63_wood_longgrain",
+      "predicted_point": [
+        69.38,
+        5.832833333333332,
+        12.78896785170535
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 exact butt seam support 4.0/-1",
+      "origin": [
+        69.38,
+        6.167166666666668,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp63_wood_longgrain",
+      "expected_z": 12.788967851705348,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp63_wood_longgrain",
+      "predicted_point": [
+        69.38,
+        6.167166666666668,
+        12.788967851705348
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 cross rail 8.0/2/4",
+      "origin": [
+        72.855,
+        8.966666666666667,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp63_wood_crossgrain",
+      "expected_z": 12.447145389442875,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp63_wood_crossgrain",
+      "predicted_point": [
+        72.855,
+        8.966666666666667,
+        12.447145389442873
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 long rail 8.0/2/4",
+      "origin": [
+        73.08666666666667,
+        9.173333333333334,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp63_wood_longgrain",
+      "expected_z": 12.388102010110426,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp63_wood_longgrain",
+      "predicted_point": [
+        73.08666666666667,
+        9.173333333333334,
+        12.388102010110426
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 open recessed field 8.0/2/4",
+      "origin": [
+        72.855,
+        9.173333333333334,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp61_wood_ceiling",
+      "expected_z": 12.507145389442876,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp61_wood_ceiling",
+      "predicted_point": [
+        72.855,
+        9.173333333333334,
+        12.507145389442874
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 cross rail 8.0/5/10",
+      "origin": [
+        70.075,
+        10.206666666666667,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp63_wood_crossgrain",
+      "expected_z": 12.815,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp63_wood_crossgrain",
+      "predicted_point": [
+        70.075,
+        10.206666666666667,
+        12.815
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 long rail 8.0/5/10",
+      "origin": [
+        70.30666666666667,
+        10.413333333333334,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp63_wood_longgrain",
+      "expected_z": 12.810031731541654,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp63_wood_longgrain",
+      "predicted_point": [
+        70.30666666666667,
+        10.413333333333334,
+        12.810031731541653
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 open recessed field 8.0/5/10",
+      "origin": [
+        70.075,
+        10.413333333333334,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp61_wood_ceiling",
+      "expected_z": 12.875,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp61_wood_ceiling",
+      "predicted_point": [
+        70.075,
+        10.413333333333334,
+        12.875
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 cross rail 8.0/7/17",
+      "origin": [
+        66.83166666666666,
+        11.033333333333333,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp63_wood_crossgrain",
+      "expected_z": 12.322815934443737,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp63_wood_crossgrain",
+      "predicted_point": [
+        66.83166666666666,
+        11.033333333333333,
+        12.322815934443735
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 long rail 8.0/7/17",
+      "origin": [
+        67.06333333333333,
+        11.239999999999998,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp63_wood_longgrain",
+      "expected_z": 12.388102010110428,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp63_wood_longgrain",
+      "predicted_point": [
+        67.06333333333333,
+        11.239999999999998,
+        12.388102010110426
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 open recessed field 8.0/7/17",
+      "origin": [
+        66.83166666666666,
+        11.239999999999998,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp61_wood_ceiling",
+      "expected_z": 12.382815934443737,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp61_wood_ceiling",
+      "predicted_point": [
+        66.83166666666666,
+        11.239999999999998,
+        12.382815934443736
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 exact butt seam support 8.0/1",
+      "origin": [
+        69.38,
+        9.832833333333333,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp63_wood_longgrain",
+      "expected_z": 12.788967851705348,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp63_wood_longgrain",
+      "predicted_point": [
+        69.38,
+        9.832833333333333,
+        12.78896785170535
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 exact butt seam support 8.0/-1",
+      "origin": [
+        69.38,
+        10.167166666666667,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp63_wood_longgrain",
+      "expected_z": 12.788967851705348,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp63_wood_longgrain",
+      "predicted_point": [
+        69.38,
+        10.167166666666667,
+        12.788967851705348
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 cross rail 12.0/2/4",
+      "origin": [
+        72.855,
+        12.966666666666667,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp63_wood_crossgrain",
+      "expected_z": 12.447145389442875,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp63_wood_crossgrain",
+      "predicted_point": [
+        72.855,
+        12.966666666666667,
+        12.447145389442873
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 long rail 12.0/2/4",
+      "origin": [
+        73.08666666666667,
+        13.173333333333334,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp63_wood_longgrain",
+      "expected_z": 12.388102010110426,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp63_wood_longgrain",
+      "predicted_point": [
+        73.08666666666667,
+        13.173333333333334,
+        12.388102010110426
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 open recessed field 12.0/2/4",
+      "origin": [
+        72.855,
+        13.173333333333334,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp61_wood_ceiling",
+      "expected_z": 12.507145389442876,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp61_wood_ceiling",
+      "predicted_point": [
+        72.855,
+        13.173333333333334,
+        12.507145389442874
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 cross rail 12.0/5/10",
+      "origin": [
+        70.075,
+        14.206666666666667,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp63_wood_crossgrain",
+      "expected_z": 12.815,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp63_wood_crossgrain",
+      "predicted_point": [
+        70.075,
+        14.206666666666667,
+        12.815
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 long rail 12.0/5/10",
+      "origin": [
+        70.30666666666667,
+        14.413333333333334,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp63_wood_longgrain",
+      "expected_z": 12.810031731541654,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp63_wood_longgrain",
+      "predicted_point": [
+        70.30666666666667,
+        14.413333333333334,
+        12.810031731541653
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 open recessed field 12.0/5/10",
+      "origin": [
+        70.075,
+        14.413333333333334,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp61_wood_ceiling",
+      "expected_z": 12.875,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp61_wood_ceiling",
+      "predicted_point": [
+        70.075,
+        14.413333333333334,
+        12.875
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 cross rail 12.0/7/17",
+      "origin": [
+        66.83166666666666,
+        15.033333333333333,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp63_wood_crossgrain",
+      "expected_z": 12.322815934443737,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp63_wood_crossgrain",
+      "predicted_point": [
+        66.83166666666666,
+        15.033333333333333,
+        12.322815934443735
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 long rail 12.0/7/17",
+      "origin": [
+        67.06333333333333,
+        15.239999999999998,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp63_wood_longgrain",
+      "expected_z": 12.388102010110428,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp63_wood_longgrain",
+      "predicted_point": [
+        67.06333333333333,
+        15.239999999999998,
+        12.388102010110426
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 open recessed field 12.0/7/17",
+      "origin": [
+        66.83166666666666,
+        15.239999999999998,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp61_wood_ceiling",
+      "expected_z": 12.382815934443737,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp61_wood_ceiling",
+      "predicted_point": [
+        66.83166666666666,
+        15.239999999999998,
+        12.382815934443736
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 exact butt seam support 12.0/1",
+      "origin": [
+        69.38,
+        13.832833333333333,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp63_wood_longgrain",
+      "expected_z": 12.788967851705348,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp63_wood_longgrain",
+      "predicted_point": [
+        69.38,
+        13.832833333333333,
+        12.78896785170535
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 exact butt seam support 12.0/-1",
+      "origin": [
+        69.38,
+        14.167166666666667,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp63_wood_longgrain",
+      "expected_z": 12.788967851705348,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp63_wood_longgrain",
+      "predicted_point": [
+        69.38,
+        14.167166666666667,
+        12.788967851705348
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 cross rail 16.0/2/4",
+      "origin": [
+        72.855,
+        16.96666666666667,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp63_wood_crossgrain",
+      "expected_z": 12.447145389442875,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp63_wood_crossgrain",
+      "predicted_point": [
+        72.855,
+        16.96666666666667,
+        12.447145389442873
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 long rail 16.0/2/4",
+      "origin": [
+        73.08666666666667,
+        17.173333333333332,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp63_wood_longgrain",
+      "expected_z": 12.388102010110426,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp63_wood_longgrain",
+      "predicted_point": [
+        73.08666666666667,
+        17.173333333333332,
+        12.388102010110426
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 open recessed field 16.0/2/4",
+      "origin": [
+        72.855,
+        17.173333333333332,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp61_wood_ceiling",
+      "expected_z": 12.507145389442876,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp61_wood_ceiling",
+      "predicted_point": [
+        72.855,
+        17.173333333333332,
+        12.507145389442874
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 cross rail 16.0/5/10",
+      "origin": [
+        70.075,
+        18.206666666666667,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp63_wood_crossgrain",
+      "expected_z": 12.815,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp63_wood_crossgrain",
+      "predicted_point": [
+        70.075,
+        18.206666666666667,
+        12.815
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 long rail 16.0/5/10",
+      "origin": [
+        70.30666666666667,
+        18.413333333333334,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp63_wood_longgrain",
+      "expected_z": 12.810031731541654,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp63_wood_longgrain",
+      "predicted_point": [
+        70.30666666666667,
+        18.413333333333334,
+        12.810031731541653
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 open recessed field 16.0/5/10",
+      "origin": [
+        70.075,
+        18.413333333333334,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp61_wood_ceiling",
+      "expected_z": 12.875,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp61_wood_ceiling",
+      "predicted_point": [
+        70.075,
+        18.413333333333334,
+        12.875
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 cross rail 16.0/7/17",
+      "origin": [
+        66.83166666666666,
+        19.03333333333333,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp63_wood_crossgrain",
+      "expected_z": 12.322815934443737,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp63_wood_crossgrain",
+      "predicted_point": [
+        66.83166666666666,
+        19.03333333333333,
+        12.322815934443735
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 long rail 16.0/7/17",
+      "origin": [
+        67.06333333333333,
+        19.24,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp63_wood_longgrain",
+      "expected_z": 12.388102010110428,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp63_wood_longgrain",
+      "predicted_point": [
+        67.06333333333333,
+        19.24,
+        12.388102010110426
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 open recessed field 16.0/7/17",
+      "origin": [
+        66.83166666666666,
+        19.24,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp61_wood_ceiling",
+      "expected_z": 12.382815934443737,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp61_wood_ceiling",
+      "predicted_point": [
+        66.83166666666666,
+        19.24,
+        12.382815934443736
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 exact butt seam support 16.0/1",
+      "origin": [
+        69.38,
+        17.832833333333333,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp63_wood_longgrain",
+      "expected_z": 12.788967851705348,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp63_wood_longgrain",
+      "predicted_point": [
+        69.38,
+        17.832833333333333,
+        12.788967851705348
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 exact butt seam support 16.0/-1",
+      "origin": [
+        69.38,
+        18.167166666666667,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp63_wood_longgrain",
+      "expected_z": 12.788967851705348,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp63_wood_longgrain",
+      "predicted_point": [
+        69.38,
+        18.167166666666667,
+        12.788967851705348
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 cross rail 20.0/2/4",
+      "origin": [
+        72.855,
+        20.96666666666667,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp63_wood_crossgrain",
+      "expected_z": 12.447145389442875,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp63_wood_crossgrain",
+      "predicted_point": [
+        72.855,
+        20.96666666666667,
+        12.447145389442873
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 long rail 20.0/2/4",
+      "origin": [
+        73.08666666666667,
+        21.173333333333332,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp63_wood_longgrain",
+      "expected_z": 12.388102010110426,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp63_wood_longgrain",
+      "predicted_point": [
+        73.08666666666667,
+        21.173333333333332,
+        12.388102010110426
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 open recessed field 20.0/2/4",
+      "origin": [
+        72.855,
+        21.173333333333332,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp61_wood_ceiling",
+      "expected_z": 12.507145389442876,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp61_wood_ceiling",
+      "predicted_point": [
+        72.855,
+        21.173333333333332,
+        12.507145389442874
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 cross rail 20.0/5/10",
+      "origin": [
+        70.075,
+        22.206666666666667,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp63_wood_crossgrain",
+      "expected_z": 12.815,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp63_wood_crossgrain",
+      "predicted_point": [
+        70.075,
+        22.206666666666667,
+        12.815
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 long rail 20.0/5/10",
+      "origin": [
+        70.30666666666667,
+        22.413333333333334,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp63_wood_longgrain",
+      "expected_z": 12.810031731541654,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp63_wood_longgrain",
+      "predicted_point": [
+        70.30666666666667,
+        22.413333333333334,
+        12.810031731541653
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 open recessed field 20.0/5/10",
+      "origin": [
+        70.075,
+        22.413333333333334,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp61_wood_ceiling",
+      "expected_z": 12.875,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp61_wood_ceiling",
+      "predicted_point": [
+        70.075,
+        22.413333333333334,
+        12.875
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 cross rail 20.0/7/17",
+      "origin": [
+        66.83166666666666,
+        23.03333333333333,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp63_wood_crossgrain",
+      "expected_z": 12.322815934443737,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp63_wood_crossgrain",
+      "predicted_point": [
+        66.83166666666666,
+        23.03333333333333,
+        12.322815934443735
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 long rail 20.0/7/17",
+      "origin": [
+        67.06333333333333,
+        23.24,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp63_wood_longgrain",
+      "expected_z": 12.388102010110428,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp63_wood_longgrain",
+      "predicted_point": [
+        67.06333333333333,
+        23.24,
+        12.388102010110426
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 open recessed field 20.0/7/17",
+      "origin": [
+        66.83166666666666,
+        23.24,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp61_wood_ceiling",
+      "expected_z": 12.382815934443737,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp61_wood_ceiling",
+      "predicted_point": [
+        66.83166666666666,
+        23.24,
+        12.382815934443736
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 exact butt seam support 20.0/1",
+      "origin": [
+        69.38,
+        21.832833333333333,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp63_wood_longgrain",
+      "expected_z": 12.788967851705348,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp63_wood_longgrain",
+      "predicted_point": [
+        69.38,
+        21.832833333333333,
+        12.788967851705348
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 exact butt seam support 20.0/-1",
+      "origin": [
+        69.38,
+        22.167166666666667,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp63_wood_longgrain",
+      "expected_z": 12.788967851705348,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp63_wood_longgrain",
+      "predicted_point": [
+        69.38,
+        22.167166666666667,
+        12.788967851705348
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 cross rail 24.0/2/4",
+      "origin": [
+        72.855,
+        24.96666666666667,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp63_wood_crossgrain",
+      "expected_z": 12.447145389442875,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp63_wood_crossgrain",
+      "predicted_point": [
+        72.855,
+        24.96666666666667,
+        12.447145389442873
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 long rail 24.0/2/4",
+      "origin": [
+        73.08666666666667,
+        25.173333333333332,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp63_wood_longgrain",
+      "expected_z": 12.388102010110426,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp63_wood_longgrain",
+      "predicted_point": [
+        73.08666666666667,
+        25.173333333333332,
+        12.388102010110426
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 open recessed field 24.0/2/4",
+      "origin": [
+        72.855,
+        25.173333333333332,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp61_wood_ceiling",
+      "expected_z": 12.507145389442876,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp61_wood_ceiling",
+      "predicted_point": [
+        72.855,
+        25.173333333333332,
+        12.507145389442874
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 cross rail 24.0/5/10",
+      "origin": [
+        70.075,
+        26.206666666666667,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp63_wood_crossgrain",
+      "expected_z": 12.815,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp63_wood_crossgrain",
+      "predicted_point": [
+        70.075,
+        26.206666666666667,
+        12.815
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 long rail 24.0/5/10",
+      "origin": [
+        70.30666666666667,
+        26.413333333333334,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp63_wood_longgrain",
+      "expected_z": 12.810031731541654,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp63_wood_longgrain",
+      "predicted_point": [
+        70.30666666666667,
+        26.413333333333334,
+        12.810031731541653
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 open recessed field 24.0/5/10",
+      "origin": [
+        70.075,
+        26.413333333333334,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp61_wood_ceiling",
+      "expected_z": 12.875,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp61_wood_ceiling",
+      "predicted_point": [
+        70.075,
+        26.413333333333334,
+        12.875
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 cross rail 24.0/7/17",
+      "origin": [
+        66.83166666666666,
+        27.03333333333333,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp63_wood_crossgrain",
+      "expected_z": 12.322815934443737,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp63_wood_crossgrain",
+      "predicted_point": [
+        66.83166666666666,
+        27.03333333333333,
+        12.322815934443735
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 long rail 24.0/7/17",
+      "origin": [
+        67.06333333333333,
+        27.24,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp63_wood_longgrain",
+      "expected_z": 12.388102010110428,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp63_wood_longgrain",
+      "predicted_point": [
+        67.06333333333333,
+        27.24,
+        12.388102010110426
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 open recessed field 24.0/7/17",
+      "origin": [
+        66.83166666666666,
+        27.24,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp61_wood_ceiling",
+      "expected_z": 12.382815934443737,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp61_wood_ceiling",
+      "predicted_point": [
+        66.83166666666666,
+        27.24,
+        12.382815934443736
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 exact butt seam support 24.0/1",
+      "origin": [
+        69.38,
+        25.832833333333333,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp63_wood_longgrain",
+      "expected_z": 12.788967851705348,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp63_wood_longgrain",
+      "predicted_point": [
+        69.38,
+        25.832833333333333,
+        12.788967851705348
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 exact butt seam support 24.0/-1",
+      "origin": [
+        69.38,
+        26.167166666666667,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp63_wood_longgrain",
+      "expected_z": 12.788967851705348,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp63_wood_longgrain",
+      "predicted_point": [
+        69.38,
+        26.167166666666667,
+        12.788967851705348
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 cross rail 28.0/2/4",
+      "origin": [
+        72.855,
+        28.96666666666667,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp63_wood_crossgrain",
+      "expected_z": 12.447145389442875,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp63_wood_crossgrain",
+      "predicted_point": [
+        72.855,
+        28.96666666666667,
+        12.447145389442873
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 long rail 28.0/2/4",
+      "origin": [
+        73.08666666666667,
+        29.173333333333332,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp63_wood_longgrain",
+      "expected_z": 12.388102010110426,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp63_wood_longgrain",
+      "predicted_point": [
+        73.08666666666667,
+        29.173333333333332,
+        12.388102010110426
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 open recessed field 28.0/2/4",
+      "origin": [
+        72.855,
+        29.173333333333332,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp61_wood_ceiling",
+      "expected_z": 12.507145389442876,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp61_wood_ceiling",
+      "predicted_point": [
+        72.855,
+        29.173333333333332,
+        12.507145389442874
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 cross rail 28.0/5/10",
+      "origin": [
+        70.075,
+        30.206666666666667,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp63_wood_crossgrain",
+      "expected_z": 12.815,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp63_wood_crossgrain",
+      "predicted_point": [
+        70.075,
+        30.206666666666667,
+        12.815
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 long rail 28.0/5/10",
+      "origin": [
+        70.30666666666667,
+        30.413333333333334,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp63_wood_longgrain",
+      "expected_z": 12.810031731541654,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp63_wood_longgrain",
+      "predicted_point": [
+        70.30666666666667,
+        30.413333333333334,
+        12.810031731541653
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 open recessed field 28.0/5/10",
+      "origin": [
+        70.075,
+        30.413333333333334,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp61_wood_ceiling",
+      "expected_z": 12.875,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp61_wood_ceiling",
+      "predicted_point": [
+        70.075,
+        30.413333333333334,
+        12.875
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 cross rail 28.0/7/17",
+      "origin": [
+        66.83166666666666,
+        31.03333333333333,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp63_wood_crossgrain",
+      "expected_z": 12.322815934443737,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp63_wood_crossgrain",
+      "predicted_point": [
+        66.83166666666666,
+        31.03333333333333,
+        12.322815934443735
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 long rail 28.0/7/17",
+      "origin": [
+        67.06333333333333,
+        31.24,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp63_wood_longgrain",
+      "expected_z": 12.388102010110428,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp63_wood_longgrain",
+      "predicted_point": [
+        67.06333333333333,
+        31.24,
+        12.388102010110426
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 open recessed field 28.0/7/17",
+      "origin": [
+        66.83166666666666,
+        31.24,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp61_wood_ceiling",
+      "expected_z": 12.382815934443737,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp61_wood_ceiling",
+      "predicted_point": [
+        66.83166666666666,
+        31.24,
+        12.382815934443736
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 exact butt seam support 28.0/1",
+      "origin": [
+        69.38,
+        29.832833333333333,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp63_wood_longgrain",
+      "expected_z": 12.788967851705348,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp63_wood_longgrain",
+      "predicted_point": [
+        69.38,
+        29.832833333333333,
+        12.788967851705348
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 exact butt seam support 28.0/-1",
+      "origin": [
+        69.38,
+        30.167166666666667,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp63_wood_longgrain",
+      "expected_z": 12.788967851705348,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp63_wood_longgrain",
+      "predicted_point": [
+        69.38,
+        30.167166666666667,
+        12.788967851705348
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 cross rail 32.0/2/4",
+      "origin": [
+        72.855,
+        32.96666666666667,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp63_wood_crossgrain",
+      "expected_z": 12.447145389442875,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp63_wood_crossgrain",
+      "predicted_point": [
+        72.855,
+        32.96666666666667,
+        12.447145389442873
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 long rail 32.0/2/4",
+      "origin": [
+        73.08666666666667,
+        33.17333333333333,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp63_wood_longgrain",
+      "expected_z": 12.388102010110426,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp63_wood_longgrain",
+      "predicted_point": [
+        73.08666666666667,
+        33.17333333333333,
+        12.388102010110426
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 open recessed field 32.0/2/4",
+      "origin": [
+        72.855,
+        33.17333333333333,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp61_wood_ceiling",
+      "expected_z": 12.507145389442876,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp61_wood_ceiling",
+      "predicted_point": [
+        72.855,
+        33.17333333333333,
+        12.507145389442874
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 cross rail 32.0/5/10",
+      "origin": [
+        70.075,
+        34.20666666666666,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp63_wood_crossgrain",
+      "expected_z": 12.815,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp63_wood_crossgrain",
+      "predicted_point": [
+        70.075,
+        34.20666666666666,
+        12.815
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 long rail 32.0/5/10",
+      "origin": [
+        70.30666666666667,
+        34.41333333333333,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp63_wood_longgrain",
+      "expected_z": 12.810031731541654,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp63_wood_longgrain",
+      "predicted_point": [
+        70.30666666666667,
+        34.41333333333333,
+        12.810031731541653
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 open recessed field 32.0/5/10",
+      "origin": [
+        70.075,
+        34.41333333333333,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp61_wood_ceiling",
+      "expected_z": 12.875,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp61_wood_ceiling",
+      "predicted_point": [
+        70.075,
+        34.41333333333333,
+        12.875
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 cross rail 32.0/7/17",
+      "origin": [
+        66.83166666666666,
+        35.03333333333333,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp63_wood_crossgrain",
+      "expected_z": 12.322815934443737,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp63_wood_crossgrain",
+      "predicted_point": [
+        66.83166666666666,
+        35.03333333333333,
+        12.322815934443735
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 long rail 32.0/7/17",
+      "origin": [
+        67.06333333333333,
+        35.239999999999995,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp63_wood_longgrain",
+      "expected_z": 12.388102010110428,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp63_wood_longgrain",
+      "predicted_point": [
+        67.06333333333333,
+        35.239999999999995,
+        12.388102010110426
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 open recessed field 32.0/7/17",
+      "origin": [
+        66.83166666666666,
+        35.239999999999995,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp61_wood_ceiling",
+      "expected_z": 12.382815934443737,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp61_wood_ceiling",
+      "predicted_point": [
+        66.83166666666666,
+        35.239999999999995,
+        12.382815934443736
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 exact butt seam support 32.0/1",
+      "origin": [
+        69.38,
+        33.83283333333334,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp63_wood_longgrain",
+      "expected_z": 12.788967851705348,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp63_wood_longgrain",
+      "predicted_point": [
+        69.38,
+        33.83283333333334,
+        12.788967851705348
+      ],
+      "passed": true
+    },
+    {
+      "label": "CP63 exact butt seam support 32.0/-1",
+      "origin": [
+        69.38,
+        34.16716666666666,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected_name": "cp63_wood_longgrain",
+      "expected_z": 12.788967851705348,
+      "tolerance_m": 0.008,
+      "dist": 5.0,
+      "predicted_name": "cp63_wood_longgrain",
+      "predicted_point": [
+        69.38,
+        34.16716666666666,
+        12.788967851705348
+      ],
+      "passed": true
+    }
+  ]
+}
