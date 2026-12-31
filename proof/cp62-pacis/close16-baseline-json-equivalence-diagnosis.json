@@ -1,0 +1,134 @@
+{
+  "failed_original_gate": false,
+  "persisted_records_exact": true,
+  "count": 893,
+  "differing_records": 0,
+  "baseline_canonical_sha256": "2a206c3b14688c5d6ac4485a96e25a4828c024f0b07aa2b897eac6c79e474ad0",
+  "candidate_first893_canonical_sha256": "2a206c3b14688c5d6ac4485a96e25a4828c024f0b07aa2b897eac6c79e474ad0",
+  "tuple_list_alternate_name_count": 15,
+  "tuple_list_examples": [
+    {
+      "index": 96,
+      "label": "rear wall 1.7",
+      "expected_name": [
+        "rear_panel_white",
+        "rear_panel_yellow"
+      ]
+    },
+    {
+      "index": 99,
+      "label": "rear wall 5.7",
+      "expected_name": [
+        "rear_panel_white",
+        "rear_panel_yellow"
+      ]
+    },
+    {
+      "index": 102,
+      "label": "rear wall 9.7",
+      "expected_name": [
+        "rear_panel_white",
+        "rear_panel_yellow"
+      ]
+    },
+    {
+      "index": 105,
+      "label": "rear wall 13.7",
+      "expected_name": [
+        "rear_panel_white",
+        "rear_panel_yellow"
+      ]
+    },
+    {
+      "index": 108,
+      "label": "rear wall 17.7",
+      "expected_name": [
+        "rear_panel_white",
+        "rear_panel_yellow"
+      ]
+    },
+    {
+      "index": 111,
+      "label": "rear wall 21.7",
+      "expected_name": [
+        "rear_panel_white",
+        "rear_panel_yellow"
+      ]
+    },
+    {
+      "index": 382,
+      "label": "CP56 rear panel -34.3",
+      "expected_name": [
+        "rear_panel_white",
+        "rear_panel_yellow"
+      ]
+    },
+    {
+      "index": 385,
+      "label": "CP56 rear panel -22.3",
+      "expected_name": [
+        "rear_panel_white",
+        "rear_panel_yellow"
+      ]
+    },
+    {
+      "index": 388,
+      "label": "CP56 rear panel -10.3",
+      "expected_name": [
+        "rear_panel_white",
+        "rear_panel_yellow"
+      ]
+    },
+    {
+      "index": 391,
+      "label": "CP56 rear panel -2.3",
+      "expected_name": [
+        "rear_panel_white",
+        "rear_panel_yellow"
+      ]
+    },
+    {
+      "index": 394,
+      "label": "CP56 rear panel 25.7",
+      "expected_name": [
+        "rear_panel_white",
+        "rear_panel_yellow"
+      ]
+    },
+    {
+      "index": 397,
+      "label": "CP56 rear panel 29.7",
+      "expected_name": [
+        "rear_panel_white",
+        "rear_panel_yellow"
+      ]
+    },
+    {
+      "index": 400,
+      "label": "CP56 rear panel 41.7",
+      "expected_name": [
+        "rear_panel_white",
+        "rear_panel_yellow"
+      ]
+    },
+    {
+      "index": 403,
+      "label": "CP56 rear panel 53.7",
+      "expected_name": [
+        "rear_panel_white",
+        "rear_panel_yellow"
+      ]
+    },
+    {
+      "index": 406,
+      "label": "CP56 rear panel 61.7",
+      "expected_name": [
+        "rear_panel_white",
+        "rear_panel_yellow"
+      ]
+    }
+  ],
+  "reproduced_live_python_tuple_mismatch": true,
+  "canonical_roundtrip_exact": true,
+  "scope": "Diagnostic on exact previous failed native baseline and StageA actual archive; no geometry/coordinates/settings/tolerances modified."
+}

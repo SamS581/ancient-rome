@@ -422,13 +422,14 @@ cp62_a=json.loads((base/'out/cp62-cache/audit.json').read_text())
 cp62_c=json.loads((base/'out/cp62-close16-candidate/replay-audit.json').read_text())
 cp61_a=json.loads((base/'out/cp61-whole-wing/audit.json').read_text())
 signature=scene_signature(scene)
-audit['matched_screen_gate']={'native_checks_exact':audit['actual_checks']==cp62_a['actual_checks'][:893],
+audit['matched_screen_gate']={'native_checks_exact':json.loads(json.dumps(audit['actual_checks']))==cp62_a['actual_checks'][:893],
  'old_cp61_mesh_counts_exact':audit['actual_meshes']==cp61_a['actual_meshes'],
  'scene_signature_exact':signature==cp62_c['camera_only_override']['close_scene_signature'],
  'exact_scene_signature':signature,
  'source_images_exact':image_digests(packed=False)==cp62_a['source_image_digests']}
 native=mesh_digests(scene);exclude={'cp61_white_capital_leaf','cp61_flat_pilaster_cap'}
 native_same={n:v==cp62_a['native_mesh_digests'][n] for n,v in native.items() if n not in exclude}
+audit['matched_screen_gate']['comparison_representation']='canonical JSON roundtrip only, native coordinates and all other gate facts exact'
 audit['matched_screen_gate']['unchanged_native_mesh_hashes_exact']=native_same
 audit['matched_screen_gate']['intentionally_different_meshes']=sorted(exclude)
 audit['matched_screen_gate']['native_unchanged_count']=len(native_same)
