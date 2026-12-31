@@ -13,6 +13,7 @@ P.add_argument('--samples',type=int,default=16)
 P.add_argument('--width',type=int,default=768)
 P.add_argument('--height',type=int,default=576)
 P.add_argument('--audit-only',action='store_true')
+P.add_argument('--mature-cp55',action='store_true')
 args=P.parse_args(sys.argv[sys.argv.index('--')+1:])
 args.out.mkdir(parents=True,exist_ok=True)
 base=Path(__file__).resolve().parent
@@ -51,7 +52,8 @@ def material(name):
   q=n.new('ShaderNodeTexNoise');q.inputs['Scale'].default_value=scale;q.inputs['Detail'].default_value=detail;l.new(co.outputs['Object'],q.inputs['Vector']);return q.outputs['Fac']
  if name=='packed_earth':
   stem=base/'assets/pacis/Ground102_1K-JPG_'
-  l.new(tex(Path(str(stem)+'Color.jpg'),scale=.83),p.inputs['Base Color'])
+  sig=tex(Path(str(stem)+'Color.jpg'),scale=.83)
+  l.new(multiply(sig,(.80,.76,.69)) if args.mature_cp55 else sig,p.inputs['Base Color'])
   l.new(tex(Path(str(stem)+'Roughness.jpg'),True,.83),p.inputs['Roughness'])
   bump(tex(Path(str(stem)+'Displacement.jpg'),True,.83),.015,.65)
  elif name in ('giallo_fluted_drums','yellow_joint_backing','rear_panel_yellow'):
@@ -62,16 +64,23 @@ def material(name):
   warp=n.new('ShaderNodeTexNoise');warp.inputs['Scale'].default_value=3.;warp.inputs['Detail'].default_value=3.;l.new(co.outputs['Object'],warp.inputs['Vector'])
   vscale=n.new('ShaderNodeVectorMath');vscale.operation='SCALE';vscale.inputs['Scale'].default_value=.15;l.new(warp.outputs['Color'],vscale.inputs[0])
   vs=n.new('ShaderNodeVectorMath');vs.operation='ADD';l.new(co.outputs['Object'],vs.inputs[0]);l.new(vscale.outputs[0],vs.inputs[1]);l.new(vs.outputs[0],vor.inputs['Vector'])
-  ramp=n.new('ShaderNodeValToRGB');ramp.color_ramp.elements[0].position=.009;ramp.color_ramp.elements[0].color=(.53,.38,.20,1);ramp.color_ramp.elements[1].position=.078;ramp.color_ramp.elements[1].color=(1,.95,.80,1);l.new(vor.outputs['Distance'],ramp.inputs[0])
-  mx=n.new('ShaderNodeMixRGB');mx.blend_type='MULTIPLY';mx.inputs[0].default_value=.58;l.new(sig,mx.inputs[1]);l.new(ramp.outputs['Color'],mx.inputs[2]);l.new(mx.outputs[0],p.inputs['Base Color'])
+  ramp=n.new('ShaderNodeValToRGB');ramp.color_ramp.elements[0].position=.009;ramp.color_ramp.elements[0].color=(.53,.28,.11,1) if args.mature_cp55 else (.53,.38,.20,1);ramp.color_ramp.elements[1].position=.078;ramp.color_ramp.elements[1].color=(1,.95,.80,1);l.new(vor.outputs['Distance'],ramp.inputs[0])
+  mx=n.new('ShaderNodeMixRGB');mx.blend_type='MULTIPLY';mx.inputs[0].default_value=.76 if args.mature_cp55 else .58;l.new(sig,mx.inputs[1]);l.new(ramp.outputs['Color'],mx.inputs[2]);l.new(multiply(mx.outputs[0],(.82,.57,.30)) if args.mature_cp55 else mx.outputs[0],p.inputs['Base Color'])
   l.new(tex(Path(str(stem)+'Roughness.jpg'),True,1.15),p.inputs['Roughness']);bump(tex(Path(str(stem)+'Displacement.jpg'),True,1.15),.003,.18)
  elif 'white' in name or name.startswith('flat_pilaster') or name in ('portico_marble_floor','wall_plinth','pilaster_base','attic_plain','attic_coping','dry_podium_coping','dry_podium_plinth'):
   sig=tex(base/'assets/material/meta-marble-color.jpg',scale=.79)
-  l.new(multiply(sig,(.85,.83,.79)),p.inputs['Base Color']);p.inputs['Roughness'].default_value=.43
+  l.new(multiply(sig,(.75,.73,.68) if args.mature_cp55 else (.85,.83,.79)),p.inputs['Base Color']);p.inputs['Roughness'].default_value=.43
   bump(noise(75,2),.0017,.22)
  elif name=='cipollino_axis_strip':
   sig=tex(base/'assets/material/meta-marble-color.jpg',scale=1.2)
-  l.new(multiply(sig,(.52,.67,.52)),p.inputs['Base Color']);p.inputs['Roughness'].default_value=.43
+  if args.mature_cp55:
+   # Folded chlorite/epidote-rich bands, inspired by Corsi 90; not a copied scan.
+   v=n.new('ShaderNodeVectorMath');v.operation='MULTIPLY';v.inputs[1].default_value=(.45,1.0,4.5);l.new(co.outputs['Object'],v.inputs[0])
+   q=n.new('ShaderNodeTexWave');q.wave_type='BANDS';q.bands_direction='DIAGONAL';q.inputs['Scale'].default_value=13.;q.inputs['Distortion'].default_value=4.;q.inputs['Detail'].default_value=4.;l.new(v.outputs[0],q.inputs['Vector'])
+   ramp=n.new('ShaderNodeValToRGB');ramp.color_ramp.elements[0].position=.24;ramp.color_ramp.elements[0].color=(.34,.45,.30,1);ramp.color_ramp.elements[1].position=.76;ramp.color_ramp.elements[1].color=(.84,.85,.72,1);l.new(q.outputs['Fac'],ramp.inputs[0])
+   mx=n.new('ShaderNodeMixRGB');mx.blend_type='MULTIPLY';mx.inputs[0].default_value=.92;l.new(sig,mx.inputs[1]);l.new(ramp.outputs[0],mx.inputs[2]);l.new(mx.outputs[0],p.inputs['Base Color'])
+  else:l.new(multiply(sig,(.52,.67,.52)),p.inputs['Base Color'])
+  p.inputs['Roughness'].default_value=.43
  elif name in ('rear_tuff_wall','podium_bedding','dry_podium_core'):
   sig=tex(base/'assets/material/stone-color.jpg',scale=.87);l.new(multiply(sig,(.63,.57,.48)),p.inputs['Base Color'])
   bump(tex(base/'assets/material/stone-pores.png',True,.87),.006,.45)
@@ -82,7 +91,7 @@ def material(name):
  elif name=='roof_tile_underlay':
   color((.48,.43,.37));bump(noise(14),.005,.22)
  elif name.startswith('rose_leaf'):
-  i=int(name[-1]);color((.035+.008*i,.105+.016*i,.028+.005*i));p.inputs['Roughness'].default_value=.56;p.inputs['Subsurface Weight'].default_value=.12
+  i=int(name[-1]);color((.036+.008*i,.135+.019*i,.033+.006*i) if args.mature_cp55 else (.035+.008*i,.105+.016*i,.028+.005*i));p.inputs['Roughness'].default_value=.56;p.inputs['Subsurface Weight'].default_value=.12
  elif name.startswith('rose_petal'):
   i=int(name[-1]);color((.48+.055*i,.035+.017*i,.13+.03*i));p.inputs['Roughness'].default_value=.64;p.inputs['Subsurface Weight'].default_value=.10
  elif name=='rose_stamen':color((.66,.39,.06))
@@ -91,6 +100,9 @@ def material(name):
  return m
 t0=time.monotonic()
 p=Pacis().build()
+if args.mature_cp55:
+ from cp55_mature import replant
+ p=replant(p)
 objects={}
 for name,b in p.mesh.items():
  mesh=bpy.data.meshes.new(name);mesh.from_pydata(b.v,[],b.f);mesh.update()
@@ -136,6 +148,11 @@ for i,(x,y,h) in enumerate(p.roses):
  ray(f'root soil {i}',(x+.16,y,.075),(0,0,-1),'packed_earth',0)
  # A separate base-plane mesh coordinate condition establishes root attachment.
  # No exact ancient specimen geometries claimed.
+if args.mature_cp55:
+ for i,plant in enumerate(p.audit['actual_plant_bounds']):
+  # Garden edge physically separated from stone face; exact plant AABB and the
+  # old under-root support ray qualify source-scale growth independently.
+  checks.append({'label':f'mature geometry plant {i}','pass':.5<=plant['width_m']<=1.04 and plant['gap_to_podium_m']>=.028 and -.008<=plant['root_height_m']<=0 and .5<=plant['max'][2]<=1.03,'actual':plant})
 for label,(loc,target) in CAMERAS.items():
  x,y,z=loc;floor=PLATFORM if label=='portico-eye' else 0
  ray(f'{label} eye ground',(x,y,z),(0,0,-1),'portico_marble_floor' if floor else 'packed_earth',floor)
@@ -149,9 +166,9 @@ for i in range(21):
  ray(f'virtual path floor {i}',(x,17.1,1.65),(0,0,-1),'packed_earth',0)
  for d in ((0,1,0),(0,-1,0)):
   ray(f'virtual path shoulder {i} {d}',(x,17.1,1.15),d,dist=.35,miss=True)
-audit={'cp':'54','preflight':p.audit,'actual_meshes':{n:{'vertices':len(ob.data.vertices),'faces':len(ob.data.polygons)} for n,ob in objects.items()},'asset_sha256':manifest,'actual_checks':checks,'passed':sum(c['pass'] for c in checks),'total':len(checks),'source_scope':'bounded inferred regional section; no connected route or ancient exact location','build_seconds':time.monotonic()-t0}
+audit={'cp':'55' if args.mature_cp55 else '54','preflight':p.audit,'actual_meshes':{n:{'vertices':len(ob.data.vertices),'faces':len(ob.data.polygons)} for n,ob in objects.items()},'asset_sha256':manifest,'actual_checks':checks,'passed':sum(c['pass'] for c in checks),'total':len(checks),'source_scope':'bounded inferred regional section; no connected route or ancient exact location','build_seconds':time.monotonic()-t0}
 (args.out/'audit.json').write_text(json.dumps(audit,indent=2)+'\n')
-print('CP54 ACTUAL CHECK',audit['passed'],audit['total'],flush=True)
+print('CP55' if args.mature_cp55 else 'CP54','ACTUAL CHECK',audit['passed'],audit['total'],flush=True)
 for c in checks:
  if not c['pass']:print('FAILED',c,flush=True)
 assert audit['passed']==audit['total'],'FAIL CLOSED, no render'
