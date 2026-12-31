@@ -27,6 +27,7 @@ import cp27_guides as guide27
 import cp28_gallery_wrap as wrap28
 import cp31_portico as claud31
 import cp52_statue as statue52
+import cp53_masts as masts53
 
 # Fixed view from the earlier CP4 material experiment, whose raw CP3
 # baseline is independently preserved on the rejected CP4 branch.
@@ -72,6 +73,8 @@ P.add_argument("--claudianum-masonry",action="store_true",help="CP32 source-corr
 P.add_argument("--claudianum-rooms",action="store_true",help="CP36 source-relative deep separate vaulted chambers and bounded upper communication")
 P.add_argument("--claudianum-frontage",action="store_true",help="CP37 bounded eight-bay archival frontage with individual source-relative aperture sizes and room depths")
 P.add_argument('--upper-arcade-statue',action='store_true',help='CP52 single source-analog local upper-arcade cast; no original identification')
+P.add_argument("--velarium-masts",action="store_true",help="CP53 source-qualified physical attic socket and illustrative mast frame, no awning")
+P.add_argument("--cp53-camera-check",action="store_true",help="Check matched CP53 existing wide/approach eye support and original attic openings")
 P.add_argument("--out",default="out")
 P.add_argument("--samples",default=12,type=int)
 P.add_argument("--width",default=640,type=int)
@@ -105,6 +108,7 @@ assert not args.gallery_wrap_plaster or args.articulated_arcade
 assert not args.export_denoise_guides or (args.render and args.articulated_arcade and not args.denoised_preview)
 out=Path(args.out);out.mkdir(parents=True,exist_ok=True)
 assert not args.context or args.variant in ("cp2","cp5")
+assert not args.velarium_masts or (args.variant=="cp5" and args.context and not args.arena_cavea and not args.source_annular and not args.gatti_context)
 assert not args.upper_arcade_statue or (args.variant=='cp5' and args.context and not args.source_annular and not args.arena_cavea and not args.gatti_context)
 assert not args.compare_context or (args.context and args.render)
 
@@ -186,6 +190,7 @@ if args.context:
         material_images[name]=im
 
 def stone_material(name):
+    if name.startswith("cp53_"):return masts53.material(name,stone_material)
     if name.startswith("claud31_"):return claud31.material(name,cp8_bundle,gatti_bundle)
     if args.gallery_wrap_plaster and name.startswith("articulated_cp28_"):return wrap28.material(name,finish_imgs)
     if args.summit_portico and name.startswith("summit_"):return portico22.material(name,finish_imgs,material_images["meta-marble-color.jpg"])
@@ -327,7 +332,7 @@ def stone_material(name):
     return mat
 
 start=time.monotonic()
-model=g.Scene(args.variant,split_east_cippi=args.gatti_context,split_north_portal=args.north_portal,source_annular=args.source_annular,cavea_pilot=args.arena_cavea,spectator_access=args.spectator_access).build();audit=g.validate(model)
+model=g.Scene(args.variant,split_east_cippi=args.gatti_context,split_north_portal=args.north_portal,source_annular=args.source_annular,cavea_pilot=args.arena_cavea,spectator_access=args.spectator_access,velarium_masts=args.velarium_masts).build();audit=g.validate(model)
 if args.context:
     context_audit=ctx.build(model,arch=False)
     audit["context_variant"]="cp3-candidate"
@@ -910,6 +915,17 @@ if args.view=="cp52-upward-eye":
     audit["cp52_upward_standing_camera_support"]=statue52.camera_support(ray)
 if args.upper_arcade_statue:
     audit["cp52_single_source_statue"]=statue52.install(scene,coll,stone_material,ray,out)
+if args.cp53_camera_check:
+    assert args.variant=="cp5" and args.context and args.view in ("wide-context","east-approach","north-east")
+    c53=masts53.camera_and_original_attic(ray,next(q for q in CAMERAS if q["name"]==args.view))
+    (out/"cp53-camera-original-attic-audit.json").write_text(json.dumps(c53,indent=2))
+    assert all(q["pass_"] for q in c53),[q for q in c53 if not q["pass_"]][:12]
+    audit["cp53_camera_original_attic_gates"]=c53
+if args.velarium_masts:
+    q53=masts53.actual_gates(ray)
+    (out/"cp53-mast-physical-audit.json").write_text(json.dumps(q53,indent=2))
+    assert all(q["pass_"] for q in q53),[q for q in q53 if not q["pass_"]][:12]
+    audit["cp53_actual_mast_gates"]=q53
 audit["camera_views"]=CAMERAS
 audit["build_seconds"]=time.monotonic()-start
 scene.render.engine='CYCLES';scene.cycles.device='CPU'

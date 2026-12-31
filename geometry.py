@@ -73,12 +73,13 @@ class Batch:
         return {"vertices":len(self.v),"faces":len(self.f),"triangles":sum(len(f)-2 for f in self.f)}
 
 class Scene:
-    def __init__(self,variant="cp2",split_east_cippi=False,split_north_portal=False,source_annular=False,cavea_pilot=False,spectator_access=False):
+    def __init__(self,variant="cp2",split_east_cippi=False,split_north_portal=False,source_annular=False,cavea_pilot=False,spectator_access=False,velarium_masts=False):
         self.split_east_cippi=split_east_cippi
         self.split_north_portal=split_north_portal
         self.source_annular=source_annular
         self.cavea_pilot=cavea_pilot
         self.spectator_access=spectator_access
+        self.velarium_masts=velarium_masts
         self.hero_batch=False
         assert variant in ("cp1","cp2","cp5")
         self.variant=variant
@@ -365,9 +366,19 @@ class Scene:
             if self.variant in ("cp2","cp5"):self.corinthian_capital(p,end-.72,0,attic=True)
             for j in [-1,0,1]:
                 # Corbel sockets are source-supported concept; shape inferred.
-                x=j*1.47;self.rect(s,x-.13,x+.13,end-1.43,end-1.10,-.10,.29,self.stone(),join=.006)
-        self.continuous_band(-THICK,.20,end,end+.35,self.stone())
-        self.continuous_band(-THICK,.38,end+.35,HEIGHT,self.stone())
+                mat=self.stone()
+                if self.velarium_masts:
+                    import cp53_masts as m53
+                    m53.add_corbel(self,s+j*PITCH/3,mat)
+                else:
+                    x=j*1.47;self.rect(s,x-.13,x+.13,end-1.43,end-1.10,-.10,.29,mat,join=.006)
+        m0=self.stone();m1=self.stone()
+        if self.velarium_masts:
+            import cp53_masts as m53
+            m53.add_crown_and_masts(self,[m0,m1])
+        else:
+            self.continuous_band(-THICK,.20,end,end+.35,m0)
+            self.continuous_band(-THICK,.38,end+.35,HEIGHT,m1)
     def terrace(self):
         self.continuous_band(-.3,.45,-.24,0,"paving_0")
         self.continuous_band(.45,.90,-.43,-.24,"paving_0")
