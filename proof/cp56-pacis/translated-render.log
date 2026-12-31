@@ -1,0 +1,112 @@
+CP56 ACTUAL CHECK 512 512
+Blender 4.3.2
+Fra:1 Mem:509.34M (Peak 509.34M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rose_stamen
+Fra:1 Mem:509.92M (Peak 509.92M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rose_petal_0
+Fra:1 Mem:510.31M (Peak 510.31M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rose_petal_1
+Fra:1 Mem:510.73M (Peak 510.73M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rose_petal_2
+Fra:1 Mem:511.13M (Peak 511.13M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rose_leaf_1
+Fra:1 Mem:545.51M (Peak 550.89M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rose_leaf_2
+Fra:1 Mem:579.81M (Peak 585.17M) | Time:00:00.15 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rose_leaf_3
+Fra:1 Mem:614.28M (Peak 619.67M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rose_leaf_0
+Fra:1 Mem:648.79M (Peak 654.19M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rose_stem
+Fra:1 Mem:687.24M (Peak 692.71M) | Time:00:00.34 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | podium_white_top
+Fra:1 Mem:687.25M (Peak 692.71M) | Time:00:00.34 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | podium_white_cladding
+Fra:1 Mem:687.28M (Peak 692.71M) | Time:00:00.34 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | dry_podium_coping
+Fra:1 Mem:687.28M (Peak 692.71M) | Time:00:00.34 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | dry_podium_plinth
+Fra:1 Mem:687.29M (Peak 692.71M) | Time:00:00.34 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | dry_podium_core
+Fra:1 Mem:687.29M (Peak 692.71M) | Time:00:00.34 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | roof_tile_underlay
+Fra:1 Mem:687.29M (Peak 692.71M) | Time:00:00.34 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | attic_coping
+Fra:1 Mem:687.29M (Peak 692.71M) | Time:00:00.34 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | attic_plain
+Fra:1 Mem:687.30M (Peak 692.71M) | Time:00:00.34 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | wood_tie_beams
+Fra:1 Mem:687.32M (Peak 692.71M) | Time:00:00.34 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | wood_ceiling
+Fra:1 Mem:687.98M (Peak 692.71M) | Time:00:00.34 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | white_dentils
+Fra:1 Mem:688.68M (Peak 692.71M) | Time:00:00.35 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | white_cornice
+Fra:1 Mem:688.70M (Peak 692.71M) | Time:00:00.35 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | white_frieze
+Fra:1 Mem:688.70M (Peak 692.71M) | Time:00:00.35 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | white_architrave
+Fra:1 Mem:688.72M (Peak 692.71M) | Time:00:00.35 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | flat_pilaster_cap
+Fra:1 Mem:688.74M (Peak 692.71M) | Time:00:00.35 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | flat_pilaster_white
+Fra:1 Mem:688.76M (Peak 692.71M) | Time:00:00.35 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | pilaster_base
+Fra:1 Mem:688.78M (Peak 692.71M) | Time:00:00.35 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | wall_plinth
+Fra:1 Mem:688.80M (Peak 692.71M) | Time:00:00.35 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rear_panel_yellow
+Fra:1 Mem:688.84M (Peak 692.71M) | Time:00:00.35 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rear_panel_white
+Fra:1 Mem:688.90M (Peak 692.71M) | Time:00:00.35 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | rear_tuff_wall
+Fra:1 Mem:688.90M (Peak 692.71M) | Time:00:00.35 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | white_abacus
+Fra:1 Mem:688.93M (Peak 692.71M) | Time:00:00.35 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | white_capital_leaf
+Fra:1 Mem:690.43M (Peak 692.71M) | Time:00:00.35 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | white_capital_core
+Fra:1 Mem:693.02M (Peak 693.02M) | Time:00:00.35 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | giallo_fluted_drums
+Fra:1 Mem:717.63M (Peak 720.83M) | Time:00:00.40 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | yellow_joint_backing
+Fra:1 Mem:718.18M (Peak 720.83M) | Time:00:00.40 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | white_base
+Fra:1 Mem:721.13M (Peak 721.51M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | white_base_plinth
+Fra:1 Mem:721.16M (Peak 721.51M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | white_stair_treads
+Fra:1 Mem:721.46M (Peak 721.51M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | white_stair_backing
+Fra:1 Mem:721.48M (Peak 721.51M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cipollino_axis_strip
+Fra:1 Mem:721.48M (Peak 721.51M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | portico_marble_floor
+Fra:1 Mem:722.39M (Peak 722.52M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | podium_bedding
+Fra:1 Mem:722.39M (Peak 722.52M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | packed_earth
+Fra:1 Mem:722.40M (Peak 722.52M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:717.54M (Peak 722.52M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:717.54M (Peak 722.52M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:717.54M (Peak 722.52M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:717.54M (Peak 722.52M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:717.69M (Peak 722.52M) | Time:00:00.42 | Mem:0.07M, Peak:0.07M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:717.69M (Peak 722.52M) | Time:00:00.42 | Mem:0.07M, Peak:0.07M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:717.69M (Peak 722.52M) | Time:00:00.42 | Mem:0.07M, Peak:0.07M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:717.69M (Peak 722.52M) | Time:00:00.42 | Mem:0.07M, Peak:0.07M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:717.69M (Peak 722.52M) | Time:00:00.42 | Mem:0.07M, Peak:0.07M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:717.69M (Peak 722.52M) | Time:00:00.42 | Mem:0.07M, Peak:0.07M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:717.70M (Peak 722.52M) | Time:00:00.42 | Mem:0.08M, Peak:0.08M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:717.70M (Peak 722.52M) | Time:00:00.42 | Mem:0.08M, Peak:0.08M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:717.70M (Peak 722.52M) | Time:00:00.42 | Mem:0.08M, Peak:0.08M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:717.70M (Peak 722.52M) | Time:00:00.42 | Mem:0.08M, Peak:0.08M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:760.46M (Peak 760.46M) | Time:00:00.49 | Mem:0.08M, Peak:0.08M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:784.35M (Peak 784.35M) | Time:00:00.51 | Mem:0.08M, Peak:0.08M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:784.34M (Peak 784.35M) | Time:00:00.51 | Mem:23.96M, Peak:23.96M | Scene, ViewLayer | Updating Geometry BVH rose_petal_0 7/7 | Building BVH
+Fra:1 Mem:784.34M (Peak 784.35M) | Time:00:00.51 | Mem:24.06M, Peak:24.06M | Scene, ViewLayer | Updating Geometry BVH rose_petal_0 7/7 | Building BVH 0%
+Fra:1 Mem:784.34M (Peak 784.35M) | Time:00:00.51 | Mem:24.17M, Peak:24.26M | Scene, ViewLayer | Updating Geometry BVH rose_petal_1 6/7 | Building BVH
+Fra:1 Mem:784.34M (Peak 784.35M) | Time:00:00.51 | Mem:24.40M, Peak:24.51M | Scene, ViewLayer | Updating Geometry BVH rose_petal_2 5/7 | Building BVH
+Fra:1 Mem:784.34M (Peak 784.35M) | Time:00:00.51 | Mem:24.62M, Peak:24.72M | Scene, ViewLayer | Updating Geometry BVH rose_leaf_1 4/7 | Building BVH
+Fra:1 Mem:784.34M (Peak 784.35M) | Time:00:00.69 | Mem:51.57M, Peak:63.86M | Scene, ViewLayer | Updating Geometry BVH rose_leaf_2 3/7 | Building BVH
+Fra:1 Mem:784.34M (Peak 784.35M) | Time:00:00.76 | Mem:71.51M, Peak:71.51M | Scene, ViewLayer | Updating Geometry BVH rose_leaf_2 3/7 | Building BVH 28%
+Fra:1 Mem:784.34M (Peak 784.35M) | Time:00:00.86 | Mem:78.45M, Peak:90.71M | Scene, ViewLayer | Updating Geometry BVH rose_leaf_3 2/7 | Building BVH
+Fra:1 Mem:784.34M (Peak 784.35M) | Time:00:01.01 | Mem:112.64M, Peak:112.64M | Scene, ViewLayer | Updating Geometry BVH rose_leaf_3 2/7 | Building BVH 78%
+Fra:1 Mem:784.34M (Peak 784.35M) | Time:00:01.05 | Mem:105.46M, Peak:117.79M | Scene, ViewLayer | Updating Geometry BVH rose_leaf_0 1/7 | Building BVH
+Fra:1 Mem:784.34M (Peak 784.35M) | Time:00:01.24 | Mem:132.52M, Peak:144.86M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:784.34M (Peak 784.35M) | Time:00:01.24 | Mem:132.52M, Peak:144.86M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:784.34M (Peak 784.35M) | Time:00:01.33 | Mem:170.51M, Peak:170.51M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:784.34M (Peak 784.35M) | Time:00:01.59 | Mem:206.51M, Peak:206.51M | Scene, ViewLayer | Updating Scene BVH | Building BVH 51%
+Fra:1 Mem:784.34M (Peak 784.35M) | Time:00:01.81 | Mem:206.52M, Peak:242.51M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:784.34M (Peak 784.35M) | Time:00:01.81 | Mem:206.52M, Peak:242.51M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:901.46M (Peak 901.46M) | Time:00:01.90 | Mem:206.52M, Peak:242.51M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:901.46M (Peak 901.46M) | Time:00:01.90 | Mem:323.64M, Peak:323.64M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:901.46M (Peak 901.46M) | Time:00:01.90 | Mem:323.64M, Peak:323.64M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:901.47M (Peak 901.47M) | Time:00:01.90 | Mem:323.64M, Peak:323.64M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:901.47M (Peak 901.47M) | Time:00:01.90 | Mem:323.64M, Peak:323.64M | Scene, ViewLayer | Updating Images | Loading sky_nishita
+Fra:1 Mem:902.48M (Peak 902.48M) | Time:00:02.21 | Mem:324.64M, Peak:324.64M | Scene, ViewLayer | Updating Images | Loading Ground102_1K-JPG_Displacement.jpg
+Fra:1 Mem:903.48M (Peak 903.48M) | Time:00:02.23 | Mem:325.64M, Peak:325.64M | Scene, ViewLayer | Updating Images | Loading Ground102_1K-JPG_Roughness.jpg
+Fra:1 Mem:904.48M (Peak 904.48M) | Time:00:02.23 | Mem:326.64M, Peak:326.64M | Scene, ViewLayer | Updating Images | Loading Ground102_1K-JPG_Color.jpg
+Fra:1 Mem:908.48M (Peak 908.48M) | Time:00:02.26 | Mem:330.64M, Peak:330.64M | Scene, ViewLayer | Updating Images | Loading Marble026_1K-JPG_Displacement.jpg
+Fra:1 Mem:909.48M (Peak 909.48M) | Time:00:02.27 | Mem:331.64M, Peak:331.64M | Scene, ViewLayer | Updating Images | Loading Marble026_1K-JPG_Roughness.jpg
+Fra:1 Mem:910.48M (Peak 910.48M) | Time:00:02.28 | Mem:332.64M, Peak:332.64M | Scene, ViewLayer | Updating Images | Loading Marble026_1K-JPG_Color.jpg
+Fra:1 Mem:914.48M (Peak 914.48M) | Time:00:02.30 | Mem:336.64M, Peak:336.64M | Scene, ViewLayer | Updating Images | Loading stone-pores.png
+Fra:1 Mem:915.48M (Peak 915.48M) | Time:00:02.31 | Mem:337.64M, Peak:337.64M | Scene, ViewLayer | Updating Images | Loading stone-color.jpg
+Fra:1 Mem:919.48M (Peak 919.48M) | Time:00:02.32 | Mem:341.64M, Peak:341.64M | Scene, ViewLayer | Updating Images | Loading meta-marble-color.jpg
+Fra:1 Mem:923.48M (Peak 923.48M) | Time:00:02.33 | Mem:345.64M, Peak:345.64M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:923.48M (Peak 923.48M) | Time:00:02.33 | Mem:345.64M, Peak:345.64M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:923.48M (Peak 923.48M) | Time:00:02.33 | Mem:345.72M, Peak:345.72M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:923.48M (Peak 923.48M) | Time:00:02.33 | Mem:345.72M, Peak:345.72M | Scene, ViewLayer | Updating Lights | Importance map
+Fra:1 Mem:987.51M (Peak 1275.48M) | Time:00:03.56 | Mem:409.77M, Peak:569.74M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:987.51M (Peak 1275.48M) | Time:00:03.56 | Mem:409.77M, Peak:569.74M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:987.51M (Peak 1275.48M) | Time:00:03.56 | Mem:409.77M, Peak:569.74M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:987.51M (Peak 1275.48M) | Time:00:03.56 | Mem:409.69M, Peak:569.74M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:987.51M (Peak 1275.48M) | Time:00:03.56 | Mem:409.77M, Peak:569.74M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:987.51M (Peak 1275.48M) | Time:00:03.56 | Mem:409.77M, Peak:569.74M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:987.52M (Peak 1275.48M) | Time:00:03.56 | Mem:409.77M, Peak:569.74M | Scene, ViewLayer | Sample 0/16
+Fra:1 Mem:994.27M (Peak 1275.48M) | Time:00:07.62 | Remaining:01:00.81 | Mem:416.52M, Peak:569.74M | Scene, ViewLayer | Sample 1/16
+Fra:1 Mem:994.27M (Peak 1275.48M) | Time:00:36.94 | Remaining:00:25.95 | Mem:416.52M, Peak:569.74M | Scene, ViewLayer | Sample 9/16
+Fra:1 Mem:1001.02M (Peak 1275.48M) | Time:01:03.47 | Mem:416.52M, Peak:569.74M | Scene, ViewLayer | Sample 16/16
+Fra:1 Mem:1001.02M (Peak 1275.48M) | Time:01:03.47 | Mem:416.52M, Peak:569.74M | Scene, ViewLayer | Finished
+Saved: '/workspace/scratch/50e4f3f81e77/rome-experience-work/cp15-work/out/cp56-translated/raw.png'
+Time: 01:03.76 (Saving: 00:00.24)
+
+
+Blender quit
