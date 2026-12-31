@@ -1,0 +1,12 @@
+{
+  "source_commit": "4b90531dffec099c2c853f1286c5a05ff00c1279",
+  "assembled_zip_bytes": 3772226,
+  "assembled_zip_sha256": "c2c2212e3d5a29d303aa968e8682d9097494fbd4fce94e1a159d102722ec6ed6",
+  "ordered_parts": [
+    "restart-source.zip.part1",
+    "restart-source.zip.part2"
+  ],
+  "internal_manifest": "_restart_manifest.json",
+  "verified_archive_files": 35,
+  "scope": "Already committed public/CC0 source, rights-cleared maps, reduced scan, and CP5 proof only. Concatenate both parts and verify assembled hash and every internal manifest file before unpacking."
+}
