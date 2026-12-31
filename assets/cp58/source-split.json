@@ -1,0 +1,17 @@
+{
+  "file": "traiano-marble-source.jpg",
+  "sha256": "c5d5a95fc89d68e7cddfd805471f516b639bd042177ee562c0761ad5ae24b2e3",
+  "bytes": 2141521,
+  "parts": [
+    {
+      "name": "traiano-marble-source.jpg.part1",
+      "bytes": 1400000,
+      "sha256": "7fd9b147031610164d2d38647537b572c156df1cde342c603ec17d2f71185966"
+    },
+    {
+      "name": "traiano-marble-source.jpg.part2",
+      "bytes": 741521,
+      "sha256": "ef64f2797f275ff5dfdb5f6fb110bfc1ff193c7f5fbadd40c07056a257dab058"
+    }
+  ]
+}
