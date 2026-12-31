@@ -15,8 +15,12 @@ P.add_argument('--height',type=int,default=576)
 P.add_argument('--audit-only',action='store_true')
 P.add_argument('--mature-cp55',action='store_true')
 P.add_argument('--continuous-cp56',action='store_true')
+P.add_argument('--source-podium-cp57',action='store_true')
+P.add_argument('--wet-podium-cp57',action='store_true')
 args=P.parse_args(sys.argv[sys.argv.index('--')+1:])
 assert not args.continuous_cp56 or args.mature_cp55,'CP56 extends CP55 only'
+assert not args.source_podium_cp57 or args.continuous_cp56,'CP57 corrects CP56 regional context only'
+assert not args.wet_podium_cp57 or args.source_podium_cp57,'Wet interpretation independently qualified on CP57 source structure only'
 args.out.mkdir(parents=True,exist_ok=True)
 base=Path(__file__).resolve().parent
 bpy.ops.wm.read_factory_settings(use_empty=True)
@@ -69,6 +73,21 @@ def material(name):
   ramp=n.new('ShaderNodeValToRGB');ramp.color_ramp.elements[0].position=.009;ramp.color_ramp.elements[0].color=(.53,.28,.11,1) if args.mature_cp55 else (.53,.38,.20,1);ramp.color_ramp.elements[1].position=.078;ramp.color_ramp.elements[1].color=(1,.95,.80,1);l.new(vor.outputs['Distance'],ramp.inputs[0])
   mx=n.new('ShaderNodeMixRGB');mx.blend_type='MULTIPLY';mx.inputs[0].default_value=.76 if args.mature_cp55 else .58;l.new(sig,mx.inputs[1]);l.new(ramp.outputs['Color'],mx.inputs[2]);l.new(multiply(mx.outputs[0],(.82,.57,.30)) if args.mature_cp55 else mx.outputs[0],p.inputs['Base Color'])
   l.new(tex(Path(str(stem)+'Roughness.jpg'),True,1.15),p.inputs['Roughness']);bump(tex(Path(str(stem)+'Displacement.jpg'),True,1.15),.003,.18)
+ elif name.startswith('cp57_water'):
+  color((.997,.997,.992));p.inputs['Transmission Weight'].default_value=1.;p.inputs['IOR'].default_value=1.333;p.inputs['Roughness'].default_value=.038
+  bump(noise(16,2),.00065,.24)
+ elif name.startswith('cp57_marble'):
+  sig=tex(base/'assets/material/meta-marble-color.jpg',scale=.95)
+  q=int(name[-1]) if name[-1].isdigit() else 2
+  # Original physical marble analog, restrained natural stone variation,
+  # no measured period surface reflectance or reproduced later ruin staining.
+  qmul=(.82+.025*q,.80+.023*q,.76+.022*q)
+  if 'gutter' in name:qmul=(.68,.66,.62)
+  l.new(multiply(sig,qmul),p.inputs['Base Color'])
+  p.inputs['Roughness'].default_value=.29 if 'top' in name else .39 if 'wall' in name else .42
+  bump(noise(82,2),.0013,.25)
+ elif name in ('cp57_wall_core','cp57_foundation','cp57_earth_fill'):
+  sig=tex(base/'assets/material/stone-color.jpg',scale=.87);l.new(multiply(sig,(.54,.47,.38)),p.inputs['Base Color']);bump(tex(base/'assets/material/stone-pores.png',True,.87),.006,.45)
  elif 'white' in name or name.startswith('flat_pilaster') or name in ('portico_marble_floor','wall_plinth','pilaster_base','attic_plain','attic_coping','dry_podium_coping','dry_podium_plinth'):
   sig=tex(base/'assets/material/meta-marble-color.jpg',scale=.79)
   l.new(multiply(sig,(.75,.73,.68) if args.mature_cp55 else (.85,.83,.79)),p.inputs['Base Color']);p.inputs['Roughness'].default_value=.43
@@ -108,6 +127,9 @@ if args.mature_cp55:
 if args.continuous_cp56:
  from cp56_portico_continuity import extend
  p=extend(p)
+if args.source_podium_cp57:
+ from cp57_podium import replace
+ p=replace(p,wet=args.wet_podium_cp57)
 objects={}
 for name,b in p.mesh.items():
  mesh=bpy.data.meshes.new(name);mesh.from_pydata(b.v,[],b.f);mesh.update()
@@ -143,7 +165,13 @@ for x in (1.0,5.1,10.2,16.3,23.4):
 # Dry podium and roof/solid wall depth.
 for x in (4.2,8.8,13.8,18.6,22.4):
  for y in (9.0,12.6):
-  ray(f'dry podium {x} {y}',(x,y,2),(0,0,-1),'podium_white_top',.92)
+  if args.source_podium_cp57:
+   from cp57_podium import H,F
+   # Exactly ten original deliberately replaced old podium top identities
+   # retained in audit as source-corrected expectations, no tolerance relaxation.
+   ray(f'dry podium {x} {y}',(x,y,2),(0,0,-1),'cp57_water_film' if args.wet_podium_cp57 else tuple(f'cp57_marble_top_{j}' for j in range(5)),H+(F if args.wet_podium_cp57 else 0))
+   checks[-1]['legacy_expected_name']='podium_white_top';checks[-1]['legacy_expected_z']=.92;checks[-1]['legacy_pass']=False
+  else:ray(f'dry podium {x} {y}',(x,y,2),(0,0,-1),'podium_white_top',.92)
 for x in (1.7,5.7,9.7,13.7,17.7,21.7):
  ray(f'rear wall {x}',(x,-5,PLATFORM+2.0),(0,-1,0),('rear_panel_white','rear_panel_yellow'),dist=8.0)
  ray(f'ceiling {x}',(x,-5.93,TOP-.25),(0,0,1),'wood_ceiling',TOP+1.12+1.48, .025,dist=5)
@@ -203,9 +231,29 @@ if args.continuous_cp56:
  for x in (-13.,40.):
   for dx in (-.025,.025):
    ray(f'CP56 courtyard join {x} {dx}',(x+dx,17.1,1.65),(0,0,-1),'packed_earth',0)
-audit={'cp':'56' if args.continuous_cp56 else '55' if args.mature_cp55 else '54','preflight':p.audit,'actual_meshes':{n:{'vertices':len(ob.data.vertices),'faces':len(ob.data.polygons)} for n,ob in objects.items()},'asset_sha256':manifest,'actual_checks':checks,'passed':sum(c['pass'] for c in checks),'total':len(checks),'source_scope':'bounded inferred regional section; no connected route or ancient exact location','build_seconds':time.monotonic()-t0}
+if args.source_podium_cp57:
+ from cp57_podium import X0,X1,Y0,Y1,H,F,GUTTERS
+ # Independently predeclared physical near-face/width/gutter and joint checks.
+ wall=tuple(f'cp57_marble_wall_{j}' for j in range(5))
+ for x in (4.2,8.8,13.8,18.6,22.4):
+  for y,d,expected in ((Y0-.09,(0,1,0),Y0+.006),(Y1+.09,(0,-1,0),Y1-.006)):
+   ray(f'CP57 marble side {x} {y}',(x,y,.53),d,wall,dist=.15)
+   c=checks[-1];c['expected_y']=expected;c['y_tolerance_m']=.006
+   c['pass']=bool(c['pass'] and abs(c['hit'][1]-expected)<=.006)
+  for a,b in GUTTERS:
+   ray(f'CP57 gutter bottom {x} {a}',(x,(a+b)/2,.15),(0,0,-1),'cp57_water_film' if args.wet_podium_cp57 else 'cp57_marble_gutter_bottom',.018+(F if args.wet_podium_cp57 else 0))
+   for y in (a+.020,b-.020):
+    ray(f'CP57 gutter masonry lip {x} {y}',(x,y,.15),(0,0,-1),'cp57_marble_gutter_side',.062)
+  for y in (Y0+.02,Y1-.02):
+   ray(f'CP57 source-width border {x} {y}',(x,y,1.2),(0,0,-1),'cp57_water_film' if args.wet_podium_cp57 else 'cp57_marble_border',H+(F if args.wet_podium_cp57 else 0))
+ # Narrow original inferred slab seams give continuous opaque stone backing.
+ for j in (2,5,8,12,14):
+  x=X0+.16+j*(X1-X0-.32)/16
+  ray(f'CP57 cap-bed seam {j}',(x,10.2,1.22),(0,0,-1),'cp57_water_film' if args.wet_podium_cp57 else 'cp57_marble_bedding',H+F if args.wet_podium_cp57 else H-.008)
+ checks.append({'label':'CP57 source perimeter and outside batch qualification','pass':abs(p.audit['source_structure_width_m']-4.7)<1e-10 and p.audit['interpreted_height_m']>=1 and all(p.audit['outside_batches_exact'].values()) and p.audit['new_solid_pairwise_interior_overlap_count']==0 and p.audit['minimum_existing_plant_gutter_gap_m']>.04,'outside_scope_exact':p.audit['outside_batches_exact']})
+audit={'cp':'57-wet' if args.wet_podium_cp57 else '57-dry' if args.source_podium_cp57 else '56' if args.continuous_cp56 else '55' if args.mature_cp55 else '54','preflight':p.audit,'actual_meshes':{n:{'vertices':len(ob.data.vertices),'faces':len(ob.data.polygons)} for n,ob in objects.items()},'asset_sha256':manifest,'actual_checks':checks,'passed':sum(c['pass'] for c in checks),'total':len(checks),'source_scope':'bounded inferred regional section; no connected route or ancient exact location','build_seconds':time.monotonic()-t0}
 (args.out/'audit.json').write_text(json.dumps(audit,indent=2)+'\n')
-print('CP56' if args.continuous_cp56 else 'CP55' if args.mature_cp55 else 'CP54','ACTUAL CHECK',audit['passed'],audit['total'],flush=True)
+print('CP57-WET' if args.wet_podium_cp57 else 'CP57-DRY' if args.source_podium_cp57 else 'CP56' if args.continuous_cp56 else 'CP55' if args.mature_cp55 else 'CP54','ACTUAL CHECK',audit['passed'],audit['total'],flush=True)
 for c in checks:
  if not c['pass']:print('FAILED',c,flush=True)
 assert audit['passed']==audit['total'],'FAIL CLOSED, no render'

@@ -1,0 +1,1581 @@
+{
+  "source_column_axes_m": [
+    0.0,
+    4.0,
+    8.0,
+    12.0,
+    16.0,
+    20.0,
+    24.0
+  ],
+  "shaft_lower_diameter_m": 0.9,
+  "column_height_m": 8.615,
+  "rear_axis_to_ashlar_wall_m": 12.15,
+  "five_risers_m": [
+    0.286,
+    0.286,
+    0.286,
+    0.286,
+    0.286
+  ],
+  "platform_m": 1.43,
+  "garden_segment_m": [
+    20,
+    5
+  ],
+  "rose_count": 48,
+  "rose_heights_m": [
+    0.5746430546556028,
+    0.8476728822294763
+  ],
+  "mesh_stats": {
+    "packed_earth": {
+      "vertices": 24,
+      "faces": 18,
+      "triangles": 36
+    },
+    "podium_bedding": {
+      "vertices": 24,
+      "faces": 18,
+      "triangles": 36
+    },
+    "portico_marble_floor": {
+      "vertices": 8640,
+      "faces": 6480,
+      "triangles": 12960
+    },
+    "cipollino_axis_strip": {
+      "vertices": 24,
+      "faces": 18,
+      "triangles": 36
+    },
+    "white_stair_backing": {
+      "vertices": 120,
+      "faces": 90,
+      "triangles": 180
+    },
+    "white_stair_treads": {
+      "vertices": 2920,
+      "faces": 2190,
+      "triangles": 4380
+    },
+    "white_base_plinth": {
+      "vertices": 208,
+      "faces": 156,
+      "triangles": 312
+    },
+    "white_base": {
+      "vertices": 24960,
+      "faces": 22516,
+      "triangles": 49816
+    },
+    "yellow_joint_backing": {
+      "vertices": 4992,
+      "faces": 2548,
+      "triangles": 9880
+    },
+    "giallo_fluted_drums": {
+      "vertices": 209664,
+      "faces": 180024,
+      "triangles": 418704
+    },
+    "white_capital_core": {
+      "vertices": 17472,
+      "faces": 15028,
+      "triangles": 34840
+    },
+    "white_capital_leaf": {
+      "vertices": 12480,
+      "faces": 8320,
+      "triangles": 16640
+    },
+    "white_abacus": {
+      "vertices": 208,
+      "faces": 156,
+      "triangles": 312
+    },
+    "rear_tuff_wall": {
+      "vertices": 24,
+      "faces": 18,
+      "triangles": 36
+    },
+    "rear_panel_white": {
+      "vertices": 600,
+      "faces": 500,
+      "triangles": 1000
+    },
+    "rear_panel_yellow": {
+      "vertices": 300,
+      "faces": 250,
+      "triangles": 500
+    },
+    "wall_plinth": {
+      "vertices": 200,
+      "faces": 150,
+      "triangles": 300
+    },
+    "pilaster_base": {
+      "vertices": 208,
+      "faces": 156,
+      "triangles": 312
+    },
+    "flat_pilaster_white": {
+      "vertices": 208,
+      "faces": 156,
+      "triangles": 312
+    },
+    "flat_pilaster_cap": {
+      "vertices": 208,
+      "faces": 156,
+      "triangles": 312
+    },
+    "white_architrave": {
+      "vertices": 144,
+      "faces": 108,
+      "triangles": 216
+    },
+    "white_frieze": {
+      "vertices": 48,
+      "faces": 36,
+      "triangles": 72
+    },
+    "white_cornice": {
+      "vertices": 144,
+      "faces": 108,
+      "triangles": 216
+    },
+    "white_dentils": {
+      "vertices": 6640,
+      "faces": 4980,
+      "triangles": 9960
+    },
+    "wood_ceiling": {
+      "vertices": 6272,
+      "faces": 4704,
+      "triangles": 9408
+    },
+    "wood_tie_beams": {
+      "vertices": 208,
+      "faces": 156,
+      "triangles": 312
+    },
+    "attic_plain": {
+      "vertices": 24,
+      "faces": 18,
+      "triangles": 36
+    },
+    "attic_coping": {
+      "vertices": 24,
+      "faces": 18,
+      "triangles": 36
+    },
+    "roof_tile_underlay": {
+      "vertices": 48,
+      "faces": 36,
+      "triangles": 72
+    },
+    "rose_stem": {
+      "vertices": 358848,
+      "faces": 239232,
+      "triangles": 598080
+    },
+    "rose_leaf_0": {
+      "vertices": 353864,
+      "faces": 252760,
+      "triangles": 404416
+    },
+    "rose_leaf_3": {
+      "vertices": 353332,
+      "faces": 252380,
+      "triangles": 403808
+    },
+    "rose_leaf_2": {
+      "vertices": 351568,
+      "faces": 251120,
+      "triangles": 401792
+    },
+    "rose_leaf_1": {
+      "vertices": 352436,
+      "faces": 251740,
+      "triangles": 402784
+    },
+    "rose_petal_2": {
+      "vertices": 4464,
+      "faces": 3348,
+      "triangles": 3348
+    },
+    "rose_petal_1": {
+      "vertices": 4696,
+      "faces": 3522,
+      "triangles": 3522
+    },
+    "rose_petal_0": {
+      "vertices": 4280,
+      "faces": 3210,
+      "triangles": 3210
+    },
+    "rose_stamen": {
+      "vertices": 5376,
+      "faces": 3360,
+      "triangles": 9408
+    },
+    "cp57_wall_core": {
+      "vertices": 32,
+      "faces": 24,
+      "triangles": 48
+    },
+    "cp57_earth_fill": {
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    "cp57_foundation": {
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    "cp57_marble_plinth": {
+      "vertices": 32,
+      "faces": 24,
+      "triangles": 48
+    },
+    "cp57_marble_wall_0": {
+      "vertices": 104,
+      "faces": 86,
+      "triangles": 172
+    },
+    "cp57_marble_wall_1": {
+      "vertices": 88,
+      "faces": 72,
+      "triangles": 144
+    },
+    "cp57_marble_wall_2": {
+      "vertices": 80,
+      "faces": 66,
+      "triangles": 132
+    },
+    "cp57_marble_wall_3": {
+      "vertices": 88,
+      "faces": 72,
+      "triangles": 144
+    },
+    "cp57_marble_wall_4": {
+      "vertices": 88,
+      "faces": 72,
+      "triangles": 144
+    },
+    "cp57_marble_bedding": {
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    "cp57_marble_border": {
+      "vertices": 32,
+      "faces": 24,
+      "triangles": 48
+    },
+    "cp57_marble_top_0": {
+      "vertices": 104,
+      "faces": 78,
+      "triangles": 156
+    },
+    "cp57_marble_top_1": {
+      "vertices": 104,
+      "faces": 78,
+      "triangles": 156
+    },
+    "cp57_marble_top_2": {
+      "vertices": 104,
+      "faces": 78,
+      "triangles": 156
+    },
+    "cp57_marble_top_3": {
+      "vertices": 104,
+      "faces": 78,
+      "triangles": 156
+    },
+    "cp57_marble_top_4": {
+      "vertices": 96,
+      "faces": 72,
+      "triangles": 144
+    },
+    "cp57_marble_gutter_bottom": {
+      "vertices": 16,
+      "faces": 12,
+      "triangles": 24
+    },
+    "cp57_marble_gutter_side": {
+      "vertices": 32,
+      "faces": 24,
+      "triangles": 48
+    }
+  },
+  "cameras": {
+    "garden-primary": [
+      [
+        -2.4,
+        17.1,
+        1.65
+      ],
+      [
+        13.5,
+        0.0,
+        4.9
+      ]
+    ],
+    "garden-translated": [
+      [
+        -0.4,
+        17.1,
+        1.65
+      ],
+      [
+        15.5,
+        0.0,
+        4.9
+      ]
+    ],
+    "portico-eye": [
+      [
+        1.9,
+        -4.0,
+        3.08
+      ],
+      [
+        18,
+        -4.3,
+        4.13
+      ]
+    ]
+  },
+  "cp55_mature": true,
+  "cp54_centres_exact": true,
+  "cp55_nonrose_mesh_hashes": {
+    "attic_coping": "d87529176699a01b83bbc9579854d0024bfac567d908efda9765389a32877b84",
+    "attic_plain": "11d78b50f998ec7365858e78b6540d886b9f62f5e3d895bda5acd7d23873038a",
+    "cipollino_axis_strip": "dd92421d4a03d9bf3071778c0015f7e65d6b2c1476c53fe672974a2ba3b359bb",
+    "dry_podium_coping": "88796729efb13d2e055aa4fd4890a782299a16c079197341e79625e6baa20125",
+    "dry_podium_core": "dddebc12879de898f368f95e96c5d9eb91ddefa496a006a5477e4490dd6a0171",
+    "dry_podium_plinth": "e5e039354ee3b341c5f5d6d8894a9800cbe95d28e8945b9522ed02c7a5f9b837",
+    "flat_pilaster_cap": "2370650dc77f660cbe47bcce2e271522e854fa6a5ed2ef0c1721594f4af2c46f",
+    "flat_pilaster_white": "1b9d4a55043cf37d44a103f0b6ba964a6f7c5f492972b5e9f4fadb9682c15cd6",
+    "giallo_fluted_drums": "916a0ebec8339eb620933206c6138e5bc333588cd4c85b1fcf8aae1340e918a7",
+    "packed_earth": "2d4917ea9df135108bee740052d896fff03d9871ee21314a0bbba996adf731d4",
+    "pilaster_base": "236938ceb2e9a28f61baee4e0e264c6ec588af004497de4258679ad740b1d274",
+    "podium_bedding": "b115fa4d01364bdd65a39962897c4bb0caf1378cdaed00147dce85196866bef0",
+    "podium_white_cladding": "8a756ad6e1eea0fae9062ae3a8ea327d8e95d146d09dd2bd5b47ce09e5dd2296",
+    "podium_white_top": "2712330d54fba86795a724bd90ed7173ab25539648321f5488c1d3fa98b7ead3",
+    "portico_marble_floor": "2e12569ab349084440f8a6904a52658511723b63a7aebc5e2625bc33b117201c",
+    "rear_panel_white": "5a5065dd624a4f4b5c1e8ed796ca007bf47d979319bc93ece0d5425a6175dd7c",
+    "rear_panel_yellow": "f1c923ad30f6902c6c0d6b17306dc4163e37ef22eb9614b91d736e5eed847583",
+    "rear_tuff_wall": "f36a2035cede8c91effbd7d70f863bc66a14ee44de6a5508b3e4bda0cbf0b159",
+    "roof_tile_underlay": "e0be1f730d4fedafd3d4ddb3d34e9dcab310c1f668a309edf5f110be676880cf",
+    "wall_plinth": "c1a4449bdc318674a607c311b9cea6eca3b712071c63668f2cc8928553bbfaaa",
+    "white_abacus": "9c99628102d1946cfb33ac8267c1b61cc05c5c745c8b050e74d1cc936d1a2d73",
+    "white_architrave": "80a5dcd0e00fec8acc09a748c94dc1e983837637a29420f7c5c0cc2f07d0c1a0",
+    "white_base": "4b30f77fe759d3a1d7395cba546f607565fe4416b361b7f8242e63db93733757",
+    "white_base_plinth": "0f57d0f0b985f7be2d3b7a043fa4f387f07b8199f4d0b8016043c673c4cc94a1",
+    "white_capital_core": "da95c65704915bd02429fdd311c2069ee9f9a518b689c975d7172987a16b5a79",
+    "white_capital_leaf": "01c1563ad98c91d5c4c1f2e921efeb808f4606f4ab95c2921aa9bf47efe143c4",
+    "white_cornice": "ab58da74299bbc68fa49abdbeb964267160ec9b6f73c9ec5e978b3a85664fca9",
+    "white_dentils": "8c7d302fda71358afce177f7683f52a8d66ed2590f05e6a1635ec77f1181b2c0",
+    "white_frieze": "4946cf39cdd93d06ac36ea7d4f36e019c90006ee308188a64ab0893ae2a4c384",
+    "white_stair_backing": "641c7829c3a74bf4f4f4a9eadeadf15cef9d0fb86f8b34e80e8eb2607335c4f7",
+    "white_stair_treads": "6e3970c681a3183fec3b9256fc2a6c3dbc90481dfed389e8bda741cfbb0e27dd",
+    "wood_ceiling": "1eadd828bf6810dffb9dc4a8e27bd27e933114960c6e96cab72ce25172f55477",
+    "wood_tie_beams": "857db484b3a2c43bcaf9cfa98e1854438f3b4ef0fdd39e12059d5fabe2c09605",
+    "yellow_joint_backing": "20d09a43b2fdf724795d02e079e0cd5e8f9eff10e27a4d02a0fe39da35504e82"
+  },
+  "mature_primary_stems": 1344,
+  "mature_secondary_branches": 6720,
+  "mature_leaflets": 100800,
+  "mature_flowers": 336,
+  "mature_height_m": [
+    0.6746430546556028,
+    0.9476728822294763
+  ],
+  "canopy_nominal_radius_m": [
+    0.3429577380681871,
+    0.4242012138494601
+  ],
+  "actual_plant_bounds": [
+    {
+      "center": [
+        3.4174342808460203,
+        7.602497114246749
+      ],
+      "min": [
+        2.9731796703968185,
+        7.1757471856962685,
+        -0.0018153844769545138
+      ],
+      "max": [
+        3.821207411908611,
+        8.022589173967836,
+        0.759022970585775
+      ],
+      "width_m": 0.8480277415117925,
+      "gap_to_podium_m": 0.17741082603216363,
+      "root_height_m": -0.0018153844769545138
+    },
+    {
+      "center": [
+        4.318048622799296,
+        7.517568954451336
+      ],
+      "min": [
+        3.846218193468961,
+        7.07186539993096,
+        -0.0018589679520935553
+      ],
+      "max": [
+        4.7546170366247,
+        7.97116549662268,
+        0.7630722313715568
+      ],
+      "width_m": 0.908398843155739,
+      "gap_to_podium_m": 0.22883450337731936,
+      "root_height_m": -0.0018589679520935553
+    },
+    {
+      "center": [
+        5.100804132371016,
+        7.579322317223703
+      ],
+      "min": [
+        4.626663754535898,
+        7.118754028537819,
+        -0.001548582281413549
+      ],
+      "max": [
+        5.538741390076873,
+        8.03467455927073,
+        0.9084640800678091
+      ],
+      "width_m": 0.9159205307329108,
+      "gap_to_podium_m": 0.16532544072926925,
+      "root_height_m": -0.001548582281413549
+    },
+    {
+      "center": [
+        5.870754213123163,
+        7.576988347023429
+      ],
+      "min": [
+        5.458267846515918,
+        7.148940049284559,
+        -0.0016091432459799868
+      ],
+      "max": [
+        6.309526037327873,
+        7.990669533711518,
+        0.7288656974488796
+      ],
+      "width_m": 0.8512581908119552,
+      "gap_to_podium_m": 0.20933046628848118,
+      "root_height_m": -0.0016091432459799868
+    },
+    {
+      "center": [
+        6.695834746707211,
+        7.543157593912557
+      ],
+      "min": [
+        6.234057238922605,
+        7.049861730981709,
+        -0.0019091090189000276
+      ],
+      "max": [
+        7.169003456074905,
+        8.002321728468731,
+        0.7966196504402115
+      ],
+      "width_m": 0.952459997487022,
+      "gap_to_podium_m": 0.19767827153126838,
+      "root_height_m": -0.0019091090189000276
+    },
+    {
+      "center": [
+        7.522831551638354,
+        7.535168172884612
+      ],
+      "min": [
+        7.086435379658116,
+        7.109651912144269,
+        -0.0012095348897827852
+      ],
+      "max": [
+        7.928396574960878,
+        7.968450603851897,
+        0.9409066337476036
+      ],
+      "width_m": 0.8587986917076282,
+      "gap_to_podium_m": 0.2315493961481021,
+      "root_height_m": -0.0012095348897827852
+    },
+    {
+      "center": [
+        8.412906993692175,
+        7.550008663420071
+      ],
+      "min": [
+        7.94596705459922,
+        7.068662871866964,
+        -0.0014433003272478775
+      ],
+      "max": [
+        8.848490071323708,
+        7.992264605207971,
+        0.9421992421407799
+      ],
+      "width_m": 0.9236017333410071,
+      "gap_to_podium_m": 0.20773539479202796,
+      "root_height_m": -0.0014433003272478775
+    },
+    {
+      "center": [
+        9.17184450078028,
+        7.599640969131809
+      ],
+      "min": [
+        8.753228696551995,
+        7.181785723433913,
+        -0.001953657213047921
+      ],
+      "max": [
+        9.584055033271557,
+        8.040229141108497,
+        0.8060682535607749
+      ],
+      "width_m": 0.8584434176745841,
+      "gap_to_podium_m": 0.1597708588915019,
+      "root_height_m": -0.001953657213047921
+    },
+    {
+      "center": [
+        10.001528237006132,
+        7.5896196116743235
+      ],
+      "min": [
+        9.56944715538488,
+        7.15266756745436,
+        -0.0019406002030460984
+      ],
+      "max": [
+        10.445363481337935,
+        8.043592966947244,
+        0.7056900490742432
+      ],
+      "width_m": 0.8909253994928843,
+      "gap_to_podium_m": 0.15640703305275494,
+      "root_height_m": -0.0019406002030460984
+    },
+    {
+      "center": [
+        10.789636687729237,
+        7.580896055540756
+      ],
+      "min": [
+        10.384489891645588,
+        7.147445255621826,
+        -0.0017183754307885728
+      ],
+      "max": [
+        11.236484594201002,
+        8.011694964615218,
+        0.7514541735090218
+      ],
+      "width_m": 0.864249708993392,
+      "gap_to_podium_m": 0.18830503538478105,
+      "root_height_m": -0.0017183754307885728
+    },
+    {
+      "center": [
+        11.698257517682615,
+        7.538625788754716
+      ],
+      "min": [
+        11.271741737990556,
+        7.1261017110041776,
+        -0.0017516320674614047
+      ],
+      "max": [
+        12.1153903806592,
+        7.951503465462414,
+        0.6890503378680489
+      ],
+      "width_m": 0.8436486426686436,
+      "gap_to_podium_m": 0.24849653453758513,
+      "root_height_m": -0.0017516320674614047
+    },
+    {
+      "center": [
+        12.498906963383183,
+        7.601002260106537
+      ],
+      "min": [
+        12.032079858685286,
+        7.143512261291257,
+        -0.002002433123373721
+      ],
+      "max": [
+        12.968119137307667,
+        8.070489920488999,
+        0.6716984037899186
+      ],
+      "width_m": 0.9360392786223812,
+      "gap_to_podium_m": 0.12951007951100024,
+      "root_height_m": -0.002002433123373721
+    },
+    {
+      "center": [
+        13.248694536207616,
+        7.554313798867531
+      ],
+      "min": [
+        12.821001966433876,
+        7.127715579863827,
+        -0.0015525969298620516
+      ],
+      "max": [
+        13.656274682282199,
+        7.978069461431948,
+        0.9284396667999842
+      ],
+      "width_m": 0.8503538815681209,
+      "gap_to_podium_m": 0.221930538568051,
+      "root_height_m": -0.0015525969298620516
+    },
+    {
+      "center": [
+        14.104559036299362,
+        7.544980682592328
+      ],
+      "min": [
+        13.700092215887393,
+        7.120411253793268,
+        -0.0016153160832913245
+      ],
+      "max": [
+        14.525306188806502,
+        7.962301352916303,
+        0.8330438034459924
+      ],
+      "width_m": 0.8418900991230354,
+      "gap_to_podium_m": 0.23769864708369592,
+      "root_height_m": -0.0016153160832913245
+    },
+    {
+      "center": [
+        14.933095891495196,
+        7.559222485557241
+      ],
+      "min": [
+        14.459019383118749,
+        7.078170879158629,
+        -0.0018780237689809208
+      ],
+      "max": [
+        15.408047911102056,
+        8.055562456519356,
+        0.808416293224246
+      ],
+      "width_m": 0.9773915773607271,
+      "gap_to_podium_m": 0.14443754348064353,
+      "root_height_m": -0.0018780237689809208
+    },
+    {
+      "center": [
+        15.700141308566433,
+        7.569287396317317
+      ],
+      "min": [
+        15.262416053760273,
+        7.074688477763752,
+        -0.0017981736737063335
+      ],
+      "max": [
+        16.170765072375662,
+        8.029738458063385,
+        0.7896242570444609
+      ],
+      "width_m": 0.9550499802996324,
+      "gap_to_podium_m": 0.1702615419366147,
+      "root_height_m": -0.0017981736737063335
+    },
+    {
+      "center": [
+        16.551391342484386,
+        7.51581388736975
+      ],
+      "min": [
+        16.10382102701002,
+        7.09965747327923,
+        -0.0015809994615014883
+      ],
+      "max": [
+        16.957605674225242,
+        7.947994838921821,
+        0.7076175209518527
+      ],
+      "width_m": 0.8537846472152211,
+      "gap_to_podium_m": 0.25200516107817794,
+      "root_height_m": -0.0015809994615014883
+    },
+    {
+      "center": [
+        17.3902254758324,
+        7.571306715441159
+      ],
+      "min": [
+        16.952177844384625,
+        7.128423167611969,
+        -0.001816117207736111
+      ],
+      "max": [
+        17.85891749380443,
+        8.022482877370098,
+        0.7373327436413717
+      ],
+      "width_m": 0.906739649419805,
+      "gap_to_podium_m": 0.17751712262990083,
+      "root_height_m": -0.001816117207736111
+    },
+    {
+      "center": [
+        18.163121968118748,
+        7.549124030342694
+      ],
+      "min": [
+        17.768852777926355,
+        7.128057022297867,
+        -0.001821031273709654
+      ],
+      "max": [
+        18.561669400799524,
+        7.974428864412949,
+        0.6694492011599208
+      ],
+      "width_m": 0.8463718421150821,
+      "gap_to_podium_m": 0.22557113558705044,
+      "root_height_m": -0.001821031273709654
+    },
+    {
+      "center": [
+        19.02829748266389,
+        7.605302737758529
+      ],
+      "min": [
+        18.56157643386313,
+        7.144831332834566,
+        -0.0019313135851830796
+      ],
+      "max": [
+        19.50148691818428,
+        8.03067489522157,
+        0.6913432254078701
+      ],
+      "width_m": 0.9399104843211497,
+      "gap_to_podium_m": 0.1693251047784301,
+      "root_height_m": -0.0019313135851830796
+    },
+    {
+      "center": [
+        19.87140506928281,
+        7.5474240893830045
+      ],
+      "min": [
+        19.453406341458184,
+        7.108383459351858,
+        -0.0018677381048890355
+      ],
+      "max": [
+        20.290318547098863,
+        7.94865238808204,
+        0.6968830401878795
+      ],
+      "width_m": 0.8402689287301826,
+      "gap_to_podium_m": 0.25134761191795896,
+      "root_height_m": -0.0018677381048890355
+    },
+    {
+      "center": [
+        20.70833052726146,
+        7.508895723370882
+      ],
+      "min": [
+        20.302365281701015,
+        7.071847563114288,
+        -0.0015349635011680006
+      ],
+      "max": [
+        21.131033760843593,
+        7.935350001566629,
+        0.8387124910672757
+      ],
+      "width_m": 0.8635024384523415,
+      "gap_to_podium_m": 0.2646499984333701,
+      "root_height_m": -0.0015349635011680006
+    },
+    {
+      "center": [
+        21.441613469000682,
+        7.5744702834038335
+      ],
+      "min": [
+        20.98370155306177,
+        7.087956586624509,
+        -0.0018263451780890516
+      ],
+      "max": [
+        21.90010380861554,
+        8.035977941979953,
+        0.7870710351521489
+      ],
+      "width_m": 0.9480213553554435,
+      "gap_to_podium_m": 0.16402205802004666,
+      "root_height_m": -0.0018263451780890516
+    },
+    {
+      "center": [
+        22.290100932834125,
+        7.513618977065257
+      ],
+      "min": [
+        21.85983813694151,
+        7.087643267711926,
+        -0.0019399320734030518
+      ],
+      "max": [
+        22.73849577702872,
+        7.941453803428894,
+        0.7022369975616355
+      ],
+      "width_m": 0.8786576400872121,
+      "gap_to_podium_m": 0.2585461965711051,
+      "root_height_m": -0.0019399320734030518
+    },
+    {
+      "center": [
+        3.450248332097065,
+        13.903859627044062
+      ],
+      "min": [
+        2.979856177968789,
+        13.450577858941518,
+        -0.001412448537757918
+      ],
+      "max": [
+        3.916034240834682,
+        14.37263847743718,
+        0.9088115646139925
+      ],
+      "width_m": 0.9361780628658933,
+      "gap_to_podium_m": 0.2505778589415186,
+      "root_height_m": -0.001412448537757918
+    },
+    {
+      "center": [
+        4.2467294408483385,
+        13.812692237976563
+      ],
+      "min": [
+        3.8473269255343796,
+        13.384288947118362,
+        -0.0016136403044961722
+      ],
+      "max": [
+        4.679032439727454,
+        14.23426209531952,
+        0.7578556425860853
+      ],
+      "width_m": 0.8499731482011583,
+      "gap_to_podium_m": 0.18428894711836286,
+      "root_height_m": -0.0016136403044961722
+    },
+    {
+      "center": [
+        5.065261332628724,
+        13.834200810033623
+      ],
+      "min": [
+        4.6244848325643355,
+        13.414177272689724,
+        -0.0015129208482692134
+      ],
+      "max": [
+        5.497785931069793,
+        14.283626666334394,
+        0.8197066809769746
+      ],
+      "width_m": 0.8733010985054577,
+      "gap_to_podium_m": 0.21417727268972442,
+      "root_height_m": -0.0015129208482692134
+    },
+    {
+      "center": [
+        5.8654910898613934,
+        13.818871507073288
+      ],
+      "min": [
+        5.4083875646344035,
+        13.370746250054282,
+        -0.0019681792705993698
+      ],
+      "max": [
+        6.3084398484515765,
+        14.288515787937905,
+        0.7236280093666294
+      ],
+      "width_m": 0.9177695378836237,
+      "gap_to_podium_m": 0.17074625005428246,
+      "root_height_m": -0.0019681792705993698
+    },
+    {
+      "center": [
+        6.688377456099624,
+        13.890167882169953
+      ],
+      "min": [
+        6.239201602533646,
+        13.432952186002941,
+        -0.0016157411753334682
+      ],
+      "max": [
+        7.120481036026572,
+        14.31134825206857,
+        0.892458112260245
+      ],
+      "width_m": 0.8812794334929261,
+      "gap_to_podium_m": 0.23295218600294199,
+      "root_height_m": -0.0016157411753334682
+    },
+    {
+      "center": [
+        7.55207131788226,
+        13.888013104315183
+      ],
+      "min": [
+        7.1276402515650235,
+        13.437847957024802,
+        -0.001834829594643855
+      ],
+      "max": [
+        7.977665516742437,
+        14.323986932762347,
+        0.7445751863151155
+      ],
+      "width_m": 0.8861389757375449,
+      "gap_to_podium_m": 0.23784795702480288,
+      "root_height_m": -0.001834829594643855
+    },
+    {
+      "center": [
+        8.387231651899949,
+        13.818663005552889
+      ],
+      "min": [
+        7.956487328368261,
+        13.422116315178123,
+        -0.0015226172155468367
+      ],
+      "max": [
+        8.813687813705581,
+        14.231908570532395,
+        0.6943592211366276
+      ],
+      "width_m": 0.8572004853373203,
+      "gap_to_podium_m": 0.22211631517812336,
+      "root_height_m": -0.0015226172155468367
+    },
+    {
+      "center": [
+        9.176384385705797,
+        13.890634268215004
+      ],
+      "min": [
+        8.759397201500462,
+        13.449851087463433,
+        -0.001927537702785116
+      ],
+      "max": [
+        9.620967574153832,
+        14.34479257282861,
+        0.6874962295289405
+      ],
+      "width_m": 0.8949414853651767,
+      "gap_to_podium_m": 0.24985108746343343,
+      "root_height_m": -0.001927537702785116
+    },
+    {
+      "center": [
+        10.020714690346125,
+        13.872331070426032
+      ],
+      "min": [
+        9.586947215061162,
+        13.455559280501197,
+        -0.001420700041746947
+      ],
+      "max": [
+        10.4308450650901,
+        14.304071077269361,
+        0.743873076450938
+      ],
+      "width_m": 0.8485117967681646,
+      "gap_to_podium_m": 0.25555928050119725,
+      "root_height_m": -0.001420700041746947
+    },
+    {
+      "center": [
+        10.794382599294728,
+        13.864379584170004
+      ],
+      "min": [
+        10.351113848522557,
+        13.396578227391279,
+        -0.002261067984826167
+      ],
+      "max": [
+        11.278909511271788,
+        14.33585331846127,
+        0.673366146325182
+      ],
+      "width_m": 0.939275091069991,
+      "gap_to_podium_m": 0.19657822739127973,
+      "root_height_m": -0.002261067984826167
+    },
+    {
+      "center": [
+        11.63991342313347,
+        13.883050554458071
+      ],
+      "min": [
+        11.209299940739072,
+        13.439423711801863,
+        -0.0018011956645729958
+      ],
+      "max": [
+        12.06411994517968,
+        14.310092585627467,
+        0.7934886496097501
+      ],
+      "width_m": 0.8706688738256041,
+      "gap_to_podium_m": 0.23942371180186406,
+      "root_height_m": -0.0018011956645729958
+    },
+    {
+      "center": [
+        12.42561800805393,
+        13.899716706476175
+      ],
+      "min": [
+        12.015746290027748,
+        13.471052050425497,
+        -0.001778385886296476
+      ],
+      "max": [
+        12.881079568092261,
+        14.305253096695527,
+        0.8266865739079898
+      ],
+      "width_m": 0.8653332780645133,
+      "gap_to_podium_m": 0.2710520504254976,
+      "root_height_m": -0.001778385886296476
+    },
+    {
+      "center": [
+        13.250556516559474,
+        13.840379672296885
+      ],
+      "min": [
+        12.783861663855994,
+        13.360210173396345,
+        -0.0020777080890765146
+      ],
+      "max": [
+        13.694207600148228,
+        14.318671496685615,
+        0.7193177291520889
+      ],
+      "width_m": 0.9584613232892707,
+      "gap_to_podium_m": 0.16021017339634547,
+      "root_height_m": -0.0020777080890765146
+    },
+    {
+      "center": [
+        14.121526590536003,
+        13.873985900118102
+      ],
+      "min": [
+        13.678149749868139,
+        13.401000096571826,
+        -0.002059381217110878
+      ],
+      "max": [
+        14.554556512089372,
+        14.329466538982265,
+        0.6896076049952558
+      ],
+      "width_m": 0.9284664424104392,
+      "gap_to_podium_m": 0.2010000965718266,
+      "root_height_m": -0.002059381217110878
+    },
+    {
+      "center": [
+        14.957039124032876,
+        13.839157758359109
+      ],
+      "min": [
+        14.524258659775896,
+        13.371886161717534,
+        -0.0020092997696753595
+      ],
+      "max": [
+        15.428505850387582,
+        14.324453790547722,
+        0.7508519966204898
+      ],
+      "width_m": 0.9525676288301881,
+      "gap_to_podium_m": 0.17188616171753424,
+      "root_height_m": -0.0020092997696753595
+    },
+    {
+      "center": [
+        15.775251926492322,
+        13.833008160800441
+      ],
+      "min": [
+        15.356462364997551,
+        13.428636574694686,
+        -0.0015268292011343908
+      ],
+      "max": [
+        16.17089988725615,
+        14.24293327670365,
+        0.828849187669574
+      ],
+      "width_m": 0.8144375222586007,
+      "gap_to_podium_m": 0.22863657469468635,
+      "root_height_m": -0.0015268292011343908
+    },
+    {
+      "center": [
+        16.539619116621655,
+        13.824513138190087
+      ],
+      "min": [
+        16.101822447425917,
+        13.38003198118203,
+        -0.0021579937066261716
+      ],
+      "max": [
+        16.971675176011278,
+        14.276879165355266,
+        0.7131884094059034
+      ],
+      "width_m": 0.896847184173236,
+      "gap_to_podium_m": 0.18003198118203123,
+      "root_height_m": -0.0021579937066261716
+    },
+    {
+      "center": [
+        17.34685517853766,
+        13.803087191526261
+      ],
+      "min": [
+        16.933437505640494,
+        13.354067684049484,
+        -0.0018144470476996947
+      ],
+      "max": [
+        17.767443140393738,
+        14.239746081146823,
+        0.8044266332398549
+      ],
+      "width_m": 0.8856783970973385,
+      "gap_to_podium_m": 0.154067684049485,
+      "root_height_m": -0.0018144470476996947
+    },
+    {
+      "center": [
+        18.171789552371628,
+        13.815916422517416
+      ],
+      "min": [
+        17.72333648024531,
+        13.402890807754616,
+        -0.002221235174339964
+      ],
+      "max": [
+        18.60248092602503,
+        14.233977140884093,
+        0.6802574086888695
+      ],
+      "width_m": 0.8791444457797191,
+      "gap_to_podium_m": 0.202890807754617,
+      "root_height_m": -0.002221235174339964
+    },
+    {
+      "center": [
+        18.984620233653928,
+        13.882619547969867
+      ],
+      "min": [
+        18.543814432448603,
+        13.436780502606359,
+        -0.001514958365409611
+      ],
+      "max": [
+        19.43289828417331,
+        14.322474939652658,
+        0.8284603997386184
+      ],
+      "width_m": 0.8890838517247062,
+      "gap_to_podium_m": 0.23678050260635963,
+      "root_height_m": -0.001514958365409611
+    },
+    {
+      "center": [
+        19.89600930940859,
+        13.853477375038608
+      ],
+      "min": [
+        19.50616232908446,
+        13.425163029911229,
+        -0.0015982250914663683
+      ],
+      "max": [
+        20.315714890854032,
+        14.261825080581321,
+        0.7335431683411402
+      ],
+      "width_m": 0.8366620506700926,
+      "gap_to_podium_m": 0.22516302991122927,
+      "root_height_m": -0.0015982250914663683
+    },
+    {
+      "center": [
+        20.67439660172803,
+        13.8161841512906
+      ],
+      "min": [
+        20.271857339458794,
+        13.40974419421646,
+        -0.001902392257820756
+      ],
+      "max": [
+        21.091383995196992,
+        14.242986903915297,
+        0.6813285882997638
+      ],
+      "width_m": 0.8332427096988368,
+      "gap_to_podium_m": 0.2097441942164604,
+      "root_height_m": -0.001902392257820756
+    },
+    {
+      "center": [
+        21.45443881675578,
+        13.839696464517491
+      ],
+      "min": [
+        20.985207283852965,
+        13.400342839247696,
+        -0.0017518345988938161
+      ],
+      "max": [
+        21.94715018827031,
+        14.276944986128363,
+        0.8031087083867174
+      ],
+      "width_m": 0.9619429044173451,
+      "gap_to_podium_m": 0.20034283924769625,
+      "root_height_m": -0.0017518345988938161
+    },
+    {
+      "center": [
+        22.2632276612918,
+        13.87079085414081
+      ],
+      "min": [
+        21.839708390937144,
+        13.42638171472427,
+        -0.0016314544186205792
+      ],
+      "max": [
+        22.68933787565214,
+        14.279112430450956,
+        0.7462873835308113
+      ],
+      "width_m": 0.8527307157266861,
+      "gap_to_podium_m": 0.22638171472427082,
+      "root_height_m": -0.0016314544186205792
+    }
+  ],
+  "cp56_continuity": true,
+  "relative_column_axes_m": [
+    -36.0,
+    -32.0,
+    -28.0,
+    -24.0,
+    -20.0,
+    -16.0,
+    -12.0,
+    -8.0,
+    -4.0,
+    0.0,
+    4.0,
+    8.0,
+    12.0,
+    16.0,
+    20.0,
+    24.0,
+    28.0,
+    32.0,
+    36.0,
+    40.0,
+    44.0,
+    48.0,
+    52.0,
+    56.0,
+    60.0,
+    64.0
+  ],
+  "added_axes_m": [
+    -36.0,
+    -32.0,
+    -28.0,
+    -24.0,
+    -20.0,
+    -16.0,
+    -12.0,
+    -8.0,
+    -4.0,
+    28.0,
+    32.0,
+    36.0,
+    40.0,
+    44.0,
+    48.0,
+    52.0,
+    56.0,
+    60.0,
+    64.0
+  ],
+  "preserved_cp55_mesh_prefixes": {
+    "packed_earth": true,
+    "podium_bedding": true,
+    "portico_marble_floor": true,
+    "cipollino_axis_strip": true,
+    "white_stair_backing": true,
+    "white_stair_treads": true,
+    "white_base_plinth": true,
+    "white_base": true,
+    "yellow_joint_backing": true,
+    "giallo_fluted_drums": true,
+    "white_capital_core": true,
+    "white_capital_leaf": true,
+    "white_abacus": true,
+    "rear_tuff_wall": true,
+    "rear_panel_white": true,
+    "rear_panel_yellow": true,
+    "wall_plinth": true,
+    "pilaster_base": true,
+    "flat_pilaster_white": true,
+    "flat_pilaster_cap": true,
+    "white_architrave": true,
+    "white_frieze": true,
+    "white_cornice": true,
+    "white_dentils": true,
+    "wood_ceiling": true,
+    "wood_tie_beams": true,
+    "attic_plain": true,
+    "attic_coping": true,
+    "roof_tile_underlay": true,
+    "dry_podium_core": true,
+    "dry_podium_plinth": true,
+    "dry_podium_coping": true,
+    "podium_white_cladding": true,
+    "podium_white_top": true,
+    "rose_stem": true,
+    "rose_leaf_0": true,
+    "rose_leaf_3": true,
+    "rose_leaf_2": true,
+    "rose_leaf_1": true,
+    "rose_petal_2": true,
+    "rose_petal_1": true,
+    "rose_petal_0": true,
+    "rose_stamen": true
+  },
+  "baseline_prefix_hashes": {
+    "packed_earth": "2d4917ea9df135108bee740052d896fff03d9871ee21314a0bbba996adf731d4",
+    "podium_bedding": "b115fa4d01364bdd65a39962897c4bb0caf1378cdaed00147dce85196866bef0",
+    "portico_marble_floor": "2e12569ab349084440f8a6904a52658511723b63a7aebc5e2625bc33b117201c",
+    "cipollino_axis_strip": "dd92421d4a03d9bf3071778c0015f7e65d6b2c1476c53fe672974a2ba3b359bb",
+    "white_stair_backing": "641c7829c3a74bf4f4f4a9eadeadf15cef9d0fb86f8b34e80e8eb2607335c4f7",
+    "white_stair_treads": "6e3970c681a3183fec3b9256fc2a6c3dbc90481dfed389e8bda741cfbb0e27dd",
+    "white_base_plinth": "0f57d0f0b985f7be2d3b7a043fa4f387f07b8199f4d0b8016043c673c4cc94a1",
+    "white_base": "4b30f77fe759d3a1d7395cba546f607565fe4416b361b7f8242e63db93733757",
+    "yellow_joint_backing": "20d09a43b2fdf724795d02e079e0cd5e8f9eff10e27a4d02a0fe39da35504e82",
+    "giallo_fluted_drums": "916a0ebec8339eb620933206c6138e5bc333588cd4c85b1fcf8aae1340e918a7",
+    "white_capital_core": "da95c65704915bd02429fdd311c2069ee9f9a518b689c975d7172987a16b5a79",
+    "white_capital_leaf": "01c1563ad98c91d5c4c1f2e921efeb808f4606f4ab95c2921aa9bf47efe143c4",
+    "white_abacus": "9c99628102d1946cfb33ac8267c1b61cc05c5c745c8b050e74d1cc936d1a2d73",
+    "rear_tuff_wall": "f36a2035cede8c91effbd7d70f863bc66a14ee44de6a5508b3e4bda0cbf0b159",
+    "rear_panel_white": "5a5065dd624a4f4b5c1e8ed796ca007bf47d979319bc93ece0d5425a6175dd7c",
+    "rear_panel_yellow": "f1c923ad30f6902c6c0d6b17306dc4163e37ef22eb9614b91d736e5eed847583",
+    "wall_plinth": "c1a4449bdc318674a607c311b9cea6eca3b712071c63668f2cc8928553bbfaaa",
+    "pilaster_base": "236938ceb2e9a28f61baee4e0e264c6ec588af004497de4258679ad740b1d274",
+    "flat_pilaster_white": "1b9d4a55043cf37d44a103f0b6ba964a6f7c5f492972b5e9f4fadb9682c15cd6",
+    "flat_pilaster_cap": "2370650dc77f660cbe47bcce2e271522e854fa6a5ed2ef0c1721594f4af2c46f",
+    "white_architrave": "80a5dcd0e00fec8acc09a748c94dc1e983837637a29420f7c5c0cc2f07d0c1a0",
+    "white_frieze": "4946cf39cdd93d06ac36ea7d4f36e019c90006ee308188a64ab0893ae2a4c384",
+    "white_cornice": "ab58da74299bbc68fa49abdbeb964267160ec9b6f73c9ec5e978b3a85664fca9",
+    "white_dentils": "8c7d302fda71358afce177f7683f52a8d66ed2590f05e6a1635ec77f1181b2c0",
+    "wood_ceiling": "1eadd828bf6810dffb9dc4a8e27bd27e933114960c6e96cab72ce25172f55477",
+    "wood_tie_beams": "857db484b3a2c43bcaf9cfa98e1854438f3b4ef0fdd39e12059d5fabe2c09605",
+    "attic_plain": "11d78b50f998ec7365858e78b6540d886b9f62f5e3d895bda5acd7d23873038a",
+    "attic_coping": "d87529176699a01b83bbc9579854d0024bfac567d908efda9765389a32877b84",
+    "roof_tile_underlay": "e0be1f730d4fedafd3d4ddb3d34e9dcab310c1f668a309edf5f110be676880cf",
+    "dry_podium_core": "dddebc12879de898f368f95e96c5d9eb91ddefa496a006a5477e4490dd6a0171",
+    "dry_podium_plinth": "e5e039354ee3b341c5f5d6d8894a9800cbe95d28e8945b9522ed02c7a5f9b837",
+    "dry_podium_coping": "88796729efb13d2e055aa4fd4890a782299a16c079197341e79625e6baa20125",
+    "podium_white_cladding": "8a756ad6e1eea0fae9062ae3a8ea327d8e95d146d09dd2bd5b47ce09e5dd2296",
+    "podium_white_top": "2712330d54fba86795a724bd90ed7173ab25539648321f5488c1d3fa98b7ead3",
+    "rose_stem": "bea0bc81cfa8ebf7a2eb224be3df38b1b47fd47619dd2410c26754ec7e55fc77",
+    "rose_leaf_0": "776ef6a3fe3e4d06596daf8e4395cab49247f4d2b44aa9c499a140ae076298bd",
+    "rose_leaf_3": "dfc8fa65799ce2ccbbd71261bbc1f6401185288544b34f2c6d9cae7c3a1a95da",
+    "rose_leaf_2": "79788f94777bf506720af8ebf21ba0f68b3153f4e0b6d1a6068f462f0a2b0b2d",
+    "rose_leaf_1": "e7d0b587e3540df926a8f735273a40d2269783a17c62f99293cf71999f6d5025",
+    "rose_petal_2": "286e432eb2fd08a3fb844736028b2735c82c3f73835e921c734bcfa7a5938779",
+    "rose_petal_1": "7ae0375970da7ea0b013075cf9db47c3ff38d5a19f70d4f0218d7ff61ecc0d9b",
+    "rose_petal_0": "f285ba3fa0acd6ca290655a1413087a1121232a5a101aa77a727ea577050842c",
+    "rose_stamen": "4ba938042de6d0beb81ea935bcec605ce45f4c62ccffb345d4a7bc60b4a433fb"
+  },
+  "source_total_column_count": 26,
+  "source_axis_interval_m": 4.0,
+  "axis_span_m": 100.0,
+  "bounded_section_ground_extent_m": [
+    -45,
+    73,
+    -17,
+    35
+  ],
+  "cp57_podium": true,
+  "cp57_wet_hypothesis": false,
+  "source_structure_width_m": 4.700000000000001,
+  "interpreted_height_m": 1.02,
+  "source_height_lower_bound_m": 1.0,
+  "source_length_model_m": 20.0,
+  "removed_podium_meshes": {
+    "dry_podium_core": {
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    "dry_podium_plinth": {
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    "dry_podium_coping": {
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    "podium_white_cladding": {
+      "vertices": 320,
+      "faces": 240,
+      "triangles": 480
+    },
+    "podium_white_top": {
+      "vertices": 128,
+      "faces": 96,
+      "triangles": 192
+    }
+  },
+  "preserved_outside_batch_hashes": {
+    "packed_earth": "15175805139408d25059656ffee3bf6b7de9e2cfa6cd234c31943d68e5feb1f5",
+    "podium_bedding": "74789e4fbf43081987252f1159e77e4001303bef9fe604140361c7d25a734607",
+    "portico_marble_floor": "7d213e19d76cc963517426285a933802c8ebc6e62df64e0d34af57ac7cbcfbe1",
+    "cipollino_axis_strip": "bb7a47fbb9dd150426cfc8b13feb8ac82f7aea8f270088a441d02f7aa9563410",
+    "white_stair_backing": "5882a52ebb6af45fbe4001c5c20bbd890c149eb457f71b2b37720b5308a292c6",
+    "white_stair_treads": "54b3eb533b51e65d7b06ce24fe4ba24c058397963d87819749ea3787c419032c",
+    "white_base_plinth": "2a972de5000871dd051725743b5d5b84133df78b1d2a765e853806a26c6a71c5",
+    "white_base": "02a72ae2de73803b44f4643747a592472e9d85b5ede92a44e91df5bc2aa4fb3d",
+    "yellow_joint_backing": "1ef7a75014f5bfc9d8abfa06364093cccb6ba89f3a2fd69959dc571b6fba9278",
+    "giallo_fluted_drums": "f7c9c6ae21a3bdb2520db4db483e939e593c45203a9d7747f3e0280df5b52430",
+    "white_capital_core": "6bb2d94a420ab122f17b3a73ec62df2b60b1460e8b04adacda526c6b4f6bb842",
+    "white_capital_leaf": "f90a0e382ab507ac75410ec7027d1ff001be42a3d2e8e856a3b94bf5c48816e6",
+    "white_abacus": "51945b88410718df09dadc04ee97a29fa655af182d97875f7f16253171760d12",
+    "rear_tuff_wall": "cdda9c1e7ba01d2ae4598d7204bbab1730c44c34cba894eedf3d2a283b9b9587",
+    "rear_panel_white": "aa94248b35e910fd0ec3402d35c3616721585e7c18fed491f168723c2cd3ba8a",
+    "rear_panel_yellow": "a6638d40c9087c193399dd8af242fc9958b0c7d4d9ba1142b4655446cf62d3ac",
+    "wall_plinth": "c8e9c2b8cd6953823a3af23f96c301755cdc17ddb3cb1732b6406b06abb2a941",
+    "pilaster_base": "1779f15a73a48b3a641b1053ee7449da362c5c53e247e32b3f32230c4413970a",
+    "flat_pilaster_white": "136c19b0007723bc93f97219551b330d7860d9769d730ff23b21cd02f8bfb2f1",
+    "flat_pilaster_cap": "fa093935beb7f78ed50af6436b625c7b64aa587e644d94bb7cdeb7b6e6d1d71a",
+    "white_architrave": "e55d6427cd655e1f3b0fd320585bcfea7dbc37d993eba0b7ed0ecb964544742c",
+    "white_frieze": "1a3d9f528b4b83c49ae9b9fcb8b3537b44dac390f0e7631ed134c744b345211a",
+    "white_cornice": "d2f6980860a40280d2398e2ae5733fdb9f08f9d20ef4719f769e7214d927c4d9",
+    "white_dentils": "91483b7ad5f8b02c478b0b1e7421e6ca496913edadfdb8c36c66b18bb33fc0cd",
+    "wood_ceiling": "8368f58838395c7dd5dd6a4f82700d1e214e1b8c9f3ade3803e1f70c1bdf64e7",
+    "wood_tie_beams": "b1124c80922853be022624d94ebd5ee7304e97550d929ef4ac82ee4632ac8959",
+    "attic_plain": "4a5c122710487c5e140a552aeffc4533def45c688e9bb977abddd728bab67db5",
+    "attic_coping": "eebbbde22feaa696209f72b0751fc4c1e9ba7c97a893722bd4c6e1c4e33d9d94",
+    "roof_tile_underlay": "79f1771a08e7bedd34cd98ba69ea666c5db5742eb9ea9bfdfd6fd6a56a34873f",
+    "rose_stem": "bea0bc81cfa8ebf7a2eb224be3df38b1b47fd47619dd2410c26754ec7e55fc77",
+    "rose_leaf_0": "776ef6a3fe3e4d06596daf8e4395cab49247f4d2b44aa9c499a140ae076298bd",
+    "rose_leaf_3": "dfc8fa65799ce2ccbbd71261bbc1f6401185288544b34f2c6d9cae7c3a1a95da",
+    "rose_leaf_2": "79788f94777bf506720af8ebf21ba0f68b3153f4e0b6d1a6068f462f0a2b0b2d",
+    "rose_leaf_1": "e7d0b587e3540df926a8f735273a40d2269783a17c62f99293cf71999f6d5025",
+    "rose_petal_2": "286e432eb2fd08a3fb844736028b2735c82c3f73835e921c734bcfa7a5938779",
+    "rose_petal_1": "7ae0375970da7ea0b013075cf9db47c3ff38d5a19f70d4f0218d7ff61ecc0d9b",
+    "rose_petal_0": "f285ba3fa0acd6ca290655a1413087a1121232a5a101aa77a727ea577050842c",
+    "rose_stamen": "4ba938042de6d0beb81ea935bcec605ce45f4c62ccffb345d4a7bc60b4a433fb"
+  },
+  "outside_batches_exact": {
+    "packed_earth": true,
+    "podium_bedding": true,
+    "portico_marble_floor": true,
+    "cipollino_axis_strip": true,
+    "white_stair_backing": true,
+    "white_stair_treads": true,
+    "white_base_plinth": true,
+    "white_base": true,
+    "yellow_joint_backing": true,
+    "giallo_fluted_drums": true,
+    "white_capital_core": true,
+    "white_capital_leaf": true,
+    "white_abacus": true,
+    "rear_tuff_wall": true,
+    "rear_panel_white": true,
+    "rear_panel_yellow": true,
+    "wall_plinth": true,
+    "pilaster_base": true,
+    "flat_pilaster_white": true,
+    "flat_pilaster_cap": true,
+    "white_architrave": true,
+    "white_frieze": true,
+    "white_cornice": true,
+    "white_dentils": true,
+    "wood_ceiling": true,
+    "wood_tie_beams": true,
+    "attic_plain": true,
+    "attic_coping": true,
+    "roof_tile_underlay": true,
+    "rose_stem": true,
+    "rose_leaf_0": true,
+    "rose_leaf_3": true,
+    "rose_leaf_2": true,
+    "rose_leaf_1": true,
+    "rose_petal_2": true,
+    "rose_petal_1": true,
+    "rose_petal_0": true,
+    "rose_stamen": true
+  },
+  "minimum_existing_plant_gutter_gap_m": 0.0895100795110011,
+  "new_solid_count": 125,
+  "new_solid_pairwise_interior_overlap_count": 0,
+  "illustrative_film_thickness_m": 0
+}
