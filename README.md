@@ -490,3 +490,44 @@ passed; the three previously qualified legacy false classifications remain
 explicit. The narrow FOV32° inspection is a special source-detail camera
 on the existing supported pad, not a new travel route or gameplay FOV.
 No overall lifelike realism or exact historical appearance claim.
+
+
+## CP52 — optional single representative upper-arcade statue
+
+The first-century imagery and archaeology document statuary in Colosseum
+arcades, but the original identities, positions, dimensions and paint of
+particular lost figures remain uncertain. This option uses **one**
+CC0 Statens Museum for Kunst digitized plaster cast KAS644 after a
+Roman marble c. 30 BCE, at the catalogue height 1.92 m, with an inferred
+neutral marble finish and pedestal on one pre-existing sill. It is not
+the original Colosseum figure or a reconstructed decoration programme.
+The source scan is reduced to 148,196 triangles, with source-correlated
+4,516,650-corner RMS 3.19 mm, p95 ≤5 mm and max9.35 mm quantization error.
+No modern surface color is reproduced as historical evidence.
+
+Run the selected optional decor with the unchanged CP5 exterior/context
+and the supported upward normal-eye inspection:
+
+```sh
+blender -b -noaudio --factory-startup -t 1 --python-exit-code 1 -P render_scene.py -- --variant cp5 --context --upper-arcade-statue --render --view cp52-upward-eye --out out/cp52 --width 768 --height 576 --samples 12 --threads 1 --sun-elevation 32 --sun-azimuth -105 --exposure -.65 --sun-energy 2.8 --world-strength .31
+```
+
+Remove only `--upper-arcade-statue` for the same-camera baseline;
+other preceding CP5/CP16/CP22/CP28/etc flags and defaults are unchanged.
+This option is independently scoped to CP5 exterior/context, not advanced
+interior or Gatti-context variants.
+
+- [Exact source qualification and rights](docs/CP52-arcade-statuary-source-qualification.md)
+- [Source reduction and metric geometry audit](assets/cp52-statues/KAS644-reduced.json)
+- [Exact upward baseline actual](proof/cp52-upward-baseline/cp52-upward-eye.png)
+- [Exact upward candidate actual](proof/cp52-upward-candidate/cp52-upward-eye.png)
+- [Matched candidate physical audit](proof/cp52-upward-candidate/physical-audit.json)
+- [First ordinary close actual with limited statue visibility](proof/cp52-candidate/stone-terrace-detail.png)
+
+480 prior exterior checks unchanged, 13/13 standing-camera checks in
+both actuals, 9/9 sill support, 25/25 source-correlated first-hit/miss rays
+and 240/240 repeated old walkway and opening checks. The source statue is
+clearly visible against the central Ionic recess at the upward view but
+small/cropped in the original near view. Overall architecture is still
+pale/noisy and incomplete; localized detail only, no scene-wide lifelike
+realism or connected travel route claim.
