@@ -1,0 +1,6477 @@
+{
+  "cp": "54",
+  "preflight": {
+    "source_column_axes_m": [
+      0.0,
+      4.0,
+      8.0,
+      12.0,
+      16.0,
+      20.0,
+      24.0
+    ],
+    "shaft_lower_diameter_m": 0.9,
+    "column_height_m": 8.615,
+    "rear_axis_to_ashlar_wall_m": 12.15,
+    "five_risers_m": [
+      0.286,
+      0.286,
+      0.286,
+      0.286,
+      0.286
+    ],
+    "platform_m": 1.43,
+    "garden_segment_m": [
+      20,
+      5
+    ],
+    "rose_count": 48,
+    "rose_heights_m": [
+      0.5746430546556028,
+      0.8476728822294763
+    ],
+    "mesh_stats": {
+      "packed_earth": {
+        "vertices": 8,
+        "faces": 6,
+        "triangles": 12
+      },
+      "podium_bedding": {
+        "vertices": 8,
+        "faces": 6,
+        "triangles": 12
+      },
+      "portico_marble_floor": {
+        "vertices": 2208,
+        "faces": 1656,
+        "triangles": 3312
+      },
+      "cipollino_axis_strip": {
+        "vertices": 8,
+        "faces": 6,
+        "triangles": 12
+      },
+      "white_stair_backing": {
+        "vertices": 40,
+        "faces": 30,
+        "triangles": 60
+      },
+      "white_stair_treads": {
+        "vertices": 720,
+        "faces": 540,
+        "triangles": 1080
+      },
+      "white_base_plinth": {
+        "vertices": 56,
+        "faces": 42,
+        "triangles": 84
+      },
+      "white_base": {
+        "vertices": 6720,
+        "faces": 6062,
+        "triangles": 13412
+      },
+      "yellow_joint_backing": {
+        "vertices": 1344,
+        "faces": 686,
+        "triangles": 2660
+      },
+      "giallo_fluted_drums": {
+        "vertices": 56448,
+        "faces": 48468,
+        "triangles": 112728
+      },
+      "white_capital_core": {
+        "vertices": 4704,
+        "faces": 4046,
+        "triangles": 9380
+      },
+      "white_capital_leaf": {
+        "vertices": 3360,
+        "faces": 2240,
+        "triangles": 4480
+      },
+      "white_abacus": {
+        "vertices": 56,
+        "faces": 42,
+        "triangles": 84
+      },
+      "rear_tuff_wall": {
+        "vertices": 8,
+        "faces": 6,
+        "triangles": 12
+      },
+      "rear_panel_white": {
+        "vertices": 144,
+        "faces": 120,
+        "triangles": 240
+      },
+      "rear_panel_yellow": {
+        "vertices": 72,
+        "faces": 60,
+        "triangles": 120
+      },
+      "wall_plinth": {
+        "vertices": 48,
+        "faces": 36,
+        "triangles": 72
+      },
+      "pilaster_base": {
+        "vertices": 56,
+        "faces": 42,
+        "triangles": 84
+      },
+      "flat_pilaster_white": {
+        "vertices": 56,
+        "faces": 42,
+        "triangles": 84
+      },
+      "flat_pilaster_cap": {
+        "vertices": 56,
+        "faces": 42,
+        "triangles": 84
+      },
+      "white_architrave": {
+        "vertices": 48,
+        "faces": 36,
+        "triangles": 72
+      },
+      "white_frieze": {
+        "vertices": 16,
+        "faces": 12,
+        "triangles": 24
+      },
+      "white_cornice": {
+        "vertices": 48,
+        "faces": 36,
+        "triangles": 72
+      },
+      "white_dentils": {
+        "vertices": 1680,
+        "faces": 1260,
+        "triangles": 2520
+      },
+      "wood_ceiling": {
+        "vertices": 1568,
+        "faces": 1176,
+        "triangles": 2352
+      },
+      "wood_tie_beams": {
+        "vertices": 56,
+        "faces": 42,
+        "triangles": 84
+      },
+      "attic_plain": {
+        "vertices": 8,
+        "faces": 6,
+        "triangles": 12
+      },
+      "attic_coping": {
+        "vertices": 8,
+        "faces": 6,
+        "triangles": 12
+      },
+      "roof_tile_underlay": {
+        "vertices": 16,
+        "faces": 12,
+        "triangles": 24
+      },
+      "dry_podium_core": {
+        "vertices": 8,
+        "faces": 6,
+        "triangles": 12
+      },
+      "dry_podium_plinth": {
+        "vertices": 8,
+        "faces": 6,
+        "triangles": 12
+      },
+      "dry_podium_coping": {
+        "vertices": 8,
+        "faces": 6,
+        "triangles": 12
+      },
+      "podium_white_cladding": {
+        "vertices": 320,
+        "faces": 240,
+        "triangles": 480
+      },
+      "podium_white_top": {
+        "vertices": 128,
+        "faces": 96,
+        "triangles": 192
+      },
+      "rose_stem": {
+        "vertices": 58752,
+        "faces": 39168,
+        "triangles": 97920
+      },
+      "rose_leaf_0": {
+        "vertices": 110906,
+        "faces": 77152,
+        "triangles": 135016
+      },
+      "rose_leaf_1": {
+        "vertices": 111274,
+        "faces": 77408,
+        "triangles": 135464
+      },
+      "rose_leaf_3": {
+        "vertices": 110630,
+        "faces": 76960,
+        "triangles": 134680
+      },
+      "rose_leaf_2": {
+        "vertices": 108790,
+        "faces": 75680,
+        "triangles": 132440
+      },
+      "rose_petal_2": {
+        "vertices": 3912,
+        "faces": 2934,
+        "triangles": 2934
+      },
+      "rose_petal_1": {
+        "vertices": 3928,
+        "faces": 2946,
+        "triangles": 2946
+      },
+      "rose_petal_0": {
+        "vertices": 3680,
+        "faces": 2760,
+        "triangles": 2760
+      },
+      "rose_stamen": {
+        "vertices": 5760,
+        "faces": 3456,
+        "triangles": 10368
+      }
+    },
+    "cameras": {
+      "garden-primary": [
+        [
+          -2.4,
+          17.1,
+          1.65
+        ],
+        [
+          13.5,
+          0.0,
+          4.9
+        ]
+      ],
+      "garden-translated": [
+        [
+          -0.4,
+          17.1,
+          1.65
+        ],
+        [
+          15.5,
+          0.0,
+          4.9
+        ]
+      ],
+      "portico-eye": [
+        [
+          1.9,
+          -4.0,
+          3.08
+        ],
+        [
+          18,
+          -4.3,
+          4.13
+        ]
+      ]
+    }
+  },
+  "actual_meshes": {
+    "packed_earth": {
+      "vertices": 8,
+      "faces": 6
+    },
+    "podium_bedding": {
+      "vertices": 8,
+      "faces": 6
+    },
+    "portico_marble_floor": {
+      "vertices": 2208,
+      "faces": 1656
+    },
+    "cipollino_axis_strip": {
+      "vertices": 8,
+      "faces": 6
+    },
+    "white_stair_backing": {
+      "vertices": 40,
+      "faces": 30
+    },
+    "white_stair_treads": {
+      "vertices": 720,
+      "faces": 540
+    },
+    "white_base_plinth": {
+      "vertices": 56,
+      "faces": 42
+    },
+    "white_base": {
+      "vertices": 6720,
+      "faces": 6062
+    },
+    "yellow_joint_backing": {
+      "vertices": 1344,
+      "faces": 686
+    },
+    "giallo_fluted_drums": {
+      "vertices": 56448,
+      "faces": 48468
+    },
+    "white_capital_core": {
+      "vertices": 4704,
+      "faces": 4046
+    },
+    "white_capital_leaf": {
+      "vertices": 3360,
+      "faces": 2240
+    },
+    "white_abacus": {
+      "vertices": 56,
+      "faces": 42
+    },
+    "rear_tuff_wall": {
+      "vertices": 8,
+      "faces": 6
+    },
+    "rear_panel_white": {
+      "vertices": 144,
+      "faces": 120
+    },
+    "rear_panel_yellow": {
+      "vertices": 72,
+      "faces": 60
+    },
+    "wall_plinth": {
+      "vertices": 48,
+      "faces": 36
+    },
+    "pilaster_base": {
+      "vertices": 56,
+      "faces": 42
+    },
+    "flat_pilaster_white": {
+      "vertices": 56,
+      "faces": 42
+    },
+    "flat_pilaster_cap": {
+      "vertices": 56,
+      "faces": 42
+    },
+    "white_architrave": {
+      "vertices": 48,
+      "faces": 36
+    },
+    "white_frieze": {
+      "vertices": 16,
+      "faces": 12
+    },
+    "white_cornice": {
+      "vertices": 48,
+      "faces": 36
+    },
+    "white_dentils": {
+      "vertices": 1680,
+      "faces": 1260
+    },
+    "wood_ceiling": {
+      "vertices": 1568,
+      "faces": 1176
+    },
+    "wood_tie_beams": {
+      "vertices": 56,
+      "faces": 42
+    },
+    "attic_plain": {
+      "vertices": 8,
+      "faces": 6
+    },
+    "attic_coping": {
+      "vertices": 8,
+      "faces": 6
+    },
+    "roof_tile_underlay": {
+      "vertices": 16,
+      "faces": 12
+    },
+    "dry_podium_core": {
+      "vertices": 8,
+      "faces": 6
+    },
+    "dry_podium_plinth": {
+      "vertices": 8,
+      "faces": 6
+    },
+    "dry_podium_coping": {
+      "vertices": 8,
+      "faces": 6
+    },
+    "podium_white_cladding": {
+      "vertices": 320,
+      "faces": 240
+    },
+    "podium_white_top": {
+      "vertices": 128,
+      "faces": 96
+    },
+    "rose_stem": {
+      "vertices": 58752,
+      "faces": 39168
+    },
+    "rose_leaf_0": {
+      "vertices": 110906,
+      "faces": 77152
+    },
+    "rose_leaf_1": {
+      "vertices": 111274,
+      "faces": 77408
+    },
+    "rose_leaf_3": {
+      "vertices": 110630,
+      "faces": 76960
+    },
+    "rose_leaf_2": {
+      "vertices": 108790,
+      "faces": 75680
+    },
+    "rose_petal_2": {
+      "vertices": 3912,
+      "faces": 2934
+    },
+    "rose_petal_1": {
+      "vertices": 3928,
+      "faces": 2946
+    },
+    "rose_petal_0": {
+      "vertices": 3680,
+      "faces": 2760
+    },
+    "rose_stamen": {
+      "vertices": 5760,
+      "faces": 3456
+    }
+  },
+  "asset_sha256": {
+    "Ground102_1K-JPG_Color.jpg": {
+      "bytes": 1447086,
+      "sha256": "d204d0aa547cb98ab926b611a9bb4cd277f95064cb2abdbacbfb7a313b620526"
+    },
+    "Ground102_1K-JPG_Displacement.jpg": {
+      "bytes": 369261,
+      "sha256": "54e9f5ca70b366ac78f3ae7ef68e948c96fc334ba24b8ea3830ce2dfecb46bc0"
+    },
+    "Ground102_1K-JPG_Roughness.jpg": {
+      "bytes": 719665,
+      "sha256": "d730ef7e1e1a0cc016466a4ad8d4230264bc3deefad4d958f2af2ab0975b2de7"
+    },
+    "Marble026_1K-JPG_Color.jpg": {
+      "bytes": 1106770,
+      "sha256": "944d9af73aeb834685510f71eeaf32b21c9944c2dfc4f85280a36d72c8875a85"
+    },
+    "Marble026_1K-JPG_Displacement.jpg": {
+      "bytes": 362076,
+      "sha256": "4a3a15332d43cb0cf0aa933368754b1c3d4a619506b7a7d7b67f3d58264438f2"
+    },
+    "Marble026_1K-JPG_Roughness.jpg": {
+      "bytes": 635649,
+      "sha256": "5d02aa4bcabfdae5f05c0c2ec337f8d5f34ae51ce4f2a83826f0a9178e6bbaed"
+    }
+  },
+  "actual_checks": [
+    {
+      "label": "base top 0.0",
+      "pass": true,
+      "origin": [
+        0.0,
+        0.65,
+        1.83
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "white_base_plinth",
+      "hit": [
+        0.0,
+        0.6499999761581421,
+        1.5449999570846558
+      ],
+      "expected_name": "white_base_plinth",
+      "expected_z": 1.545,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "shaft skin 0.0",
+      "pass": true,
+      "origin": [
+        0.0,
+        1.2,
+        5.05
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "name": "giallo_fluted_drums",
+      "hit": [
+        0.0,
+        0.4108951687812805,
+        5.050000190734863
+      ],
+      "expected_name": "giallo_fluted_drums",
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "capital support 0.0",
+      "pass": true,
+      "origin": [
+        0.0,
+        1.1,
+        10.005
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "name": "white_abacus",
+      "hit": [
+        0.0,
+        0.6100000143051147,
+        10.005000114440918
+      ],
+      "expected_name": "white_abacus",
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "base top 4.0",
+      "pass": true,
+      "origin": [
+        4.0,
+        0.65,
+        1.83
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "white_base_plinth",
+      "hit": [
+        4.0,
+        0.6499999761581421,
+        1.5449999570846558
+      ],
+      "expected_name": "white_base_plinth",
+      "expected_z": 1.545,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "shaft skin 4.0",
+      "pass": true,
+      "origin": [
+        4.0,
+        1.2,
+        5.05
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "name": "giallo_fluted_drums",
+      "hit": [
+        4.0,
+        0.41089528799057007,
+        5.050000190734863
+      ],
+      "expected_name": "giallo_fluted_drums",
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "capital support 4.0",
+      "pass": true,
+      "origin": [
+        4.0,
+        1.1,
+        10.005
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "name": "white_abacus",
+      "hit": [
+        4.0,
+        0.6100000143051147,
+        10.005000114440918
+      ],
+      "expected_name": "white_abacus",
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "base top 8.0",
+      "pass": true,
+      "origin": [
+        8.0,
+        0.65,
+        1.83
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "white_base_plinth",
+      "hit": [
+        8.0,
+        0.6499999761581421,
+        1.5449999570846558
+      ],
+      "expected_name": "white_base_plinth",
+      "expected_z": 1.545,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "shaft skin 8.0",
+      "pass": true,
+      "origin": [
+        8.0,
+        1.2,
+        5.05
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "name": "giallo_fluted_drums",
+      "hit": [
+        8.0,
+        0.41089528799057007,
+        5.050000190734863
+      ],
+      "expected_name": "giallo_fluted_drums",
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "capital support 8.0",
+      "pass": true,
+      "origin": [
+        8.0,
+        1.1,
+        10.005
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "name": "white_abacus",
+      "hit": [
+        8.0,
+        0.6100000143051147,
+        10.005000114440918
+      ],
+      "expected_name": "white_abacus",
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "base top 12.0",
+      "pass": true,
+      "origin": [
+        12.0,
+        0.65,
+        1.83
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "white_base_plinth",
+      "hit": [
+        12.0,
+        0.6499999761581421,
+        1.5449999570846558
+      ],
+      "expected_name": "white_base_plinth",
+      "expected_z": 1.545,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "shaft skin 12.0",
+      "pass": true,
+      "origin": [
+        12.0,
+        1.2,
+        5.05
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "name": "giallo_fluted_drums",
+      "hit": [
+        12.0,
+        0.41089528799057007,
+        5.050000190734863
+      ],
+      "expected_name": "giallo_fluted_drums",
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "capital support 12.0",
+      "pass": true,
+      "origin": [
+        12.0,
+        1.1,
+        10.005
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "name": "white_abacus",
+      "hit": [
+        12.0,
+        0.6100000143051147,
+        10.005000114440918
+      ],
+      "expected_name": "white_abacus",
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "base top 16.0",
+      "pass": true,
+      "origin": [
+        16.0,
+        0.65,
+        1.83
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "white_base_plinth",
+      "hit": [
+        16.0,
+        0.6499999761581421,
+        1.5449999570846558
+      ],
+      "expected_name": "white_base_plinth",
+      "expected_z": 1.545,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "shaft skin 16.0",
+      "pass": true,
+      "origin": [
+        16.0,
+        1.2,
+        5.05
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "name": "giallo_fluted_drums",
+      "hit": [
+        16.0,
+        0.41089528799057007,
+        5.050000190734863
+      ],
+      "expected_name": "giallo_fluted_drums",
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "capital support 16.0",
+      "pass": true,
+      "origin": [
+        16.0,
+        1.1,
+        10.005
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "name": "white_abacus",
+      "hit": [
+        16.0,
+        0.6100000143051147,
+        10.005000114440918
+      ],
+      "expected_name": "white_abacus",
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "base top 20.0",
+      "pass": true,
+      "origin": [
+        20.0,
+        0.65,
+        1.83
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "white_base_plinth",
+      "hit": [
+        20.0,
+        0.6499999761581421,
+        1.5449999570846558
+      ],
+      "expected_name": "white_base_plinth",
+      "expected_z": 1.545,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "shaft skin 20.0",
+      "pass": true,
+      "origin": [
+        20.0,
+        1.2,
+        5.05
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "name": "giallo_fluted_drums",
+      "hit": [
+        20.0,
+        0.41089528799057007,
+        5.050000190734863
+      ],
+      "expected_name": "giallo_fluted_drums",
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "capital support 20.0",
+      "pass": true,
+      "origin": [
+        20.0,
+        1.1,
+        10.005
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "name": "white_abacus",
+      "hit": [
+        20.0,
+        0.6100000143051147,
+        10.005000114440918
+      ],
+      "expected_name": "white_abacus",
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "base top 24.0",
+      "pass": true,
+      "origin": [
+        24.0,
+        0.65,
+        1.83
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "white_base_plinth",
+      "hit": [
+        24.0,
+        0.6499999761581421,
+        1.5449999570846558
+      ],
+      "expected_name": "white_base_plinth",
+      "expected_z": 1.545,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "shaft skin 24.0",
+      "pass": true,
+      "origin": [
+        24.0,
+        1.2,
+        5.05
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "name": "giallo_fluted_drums",
+      "hit": [
+        24.0,
+        0.41089528799057007,
+        5.050000190734863
+      ],
+      "expected_name": "giallo_fluted_drums",
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "capital support 24.0",
+      "pass": true,
+      "origin": [
+        24.0,
+        1.1,
+        10.005
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "name": "white_abacus",
+      "hit": [
+        24.0,
+        0.6100000143051147,
+        10.005000114440918
+      ],
+      "expected_name": "white_abacus",
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "stair 0 1.001",
+      "pass": true,
+      "origin": [
+        1.001,
+        2.55,
+        3.1
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "white_stair_treads",
+      "hit": [
+        1.0010000467300415,
+        2.549999952316284,
+        0.28600001335144043
+      ],
+      "expected_name": "white_stair_treads",
+      "expected_z": 0.286,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "stair 0 5.114",
+      "pass": true,
+      "origin": [
+        5.114,
+        2.55,
+        3.1
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "white_stair_treads",
+      "hit": [
+        5.113999843597412,
+        2.549999952316284,
+        0.28600001335144043
+      ],
+      "expected_name": "white_stair_treads",
+      "expected_z": 0.286,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "stair 0 12.501",
+      "pass": true,
+      "origin": [
+        12.501,
+        2.55,
+        3.1
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "white_stair_treads",
+      "hit": [
+        12.50100040435791,
+        2.549999952316284,
+        0.28600001335144043
+      ],
+      "expected_name": "white_stair_treads",
+      "expected_z": 0.286,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "stair 0 18.624",
+      "pass": true,
+      "origin": [
+        18.624,
+        2.55,
+        3.1
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "white_stair_treads",
+      "hit": [
+        18.624000549316406,
+        2.549999952316284,
+        0.28599977493286133
+      ],
+      "expected_name": "white_stair_treads",
+      "expected_z": 0.286,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "stair 0 23.209",
+      "pass": true,
+      "origin": [
+        23.209,
+        2.55,
+        3.1
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "white_stair_treads",
+      "hit": [
+        23.208999633789062,
+        2.549999952316284,
+        0.28599977493286133
+      ],
+      "expected_name": "white_stair_treads",
+      "expected_z": 0.286,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "stair 1 1.001",
+      "pass": true,
+      "origin": [
+        1.001,
+        2.1500000000000004,
+        3.1
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "white_stair_treads",
+      "hit": [
+        1.0010000467300415,
+        2.1500000953674316,
+        0.5719997882843018
+      ],
+      "expected_name": "white_stair_treads",
+      "expected_z": 0.572,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "stair 1 5.114",
+      "pass": true,
+      "origin": [
+        5.114,
+        2.1500000000000004,
+        3.1
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "white_stair_treads",
+      "hit": [
+        5.113999843597412,
+        2.1500000953674316,
+        0.5719997882843018
+      ],
+      "expected_name": "white_stair_treads",
+      "expected_z": 0.572,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "stair 1 12.501",
+      "pass": true,
+      "origin": [
+        12.501,
+        2.1500000000000004,
+        3.1
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "white_stair_treads",
+      "hit": [
+        12.50100040435791,
+        2.1500000953674316,
+        0.5720000267028809
+      ],
+      "expected_name": "white_stair_treads",
+      "expected_z": 0.572,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "stair 1 18.624",
+      "pass": true,
+      "origin": [
+        18.624,
+        2.1500000000000004,
+        3.1
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "white_stair_treads",
+      "hit": [
+        18.624000549316406,
+        2.1500000953674316,
+        0.5719997882843018
+      ],
+      "expected_name": "white_stair_treads",
+      "expected_z": 0.572,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "stair 1 23.209",
+      "pass": true,
+      "origin": [
+        23.209,
+        2.1500000000000004,
+        3.1
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "white_stair_treads",
+      "hit": [
+        23.208999633789062,
+        2.1500000953674316,
+        0.5720000267028809
+      ],
+      "expected_name": "white_stair_treads",
+      "expected_z": 0.572,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "stair 2 1.001",
+      "pass": true,
+      "origin": [
+        1.001,
+        1.75,
+        3.1
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "white_stair_treads",
+      "hit": [
+        1.0010000467300415,
+        1.75,
+        0.8580000400543213
+      ],
+      "expected_name": "white_stair_treads",
+      "expected_z": 0.8579999999999999,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "stair 2 5.114",
+      "pass": true,
+      "origin": [
+        5.114,
+        1.75,
+        3.1
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "white_stair_treads",
+      "hit": [
+        5.113999843597412,
+        1.75,
+        0.8580000400543213
+      ],
+      "expected_name": "white_stair_treads",
+      "expected_z": 0.8579999999999999,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "stair 2 12.501",
+      "pass": true,
+      "origin": [
+        12.501,
+        1.75,
+        3.1
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "white_stair_treads",
+      "hit": [
+        12.50100040435791,
+        1.75,
+        0.8580000400543213
+      ],
+      "expected_name": "white_stair_treads",
+      "expected_z": 0.8579999999999999,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "stair 2 18.624",
+      "pass": true,
+      "origin": [
+        18.624,
+        1.75,
+        3.1
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "white_stair_treads",
+      "hit": [
+        18.624000549316406,
+        1.75,
+        0.8579998016357422
+      ],
+      "expected_name": "white_stair_treads",
+      "expected_z": 0.8579999999999999,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "stair 2 23.209",
+      "pass": true,
+      "origin": [
+        23.209,
+        1.75,
+        3.1
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "white_stair_treads",
+      "hit": [
+        23.208999633789062,
+        1.75,
+        0.8579998016357422
+      ],
+      "expected_name": "white_stair_treads",
+      "expected_z": 0.8579999999999999,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "stair 3 1.001",
+      "pass": true,
+      "origin": [
+        1.001,
+        1.35,
+        3.1
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "white_stair_treads",
+      "hit": [
+        1.0010000467300415,
+        1.350000023841858,
+        1.1439999341964722
+      ],
+      "expected_name": "white_stair_treads",
+      "expected_z": 1.144,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "stair 3 5.114",
+      "pass": true,
+      "origin": [
+        5.114,
+        1.35,
+        3.1
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "white_stair_treads",
+      "hit": [
+        5.113999843597412,
+        1.350000023841858,
+        1.1440000534057617
+      ],
+      "expected_name": "white_stair_treads",
+      "expected_z": 1.144,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "stair 3 12.501",
+      "pass": true,
+      "origin": [
+        12.501,
+        1.35,
+        3.1
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "white_stair_treads",
+      "hit": [
+        12.50100040435791,
+        1.350000023841858,
+        1.1440001726150513
+      ],
+      "expected_name": "white_stair_treads",
+      "expected_z": 1.144,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "stair 3 18.624",
+      "pass": true,
+      "origin": [
+        18.624,
+        1.35,
+        3.1
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "white_stair_treads",
+      "hit": [
+        18.624000549316406,
+        1.350000023841858,
+        1.1440001726150513
+      ],
+      "expected_name": "white_stair_treads",
+      "expected_z": 1.144,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "stair 3 23.209",
+      "pass": true,
+      "origin": [
+        23.209,
+        1.35,
+        3.1
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "white_stair_treads",
+      "hit": [
+        23.208999633789062,
+        1.350000023841858,
+        1.1439999341964722
+      ],
+      "expected_name": "white_stair_treads",
+      "expected_z": 1.144,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "stair 4 1.001",
+      "pass": true,
+      "origin": [
+        1.001,
+        0.95,
+        3.1
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "white_stair_treads",
+      "hit": [
+        1.0010000467300415,
+        0.949999988079071,
+        1.4299999475479126
+      ],
+      "expected_name": "white_stair_treads",
+      "expected_z": 1.43,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "stair 4 5.114",
+      "pass": true,
+      "origin": [
+        5.114,
+        0.95,
+        3.1
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "white_stair_treads",
+      "hit": [
+        5.113999843597412,
+        0.949999988079071,
+        1.4299999475479126
+      ],
+      "expected_name": "white_stair_treads",
+      "expected_z": 1.43,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "stair 4 12.501",
+      "pass": true,
+      "origin": [
+        12.501,
+        0.95,
+        3.1
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "white_stair_treads",
+      "hit": [
+        12.50100040435791,
+        0.949999988079071,
+        1.4299999475479126
+      ],
+      "expected_name": "white_stair_treads",
+      "expected_z": 1.43,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "stair 4 18.624",
+      "pass": true,
+      "origin": [
+        18.624,
+        0.95,
+        3.1
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "white_stair_treads",
+      "hit": [
+        18.624000549316406,
+        0.949999988079071,
+        1.4299999475479126
+      ],
+      "expected_name": "white_stair_treads",
+      "expected_z": 1.43,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "stair 4 23.209",
+      "pass": true,
+      "origin": [
+        23.209,
+        0.95,
+        3.1
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "white_stair_treads",
+      "hit": [
+        23.208999633789062,
+        0.949999988079071,
+        1.4299999475479126
+      ],
+      "expected_name": "white_stair_treads",
+      "expected_z": 1.43,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "portico floor 1.0 -10.5",
+      "pass": true,
+      "origin": [
+        1.0,
+        -10.5,
+        1.93
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "portico_marble_floor",
+      "hit": [
+        1.0,
+        -10.5,
+        1.4299999475479126
+      ],
+      "expected_name": "portico_marble_floor",
+      "expected_z": 1.43,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "portico floor 1.0 -7.1",
+      "pass": true,
+      "origin": [
+        1.0,
+        -7.1,
+        1.93
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "portico_marble_floor",
+      "hit": [
+        1.0,
+        -7.099999904632568,
+        1.4299999475479126
+      ],
+      "expected_name": "portico_marble_floor",
+      "expected_z": 1.43,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "portico floor 1.0 -4.3",
+      "pass": true,
+      "origin": [
+        1.0,
+        -4.3,
+        1.93
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "portico_marble_floor",
+      "hit": [
+        1.0,
+        -4.300000190734863,
+        1.4299999475479126
+      ],
+      "expected_name": "portico_marble_floor",
+      "expected_z": 1.43,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "portico floor 1.0 -2.1",
+      "pass": true,
+      "origin": [
+        1.0,
+        -2.1,
+        1.93
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "portico_marble_floor",
+      "hit": [
+        1.0,
+        -2.0999999046325684,
+        1.4299999475479126
+      ],
+      "expected_name": "portico_marble_floor",
+      "expected_z": 1.43,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "courtyard 1.0 4.1",
+      "pass": true,
+      "origin": [
+        1.0,
+        4.1,
+        0.9
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        1.0,
+        4.099999904632568,
+        0.0
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "courtyard 1.0 5.5",
+      "pass": true,
+      "origin": [
+        1.0,
+        5.5,
+        0.9
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        1.0,
+        5.5,
+        0.0
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "courtyard 1.0 16.4",
+      "pass": true,
+      "origin": [
+        1.0,
+        16.4,
+        0.9
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        1.0,
+        16.399999618530273,
+        -5.960464477539063e-08
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "courtyard 1.0 19.2",
+      "pass": true,
+      "origin": [
+        1.0,
+        19.2,
+        0.9
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        1.0,
+        19.200000762939453,
+        0.0
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "portico floor 5.1 -10.5",
+      "pass": true,
+      "origin": [
+        5.1,
+        -10.5,
+        1.93
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "portico_marble_floor",
+      "hit": [
+        5.099999904632568,
+        -10.5,
+        1.4299999475479126
+      ],
+      "expected_name": "portico_marble_floor",
+      "expected_z": 1.43,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "portico floor 5.1 -7.1",
+      "pass": true,
+      "origin": [
+        5.1,
+        -7.1,
+        1.93
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "portico_marble_floor",
+      "hit": [
+        5.099999904632568,
+        -7.099999904632568,
+        1.4299999475479126
+      ],
+      "expected_name": "portico_marble_floor",
+      "expected_z": 1.43,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "portico floor 5.1 -4.3",
+      "pass": true,
+      "origin": [
+        5.1,
+        -4.3,
+        1.93
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "portico_marble_floor",
+      "hit": [
+        5.099999904632568,
+        -4.300000190734863,
+        1.4299999475479126
+      ],
+      "expected_name": "portico_marble_floor",
+      "expected_z": 1.43,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "portico floor 5.1 -2.1",
+      "pass": true,
+      "origin": [
+        5.1,
+        -2.1,
+        1.93
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "portico_marble_floor",
+      "hit": [
+        5.099999904632568,
+        -2.0999999046325684,
+        1.4299999475479126
+      ],
+      "expected_name": "portico_marble_floor",
+      "expected_z": 1.43,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "courtyard 5.1 4.1",
+      "pass": true,
+      "origin": [
+        5.1,
+        4.1,
+        0.9
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        5.099999904632568,
+        4.099999904632568,
+        0.0
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "courtyard 5.1 5.5",
+      "pass": true,
+      "origin": [
+        5.1,
+        5.5,
+        0.9
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        5.099999904632568,
+        5.5,
+        0.0
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "courtyard 5.1 16.4",
+      "pass": true,
+      "origin": [
+        5.1,
+        16.4,
+        0.9
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        5.099999904632568,
+        16.399999618530273,
+        0.0
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "courtyard 5.1 19.2",
+      "pass": true,
+      "origin": [
+        5.1,
+        19.2,
+        0.9
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        5.099999904632568,
+        19.200000762939453,
+        -5.960464477539063e-08
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "portico floor 10.2 -10.5",
+      "pass": true,
+      "origin": [
+        10.2,
+        -10.5,
+        1.93
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "portico_marble_floor",
+      "hit": [
+        10.199999809265137,
+        -10.5,
+        1.4299999475479126
+      ],
+      "expected_name": "portico_marble_floor",
+      "expected_z": 1.43,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "portico floor 10.2 -7.1",
+      "pass": true,
+      "origin": [
+        10.2,
+        -7.1,
+        1.93
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "portico_marble_floor",
+      "hit": [
+        10.199999809265137,
+        -7.099999904632568,
+        1.4299999475479126
+      ],
+      "expected_name": "portico_marble_floor",
+      "expected_z": 1.43,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "portico floor 10.2 -4.3",
+      "pass": true,
+      "origin": [
+        10.2,
+        -4.3,
+        1.93
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "portico_marble_floor",
+      "hit": [
+        10.199999809265137,
+        -4.300000190734863,
+        1.4299999475479126
+      ],
+      "expected_name": "portico_marble_floor",
+      "expected_z": 1.43,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "portico floor 10.2 -2.1",
+      "pass": true,
+      "origin": [
+        10.2,
+        -2.1,
+        1.93
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "portico_marble_floor",
+      "hit": [
+        10.199999809265137,
+        -2.0999999046325684,
+        1.4299999475479126
+      ],
+      "expected_name": "portico_marble_floor",
+      "expected_z": 1.43,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "courtyard 10.2 4.1",
+      "pass": true,
+      "origin": [
+        10.2,
+        4.1,
+        0.9
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        10.199999809265137,
+        4.099999904632568,
+        0.0
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "courtyard 10.2 5.5",
+      "pass": true,
+      "origin": [
+        10.2,
+        5.5,
+        0.9
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        10.199999809265137,
+        5.5,
+        0.0
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "courtyard 10.2 16.4",
+      "pass": true,
+      "origin": [
+        10.2,
+        16.4,
+        0.9
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        10.199999809265137,
+        16.399999618530273,
+        0.0
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "courtyard 10.2 19.2",
+      "pass": true,
+      "origin": [
+        10.2,
+        19.2,
+        0.9
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        10.199999809265137,
+        19.200000762939453,
+        0.0
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "portico floor 16.3 -10.5",
+      "pass": true,
+      "origin": [
+        16.3,
+        -10.5,
+        1.93
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "portico_marble_floor",
+      "hit": [
+        16.299999237060547,
+        -10.5,
+        1.4299999475479126
+      ],
+      "expected_name": "portico_marble_floor",
+      "expected_z": 1.43,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "portico floor 16.3 -7.1",
+      "pass": true,
+      "origin": [
+        16.3,
+        -7.1,
+        1.93
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "portico_marble_floor",
+      "hit": [
+        16.299999237060547,
+        -7.099999904632568,
+        1.4299999475479126
+      ],
+      "expected_name": "portico_marble_floor",
+      "expected_z": 1.43,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "portico floor 16.3 -4.3",
+      "pass": true,
+      "origin": [
+        16.3,
+        -4.3,
+        1.93
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "portico_marble_floor",
+      "hit": [
+        16.299999237060547,
+        -4.300000190734863,
+        1.4299999475479126
+      ],
+      "expected_name": "portico_marble_floor",
+      "expected_z": 1.43,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "portico floor 16.3 -2.1",
+      "pass": true,
+      "origin": [
+        16.3,
+        -2.1,
+        1.93
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "portico_marble_floor",
+      "hit": [
+        16.299999237060547,
+        -2.0999999046325684,
+        1.4299999475479126
+      ],
+      "expected_name": "portico_marble_floor",
+      "expected_z": 1.43,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "courtyard 16.3 4.1",
+      "pass": true,
+      "origin": [
+        16.3,
+        4.1,
+        0.9
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        16.299999237060547,
+        4.099999904632568,
+        0.0
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "courtyard 16.3 5.5",
+      "pass": true,
+      "origin": [
+        16.3,
+        5.5,
+        0.9
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        16.299999237060547,
+        5.5,
+        0.0
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "courtyard 16.3 16.4",
+      "pass": true,
+      "origin": [
+        16.3,
+        16.4,
+        0.9
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        16.299999237060547,
+        16.399999618530273,
+        -5.960464477539063e-08
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "courtyard 16.3 19.2",
+      "pass": true,
+      "origin": [
+        16.3,
+        19.2,
+        0.9
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        16.299999237060547,
+        19.200000762939453,
+        0.0
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "portico floor 23.4 -10.5",
+      "pass": true,
+      "origin": [
+        23.4,
+        -10.5,
+        1.93
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "portico_marble_floor",
+      "hit": [
+        23.399999618530273,
+        -10.5,
+        1.4299999475479126
+      ],
+      "expected_name": "portico_marble_floor",
+      "expected_z": 1.43,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "portico floor 23.4 -7.1",
+      "pass": true,
+      "origin": [
+        23.4,
+        -7.1,
+        1.93
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "portico_marble_floor",
+      "hit": [
+        23.399999618530273,
+        -7.099999904632568,
+        1.4299999475479126
+      ],
+      "expected_name": "portico_marble_floor",
+      "expected_z": 1.43,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "portico floor 23.4 -4.3",
+      "pass": true,
+      "origin": [
+        23.4,
+        -4.3,
+        1.93
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "portico_marble_floor",
+      "hit": [
+        23.399999618530273,
+        -4.300000190734863,
+        1.4299999475479126
+      ],
+      "expected_name": "portico_marble_floor",
+      "expected_z": 1.43,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "portico floor 23.4 -2.1",
+      "pass": true,
+      "origin": [
+        23.4,
+        -2.1,
+        1.93
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "portico_marble_floor",
+      "hit": [
+        23.399999618530273,
+        -2.0999999046325684,
+        1.4299999475479126
+      ],
+      "expected_name": "portico_marble_floor",
+      "expected_z": 1.43,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "courtyard 23.4 4.1",
+      "pass": true,
+      "origin": [
+        23.4,
+        4.1,
+        0.9
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        23.399999618530273,
+        4.099999904632568,
+        0.0
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "courtyard 23.4 5.5",
+      "pass": true,
+      "origin": [
+        23.4,
+        5.5,
+        0.9
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        23.399999618530273,
+        5.5,
+        0.0
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "courtyard 23.4 16.4",
+      "pass": true,
+      "origin": [
+        23.4,
+        16.4,
+        0.9
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        23.399999618530273,
+        16.399999618530273,
+        0.0
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "courtyard 23.4 19.2",
+      "pass": true,
+      "origin": [
+        23.4,
+        19.2,
+        0.9
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        23.399999618530273,
+        19.200000762939453,
+        5.960464477539063e-08
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "dry podium 4.2 9.0",
+      "pass": true,
+      "origin": [
+        4.2,
+        9.0,
+        2
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "podium_white_top",
+      "hit": [
+        4.199999809265137,
+        9.0,
+        0.9200000762939453
+      ],
+      "expected_name": "podium_white_top",
+      "expected_z": 0.92,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "dry podium 4.2 12.6",
+      "pass": true,
+      "origin": [
+        4.2,
+        12.6,
+        2
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "podium_white_top",
+      "hit": [
+        4.199999809265137,
+        12.600000381469727,
+        0.9199999570846558
+      ],
+      "expected_name": "podium_white_top",
+      "expected_z": 0.92,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "dry podium 8.8 9.0",
+      "pass": true,
+      "origin": [
+        8.8,
+        9.0,
+        2
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "podium_white_top",
+      "hit": [
+        8.800000190734863,
+        9.0,
+        0.9199999570846558
+      ],
+      "expected_name": "podium_white_top",
+      "expected_z": 0.92,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "dry podium 8.8 12.6",
+      "pass": true,
+      "origin": [
+        8.8,
+        12.6,
+        2
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "podium_white_top",
+      "hit": [
+        8.800000190734863,
+        12.600000381469727,
+        0.9200000762939453
+      ],
+      "expected_name": "podium_white_top",
+      "expected_z": 0.92,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "dry podium 13.8 9.0",
+      "pass": true,
+      "origin": [
+        13.8,
+        9.0,
+        2
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "podium_white_top",
+      "hit": [
+        13.800000190734863,
+        9.0,
+        0.9199999570846558
+      ],
+      "expected_name": "podium_white_top",
+      "expected_z": 0.92,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "dry podium 13.8 12.6",
+      "pass": true,
+      "origin": [
+        13.8,
+        12.6,
+        2
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "podium_white_top",
+      "hit": [
+        13.800000190734863,
+        12.600000381469727,
+        0.9200000762939453
+      ],
+      "expected_name": "podium_white_top",
+      "expected_z": 0.92,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "dry podium 18.6 9.0",
+      "pass": true,
+      "origin": [
+        18.6,
+        9.0,
+        2
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "podium_white_top",
+      "hit": [
+        18.600000381469727,
+        9.0,
+        0.9200000762939453
+      ],
+      "expected_name": "podium_white_top",
+      "expected_z": 0.92,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "dry podium 18.6 12.6",
+      "pass": true,
+      "origin": [
+        18.6,
+        12.6,
+        2
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "podium_white_top",
+      "hit": [
+        18.600000381469727,
+        12.600000381469727,
+        0.9200001955032349
+      ],
+      "expected_name": "podium_white_top",
+      "expected_z": 0.92,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "dry podium 22.4 9.0",
+      "pass": true,
+      "origin": [
+        22.4,
+        9.0,
+        2
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "podium_white_top",
+      "hit": [
+        22.399999618530273,
+        9.0,
+        0.9200000762939453
+      ],
+      "expected_name": "podium_white_top",
+      "expected_z": 0.92,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "dry podium 22.4 12.6",
+      "pass": true,
+      "origin": [
+        22.4,
+        12.6,
+        2
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "podium_white_top",
+      "hit": [
+        22.399999618530273,
+        12.600000381469727,
+        0.9200000762939453
+      ],
+      "expected_name": "podium_white_top",
+      "expected_z": 0.92,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "rear wall 1.7",
+      "pass": true,
+      "origin": [
+        1.7,
+        -5,
+        3.4299999999999997
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "name": "rear_panel_white",
+      "hit": [
+        1.7000000476837158,
+        -12.149999618530273,
+        3.430000066757202
+      ],
+      "expected_name": [
+        "rear_panel_white",
+        "rear_panel_yellow"
+      ],
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "ceiling 1.7",
+      "pass": true,
+      "origin": [
+        1.7,
+        -5.93,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "name": "wood_ceiling",
+      "hit": [
+        1.7000000476837158,
+        -5.929999828338623,
+        12.641890525817871
+      ],
+      "expected_name": "wood_ceiling",
+      "expected_z": 12.645,
+      "tolerance_m": 0.025
+    },
+    {
+      "label": "column interspace 1.7",
+      "pass": true,
+      "origin": [
+        1.7,
+        1.1,
+        3.4299999999999997
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "rear wall 5.7",
+      "pass": true,
+      "origin": [
+        5.7,
+        -5,
+        3.4299999999999997
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "name": "rear_panel_white",
+      "hit": [
+        5.699999809265137,
+        -12.149999618530273,
+        3.430000066757202
+      ],
+      "expected_name": [
+        "rear_panel_white",
+        "rear_panel_yellow"
+      ],
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "ceiling 5.7",
+      "pass": true,
+      "origin": [
+        5.7,
+        -5.93,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "name": "wood_ceiling",
+      "hit": [
+        5.699999809265137,
+        -5.929999828338623,
+        12.641890525817871
+      ],
+      "expected_name": "wood_ceiling",
+      "expected_z": 12.645,
+      "tolerance_m": 0.025
+    },
+    {
+      "label": "column interspace 5.7",
+      "pass": true,
+      "origin": [
+        5.7,
+        1.1,
+        3.4299999999999997
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "rear wall 9.7",
+      "pass": true,
+      "origin": [
+        9.7,
+        -5,
+        3.4299999999999997
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "name": "rear_panel_white",
+      "hit": [
+        9.699999809265137,
+        -12.149999618530273,
+        3.430000066757202
+      ],
+      "expected_name": [
+        "rear_panel_white",
+        "rear_panel_yellow"
+      ],
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "ceiling 9.7",
+      "pass": true,
+      "origin": [
+        9.7,
+        -5.93,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "name": "wood_ceiling",
+      "hit": [
+        9.699999809265137,
+        -5.929999828338623,
+        12.641890525817871
+      ],
+      "expected_name": "wood_ceiling",
+      "expected_z": 12.645,
+      "tolerance_m": 0.025
+    },
+    {
+      "label": "column interspace 9.7",
+      "pass": true,
+      "origin": [
+        9.7,
+        1.1,
+        3.4299999999999997
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "rear wall 13.7",
+      "pass": true,
+      "origin": [
+        13.7,
+        -5,
+        3.4299999999999997
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "name": "rear_panel_white",
+      "hit": [
+        13.699999809265137,
+        -12.149999618530273,
+        3.430000066757202
+      ],
+      "expected_name": [
+        "rear_panel_white",
+        "rear_panel_yellow"
+      ],
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "ceiling 13.7",
+      "pass": true,
+      "origin": [
+        13.7,
+        -5.93,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "name": "wood_ceiling",
+      "hit": [
+        13.699999809265137,
+        -5.929999828338623,
+        12.641890525817871
+      ],
+      "expected_name": "wood_ceiling",
+      "expected_z": 12.645,
+      "tolerance_m": 0.025
+    },
+    {
+      "label": "column interspace 13.7",
+      "pass": true,
+      "origin": [
+        13.7,
+        1.1,
+        3.4299999999999997
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "rear wall 17.7",
+      "pass": true,
+      "origin": [
+        17.7,
+        -5,
+        3.4299999999999997
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "name": "rear_panel_white",
+      "hit": [
+        17.700000762939453,
+        -12.149999618530273,
+        3.430000066757202
+      ],
+      "expected_name": [
+        "rear_panel_white",
+        "rear_panel_yellow"
+      ],
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "ceiling 17.7",
+      "pass": true,
+      "origin": [
+        17.7,
+        -5.93,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "name": "wood_ceiling",
+      "hit": [
+        17.700000762939453,
+        -5.929999828338623,
+        12.641890525817871
+      ],
+      "expected_name": "wood_ceiling",
+      "expected_z": 12.645,
+      "tolerance_m": 0.025
+    },
+    {
+      "label": "column interspace 17.7",
+      "pass": true,
+      "origin": [
+        17.7,
+        1.1,
+        3.4299999999999997
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "rear wall 21.7",
+      "pass": true,
+      "origin": [
+        21.7,
+        -5,
+        3.4299999999999997
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "name": "rear_panel_white",
+      "hit": [
+        21.700000762939453,
+        -12.149999618530273,
+        3.430000066757202
+      ],
+      "expected_name": [
+        "rear_panel_white",
+        "rear_panel_yellow"
+      ],
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "ceiling 21.7",
+      "pass": true,
+      "origin": [
+        21.7,
+        -5.93,
+        9.795
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "name": "wood_ceiling",
+      "hit": [
+        21.700000762939453,
+        -5.929999828338623,
+        12.641891479492188
+      ],
+      "expected_name": "wood_ceiling",
+      "expected_z": 12.645,
+      "tolerance_m": 0.025
+    },
+    {
+      "label": "column interspace 21.7",
+      "pass": true,
+      "origin": [
+        21.7,
+        1.1,
+        3.4299999999999997
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "root soil 0",
+      "pass": true,
+      "origin": [
+        3.5774342808460204,
+        7.602497114246749,
+        0.075
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        3.5774343013763428,
+        7.602497100830078,
+        7.450580596923828e-09
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "root soil 1",
+      "pass": true,
+      "origin": [
+        4.478048622799296,
+        7.517568954451336,
+        0.075
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        4.478048801422119,
+        7.517569065093994,
+        -7.450580596923828e-09
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "root soil 2",
+      "pass": true,
+      "origin": [
+        5.260804132371016,
+        7.579322317223703,
+        0.075
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        5.260804176330566,
+        7.579322338104248,
+        7.450580596923828e-09
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "root soil 3",
+      "pass": true,
+      "origin": [
+        6.0307542131231635,
+        7.576988347023429,
+        0.075
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        6.030754089355469,
+        7.576988220214844,
+        7.450580596923828e-09
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "root soil 4",
+      "pass": true,
+      "origin": [
+        6.855834746707211,
+        7.543157593912557,
+        0.075
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        6.8558349609375,
+        7.543157577514648,
+        7.450580596923828e-09
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "root soil 5",
+      "pass": true,
+      "origin": [
+        7.682831551638354,
+        7.535168172884612,
+        0.075
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        7.682831764221191,
+        7.535168170928955,
+        0.0
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "root soil 6",
+      "pass": true,
+      "origin": [
+        8.572906993692175,
+        7.550008663420071,
+        0.075
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        8.572907447814941,
+        7.550008773803711,
+        0.0
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "root soil 7",
+      "pass": true,
+      "origin": [
+        9.33184450078028,
+        7.599640969131809,
+        0.075
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        9.331844329833984,
+        7.599640846252441,
+        7.450580596923828e-09
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "root soil 8",
+      "pass": true,
+      "origin": [
+        10.161528237006133,
+        7.5896196116743235,
+        0.075
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        10.161528587341309,
+        7.5896196365356445,
+        0.0
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "root soil 9",
+      "pass": true,
+      "origin": [
+        10.949636687729237,
+        7.580896055540756,
+        0.075
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        10.949636459350586,
+        7.580895900726318,
+        0.0
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "root soil 10",
+      "pass": true,
+      "origin": [
+        11.858257517682615,
+        7.538625788754716,
+        0.075
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        11.858257293701172,
+        7.538625717163086,
+        0.0
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "root soil 11",
+      "pass": true,
+      "origin": [
+        12.658906963383183,
+        7.601002260106537,
+        0.075
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        12.658906936645508,
+        7.601002216339111,
+        7.450580596923828e-09
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "root soil 12",
+      "pass": true,
+      "origin": [
+        13.408694536207616,
+        7.554313798867531,
+        0.075
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        13.40869426727295,
+        7.554313659667969,
+        0.0
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "root soil 13",
+      "pass": true,
+      "origin": [
+        14.264559036299362,
+        7.544980682592328,
+        0.075
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        14.264558792114258,
+        7.544980525970459,
+        0.0
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "root soil 14",
+      "pass": true,
+      "origin": [
+        15.093095891495196,
+        7.559222485557241,
+        0.075
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        15.093095779418945,
+        7.55922269821167,
+        0.0
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "root soil 15",
+      "pass": true,
+      "origin": [
+        15.860141308566433,
+        7.569287396317317,
+        0.075
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        15.86014175415039,
+        7.569287300109863,
+        0.0
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "root soil 16",
+      "pass": true,
+      "origin": [
+        16.711391342484387,
+        7.51581388736975,
+        0.075
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        16.71139144897461,
+        7.515813827514648,
+        0.0
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "root soil 17",
+      "pass": true,
+      "origin": [
+        17.5502254758324,
+        7.571306715441159,
+        0.075
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        17.55022621154785,
+        7.5713067054748535,
+        0.0
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "root soil 18",
+      "pass": true,
+      "origin": [
+        18.32312196811875,
+        7.549124030342694,
+        0.075
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        18.323122024536133,
+        7.549124240875244,
+        0.0
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "root soil 19",
+      "pass": true,
+      "origin": [
+        19.18829748266389,
+        7.605302737758529,
+        0.075
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        19.188297271728516,
+        7.605302810668945,
+        0.0
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "root soil 20",
+      "pass": true,
+      "origin": [
+        20.031405069282812,
+        7.5474240893830045,
+        0.075
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        20.031404495239258,
+        7.54742431640625,
+        7.450580596923828e-09
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "root soil 21",
+      "pass": true,
+      "origin": [
+        20.86833052726146,
+        7.508895723370882,
+        0.075
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        20.868330001831055,
+        7.5088958740234375,
+        0.0
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "root soil 22",
+      "pass": true,
+      "origin": [
+        21.601613469000682,
+        7.5744702834038335,
+        0.075
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        21.601613998413086,
+        7.574470520019531,
+        -7.450580596923828e-09
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "root soil 23",
+      "pass": true,
+      "origin": [
+        22.450100932834125,
+        7.513618977065257,
+        0.075
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        22.450101852416992,
+        7.5136189460754395,
+        0.0
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "root soil 24",
+      "pass": true,
+      "origin": [
+        3.6102483320970653,
+        13.903859627044062,
+        0.075
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        3.610248327255249,
+        13.903860092163086,
+        0.0
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "root soil 25",
+      "pass": true,
+      "origin": [
+        4.406729440848339,
+        13.812692237976563,
+        0.075
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        4.406729221343994,
+        13.812692642211914,
+        7.450580596923828e-09
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "root soil 26",
+      "pass": true,
+      "origin": [
+        5.225261332628724,
+        13.834200810033623,
+        0.075
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        5.225261211395264,
+        13.834200859069824,
+        -7.450580596923828e-09
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "root soil 27",
+      "pass": true,
+      "origin": [
+        6.025491089861394,
+        13.818871507073288,
+        0.075
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        6.025491237640381,
+        13.81887149810791,
+        0.0
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "root soil 28",
+      "pass": true,
+      "origin": [
+        6.848377456099624,
+        13.890167882169953,
+        0.075
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        6.848377227783203,
+        13.890168190002441,
+        0.0
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "root soil 29",
+      "pass": true,
+      "origin": [
+        7.71207131788226,
+        13.888013104315183,
+        0.075
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        7.712071418762207,
+        13.888012886047363,
+        0.0
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "root soil 30",
+      "pass": true,
+      "origin": [
+        8.54723165189995,
+        13.818663005552889,
+        0.075
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        8.547231674194336,
+        13.818662643432617,
+        0.0
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "root soil 31",
+      "pass": true,
+      "origin": [
+        9.336384385705797,
+        13.890634268215004,
+        0.075
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        9.336384773254395,
+        13.890634536743164,
+        0.0
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "root soil 32",
+      "pass": true,
+      "origin": [
+        10.180714690346125,
+        13.872331070426032,
+        0.075
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        10.18071460723877,
+        13.872330665588379,
+        7.450580596923828e-09
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "root soil 33",
+      "pass": true,
+      "origin": [
+        10.954382599294728,
+        13.864379584170004,
+        0.075
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        10.95438289642334,
+        13.8643798828125,
+        7.450580596923828e-09
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "root soil 34",
+      "pass": true,
+      "origin": [
+        11.79991342313347,
+        13.883050554458071,
+        0.075
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        11.79991340637207,
+        13.883050918579102,
+        0.0
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "root soil 35",
+      "pass": true,
+      "origin": [
+        12.58561800805393,
+        13.899716706476175,
+        0.075
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        12.585618019104004,
+        13.8997163772583,
+        -7.450580596923828e-09
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "root soil 36",
+      "pass": true,
+      "origin": [
+        13.410556516559474,
+        13.840379672296885,
+        0.075
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        13.41055679321289,
+        13.84037971496582,
+        0.0
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "root soil 37",
+      "pass": true,
+      "origin": [
+        14.281526590536004,
+        13.873985900118102,
+        0.075
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        14.281526565551758,
+        13.87398624420166,
+        0.0
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "root soil 38",
+      "pass": true,
+      "origin": [
+        15.117039124032877,
+        13.839157758359109,
+        0.075
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        15.11703872680664,
+        13.839158058166504,
+        7.450580596923828e-09
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "root soil 39",
+      "pass": true,
+      "origin": [
+        15.935251926492322,
+        13.833008160800441,
+        0.075
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        15.93525218963623,
+        13.8330078125,
+        0.0
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "root soil 40",
+      "pass": true,
+      "origin": [
+        16.699619116621655,
+        13.824513138190087,
+        0.075
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        16.69961929321289,
+        13.82451343536377,
+        7.450580596923828e-09
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "root soil 41",
+      "pass": true,
+      "origin": [
+        17.50685517853766,
+        13.803087191526261,
+        0.075
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        17.506855010986328,
+        13.80308723449707,
+        0.0
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "root soil 42",
+      "pass": true,
+      "origin": [
+        18.331789552371628,
+        13.815916422517416,
+        0.075
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        18.331789016723633,
+        13.815916061401367,
+        -7.450580596923828e-09
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "root soil 43",
+      "pass": true,
+      "origin": [
+        19.144620233653928,
+        13.882619547969867,
+        0.075
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        19.144620895385742,
+        13.882619857788086,
+        0.0
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "root soil 44",
+      "pass": true,
+      "origin": [
+        20.05600930940859,
+        13.853477375038608,
+        0.075
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        20.05600929260254,
+        13.853477478027344,
+        7.450580596923828e-09
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "root soil 45",
+      "pass": true,
+      "origin": [
+        20.83439660172803,
+        13.8161841512906,
+        0.075
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        20.834396362304688,
+        13.816184043884277,
+        0.0
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "root soil 46",
+      "pass": true,
+      "origin": [
+        21.61443881675578,
+        13.839696464517491,
+        0.075
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        21.614439010620117,
+        13.839696884155273,
+        0.0
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "root soil 47",
+      "pass": true,
+      "origin": [
+        22.4232276612918,
+        13.87079085414081,
+        0.075
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        22.423227310180664,
+        13.870790481567383,
+        7.450580596923828e-09
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "garden-primary eye ground",
+      "pass": true,
+      "origin": [
+        -2.4,
+        17.1,
+        1.65
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        -2.4000000953674316,
+        17.100000381469727,
+        0.0
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "garden-primary body 0 0",
+      "pass": true,
+      "origin": [
+        -2.4,
+        17.1,
+        1.65
+      ],
+      "direction": [
+        1.0,
+        0.0,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "garden-primary body 0 -0.5",
+      "pass": true,
+      "origin": [
+        -2.4,
+        17.1,
+        1.15
+      ],
+      "direction": [
+        1.0,
+        0.0,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "garden-primary body 1 0",
+      "pass": true,
+      "origin": [
+        -2.4,
+        17.1,
+        1.65
+      ],
+      "direction": [
+        0.7071067811865476,
+        0.7071067811865475,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "garden-primary body 1 -0.5",
+      "pass": true,
+      "origin": [
+        -2.4,
+        17.1,
+        1.15
+      ],
+      "direction": [
+        0.7071067811865476,
+        0.7071067811865475,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "garden-primary body 2 0",
+      "pass": true,
+      "origin": [
+        -2.4,
+        17.1,
+        1.65
+      ],
+      "direction": [
+        6.123233995736766e-17,
+        1.0,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "garden-primary body 2 -0.5",
+      "pass": true,
+      "origin": [
+        -2.4,
+        17.1,
+        1.15
+      ],
+      "direction": [
+        6.123233995736766e-17,
+        1.0,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "garden-primary body 3 0",
+      "pass": true,
+      "origin": [
+        -2.4,
+        17.1,
+        1.65
+      ],
+      "direction": [
+        -0.7071067811865475,
+        0.7071067811865476,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "garden-primary body 3 -0.5",
+      "pass": true,
+      "origin": [
+        -2.4,
+        17.1,
+        1.15
+      ],
+      "direction": [
+        -0.7071067811865475,
+        0.7071067811865476,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "garden-primary body 4 0",
+      "pass": true,
+      "origin": [
+        -2.4,
+        17.1,
+        1.65
+      ],
+      "direction": [
+        -1.0,
+        1.2246467991473532e-16,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "garden-primary body 4 -0.5",
+      "pass": true,
+      "origin": [
+        -2.4,
+        17.1,
+        1.15
+      ],
+      "direction": [
+        -1.0,
+        1.2246467991473532e-16,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "garden-primary body 5 0",
+      "pass": true,
+      "origin": [
+        -2.4,
+        17.1,
+        1.65
+      ],
+      "direction": [
+        -0.7071067811865477,
+        -0.7071067811865475,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "garden-primary body 5 -0.5",
+      "pass": true,
+      "origin": [
+        -2.4,
+        17.1,
+        1.15
+      ],
+      "direction": [
+        -0.7071067811865477,
+        -0.7071067811865475,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "garden-primary body 6 0",
+      "pass": true,
+      "origin": [
+        -2.4,
+        17.1,
+        1.65
+      ],
+      "direction": [
+        -1.8369701987210297e-16,
+        -1.0,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "garden-primary body 6 -0.5",
+      "pass": true,
+      "origin": [
+        -2.4,
+        17.1,
+        1.15
+      ],
+      "direction": [
+        -1.8369701987210297e-16,
+        -1.0,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "garden-primary body 7 0",
+      "pass": true,
+      "origin": [
+        -2.4,
+        17.1,
+        1.65
+      ],
+      "direction": [
+        0.7071067811865474,
+        -0.7071067811865477,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "garden-primary body 7 -0.5",
+      "pass": true,
+      "origin": [
+        -2.4,
+        17.1,
+        1.15
+      ],
+      "direction": [
+        0.7071067811865474,
+        -0.7071067811865477,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "garden-translated eye ground",
+      "pass": true,
+      "origin": [
+        -0.4,
+        17.1,
+        1.65
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        -0.4000000059604645,
+        17.100000381469727,
+        0.0
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "garden-translated body 0 0",
+      "pass": true,
+      "origin": [
+        -0.4,
+        17.1,
+        1.65
+      ],
+      "direction": [
+        1.0,
+        0.0,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "garden-translated body 0 -0.5",
+      "pass": true,
+      "origin": [
+        -0.4,
+        17.1,
+        1.15
+      ],
+      "direction": [
+        1.0,
+        0.0,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "garden-translated body 1 0",
+      "pass": true,
+      "origin": [
+        -0.4,
+        17.1,
+        1.65
+      ],
+      "direction": [
+        0.7071067811865476,
+        0.7071067811865475,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "garden-translated body 1 -0.5",
+      "pass": true,
+      "origin": [
+        -0.4,
+        17.1,
+        1.15
+      ],
+      "direction": [
+        0.7071067811865476,
+        0.7071067811865475,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "garden-translated body 2 0",
+      "pass": true,
+      "origin": [
+        -0.4,
+        17.1,
+        1.65
+      ],
+      "direction": [
+        6.123233995736766e-17,
+        1.0,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "garden-translated body 2 -0.5",
+      "pass": true,
+      "origin": [
+        -0.4,
+        17.1,
+        1.15
+      ],
+      "direction": [
+        6.123233995736766e-17,
+        1.0,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "garden-translated body 3 0",
+      "pass": true,
+      "origin": [
+        -0.4,
+        17.1,
+        1.65
+      ],
+      "direction": [
+        -0.7071067811865475,
+        0.7071067811865476,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "garden-translated body 3 -0.5",
+      "pass": true,
+      "origin": [
+        -0.4,
+        17.1,
+        1.15
+      ],
+      "direction": [
+        -0.7071067811865475,
+        0.7071067811865476,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "garden-translated body 4 0",
+      "pass": true,
+      "origin": [
+        -0.4,
+        17.1,
+        1.65
+      ],
+      "direction": [
+        -1.0,
+        1.2246467991473532e-16,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "garden-translated body 4 -0.5",
+      "pass": true,
+      "origin": [
+        -0.4,
+        17.1,
+        1.15
+      ],
+      "direction": [
+        -1.0,
+        1.2246467991473532e-16,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "garden-translated body 5 0",
+      "pass": true,
+      "origin": [
+        -0.4,
+        17.1,
+        1.65
+      ],
+      "direction": [
+        -0.7071067811865477,
+        -0.7071067811865475,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "garden-translated body 5 -0.5",
+      "pass": true,
+      "origin": [
+        -0.4,
+        17.1,
+        1.15
+      ],
+      "direction": [
+        -0.7071067811865477,
+        -0.7071067811865475,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "garden-translated body 6 0",
+      "pass": true,
+      "origin": [
+        -0.4,
+        17.1,
+        1.65
+      ],
+      "direction": [
+        -1.8369701987210297e-16,
+        -1.0,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "garden-translated body 6 -0.5",
+      "pass": true,
+      "origin": [
+        -0.4,
+        17.1,
+        1.15
+      ],
+      "direction": [
+        -1.8369701987210297e-16,
+        -1.0,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "garden-translated body 7 0",
+      "pass": true,
+      "origin": [
+        -0.4,
+        17.1,
+        1.65
+      ],
+      "direction": [
+        0.7071067811865474,
+        -0.7071067811865477,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "garden-translated body 7 -0.5",
+      "pass": true,
+      "origin": [
+        -0.4,
+        17.1,
+        1.15
+      ],
+      "direction": [
+        0.7071067811865474,
+        -0.7071067811865477,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "portico-eye eye ground",
+      "pass": true,
+      "origin": [
+        1.9,
+        -4.0,
+        3.08
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "portico_marble_floor",
+      "hit": [
+        1.899999976158142,
+        -4.0,
+        1.429999828338623
+      ],
+      "expected_name": "portico_marble_floor",
+      "expected_z": 1.43,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "portico-eye body 0 0",
+      "pass": true,
+      "origin": [
+        1.9,
+        -4.0,
+        3.08
+      ],
+      "direction": [
+        1.0,
+        0.0,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "portico-eye body 0 -0.5",
+      "pass": true,
+      "origin": [
+        1.9,
+        -4.0,
+        2.58
+      ],
+      "direction": [
+        1.0,
+        0.0,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "portico-eye body 1 0",
+      "pass": true,
+      "origin": [
+        1.9,
+        -4.0,
+        3.08
+      ],
+      "direction": [
+        0.7071067811865476,
+        0.7071067811865475,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "portico-eye body 1 -0.5",
+      "pass": true,
+      "origin": [
+        1.9,
+        -4.0,
+        2.58
+      ],
+      "direction": [
+        0.7071067811865476,
+        0.7071067811865475,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "portico-eye body 2 0",
+      "pass": true,
+      "origin": [
+        1.9,
+        -4.0,
+        3.08
+      ],
+      "direction": [
+        6.123233995736766e-17,
+        1.0,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "portico-eye body 2 -0.5",
+      "pass": true,
+      "origin": [
+        1.9,
+        -4.0,
+        2.58
+      ],
+      "direction": [
+        6.123233995736766e-17,
+        1.0,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "portico-eye body 3 0",
+      "pass": true,
+      "origin": [
+        1.9,
+        -4.0,
+        3.08
+      ],
+      "direction": [
+        -0.7071067811865475,
+        0.7071067811865476,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "portico-eye body 3 -0.5",
+      "pass": true,
+      "origin": [
+        1.9,
+        -4.0,
+        2.58
+      ],
+      "direction": [
+        -0.7071067811865475,
+        0.7071067811865476,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "portico-eye body 4 0",
+      "pass": true,
+      "origin": [
+        1.9,
+        -4.0,
+        3.08
+      ],
+      "direction": [
+        -1.0,
+        1.2246467991473532e-16,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "portico-eye body 4 -0.5",
+      "pass": true,
+      "origin": [
+        1.9,
+        -4.0,
+        2.58
+      ],
+      "direction": [
+        -1.0,
+        1.2246467991473532e-16,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "portico-eye body 5 0",
+      "pass": true,
+      "origin": [
+        1.9,
+        -4.0,
+        3.08
+      ],
+      "direction": [
+        -0.7071067811865477,
+        -0.7071067811865475,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "portico-eye body 5 -0.5",
+      "pass": true,
+      "origin": [
+        1.9,
+        -4.0,
+        2.58
+      ],
+      "direction": [
+        -0.7071067811865477,
+        -0.7071067811865475,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "portico-eye body 6 0",
+      "pass": true,
+      "origin": [
+        1.9,
+        -4.0,
+        3.08
+      ],
+      "direction": [
+        -1.8369701987210297e-16,
+        -1.0,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "portico-eye body 6 -0.5",
+      "pass": true,
+      "origin": [
+        1.9,
+        -4.0,
+        2.58
+      ],
+      "direction": [
+        -1.8369701987210297e-16,
+        -1.0,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "portico-eye body 7 0",
+      "pass": true,
+      "origin": [
+        1.9,
+        -4.0,
+        3.08
+      ],
+      "direction": [
+        0.7071067811865474,
+        -0.7071067811865477,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "portico-eye body 7 -0.5",
+      "pass": true,
+      "origin": [
+        1.9,
+        -4.0,
+        2.58
+      ],
+      "direction": [
+        0.7071067811865474,
+        -0.7071067811865477,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "virtual path floor 0",
+      "pass": true,
+      "origin": [
+        -2.4,
+        17.1,
+        1.65
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        -2.4000000953674316,
+        17.100000381469727,
+        0.0
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "virtual path shoulder 0 (0, 1, 0)",
+      "pass": true,
+      "origin": [
+        -2.4,
+        17.1,
+        1.15
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "virtual path shoulder 0 (0, -1, 0)",
+      "pass": true,
+      "origin": [
+        -2.4,
+        17.1,
+        1.15
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "virtual path floor 1",
+      "pass": true,
+      "origin": [
+        -2.3,
+        17.1,
+        1.65
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        -2.299999952316284,
+        17.100000381469727,
+        1.1920928955078125e-07
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "virtual path shoulder 1 (0, 1, 0)",
+      "pass": true,
+      "origin": [
+        -2.3,
+        17.1,
+        1.15
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "virtual path shoulder 1 (0, -1, 0)",
+      "pass": true,
+      "origin": [
+        -2.3,
+        17.1,
+        1.15
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "virtual path floor 2",
+      "pass": true,
+      "origin": [
+        -2.1999999999999997,
+        17.1,
+        1.65
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        -2.200000047683716,
+        17.100000381469727,
+        0.0
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "virtual path shoulder 2 (0, 1, 0)",
+      "pass": true,
+      "origin": [
+        -2.1999999999999997,
+        17.1,
+        1.15
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "virtual path shoulder 2 (0, -1, 0)",
+      "pass": true,
+      "origin": [
+        -2.1999999999999997,
+        17.1,
+        1.15
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "virtual path floor 3",
+      "pass": true,
+      "origin": [
+        -2.1,
+        17.1,
+        1.65
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        -2.0999999046325684,
+        17.100000381469727,
+        1.1920928955078125e-07
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "virtual path shoulder 3 (0, 1, 0)",
+      "pass": true,
+      "origin": [
+        -2.1,
+        17.1,
+        1.15
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "virtual path shoulder 3 (0, -1, 0)",
+      "pass": true,
+      "origin": [
+        -2.1,
+        17.1,
+        1.15
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "virtual path floor 4",
+      "pass": true,
+      "origin": [
+        -2.0,
+        17.1,
+        1.65
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        -2.0,
+        17.100000381469727,
+        2.384185791015625e-07
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "virtual path shoulder 4 (0, 1, 0)",
+      "pass": true,
+      "origin": [
+        -2.0,
+        17.1,
+        1.15
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "virtual path shoulder 4 (0, -1, 0)",
+      "pass": true,
+      "origin": [
+        -2.0,
+        17.1,
+        1.15
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "virtual path floor 5",
+      "pass": true,
+      "origin": [
+        -1.9,
+        17.1,
+        1.65
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        -1.899999976158142,
+        17.100000381469727,
+        0.0
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "virtual path shoulder 5 (0, 1, 0)",
+      "pass": true,
+      "origin": [
+        -1.9,
+        17.1,
+        1.15
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "virtual path shoulder 5 (0, -1, 0)",
+      "pass": true,
+      "origin": [
+        -1.9,
+        17.1,
+        1.15
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "virtual path floor 6",
+      "pass": true,
+      "origin": [
+        -1.7999999999999998,
+        17.1,
+        1.65
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        -1.7999999523162842,
+        17.100000381469727,
+        1.1920928955078125e-07
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "virtual path shoulder 6 (0, 1, 0)",
+      "pass": true,
+      "origin": [
+        -1.7999999999999998,
+        17.1,
+        1.15
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "virtual path shoulder 6 (0, -1, 0)",
+      "pass": true,
+      "origin": [
+        -1.7999999999999998,
+        17.1,
+        1.15
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "virtual path floor 7",
+      "pass": true,
+      "origin": [
+        -1.7,
+        17.1,
+        1.65
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        -1.7000000476837158,
+        17.100000381469727,
+        0.0
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "virtual path shoulder 7 (0, 1, 0)",
+      "pass": true,
+      "origin": [
+        -1.7,
+        17.1,
+        1.15
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "virtual path shoulder 7 (0, -1, 0)",
+      "pass": true,
+      "origin": [
+        -1.7,
+        17.1,
+        1.15
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "virtual path floor 8",
+      "pass": true,
+      "origin": [
+        -1.5999999999999999,
+        17.1,
+        1.65
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        -1.600000023841858,
+        17.100000381469727,
+        2.384185791015625e-07
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "virtual path shoulder 8 (0, 1, 0)",
+      "pass": true,
+      "origin": [
+        -1.5999999999999999,
+        17.1,
+        1.15
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "virtual path shoulder 8 (0, -1, 0)",
+      "pass": true,
+      "origin": [
+        -1.5999999999999999,
+        17.1,
+        1.15
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "virtual path floor 9",
+      "pass": true,
+      "origin": [
+        -1.5,
+        17.1,
+        1.65
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        -1.5,
+        17.100000381469727,
+        0.0
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "virtual path shoulder 9 (0, 1, 0)",
+      "pass": true,
+      "origin": [
+        -1.5,
+        17.1,
+        1.15
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "virtual path shoulder 9 (0, -1, 0)",
+      "pass": true,
+      "origin": [
+        -1.5,
+        17.1,
+        1.15
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "virtual path floor 10",
+      "pass": true,
+      "origin": [
+        -1.4,
+        17.1,
+        1.65
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        -1.399999976158142,
+        17.100000381469727,
+        0.0
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "virtual path shoulder 10 (0, 1, 0)",
+      "pass": true,
+      "origin": [
+        -1.4,
+        17.1,
+        1.15
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "virtual path shoulder 10 (0, -1, 0)",
+      "pass": true,
+      "origin": [
+        -1.4,
+        17.1,
+        1.15
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "virtual path floor 11",
+      "pass": true,
+      "origin": [
+        -1.2999999999999998,
+        17.1,
+        1.65
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        -1.2999999523162842,
+        17.100000381469727,
+        1.1920928955078125e-07
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "virtual path shoulder 11 (0, 1, 0)",
+      "pass": true,
+      "origin": [
+        -1.2999999999999998,
+        17.1,
+        1.15
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "virtual path shoulder 11 (0, -1, 0)",
+      "pass": true,
+      "origin": [
+        -1.2999999999999998,
+        17.1,
+        1.15
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "virtual path floor 12",
+      "pass": true,
+      "origin": [
+        -1.2,
+        17.1,
+        1.65
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        -1.2000000476837158,
+        17.100000381469727,
+        0.0
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "virtual path shoulder 12 (0, 1, 0)",
+      "pass": true,
+      "origin": [
+        -1.2,
+        17.1,
+        1.15
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "virtual path shoulder 12 (0, -1, 0)",
+      "pass": true,
+      "origin": [
+        -1.2,
+        17.1,
+        1.15
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "virtual path floor 13",
+      "pass": true,
+      "origin": [
+        -1.0999999999999999,
+        17.1,
+        1.65
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        -1.100000023841858,
+        17.100000381469727,
+        2.384185791015625e-07
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "virtual path shoulder 13 (0, 1, 0)",
+      "pass": true,
+      "origin": [
+        -1.0999999999999999,
+        17.1,
+        1.15
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "virtual path shoulder 13 (0, -1, 0)",
+      "pass": true,
+      "origin": [
+        -1.0999999999999999,
+        17.1,
+        1.15
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "virtual path floor 14",
+      "pass": true,
+      "origin": [
+        -1.0,
+        17.1,
+        1.65
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        -1.0,
+        17.100000381469727,
+        0.0
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "virtual path shoulder 14 (0, 1, 0)",
+      "pass": true,
+      "origin": [
+        -1.0,
+        17.1,
+        1.15
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "virtual path shoulder 14 (0, -1, 0)",
+      "pass": true,
+      "origin": [
+        -1.0,
+        17.1,
+        1.15
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "virtual path floor 15",
+      "pass": true,
+      "origin": [
+        -0.8999999999999999,
+        17.1,
+        1.65
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        -0.8999999761581421,
+        17.100000381469727,
+        2.384185791015625e-07
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "virtual path shoulder 15 (0, 1, 0)",
+      "pass": true,
+      "origin": [
+        -0.8999999999999999,
+        17.1,
+        1.15
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "virtual path shoulder 15 (0, -1, 0)",
+      "pass": true,
+      "origin": [
+        -0.8999999999999999,
+        17.1,
+        1.15
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "virtual path floor 16",
+      "pass": true,
+      "origin": [
+        -0.7999999999999998,
+        17.1,
+        1.65
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        -0.800000011920929,
+        17.100000381469727,
+        1.1920928955078125e-07
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "virtual path shoulder 16 (0, 1, 0)",
+      "pass": true,
+      "origin": [
+        -0.7999999999999998,
+        17.1,
+        1.15
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "virtual path shoulder 16 (0, -1, 0)",
+      "pass": true,
+      "origin": [
+        -0.7999999999999998,
+        17.1,
+        1.15
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "virtual path floor 17",
+      "pass": true,
+      "origin": [
+        -0.7,
+        17.1,
+        1.65
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        -0.699999988079071,
+        17.100000381469727,
+        2.384185791015625e-07
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "virtual path shoulder 17 (0, 1, 0)",
+      "pass": true,
+      "origin": [
+        -0.7,
+        17.1,
+        1.15
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "virtual path shoulder 17 (0, -1, 0)",
+      "pass": true,
+      "origin": [
+        -0.7,
+        17.1,
+        1.15
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "virtual path floor 18",
+      "pass": true,
+      "origin": [
+        -0.5999999999999999,
+        17.1,
+        1.65
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        -0.6000000238418579,
+        17.100000381469727,
+        1.1920928955078125e-07
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "virtual path shoulder 18 (0, 1, 0)",
+      "pass": true,
+      "origin": [
+        -0.5999999999999999,
+        17.1,
+        1.15
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "virtual path shoulder 18 (0, -1, 0)",
+      "pass": true,
+      "origin": [
+        -0.5999999999999999,
+        17.1,
+        1.15
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "virtual path floor 19",
+      "pass": true,
+      "origin": [
+        -0.5,
+        17.1,
+        1.65
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        -0.5,
+        17.100000381469727,
+        0.0
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "virtual path shoulder 19 (0, 1, 0)",
+      "pass": true,
+      "origin": [
+        -0.5,
+        17.1,
+        1.15
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "virtual path shoulder 19 (0, -1, 0)",
+      "pass": true,
+      "origin": [
+        -0.5,
+        17.1,
+        1.15
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "virtual path floor 20",
+      "pass": true,
+      "origin": [
+        -0.3999999999999999,
+        17.1,
+        1.65
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "name": "packed_earth",
+      "hit": [
+        -0.4000000059604645,
+        17.100000381469727,
+        0.0
+      ],
+      "expected_name": "packed_earth",
+      "expected_z": 0,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "virtual path shoulder 20 (0, 1, 0)",
+      "pass": true,
+      "origin": [
+        -0.3999999999999999,
+        17.1,
+        1.15
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    },
+    {
+      "label": "virtual path shoulder 20 (0, -1, 0)",
+      "pass": true,
+      "origin": [
+        -0.3999999999999999,
+        17.1,
+        1.15
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "name": null,
+      "hit": null,
+      "expected_name": null,
+      "expected_z": null,
+      "tolerance_m": 0.008
+    }
+  ],
+  "passed": 276,
+  "total": 276,
+  "source_scope": "bounded inferred regional section; no connected route or ancient exact location",
+  "build_seconds": 5.88507486200001
+}
