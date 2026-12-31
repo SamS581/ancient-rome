@@ -1,0 +1,25 @@
+{
+  "base_cp56_zip_sha256": "64abd5ce8ee6f7fdd9eccf548c91b15cb0671417311ccedd2fa2a624effe5949",
+  "base_selected_commit": "675eb7abd759816dea633f1225f0a135db27484b",
+  "base_zip_parts": [
+    "proof/cp56-pacis/restart-source.zip.part1",
+    "proof/cp56-pacis/restart-source.zip.part2",
+    "proof/cp56-pacis/restart-source.zip.part3"
+  ],
+  "files": {
+    "cp59_transverse_front.py": {
+      "bytes": 5126,
+      "sha256": "4e9b87de3d08b66ef0ba1d2a666a672638090a5a0a6453e1830e099db589e92c"
+    },
+    "cp59_strip_oracle.py": {
+      "bytes": 1364,
+      "sha256": "2c6444b354cb55f9ea4202f6c932a3467e6052eb65c9fd215f128ab82e81d361"
+    },
+    "render_cp59_pacis.py": {
+      "bytes": 21559,
+      "sha256": "df23d8ef3689f042e8433c73d0d788ee065ea92ce04f747f479e9fa4463cc7bd"
+    }
+  },
+  "overlay_sha256": "e1168bcfb2c41a7a21f68785eda26f4870a3c9c64c8edbab99174e20b327af5e",
+  "overlay_bytes": 11255
+}
