@@ -1,0 +1,23 @@
+{
+  "zip_bytes": 5314664,
+  "zip_sha256": "64abd5ce8ee6f7fdd9eccf548c91b15cb0671417311ccedd2fa2a624effe5949",
+  "parts": [
+    {
+      "name": "restart-source.zip.part1",
+      "bytes": 1800000,
+      "sha256": "2dc5ac8f3df46555e41e010d2fd4ece6312d5bf9461026b60798d58031a7678e"
+    },
+    {
+      "name": "restart-source.zip.part2",
+      "bytes": 1800000,
+      "sha256": "b0a17dab491c4e04b626d1b5329ba178c820e62c82ab527e608bd27f5655c1fc"
+    },
+    {
+      "name": "restart-source.zip.part3",
+      "bytes": 1714664,
+      "sha256": "0d4c034de326f277c935e428aee8ad5572b1f2524524db22da6bc772d5a4ee0c"
+    }
+  ],
+  "files": 16,
+  "scope": "public committed CC0 source/recipe only, no private data"
+}
